@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-11-29T22:11:21+08:00",
+  "matchCount": 9,
+  "matches": [
+    {
+      "id": "CL-2026-12-09-VIL-SAB",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "home": {
+        "name": "比利亚雷亚尔",
+        "crest": "https://crests.football-data.org/94.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "萨巴巴库",
+        "crest": "https://crests.football-data.org/10233.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-VIK-FEY",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "home": {
+        "name": "维京",
+        "crest": "https://crests.football-data.org/5720.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "费耶诺德",
+        "crest": "https://crests.football-data.org/675.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-FCB-MCI",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "巴塞罗那",
+        "crest": "https://crests.football-data.org/81.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "曼城",
+        "crest": "https://crests.football-data.org/65.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-AVL-PSG",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "阿斯顿维拉",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "巴黎圣日耳曼",
+        "crest": "https://crests.football-data.org/524.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-FCB-SLP",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "拜仁慕尼黑",
+        "crest": "https://crests.football-data.org/5.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布拉格斯拉维亚",
+        "crest": "https://crests.football-data.org/930.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-NAP-BRU",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "那不勒斯",
+        "crest": "https://crests.football-data.org/113.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布鲁日",
+        "crest": "https://crests.football-data.org/851.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-ROM-SPO",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "罗马",
+        "crest": "https://crests.football-data.org/100.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "葡萄牙体育",
+        "crest": "https://crests.football-data.org/498.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-MUN-RBL",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "曼联",
+        "crest": "https://crests.football-data.org/66.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "莱比锡红牛",
+        "crest": "https://crests.football-data.org/721.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-09-AEK-GAL",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": {
+        "name": "AEK雅典",
+        "crest": "https://crests.football-data.org/1899.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "加拉塔萨雷",
+        "crest": "https://crests.football-data.org/610.png",
+        "rank": 0
+      }
+    }
+  ]
+}
