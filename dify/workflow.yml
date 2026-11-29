@@ -5274,6 +5274,10 @@ workflow:
           PROMPT_VERSION = "2026-11-28-c"
 
 
+          def _key(match):
+              return str(match.get("id") or "").strip()
+
+
           def main(body, content: str, date: str, kind: str) -> dict:
               payload = _as_dict(body)
               sha = str(payload.get("sha") or "")
@@ -5281,10 +5285,13 @@ workflow:
 
               # 赛程文件整体覆盖，不与历史预测合并
               if str(kind or "") == "fixture":
-                  matches = sorted(
-                      [m for m in incoming.get("matches") or [] if isinstance(m, dict) and m.get("id")],
-                      key=lambda item: str(item.get("kickoff") or ""),
-                  )
+                  picked = {}
+                  for match in incoming.get("matches") or []:
+                      if isinstance(match, dict) and _key(match):
+                          item = dict(match)
+                          item["id"] = _key(match)
+                          picked[item["id"]] = item
+                  matches = sorted(picked.values(), key=lambda item: str(item.get("kickoff") or ""))
                   data = {
                       "schemaVersion": incoming.get("schemaVersion") or 1,
                       "date": date,
@@ -5304,11 +5311,15 @@ workflow:
 
               merged = {}
               for match in old.get("matches") or []:
-                  if isinstance(match, dict) and match.get("id"):
-                      merged[match["id"]] = match
+                  if isinstance(match, dict) and _key(match):
+                      item = dict(match)
+                      item["id"] = _key(match)
+                      merged[item["id"]] = item
               for match in incoming.get("matches") or []:
-                  if isinstance(match, dict) and match.get("id"):
-                      merged[match["id"]] = match
+                  if isinstance(match, dict) and _key(match):
+                      item = dict(match)
+                      item["id"] = _key(match)
+                      merged[item["id"]] = item
 
               matches = sorted(merged.values(), key=lambda item: str(item.get("kickoff") or ""))
               data = {
