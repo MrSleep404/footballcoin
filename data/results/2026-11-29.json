@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T10:03:47+08:00",
+  "source": "football-data.org",
+  "count": 11,
+  "results": [
+    {
+      "id": "BL1-2026-11-29-VFB-SGE",
+      "league": "BL1",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "FL1-2026-11-29-ANG-RCL",
+      "league": "FL1",
+      "homeGoals": 2,
+      "awayGoals": 5,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "FL1-2026-11-29-HAC-RC",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "FL1-2026-11-29-LMF-LIL",
+      "league": "FL1",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "FL1-2026-11-29-NIC-ETR",
+      "league": "FL1",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "FL1-2026-11-29-PSG-FCL",
+      "league": "FL1",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PD-2026-11-29-ELC-ATL",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PD-2026-11-29-RMA-ALA",
+      "league": "PD",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PL-2026-11-29-IPS-AVL",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "SA-2026-11-29-INT-GEN",
+      "league": "SA",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "SA-2026-11-29-TOR-LAZ",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    }
+  ]
+}
