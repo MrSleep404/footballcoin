@@ -1,9 +1,41 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-11-29T22:09:04+08:00",
-  "matchCount": 1,
+  "generatedAt": "2026-11-29T22:11:24+08:00",
+  "matchCount": 10,
   "matches": [
+    {
+      "id": "CL-2026-12-10-BET-COM",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "home": {
+        "name": "皇家贝蒂斯",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "科莫",
+        "crest": "https://crests.football-data.org/7397.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-SBA-SHD",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "home": {
+        "name": "布拉迪斯拉发",
+        "crest": "https://crests.football-data.org/7509.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "顿涅茨克矿工",
+        "crest": "https://crests.football-data.org/1887.png",
+        "rank": 0
+      }
+    },
     {
       "id": "PD-2026-12-10-RAY-ATH",
       "league": "PD",
@@ -17,6 +49,118 @@
       "away": {
         "name": "毕尔巴鄂竞技",
         "crest": "https://crests.football-data.org/77.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-ARS-RMA",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "阿森纳",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "皇家马德里",
+        "crest": "https://crests.football-data.org/86.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-BVB-INT",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "多特蒙德",
+        "crest": "https://crests.football-data.org/4.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "国际米兰",
+        "crest": "https://crests.football-data.org/108.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-PSV-ATL",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "埃因霍温",
+        "crest": "https://crests.football-data.org/674.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "马德里竞技",
+        "crest": "https://crests.football-data.org/78.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-LIV-FCP",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "利物浦",
+        "crest": "https://crests.football-data.org/64.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "波尔图",
+        "crest": "https://crests.football-data.org/503.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-RCL-FK",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "朗斯",
+        "crest": "https://crests.football-data.org/546.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "博多格林特",
+        "crest": "https://crests.football-data.org/5721.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-LIN-FEN",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "LASK林茨",
+        "crest": "https://crests.football-data.org/2016.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "费内巴切",
+        "crest": "https://crests.football-data.org/613.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "CL-2026-12-10-VFB-LIL",
+      "league": "CL",
+      "leagueName": "欧冠",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "home": {
+        "name": "斯图加特",
+        "crest": "https://crests.football-data.org/10.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "里尔",
+        "crest": "https://crests.football-data.org/521.png",
         "rank": 0
       }
     }
