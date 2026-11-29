@@ -112,13 +112,13 @@ watch(
                 <span class="score numeric">{{ tie.aggregate?.away ?? "" }}</span>
               </div>
               <p v-if="legsText(tie)" class="legs">{{ legsText(tie) }}</p>
-              <span v-if="tie.finished" class="state">已结束</span>
-              <span v-else-if="tie.legs.length" class="state pending">进行中</span>
+              <span v-if="tie.finished" class="tie-tag">已结束</span>
+              <span v-else-if="tie.legs.length" class="tie-tag pending">进行中</span>
             </template>
             <template v-else>
               <div class="row"><span class="team muted">待定</span><span class="score muted">-</span></div>
               <div class="row"><span class="team muted">待定</span><span class="score muted">-</span></div>
-              <span class="state pending">待抽签</span>
+              <span class="tie-tag pending">待抽签</span>
             </template>
           </article>
         </div>
@@ -239,7 +239,7 @@ watch(
   color: var(--text-dim);
 }
 
-.state {
+.tie-tag {
   position: absolute;
   top: -8px;
   right: 8px;
@@ -250,7 +250,7 @@ watch(
   color: var(--brand);
 }
 
-.state.pending {
+.tie-tag.pending {
   background: var(--surface-3);
   color: var(--text-muted);
 }
