@@ -1533,7 +1533,7 @@ workflow:
         cases:
         - case_id: "true"
           conditions:
-          - comparison_operator: is
+          - comparison_operator: not empty
             id: "if_bracket_sha-cond"
             value: ""
             varType: string
