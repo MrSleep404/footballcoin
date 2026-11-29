@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "generatedAt": "2026-11-28T19:02:55+08:00",
+  "generatedAt": "2026-11-29T10:02:43+08:00",
   "source": "football-data.org",
   "model": "gpt-4o-mini",
   "promptVersion": "2026-11-28-c",
@@ -68,9 +68,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 22,
-          "draw": 26,
-          "away": 52
+          "home": 18,
+          "draw": 28,
+          "away": 54
         },
         "score": {
           "home": 1,
@@ -79,35 +79,56 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "莱切近5场1平4负，场均失2.08，主场5场场均失2.4，防守持续不稳。",
-          "亚特兰大近5场2胜3平不败，客场5场场均进1.2，进攻输出稳定。",
-          "近两次交手亚特兰大分别4-1、3-0全胜，共入7球，心理与对位优势明显。",
-          "伤病无名单，三项调整均为0pp；市场客胜51%，与模型52%基本一致。"
+          "莱切近5场1平4负，本赛事场均失2.08球，主场5场场均失2.4球，防守持续不稳。",
+          "亚特兰大本赛事场均进1.75球，近2次交手全胜且总比分7-1，往绩与进攻端优势明显。",
+          "莱切Ilic、Kaba、Pierotti三名球员因伤缺阵，受影响一侧主胜下调4pp、平局与客胜各上调2pp。",
+          "亚特兰大客场场均进1.2球、失1.8球，客战效率一般，但对手状态更差且无伤停，客胜仍值博。"
         ],
         "factors": [
           "莱切近5场1平4负",
-          "莱切场均失2.08",
-          "亚特兰大近5场不败",
-          "交手亚特兰大两连胜",
-          "无伤停调整"
+          "莱切主场场均失2.4球",
+          "亚特兰大交锋两连胜",
+          "亚特兰大场均进1.75球",
+          "莱切三人伤缺"
         ],
-        "risk": "无伤停名单、无市场赔率缺失说明；有效样本12场，置信度中等。"
+        "risk": "无亚特兰大伤停名单细化信息，但已确认无官方伤停记录。"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.4,
+        "temp": 9.9,
         "precip": 0,
-        "wind": 7.2
+        "wind": 8.0
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-11-28T11:01:08Z",
+        "capturedAt": "2026-11-29T02:01:27Z",
         "prob": {
           "home": 24,
           "draw": 25,
           "away": 51
         }
+      },
+      "injuries": {
+        "date": "2026-11-30",
+        "home": [
+          {
+            "player": "I. Ilic",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "M. Kaba",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "S. Pierotti",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          }
+        ],
+        "away": []
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 12 场）：场均进 1 / 失 2.08，合计进 12 / 失 25\n  主场 5 场：场均进 1 / 失 2.4\n  客场 7 场：场均进 1 / 失 1.86\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-21 客 0-3 vs 拉齐奥 L；2026-11-07 客 1-1 vs 都灵 D；2026-11-01 主 1-2 vs 热那亚 L；2026-10-29 客 1-5 vs 弗罗西诺内 L；2026-10-25 主 0-2 vs 尤文图斯 L",
@@ -178,9 +199,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 17,
+          "home": 13,
           "draw": 25,
-          "away": 58
+          "away": 62
         },
         "score": {
           "home": 0,
@@ -189,30 +210,30 @@
         "confidence": 72,
         "pick": "away",
         "reasons": [
-          "米兰近5场4胜1负，赛季场均进2.33球，进攻火力远超卡利亚里场均0.83球。",
-          "卡利亚里近5场1胜4负，主场场均仅进0.6球失0.8球，进攻端难以威胁米兰。",
-          "米兰客场6场场均进1.67失1，卡利亚里主场5场进3失4，客队攻防两端均占优。",
-          "双方近2次交手各胜1场，但卡利亚里上次客胜米兰难掩本赛季状态低迷，参考有限。"
+          "米兰近5场4胜1负，场均进2.33球，进攻火力远超卡利亚里场均0.83球。",
+          "卡利亚里近5场1胜4负，主场场均仅进0.6球，进攻端难以威胁米兰防线。",
+          "卡利亚里5人伤停含Winks等中场，调整主胜-3pp、平局+1pp、客胜+2pp。",
+          "米兰虽5人伤停但多为轮换，客场场均进1.67球仍占优，市场客胜56%作参照。"
         ],
         "factors": [
           "米兰近5场4胜状态佳",
           "卡利亚里近5场4负",
           "米兰场均进2.33球",
-          "卡利亚里主场场均进0.6",
-          "米兰客场场均进1.67球"
+          "卡利亚里主场进攻乏力",
+          "卡利亚里5人伤停"
         ],
-        "risk": "无伤停名单，伤病影响按零处理；交手样本仅2场，参考有限。"
+        "risk": "无历史交手让球盘口数据，伤病名单缺球员位置信息，有效样本仅12场。"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.7,
+        "temp": 9.6,
         "precip": 0,
         "wind": 4.7
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-11-28T11:01:08Z",
+        "capturedAt": "2026-11-29T02:01:27Z",
         "prob": {
           "home": 19,
           "draw": 25,
@@ -221,27 +242,97 @@
       },
       "news": [
         {
-          "title": "PSV call Jashari and consider January offer for Milan midfielder",
-          "summary": "Sky Sports Switzerland reports that PSV Eindhoven have contacted Ardon Jashari’s representatives and are considering...",
-          "link": "https://football-italia.net/psv-call-jashari-consider-offer-milan-midfield/",
+          "title": "Ancelotti to be inducted into Milan Hall of Fame on Dec 6",
+          "summary": "Brazil coach Carlo Ancelotti will return to San Siro ahead of the Serie A match...",
+          "link": "https://football-italia.net/ancelotti-to-be-inducted-milan-hall-of-fame/",
           "published": "2026-11-28",
           "source": "Football Italia"
         },
         {
-          "title": "Milan renew interest in Fenerbahçe’s English full-back Brown",
-          "summary": "Milan have rekindled their interest in Fenerbahçe left-back Archie Brown as they consider their options...",
-          "link": "https://football-italia.net/milan-renew-interest-in-fenerbahce-brown/",
-          "published": "2026-11-27",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Ordine slams Milan’s Estupiñán: ‘Terror all over his face’",
-          "summary": "Franco Ordine has launched a stinging attack on Pervis Estupiñán, claiming the Milan full-back is...",
-          "link": "https://football-italia.net/ordine-slams-milans-estupinan-terror/",
-          "published": "2026-11-27",
+          "title": "Gattuso: ‘Dele-Bashiru different for Lazio, facing Abate means I’m getting old’",
+          "summary": "Gennaro Gattuso reveals how he will greet former Milan teammate and current Torino boss Ignazio...",
+          "link": "https://football-italia.net/gattuso-dele-bashiru-lazio-abate-getting-old/",
+          "published": "2026-11-28",
           "source": "Football Italia"
         }
       ],
+      "injuries": {
+        "date": "2026-11-30",
+        "home": [
+          {
+            "player": "M. Felici",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "J. Liteta",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "H. Winks",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "M. Adopo",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "Y. Mina",
+            "type": "Questionable",
+            "reason": "Thigh Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "D. Bartesaghi",
+            "type": "Missing Fixture",
+            "reason": "Leg Injury"
+          },
+          {
+            "player": "F. Camarda",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "S. Chukwueze",
+            "type": "Missing Fixture",
+            "reason": "Hip Injury"
+          },
+          {
+            "player": "M. Gabbia",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "R. Loftus-Cheek",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "L. Modric",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "S. Pavlovic",
+            "type": "Missing Fixture",
+            "reason": "Illness"
+          },
+          {
+            "player": "A. Saelemaekers",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "P. Terracciano",
+            "type": "Missing Fixture",
+            "reason": "Shoulder Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 12 场）：场均进 0.83 / 失 1.42，合计进 10 / 失 17\n  主场 5 场：场均进 0.6 / 失 0.8\n  客场 7 场：场均进 1 / 失 1.86\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-21 客 0-2 vs 科莫 L；2026-11-07 主 1-0 vs 弗罗西诺内 W；2026-11-01 客 1-2 vs 拉齐奥 L；2026-10-27 客 2-4 vs 罗马 L；2026-10-24 主 0-2 vs 博洛尼亚 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -312,44 +403,81 @@
       "prediction": {
         "prob": {
           "home": 52,
-          "draw": 28,
-          "away": 20
+          "draw": 32,
+          "away": 16
         },
         "score": {
           "home": 1,
           "away": 0
         },
-        "confidence": 68,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "赫塔菲客场6场场均进0球失2.33球，客战进攻完全哑火、防守漏洞大，是西甲客场最差表现之一。",
-          "西班牙人赛季场均进失1.08球，近5场3胜2负且两场零封，主场6场场均失1.17球，防守相对稳健。",
-          "积分排名主队第11、客队第18，西班牙人整体实力与状态均占优，赫塔菲近5场仅1胜且两场大败。",
-          "双方近2次交手各胜1场，最近西班牙人主场1-2负，但赫塔菲当前客场状态远逊于当时，参考价值有限。"
+          "赫塔菲客场6场场均进0球失2.33球，近5场客场0-2、0-4，客战进攻完全哑火。",
+          "西班牙人赛季场均进失1.08球，近5场两胜且两场零封，防守稳定性明显优于客队。",
+          "赫塔菲五名球员缺阵，Djene红牌停赛、Abqar等四人膝伤或腿伤，客胜概率下调2pp、平局上调2pp。",
+          "市场主胜46%低于预测52%，但赫塔菲客场零进球与五将缺阵是支撑主队优势的非市场依据。"
         ],
         "factors": [
-          "赫塔菲客场0进球",
-          "西班牙人防守稳健",
-          "排名与状态占优",
-          "无伤停影响"
+          "赫塔菲客场场均0球",
+          "赫塔菲失21球防守差",
+          "西班牙人近5场两零封",
+          "赫塔菲五将缺阵",
+          "西班牙人排名高7位"
         ],
-        "risk": "无伤停名单，无法评估具体缺阵影响；交手样本仅2场，参考有限。"
+        "risk": "无历史交手数据支撑；赫塔菲缺阵球员位置未提供，调整幅度有限。"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.3,
+        "temp": 12.0,
         "precip": 0,
-        "wind": 6.2
+        "wind": 4.6
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-11-28T11:01:24Z",
+        "capturedAt": "2026-11-29T02:01:20Z",
         "prob": {
           "home": 46,
           "draw": 30,
           "away": 24
         }
+      },
+      "injuries": {
+        "date": "2026-11-30",
+        "home": [],
+        "away": [
+          {
+            "player": "A. Abqar",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "S. Boselli",
+            "type": "Missing Fixture",
+            "reason": "Leg Injury"
+          },
+          {
+            "player": "Djene",
+            "type": "Missing Fixture",
+            "reason": "Red Card"
+          },
+          {
+            "player": "Juanmi",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "C. Uche",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "D. Carvajal",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 13 场）：场均进 1.08 / 失 1.08，合计进 14 / 失 14\n  主场 6 场：场均进 1 / 失 1.17\n  客场 7 场：场均进 1.14 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-20 客 1-0 vs 毕尔巴鄂竞技 W；2026-11-07 主 0-0 vs 拉科鲁尼亚 D；2026-10-30 客 1-0 vs 比利亚雷亚尔 W；2026-10-24 客 1-2 vs 桑坦德竞技 L；2026-10-17 主 0-1 vs 马德里竞技 L",
