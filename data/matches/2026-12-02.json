@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-11-26T11:45:03+08:00",
+  "generatedAt": "2026-11-29T10:02:46+08:00",
   "source": "football-data.org",
   "model": "gpt-4o-mini",
+  "promptVersion": "2026-11-28-c",
   "matchCount": 1,
   "degradedCount": 0,
   "matches": [
@@ -19,31 +20,31 @@
         "name": "考文垂",
         "nameEn": "Coventry City FC",
         "crest": "https://crests.football-data.org/1076.png",
-        "rank": 14,
+        "rank": 16,
         "form": [
-          "W",
           "L",
           "W",
           "L",
+          "W",
           "L"
         ],
         "goalsFor": 13,
-        "goalsAgainst": 21
+        "goalsAgainst": 24
       },
       "away": {
         "name": "伊普斯维奇",
         "nameEn": "Ipswich Town FC",
         "crest": "https://crests.football-data.org/349.png",
-        "rank": 16,
+        "rank": 15,
         "form": [
+          "D",
           "L",
           "L",
           "D",
-          "D",
-          "L"
+          "D"
         ],
-        "goalsFor": 15,
-        "goalsAgainst": 22
+        "goalsFor": 17,
+        "goalsAgainst": 24
       },
       "h2h": {
         "played": 0,
@@ -62,43 +63,66 @@
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "考文垂主场6场场均进1.67球，伊普斯维奇客场6场场均失2.5球，主队进攻端优势明显。",
-          "伊普斯维奇近5场2平3负未尝胜绩，且客场场均失2.5球，防守漏洞较大。",
-          "考文垂近5场2胜3负，主场3-2胜水晶宫、3-1胜桑德兰，主场进攻火力可信。",
-          "伤病名单未提供，三项调整均为0；交手记录缺失，无法纳入交手权重。"
+          "考文垂主场场均进1.67球，伊普斯维奇客场场均失2.5球，主队进攻端优势明显。",
+          "伊普斯维奇客场场均进1.5球，考文垂主场场均失1.83球，客队具备进球能力，但防守漏洞更大。",
+          "考文垂近5场3胜2负，伊普斯维奇近5场3平2负未尝胜绩，状态对比主队略优。",
+          "双方均无伤病名单，伤病调整三项均为0；市场主胜43%，与预测44%接近，未做大幅偏离。"
         ],
         "factors": [
-          "主场进攻强",
-          "客队防守差",
-          "客队状态低迷",
-          "伤病名单缺失"
+          "考文垂主场进攻较强",
+          "伊普斯维奇客场防守差",
+          "客队近期状态低迷",
+          "双方防守均不稳定"
         ],
-        "risk": "伤病名单与交手记录缺失，天气降水概率60%可能影响发挥。"
+        "risk": "无历史交手记录，伤病名单未提供，有效样本仅12场。"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.0,
-        "precip": 60,
-        "wind": 23.0
+        "temp": 13.7,
+        "precip": 21,
+        "wind": 25.2
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-11-26T03:42:53Z",
+        "capturedAt": "2026-11-29T02:01:22Z",
         "prob": {
-          "home": 42,
+          "home": 43,
           "draw": 26,
-          "away": 32
+          "away": 31
         }
       },
+      "news": [
+        {
+          "title": "Ipswich come from behind TWICE to share points with Villa",
+          "summary": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+          "link": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+          "published": "2026-11-28",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Leeds in control as win over Coventry see Farke's side move to sixth",
+          "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds United and Coventry City.",
+          "link": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
+          "published": "2026-11-28",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
+          "summary": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in the draw at Ipswich.",
+          "link": "https://www.espn.com/soccer/story/_/id/50624953/unai-emery-aston-villa-ipswich",
+          "published": "2026-11-29",
+          "source": "ESPN"
+        }
+      ],
       "stats": {
-        "statsHomeOwn": "本赛事（来源赛事 PL，样本 11 场）：场均进 1.18 / 失 1.91，合计进 13 / 失 21\n  主场 6 场：场均进 1.67 / 失 1.83\n  客场 5 场：场均进 0.6 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-21 主 3-2 vs 水晶宫 W；2026-11-06 客 1-3 vs 埃弗顿 L；2026-10-31 主 3-1 vs 桑德兰 W；2026-10-24 主 0-1 vs 富勒姆 L；2026-10-19 客 1-3 vs 热刺 L",
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 12 场）：场均进 1.08 / 失 2，合计进 13 / 失 24\n  主场 6 场：场均进 1.67 / 失 1.83\n  客场 6 场：场均进 0.5 / 失 2.17\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 客 0-3 vs 利兹联 L；2026-11-21 主 3-2 vs 水晶宫 W；2026-11-06 客 1-3 vs 埃弗顿 L；2026-10-31 主 3-1 vs 桑德兰 W；2026-10-24 主 0-1 vs 富勒姆 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
         "statsHomeLoad": "前后 4 天内无其他赛事",
-        "statsAwayOwn": "本赛事（来源赛事 PL，样本 11 场）：场均进 1.36 / 失 2，合计进 15 / 失 22\n  主场 5 场：场均进 1.2 / 失 1.4\n  客场 6 场：场均进 1.5 / 失 2.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-21 客 0-2 vs 热刺 L；2026-11-08 主 1-2 vs 伯恩茅斯 L；2026-10-31 客 2-2 vs 赫尔城 D；2026-10-23 主 1-1 vs 诺丁汉森林 D；2026-10-17 客 2-3 vs 曼城 L",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 12 场）：场均进 1.42 / 失 2，合计进 17 / 失 24\n  主场 6 场：场均进 1.33 / 失 1.5\n  客场 6 场：场均进 1.5 / 失 2.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 主 2-2 vs 阿斯顿维拉 D；2026-11-21 客 0-2 vs 热刺 L；2026-11-08 主 1-2 vs 伯恩茅斯 L；2026-10-31 客 2-2 vs 赫尔城 D；2026-10-23 主 1-1 vs 诺丁汉森林 D",
         "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
         "statsAwayLoad": "前后 4 天内无其他赛事"
       }
