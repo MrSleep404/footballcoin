@@ -1,10 +1,12 @@
 ﻿<script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, onMounted, ref, watch } from "vue";
 import { DataNotFoundError, loadBracket } from "../api/data";
-import type { BracketFile, BracketStage, BracketTie } from "../types";
+import type { BracketFile, BracketStage, BracketTie, LeagueCode } from "../types";
 import { formatGeneratedAt } from "../utils/format";
-import StateEmpty from "../components/StateEmpty.vue";
-import StateError from "../components/StateError.vue";
+import StateEmpty from "./StateEmpty.vue";
+import StateError from "./StateError.vue";
+
+const props = defineProps<{ code: LeagueCode }>();
 
 const SLOTS: Record<string, number> = {
   PLAY_OFFS: 8,
@@ -46,7 +48,7 @@ async function init() {
   error.value = "";
   missing.value = false;
   try {
-    data.value = await loadBracket();
+    data.value = await loadBracket(props.code);
   } catch (cause) {
     if (cause instanceof DataNotFoundError) missing.value = true;
     else error.value = cause instanceof Error ? cause.message : "加载失败";
@@ -58,22 +60,25 @@ async function init() {
 onMounted(() => {
   void init();
 });
+
+watch(
+  () => props.code,
+  () => {
+    void init();
+  },
+);
 </script>
 
 <template>
-  <div class="bracket-page">
-    <header class="head">
-      <span class="eyebrow">Knockout</span>
-      <h1>欧冠淘汰赛对阵图</h1>
-      <p v-if="data" class="sub">
-        {{ data.season }}/{{ String(Number(data.season) + 1).slice(2) }} 赛季 · 附加赛至决赛均为两回合，决赛单场
-      </p>
-      <p v-if="data?.updatedAt" class="updated numeric">更新于 {{ formatGeneratedAt(data.updatedAt) }}</p>
-    </header>
+  <div class="bracket-board">
+    <p v-if="data" class="meta">
+      {{ data.season }}/{{ String(Number(data.season) + 1).slice(2) }} 赛季 · 附加赛至半决赛两回合，决赛单场
+      <span v-if="data.updatedAt"> · 更新于 {{ formatGeneratedAt(data.updatedAt) }}</span>
+    </p>
 
     <StateError v-if="error" :message="error" @retry="init" />
 
-    <div v-else-if="loading" class="loading card">
+    <div v-else-if="loading" class="card loading">
       <div class="skeleton" style="width: 40%; height: 18px"></div>
       <div class="skeleton" style="width: 100%; height: 180px; margin-top: 18px"></div>
     </div>
@@ -81,7 +86,7 @@ onMounted(() => {
     <StateEmpty
       v-else-if="missing || !hasTies"
       title="暂无淘汰赛对阵"
-      description="欧冠处于联赛阶段，或本轮淘汰赛尚未抽签。赛前 3 天生成预测时会同步更新。"
+      description="该赛事处于联赛/小组阶段，或本轮淘汰赛尚未抽签。赛前 3 天生成预测时会同步更新。"
     />
 
     <div v-else class="board">
@@ -123,39 +128,9 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.bracket-page {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 28px 20px 64px;
-}
-
-.head {
-  margin-bottom: 22px;
-}
-
-.eyebrow {
-  display: inline-block;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--brand);
-}
-
-.head h1 {
-  margin: 6px 0 8px;
-  font-size: 26px;
-  letter-spacing: -0.01em;
-}
-
-.sub,
-.updated {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 13px;
-}
-
-.updated {
-  margin-top: 6px;
+.meta {
+  margin: 0 0 12px;
+  font-size: 12px;
   color: var(--text-dim);
 }
 
@@ -167,7 +142,7 @@ onMounted(() => {
   display: flex;
   gap: 34px;
   overflow-x: auto;
-  padding: 6px 4px 18px;
+  padding: 8px 4px 18px;
   scrollbar-width: thin;
 }
 
@@ -281,14 +256,6 @@ onMounted(() => {
 }
 
 @media (max-width: 640px) {
-  .bracket-page {
-    padding: 20px 14px 48px;
-  }
-
-  .head h1 {
-    font-size: 22px;
-  }
-
   .board {
     gap: 26px;
   }

@@ -1,17 +1,29 @@
 ﻿<script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
+import { useRoute } from "vue-router";
 import { loadStandings } from "../api/data";
 import type { LeagueCode, StandingsFile, StandingsLeague } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
+import BracketBoard from "../components/BracketBoard.vue";
 import FormDots from "../components/FormDots.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
 import TeamCrest from "../components/TeamCrest.vue";
 
+const route = useRoute();
+
+const CODES: LeagueCode[] = ["PL", "PD", "SA", "BL1", "FL1", "CL"];
+
+function queryCode(): LeagueCode | null {
+  const value = String(route.query.league ?? "");
+  return (CODES as string[]).includes(value) ? (value as LeagueCode) : null;
+}
+
 const data = ref<StandingsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
-const active = ref<LeagueCode>("PL");
+const active = ref<LeagueCode>(queryCode() ?? "PL");
+const view = ref<"table" | "bracket">(route.query.view === "knockout" ? "bracket" : "table");
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
 const domesticCount = computed(() => leagues.value.filter((item) => item.code !== "CL").length);
@@ -58,12 +70,18 @@ async function init() {
     data.value = file;
     if (file.leagues.length > 0 && !file.leagues.some((item) => item.code === active.value)) {
       active.value = file.leagues[0].code;
+      view.value = "table";
     }
   } catch (cause) {
     error.value = cause instanceof Error ? cause.message : "加载失败";
   } finally {
     loading.value = false;
   }
+}
+
+function selectLeague(code: LeagueCode) {
+  active.value = code;
+  if (code !== "CL") view.value = "table";
 }
 
 onMounted(() => {
@@ -76,7 +94,7 @@ onMounted(() => {
     <header class="head">
       <span class="eyebrow">Standings</span>
       <h1>五大联赛与欧冠积分榜</h1>
-      <p>排名与积分来自 football-data.org，随每日预测任务自动更新；欧冠为联赛阶段 36 队单表，淘汰赛阶段不再更新。</p>
+      <p>排名与积分来自 football-data.org，随每日预测任务自动更新；欧冠联赛阶段为 36 队单表，淘汰赛阶段以对阵图展示。</p>
       <p v-if="data?.updatedAt" class="updated numeric">更新于 {{ formatGeneratedAt(data.updatedAt) }}</p>
     </header>
 
@@ -106,10 +124,10 @@ onMounted(() => {
             type="button"
             role="tab"
             class="tab"
-            :class="{ active: league.code === current?.code }"
-            :aria-selected="league.code === current?.code"
+            :class="{ active: league.code === active }"
+            :aria-selected="league.code === active"
             :style="{ '--league': LEAGUE_COLOR[league.code] }"
-            @click="active = league.code"
+            @click="selectLeague(league.code)"
           >
             <i aria-hidden="true"></i>
             {{ league.name || LEAGUE_NAME[league.code] }}
@@ -118,8 +136,31 @@ onMounted(() => {
         </template>
       </div>
 
+      <div v-if="active === 'CL'" class="switch" role="tablist" aria-label="欧冠视图">
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: view === 'table' }"
+          :aria-selected="view === 'table'"
+          @click="view = 'table'"
+        >
+          积分
+        </button>
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: view === 'bracket' }"
+          :aria-selected="view === 'bracket'"
+          @click="view = 'bracket'"
+        >
+          淘汰赛
+        </button>
+      </div>
+
+      <BracketBoard v-if="active === 'CL' && view === 'bracket'" code="CL" />
+
       <section
-        v-if="current"
+        v-else-if="current"
         class="card table-card"
         :style="{ '--league': LEAGUE_COLOR[current.code] }"
       >
@@ -307,6 +348,38 @@ onMounted(() => {
   border-color: var(--league);
   background: var(--surface-2);
   color: var(--text);
+}
+
+.switch {
+  display: inline-flex;
+  gap: 2px;
+  margin-bottom: 12px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.switch button {
+  padding: 5px 16px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.switch button:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.switch button.active {
+  background: var(--brand);
+  color: var(--brand-ink);
 }
 
 .table-card {

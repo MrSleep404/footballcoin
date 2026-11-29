@@ -2,6 +2,7 @@ import type {
   BracketFile,
   FixtureDayFile,
   IndexFile,
+  LeagueCode,
   MatchDayFile,
   ResultFile,
   StandingsFile,
@@ -21,6 +22,9 @@ async function fetchJson<T>(path: string): Promise<T> {
   const response = await fetch(`${BASE}${path}`, { cache: "no-store" });
   if (response.status === 404) throw new DataNotFoundError(path);
   if (!response.ok) throw new Error(`请求 ${path} 失败（HTTP ${response.status}）`);
+  // 部署平台对缺失文件可能回退为 index.html，按不存在处理
+  const contentType = response.headers.get("content-type") ?? "";
+  if (!contentType.includes("application/json")) throw new DataNotFoundError(path);
   try {
     return (await response.json()) as T;
   } catch {
@@ -61,13 +65,15 @@ export function loadStandings(): Promise<StandingsFile> {
   return fetchJson<StandingsFile>("/standings.json");
 }
 
-let bracketCache: BracketFile | null = null;
+const bracketCache = new Map<string, BracketFile>();
 
-/** 加载欧冠淘汰赛对阵图 */
-export async function loadBracket(): Promise<BracketFile> {
-  if (bracketCache) return bracketCache;
-  const file = await fetchJson<BracketFile>("/bracket/cl.json");
-  bracketCache = file;
+/** 加载指定赛事的淘汰赛对阵图 */
+export async function loadBracket(code: LeagueCode = "CL"): Promise<BracketFile> {
+  const key = code.toLowerCase();
+  const cached = bracketCache.get(key);
+  if (cached) return cached;
+  const file = await fetchJson<BracketFile>(`/bracket/${key}.json`);
+  bracketCache.set(key, file);
   return file;
 }
 

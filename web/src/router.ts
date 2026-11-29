@@ -7,7 +7,10 @@ const router = createRouter({
     { path: "/match/:date/:id", name: "match", component: () => import("./views/MatchView.vue") },
     { path: "/stats", name: "stats", component: () => import("./views/StatsView.vue") },
     { path: "/standings", name: "standings", component: () => import("./views/StandingsView.vue") },
-    { path: "/bracket", name: "bracket", component: () => import("./views/BracketView.vue") },
+    {
+      path: "/bracket",
+      redirect: { name: "standings", query: { league: "CL", view: "knockout" } },
+    },
     { path: "/about", name: "about", component: () => import("./views/AboutView.vue") },
     { path: "/:pathMatch(.*)*", name: "not-found", component: () => import("./views/NotFoundView.vue") },
   ],

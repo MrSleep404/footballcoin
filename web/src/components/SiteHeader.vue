@@ -21,7 +21,6 @@ import { RouterLink } from "vue-router";
       <nav class="nav" aria-label="主导航">
         <RouterLink to="/" exact-active-class="active">预测</RouterLink>
         <RouterLink to="/standings" active-class="active">积分榜</RouterLink>
-        <RouterLink to="/bracket" active-class="active">欧冠对阵</RouterLink>
         <RouterLink to="/stats" active-class="active">命中率</RouterLink>
         <RouterLink to="/about" active-class="active">关于</RouterLink>
       </nav>
@@ -46,12 +45,6 @@ import { RouterLink } from "vue-router";
         <path d="M4 6h10M4 12h16M4 18h7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
       </svg>
       <span>积分榜</span>
-    </RouterLink>
-    <RouterLink to="/bracket" active-class="active">
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-        <path d="M4 5h5v4H4zM15 9h5v4h-5zM15 15h5v4h-5zM9 7h3v10h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
-      </svg>
-      <span>欧冠</span>
     </RouterLink>
     <RouterLink to="/stats" active-class="active">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
