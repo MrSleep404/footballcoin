@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T21:40:45+08:00",
+  "updatedAt": "2026-11-29T22:07:36+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -84,10 +84,10 @@
           "goalDiff": 8,
           "points": 22,
           "form": [
+            "D",
             "W",
             "W",
             "L",
-            "W",
             "W"
           ]
         },
@@ -168,10 +168,10 @@
           "goalDiff": -2,
           "points": 17,
           "form": [
+            "D",
             "L",
             "W",
             "W",
-            "L",
             "L"
           ]
         },
@@ -470,8 +470,8 @@
           "points": 34,
           "form": [
             "W",
-            "W",
             "L",
+            "W",
             "W",
             "W"
           ]
@@ -490,7 +490,7 @@
           "goalDiff": 21,
           "points": 33,
           "form": [
-            "L",
+            "W",
             "W",
             "W",
             "W",
@@ -511,11 +511,11 @@
           "goalDiff": 4,
           "points": 27,
           "form": [
-            "L",
             "D",
             "W",
             "W",
-            "D"
+            "D",
+            "L"
           ]
         },
         {
@@ -574,11 +574,11 @@
           "goalDiff": 4,
           "points": 19,
           "form": [
-            "W",
             "L",
             "D",
             "W",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
@@ -596,10 +596,10 @@
           "points": 19,
           "form": [
             "W",
-            "W",
             "D",
             "L",
-            "D"
+            "D",
+            "L"
           ]
         },
         {
@@ -721,11 +721,11 @@
           "goalDiff": -6,
           "points": 15,
           "form": [
-            "W",
             "L",
             "L",
             "W",
-            "L"
+            "L",
+            "D"
           ]
         },
         {
@@ -826,11 +826,11 @@
           "goalDiff": -7,
           "points": 11,
           "form": [
-            "L",
             "D",
             "L",
             "L",
-            "W"
+            "W",
+            "D"
           ]
         },
         {
@@ -850,8 +850,8 @@
             "L",
             "L",
             "L",
-            "L",
-            "D"
+            "D",
+            "L"
           ]
         }
       ]
@@ -1010,6 +1010,27 @@
         },
         {
           "rank": 8,
+          "name": "那不勒斯",
+          "tla": "NAP",
+          "crest": "https://crests.football-data.org/113.png",
+          "played": 13,
+          "won": 5,
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 19,
+          "goalsAgainst": 14,
+          "goalDiff": 5,
+          "points": 19,
+          "form": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "rank": 9,
           "name": "博洛尼亚",
           "tla": "BOL",
           "crest": "https://crests.football-data.org/103.png",
@@ -1027,27 +1048,6 @@
             "W",
             "W",
             "W"
-          ]
-        },
-        {
-          "rank": 9,
-          "name": "那不勒斯",
-          "tla": "NAP",
-          "crest": "https://crests.football-data.org/113.png",
-          "played": 12,
-          "won": 5,
-          "draw": 3,
-          "lost": 4,
-          "goalsFor": 19,
-          "goalsAgainst": 14,
-          "goalDiff": 5,
-          "points": 18,
-          "form": [
-            "W",
-            "D",
-            "L",
-            "W",
-            "D"
           ]
         },
         {
@@ -1223,14 +1223,14 @@
           "name": "萨索洛",
           "tla": "SAS",
           "crest": "https://crests.football-data.org/471.png",
-          "played": 12,
+          "played": 13,
           "won": 2,
-          "draw": 2,
+          "draw": 3,
           "lost": 8,
           "goalsFor": 16,
           "goalsAgainst": 31,
           "goalDiff": -15,
-          "points": 8,
+          "points": 9,
           "form": [
             "L",
             "L",
@@ -1804,14 +1804,14 @@
           "name": "马赛",
           "tla": "MAR",
           "crest": "https://crests.football-data.org/516.png",
-          "played": 11,
+          "played": 12,
           "won": 6,
-          "draw": 0,
+          "draw": 1,
           "lost": 5,
           "goalsFor": 24,
           "goalsAgainst": 17,
           "goalDiff": 7,
-          "points": 18,
+          "points": 19,
           "form": [
             "L",
             "W",
@@ -1972,14 +1972,14 @@
           "name": "欧塞尔",
           "tla": "AJA",
           "crest": "https://crests.football-data.org/519.png",
-          "played": 11,
+          "played": 12,
           "won": 3,
-          "draw": 2,
+          "draw": 3,
           "lost": 6,
           "goalsFor": 14,
           "goalsAgainst": 25,
           "goalDiff": -11,
-          "points": 11,
+          "points": 12,
           "form": [
             "D",
             "L",
