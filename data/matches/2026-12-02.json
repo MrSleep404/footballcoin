@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-11-29T10:59:26+08:00",
+  "generatedAt": "2026-11-29T21:42:13+08:00",
   "source": "football-data.org",
   "model": "gpt-4o-mini",
   "promptVersion": "2026-11-28-c",
@@ -63,32 +63,32 @@
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 50,
         "pick": "home",
         "reasons": [
-          "考文垂主场场均进1.67球，近5场主场两次打入3球，主场进攻有保障。",
-          "伊普斯维奇客场场均失2.5球，近5场客场对热刺失2球、对赫尔城失2球，防守漏洞明",
-          "伊普斯维奇近5场仅3平2负未尝胜绩，状态低迷，客战取胜难度较大。",
-          "双方排名接近且无历史交锋，市场主胜43%与预测42%基本一致，平局概率略高于市场"
+          "考文垂主场场均进1.67球，近5场主场3-2胜水晶宫、3-1胜桑德兰，主场进攻有",
+          "伊普斯维奇客场场均失2.5球，近5场客场0-2负热刺、2-2平赫尔城，客场防守漏",
+          "伊普斯维奇客场场均进1.5球，考文垂场均失2球，客队有进球能力，但主队主场火力更",
+          "双方排名接近（16 vs 15），市场主胜43%与模型42%基本一致，无重大偏离"
         ],
         "factors": [
-          "主场进攻稳定",
+          "主场进攻效率高",
           "客队客场防守差",
-          "客队近期不胜",
-          "排名接近无交锋"
+          "双方防守均弱",
+          "市场与模型接近"
         ],
-        "risk": "无伤停名单、无历史交锋记录，有效样本仅12场"
+        "risk": "无历史交锋记录；无伤停名单；无市场赔率以外的细化数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.7,
-        "precip": 30,
-        "wind": 25.2
+        "temp": 13.6,
+        "precip": 24,
+        "wind": 25.6
       },
       "market": {
-        "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-11-29T02:58:15Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-11-29T13:40:49Z",
         "prob": {
           "home": 43,
           "draw": 26,
@@ -96,20 +96,6 @@
         }
       },
       "news": [
-        {
-          "title": "Ipswich come from behind TWICE to share points with Villa",
-          "summary": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
-          "link": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
-          "published": "2026-11-28",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Leeds in control as win over Coventry see Farke's side move to sixth",
-          "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds United and Coventry City.",
-          "link": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
-          "published": "2026-11-28",
-          "source": "Sky Sports"
-        },
         {
           "title": "Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
           "summary": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in the draw at Ipswich.",
