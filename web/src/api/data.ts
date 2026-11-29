@@ -1,4 +1,12 @@
-import type { FixtureDayFile, IndexFile, MatchDayFile, ResultFile, StandingsFile, StatsFile } from "../types";
+import type {
+  BracketFile,
+  FixtureDayFile,
+  IndexFile,
+  MatchDayFile,
+  ResultFile,
+  StandingsFile,
+  StatsFile,
+} from "../types";
 
 const BASE = `${import.meta.env.BASE_URL}data`;
 
@@ -51,6 +59,16 @@ export async function loadFixtures(date: string): Promise<FixtureDayFile> {
 
 export function loadStandings(): Promise<StandingsFile> {
   return fetchJson<StandingsFile>("/standings.json");
+}
+
+let bracketCache: BracketFile | null = null;
+
+/** 加载欧冠淘汰赛对阵图 */
+export async function loadBracket(): Promise<BracketFile> {
+  if (bracketCache) return bracketCache;
+  const file = await fetchJson<BracketFile>("/bracket/cl.json");
+  bracketCache = file;
+  return file;
 }
 
 /** 拉取指定日期的预测，并在存在赛果时合并进 result 字段 */

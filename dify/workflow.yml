@@ -210,11 +210,154 @@ workflow:
     - data:
         isInLoop: false
         sourceType: code
-        targetType: code
-      id: code_normalize-source-code_injury_plan-target
+        targetType: if-else
+      id: code_normalize-source-if_bracket-target
       source: code_normalize
       sourceHandle: source
+      target: if_bracket
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: http-request
+      id: if_bracket-true-source-http_cl_season-target
+      source: if_bracket
+      sourceHandle: 'true'
+      target: http_cl_season
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: code
+      id: if_bracket-false-source-code_bracket_skip-target
+      source: if_bracket
+      sourceHandle: 'false'
+      target: code_bracket_skip
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: http-request
+        targetType: code
+      id: http_cl_season-source-code_bracket-target
+      source: http_cl_season
+      sourceHandle: source
+      target: code_bracket
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: code_bracket-source-code_injury_plan-target
+      source: code_bracket
+      sourceHandle: source
       target: code_injury_plan
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: code_bracket_skip-source-code_injury_plan-target
+      source: code_bracket_skip
+      sourceHandle: source
+      target: code_injury_plan
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: http-request
+      id: code_bracket-source-http_bracket_list-target
+      source: code_bracket
+      sourceHandle: source
+      target: http_bracket_list
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: http-request
+        targetType: code
+      id: http_bracket_list-source-code_bracket_sha-target
+      source: http_bracket_list
+      sourceHandle: source
+      target: code_bracket_sha
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: if-else
+      id: code_bracket_sha-source-if_bracket_sha-target
+      source: code_bracket_sha
+      sourceHandle: source
+      target: if_bracket_sha
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: http-request
+      id: if_bracket_sha-true-source-http_bracket_put_update-target
+      source: if_bracket_sha
+      sourceHandle: 'true'
+      target: http_bracket_put_update
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: http-request
+      id: if_bracket_sha-false-source-http_bracket_put_create-target
+      source: if_bracket_sha
+      sourceHandle: 'false'
+      target: http_bracket_put_create
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: http-request
+        targetType: code
+      id: http_bracket_put_update-source-code_bracket_done-target
+      source: http_bracket_put_update
+      sourceHandle: source
+      target: code_bracket_done
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: http-request
+        targetType: code
+      id: http_bracket_put_create-source-code_bracket_done-target
+      source: http_bracket_put_create
+      sourceHandle: source
+      target: code_bracket_done
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: code_bracket_done-source-code_summary-target
+      source: code_bracket_done
+      sourceHandle: source
+      target: code_summary
       targetHandle: target
       type: custom
       zIndex: 0
@@ -1002,6 +1145,544 @@ workflow:
       zIndex: 1002
     nodes:
     - data:
+        cases:
+        - case_id: "true"
+          conditions:
+          - comparison_operator: is
+            id: "if_bracket-cond"
+            value: "true"
+            varType: string
+            variable_selector:
+            - code_leagues
+            - bracket
+          id: "true"
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 是否需要对阵图
+        type: if-else
+      height: 90
+      id: if_bracket
+      position:
+        x: 2600
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          X-Auth-Token: {{#env.FD_TOKEN#}}
+          Accept: application/json
+        isInIteration: false
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 拉取欧冠赛季
+        type: http-request
+        url: 'https://api.football-data.org/v4/competitions/CL/matches?season={{#code_leagues.season#}}'
+        variables: []
+      height: 113
+      id: http_cl_season
+      position:
+        x: 2850
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          import base64
+          import json
+          from datetime import datetime, timedelta, timezone
+
+          BJ = timezone(timedelta(hours=8))
+          STAGES = [
+              ("PLAY_OFFS", "附加赛"),
+              ("LAST_16", "1/8 决赛"),
+              ("QUARTER_FINALS", "1/4 决赛"),
+              ("SEMI_FINALS", "半决赛"),
+              ("FINAL", "决赛"),
+          ]
+          STAGE_NAMES = dict(STAGES)
+
+
+          def _parse(raw):
+              if isinstance(raw, dict):
+                  return raw
+              try:
+                  return json.loads(raw or "{}")
+              except (TypeError, ValueError):
+                  return {}
+
+
+          def _code(team):
+              value = str((team or {}).get("tla") or "").strip()
+              if value:
+                  return value
+              letters = "".join(
+                  ch
+                  for ch in str((team or {}).get("shortName") or (team or {}).get("name") or "").upper()
+                  if ch.isalnum()
+              )
+              return letters[:3] or "TBD"
+
+
+          def _name(team, names):
+              team = team or {}
+              return (names or {}).get(team.get("id")) or team.get("shortName") or team.get("name") or "待定"
+
+
+          def _kickoff(match):
+              try:
+                  moment = datetime.fromisoformat(str(match.get("utcDate")).replace("Z", "+00:00"))
+              except (TypeError, ValueError):
+                  return None
+              if moment.tzinfo is None:
+                  moment = moment.replace(tzinfo=timezone.utc)
+              return moment
+
+
+          def _match_id(match, home, away):
+              moment = _kickoff(match)
+              if moment is None:
+                  return ""
+              day = moment.astimezone(BJ).strftime("%Y-%m-%d")
+              return f"CL-{day}-{_code(home)}-{_code(away)}"
+
+
+          def _goals(match):
+              full = ((match.get("score") or {}).get("fullTime") or {})
+              home, away = full.get("home"), full.get("away")
+              if home is None or away is None:
+                  return None
+              return int(home), int(away)
+
+
+          def _winner_side(match):
+              side = str((match.get("score") or {}).get("winner") or "")
+              if side == "HOME_TEAM":
+                  return (match.get("homeTeam") or {}).get("id")
+              if side == "AWAY_TEAM":
+                  return (match.get("awayTeam") or {}).get("id")
+              return None
+
+
+          def main(body, names: dict) -> dict:
+              data = _parse(body)
+              raw = data.get("matches") or []
+              season = str((data.get("season") or {}).get("startDate") or "")
+              season_year = int(season[:4]) if season[:4].isdigit() else datetime.now(BJ).year
+
+              groups = {}
+              for match in raw:
+                  stage = match.get("stage")
+                  if stage not in STAGE_NAMES:
+                      continue
+                  home = match.get("homeTeam") or {}
+                  away = match.get("awayTeam") or {}
+                  if not home.get("id") or not away.get("id"):
+                      continue
+                  key = f"{stage}:{min(home['id'], away['id'])}-{max(home['id'], away['id'])}"
+                  groups.setdefault(key, []).append(match)
+
+              ties_by_stage = {code: [] for code, _ in STAGES}
+              tie_map = {}
+              for key in sorted(groups, key=lambda item: min(str(m.get("utcDate") or "") for m in groups[item])):
+                  legs = sorted(groups[key], key=lambda m: str(m.get("utcDate") or ""))
+                  stage = legs[0].get("stage")
+                  first = legs[0]
+                  first_home = first.get("homeTeam") or {}
+                  first_away = first.get("awayTeam") or {}
+                  totals = {}
+                  leg_items = []
+                  for index, match in enumerate(legs, 1):
+                      home = match.get("homeTeam") or {}
+                      away = match.get("awayTeam") or {}
+                      score = _goals(match)
+                      if score:
+                          totals[home["id"]] = totals.get(home["id"], 0) + score[0]
+                          totals[away["id"]] = totals.get(away["id"], 0) + score[1]
+                      leg_items.append({
+                          "index": index,
+                          "kickoff": str(match.get("utcDate") or ""),
+                          "home": _name(home, names),
+                          "away": _name(away, names),
+                          "homeGoals": score[0] if score else None,
+                          "awayGoals": score[1] if score else None,
+                          "status": match.get("status"),
+                      })
+
+                  home_id, away_id = first_home.get("id"), first_away.get("id")
+                  agg_home, agg_away = totals.get(home_id), totals.get(away_id)
+                  winner = None
+                  all_done = all(str(m.get("status")) == "FINISHED" for m in legs)
+                  if all_done and len(legs) >= 2 and agg_home is not None and agg_away is not None:
+                      if agg_home > agg_away:
+                          winner = home_id
+                      elif agg_away > agg_home:
+                          winner = away_id
+                      else:
+                          last = legs[-1]
+                          pens = ((last.get("score") or {}).get("penalties") or {})
+                          ph, pa = pens.get("home"), pens.get("away")
+                          if ph is not None and pa is not None and ph != pa:
+                              winner = (last.get("homeTeam") or {}).get("id") if ph > pa else (last.get("awayTeam") or {}).get("id")
+                          elif str(last.get("status")) == "FINISHED":
+                              winner = _winner_side(last)
+                  elif len(legs) == 1 and str(first.get("status")) == "FINISHED":
+                      pens = ((first.get("score") or {}).get("penalties") or {})
+                      ph, pa = pens.get("home"), pens.get("away")
+                      if ph is not None and pa is not None and ph != pa:
+                          winner = (first.get("homeTeam") or {}).get("id") if ph > pa else (first.get("awayTeam") or {}).get("id")
+                      else:
+                          winner = _winner_side(first)
+
+                  finished = all(str(m.get("status")) == "FINISHED" for m in legs) and all(
+                      _goals(m) is not None for m in legs
+                  )
+                  ties_by_stage[stage].append({
+                      "id": f"CL-{season_year}-{stage}-{len(ties_by_stage[stage]) + 1}",
+                      "home": {"id": home_id, "name": _name(first_home, names), "crest": first_home.get("crest") or ""},
+                      "away": {"id": away_id, "name": _name(first_away, names), "crest": first_away.get("crest") or ""},
+                      "legs": leg_items,
+                      "aggregate": {"home": agg_home, "away": agg_away},
+                      "winner": "home" if winner == home_id else ("away" if winner == away_id else None),
+                      "finished": bool(finished),
+                  })
+
+                  for index, match in enumerate(legs, 1):
+                      home = match.get("homeTeam") or {}
+                      away = match.get("awayTeam") or {}
+                      match_id = _match_id(match, home, away)
+                      if not match_id:
+                          continue
+                      info = {"leg": index, "total": len(legs)}
+                      if index > 1:
+                          home_goals = 0
+                          away_goals = 0
+                          complete = True
+                          for old in legs[:index - 1]:
+                              score = _goals(old)
+                              if not score:
+                                  complete = False
+                                  continue
+                              old_home = old.get("homeTeam") or {}
+                              if old_home.get("id") == home.get("id"):
+                                  home_goals += score[0]
+                                  away_goals += score[1]
+                              else:
+                                  home_goals += score[1]
+                                  away_goals += score[0]
+                          if complete:
+                              info["firstLeg"] = {"home": home_goals, "away": away_goals}
+                          total_home = totals.get(home.get("id"))
+                          total_away = totals.get(away.get("id"))
+                          if total_home is not None and total_away is not None:
+                              info["aggregate"] = {"home": total_home, "away": total_away}
+                      tie_map[match_id] = info
+
+              stages = [{"code": code, "name": name, "ties": ties_by_stage[code]} for code, name in STAGES]
+              payload = {
+                  "schemaVersion": 1,
+                  "season": season_year,
+                  "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
+                  "stages": stages,
+              }
+              text = json.dumps(payload, ensure_ascii=False, indent=2)
+              return {
+                  "content": text,
+                  "contentBase64": base64.b64encode(text.encode("utf-8")).decode("ascii"),
+                  "commitMessage": f"data: 欧冠淘汰赛对阵图（{sum(len(item['ties']) for item in stages)} 组）",
+                  "ties": tie_map,
+                  "total": sum(len(item["ties"]) for item in stages),
+              }
+        code_language: python3
+        desc: ''
+        outputs:
+          content:
+            children: null
+            type: string
+          contentBase64:
+            children: null
+            type: string
+          commitMessage:
+            children: null
+            type: string
+          ties:
+            children: null
+            type: object
+          total:
+            children: null
+            type: number
+        selected: false
+        title: 生成对阵图
+        type: code
+        variables:
+        - value_selector:
+          - http_cl_season
+          - body
+          variable: body
+        - value_selector:
+          - code_normalize
+          - names
+          variable: names
+      height: 90
+      id: code_bracket
+      position:
+        x: 3100
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+        isInIteration: false
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 读取对阵图目录
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket?ref={{#env.GH_BRANCH#}}'
+        variables: []
+      height: 113
+      id: http_bracket_list
+      position:
+        x: 3350
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          import json
+
+
+          def main(body) -> dict:
+              if isinstance(body, list):
+                  data = body
+              else:
+                  try:
+                      data = json.loads(body or "[]")
+                  except (TypeError, ValueError):
+                      data = []
+              if not isinstance(data, list):
+                  data = []
+              for item in data:
+                  if isinstance(item, dict) and item.get("name") == "cl.json":
+                      return {"sha": str(item.get("sha") or "")}
+              return {"sha": ""}
+        code_language: python3
+        desc: ''
+        outputs:
+          sha:
+            children: null
+            type: string
+        selected: false
+        title: 解析对阵图 sha
+        type: code
+        variables:
+        - value_selector:
+          - http_bracket_list
+          - body
+          variable: body
+      height: 90
+      id: code_bracket_sha
+      position:
+        x: 3600
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        cases:
+        - case_id: "true"
+          conditions:
+          - comparison_operator: is
+            id: "if_bracket_sha-cond"
+            value: ""
+            varType: string
+            variable_selector:
+            - code_bracket_sha
+            - sha
+          id: "true"
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 对阵图是否已存在
+        type: if-else
+      height: 90
+      id: if_bracket_sha
+      position:
+        x: 3850
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_bracket_sha.sha#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+          Content-Type: application/json
+        isInIteration: false
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 覆盖写入对阵图
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket/cl.json'
+        variables: []
+      height: 113
+      id: http_bracket_put_update
+      position:
+        x: 4100
+        y: 640
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+          Content-Type: application/json
+        isInIteration: false
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 新建对阵图
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket/cl.json'
+        variables: []
+      height: 113
+      id: http_bracket_put_create
+      position:
+        x: 4100
+        y: 800
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          def main() -> dict:
+              return {"ok": True}
+        code_language: python3
+        desc: ''
+        outputs:
+          ok:
+            children: null
+            type: boolean
+        selected: false
+        title: 对阵图写入完成
+        type: code
+        variables: []
+      height: 90
+      id: code_bracket_done
+      position:
+        x: 4350
+        y: 700
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          def main() -> dict:
+              return {"ok": True}
+        code_language: python3
+        desc: ''
+        outputs:
+          ok:
+            children: null
+            type: boolean
+        selected: false
+        title: 跳过对阵图
+        type: code
+        variables: []
+      height: 90
+      id: code_bracket_skip
+      position:
+        x: 3100
+        y: 900
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
         desc: ''
         selected: false
         title: 开始
@@ -1019,22 +1700,38 @@ workflow:
       width: 244
     - data:
         code: |
+          from datetime import datetime, timezone
+
+
           def main(mode: str, competition_set: str) -> dict:
               value = (mode or "both").strip().lower()
-              if value == "results":
-                  return {"result": []}
               group = (competition_set or "domestic").strip().lower()
+              codes = ["PL", "PD", "SA", "BL1", "FL1"]
               if group in ("europe", "euro", "cl"):
-                  return {"result": ["CL"]}
-              if group in ("all", "both"):
-                  return {"result": ["PL", "PD", "SA", "BL1", "FL1", "CL"]}
-              return {"result": ["PL", "PD", "SA", "BL1", "FL1"]}
+                  codes = ["CL"]
+              elif group in ("all", "both"):
+                  codes = ["PL", "PD", "SA", "BL1", "FL1", "CL"]
+              # 欧冠淘汰赛集中在 2-6 月，其他月份不额外拉取全赛季数据，避免浪费配额
+              now = datetime.now(timezone.utc)
+              season = now.year if now.month >= 7 else now.year - 1
+              bracket = "true" if value != "results" and "CL" in codes and 2 <= now.month <= 6 else "false"
+              return {
+                  "result": codes if value != "results" else [],
+                  "season": season,
+                  "bracket": bracket,
+              }
         code_language: python3
         desc: ''
         outputs:
           result:
             children: null
             type: array[string]
+          season:
+            children: null
+            type: number
+          bracket:
+            children: null
+            type: string
         selected: false
         title: 联赛列表
         type: code
@@ -2021,7 +2718,7 @@ workflow:
                   "name": _team_name(team, league),
                   "nameEn": team.get("name") or "Unknown",
                   "crest": team.get("crest") or "",
-                  "rank": int(row.get("position") or 20),
+                  "rank": int(row.get("position") or 0),
                   "form": form,
                   "goalsFor": int(row.get("goalsFor") or 0),
                   "goalsAgainst": int(row.get("goalsAgainst") or 0),
@@ -2172,6 +2869,13 @@ workflow:
                       away = match.get("awayTeam") or {}
                       kickoff_utc = kickoff.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                       match_id = f"{code}-{bj_date}-{_code(home)}-{_code(away)}"
+                      stage = (
+                          match.get("stage")
+                          if code == "CL"
+                          and match.get("stage") in ("PLAY_OFFS", "LAST_16", "QUARTER_FINALS", "SEMI_FINALS", "FINAL")
+                          else None
+                      )
+                      neutral = bool(stage == "FINAL")
 
                       # 30 天赛程：只保留展示所需字段
                       schedule_days.setdefault(bj_date, []).append({
@@ -2179,6 +2883,7 @@ workflow:
                           "league": code,
                           "leagueName": league_name,
                           "kickoff": kickoff_utc,
+                          "stage": stage,
                           "home": {
                               "name": _team_name(home, code),
                               "crest": home.get("crest") or "",
@@ -2203,6 +2908,8 @@ workflow:
                           "status": "scheduled",
                           "matchday": match.get("matchday"),
                           "venue": match.get("venue") or "",
+                          "stage": stage,
+                          "neutral": neutral,
                           "home": _team_entry(home, rank_map.get(home.get("id")) or {}, forms.get(home.get("id"), []), code),
                           "away": _team_entry(away, rank_map.get(away.get("id")) or {}, forms.get(away.get("id"), []), code),
                           "h2h": _h2h_cached(cache.get(code) or {}, home.get("id"), away.get("id"))
@@ -3887,7 +4594,7 @@ workflow:
               return pool
 
 
-          def main(matches: list, pools, refs, names) -> dict:
+          def main(matches: list, pools, refs, names, ties) -> dict:
               pool_map = {}
               if isinstance(pools, dict):
                   for key, value in pools.items():
@@ -3903,6 +4610,7 @@ workflow:
                   if items:
                       pool_map[code] = _relabel(_pool(items), names)
 
+              tie_map = ties if isinstance(ties, dict) else _parse(ties)
               result = []
               for match in matches or []:
                   if not isinstance(match, dict):
@@ -3917,6 +4625,9 @@ workflow:
                       kickoff = None
                   item.update(_team(pool_map, (item.get("home") or {}).get("id"), league, kickoff, "statsHome"))
                   item.update(_team(pool_map, (item.get("away") or {}).get("id"), league, kickoff, "statsAway"))
+                  tie = tie_map.get(item.get("id")) if isinstance(tie_map, dict) else None
+                  if isinstance(tie, dict) and tie:
+                      item["tie"] = tie
                   result.append(item)
               return {"matches": result}
         code_language: python3
@@ -3945,6 +4656,10 @@ workflow:
           - code_normalize
           - names
           variable: names
+        - value_selector:
+          - code_bracket
+          - ties
+          variable: ties
       height: 90
       id: code_stats
       position:
@@ -4395,11 +5110,41 @@ workflow:
               else:
                   injury_text = "伤病情况：未提供。"
 
+              stage = match.get("stage")
+              stage_names = {
+                  "PLAY_OFFS": "附加赛",
+                  "LAST_16": "1/8 决赛",
+                  "QUARTER_FINALS": "1/4 决赛",
+                  "SEMI_FINALS": "半决赛",
+                  "FINAL": "决赛",
+              }
+              rank_home = int(home.get("rank") or 0)
+              rank_away = int(away.get("rank") or 0)
+              rank_text = ""
+              if rank_home > 0 and rank_away > 0 and not stage:
+                  rank_text = f"积分排名：主队第 {rank_home}，客队第 {rank_away}\n"
+              knockout_text = ""
+              if stage:
+                  rule = "单场决胜" if stage == "FINAL" else "两回合制"
+                  knockout_text = f"赛事阶段：{stage_names.get(stage, stage)}（{rule}，胜平负为 90 分钟结果，不含加时与点球）\n"
+                  tie = match.get("tie") or {}
+                  if tie.get("leg"):
+                      knockout_text += f"两回合进度：本场为第 {tie.get('leg')} 回合（共 {tie.get('total')} 回合）\n"
+                  first = tie.get("firstLeg")
+                  if first:
+                      knockout_text += f"首回合（按本场主客顺序）：{home.get('name')} {first.get('home')}-{first.get('away')} {away.get('name')}\n"
+                  total = tie.get("aggregate")
+                  if total:
+                      knockout_text += f"两回合总比分（按本场主客顺序）：{home.get('name')} {total.get('home')}-{total.get('away')} {away.get('name')}\n"
+                  if match.get("neutral"):
+                      knockout_text += "场地：中立场，无主场优势\n"
+                  knockout_text += "判断要求：结合两回合总比分与晋级形势，输出本场 90 分钟胜平负；平局不等于淘汰，不得据此否定任一队的晋级可能。\n"
+
               text = (
                   f"比赛：{home.get('name')}（主） vs {away.get('name')}（客）\n"
                   f"联赛：{match.get('leagueName')}（{match.get('league')}），第 {match.get('matchday') or '-'} 轮\n"
                   f"开赛：{bj}（北京时间）\n"
-                  f"积分排名：主队第 {home.get('rank')}，客队第 {away.get('rank')}\n"
+                  f"{knockout_text}{rank_text}"
                   f"近 5 场：主队 {form_home}，客队 {form_away}\n"
                   f"赛季进失球：主队 {home.get('goalsFor')}/{home.get('goalsAgainst')}，客队 {away.get('goalsFor')}/{away.get('goalsAgainst')}\n"
                   f"{h2h_text}\n"
@@ -4920,7 +5665,7 @@ workflow:
           BJ = timezone(timedelta(hours=8))
 
           # 修改提示词后同步递增此版本号，用于复盘时区分不同提示词批次
-          PROMPT_VERSION = "2026-11-28-c"
+          PROMPT_VERSION = "2026-11-29-a"
 
 
           def main(day: dict, model: str) -> dict:
@@ -5271,7 +6016,7 @@ workflow:
 
 
           # 修改提示词后同步递增此版本号，用于复盘时区分不同提示词批次
-          PROMPT_VERSION = "2026-11-28-c"
+          PROMPT_VERSION = "2026-11-29-a"
 
 
           def _key(match):

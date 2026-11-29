@@ -244,7 +244,7 @@ def _team_entry(team, row, form, league):
         "name": _team_name(team, league),
         "nameEn": team.get("name") or "Unknown",
         "crest": team.get("crest") or "",
-        "rank": int(row.get("position") or 20),
+        "rank": int(row.get("position") or 0),
         "form": form,
         "goalsFor": int(row.get("goalsFor") or 0),
         "goalsAgainst": int(row.get("goalsAgainst") or 0),
@@ -395,6 +395,13 @@ def main(league_results: list, mode: str, h2h_cache) -> dict:
             away = match.get("awayTeam") or {}
             kickoff_utc = kickoff.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             match_id = f"{code}-{bj_date}-{_code(home)}-{_code(away)}"
+            stage = (
+                match.get("stage")
+                if code == "CL"
+                and match.get("stage") in ("PLAY_OFFS", "LAST_16", "QUARTER_FINALS", "SEMI_FINALS", "FINAL")
+                else None
+            )
+            neutral = bool(stage == "FINAL")
 
             # 30 天赛程：只保留展示所需字段
             schedule_days.setdefault(bj_date, []).append({
@@ -402,6 +409,7 @@ def main(league_results: list, mode: str, h2h_cache) -> dict:
                 "league": code,
                 "leagueName": league_name,
                 "kickoff": kickoff_utc,
+                "stage": stage,
                 "home": {
                     "name": _team_name(home, code),
                     "crest": home.get("crest") or "",
@@ -426,6 +434,8 @@ def main(league_results: list, mode: str, h2h_cache) -> dict:
                 "status": "scheduled",
                 "matchday": match.get("matchday"),
                 "venue": match.get("venue") or "",
+                "stage": stage,
+                "neutral": neutral,
                 "home": _team_entry(home, rank_map.get(home.get("id")) or {}, forms.get(home.get("id"), []), code),
                 "away": _team_entry(away, rank_map.get(away.get("id")) or {}, forms.get(away.get("id"), []), code),
                 "h2h": _h2h_cached(cache.get(code) or {}, home.get("id"), away.get("id"))

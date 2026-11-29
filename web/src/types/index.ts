@@ -76,6 +76,16 @@ export interface NewsItem {
   source: string;
 }
 
+export interface TieInfo {
+  leg: number;
+  total: number;
+  firstLeg?: { home: number; away: number };
+  aggregate?: { home: number; away: number };
+}
+
+/** 欧冠淘汰赛阶段 */
+export type KnockoutStage = "PLAY_OFFS" | "LAST_16" | "QUARTER_FINALS" | "SEMI_FINALS" | "FINAL";
+
 export interface Match {
   id: string;
   league: LeagueCode;
@@ -84,6 +94,9 @@ export interface Match {
   status: MatchStatus;
   matchday?: number;
   venue?: string;
+  stage?: KnockoutStage | null;
+  neutral?: boolean | null;
+  tie?: TieInfo;
   home: TeamInfo;
   away: TeamInfo;
   prediction: Prediction;
@@ -104,6 +117,46 @@ export interface FixtureMatch {
   kickoff: string;
   home: Pick<TeamInfo, "name" | "crest" | "rank">;
   away: Pick<TeamInfo, "name" | "crest" | "rank">;
+  stage?: KnockoutStage | null;
+}
+
+export interface BracketTeam {
+  id?: number | null;
+  name: string;
+  crest?: string;
+}
+
+export interface BracketLeg {
+  index: number;
+  kickoff: string;
+  home: string;
+  away: string;
+  homeGoals: number | null;
+  awayGoals: number | null;
+  status: string;
+}
+
+export interface BracketTie {
+  id: string;
+  home: BracketTeam;
+  away: BracketTeam;
+  legs: BracketLeg[];
+  aggregate: { home: number | null; away: number | null };
+  winner: "home" | "away" | null;
+  finished: boolean;
+}
+
+export interface BracketStage {
+  code: KnockoutStage;
+  name: string;
+  ties: BracketTie[];
+}
+
+export interface BracketFile {
+  schemaVersion: number;
+  season: number;
+  updatedAt: string;
+  stages: BracketStage[];
 }
 
 export interface FixtureDayFile {

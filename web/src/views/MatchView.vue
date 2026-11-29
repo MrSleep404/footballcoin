@@ -55,6 +55,28 @@ const weather = computed(() => match.value?.weather ?? null);
 const market = computed(() => match.value?.market ?? null);
 const injuries = computed(() => match.value?.injuries ?? null);
 const news = computed(() => match.value?.news ?? []);
+
+const STAGE_NAMES: Record<string, string> = {
+  PLAY_OFFS: "附加赛",
+  LAST_16: "1/8 决赛",
+  QUARTER_FINALS: "1/4 决赛",
+  SEMI_FINALS: "半决赛",
+  FINAL: "决赛",
+};
+
+const stageLabel = computed(() =>
+  match.value?.stage ? STAGE_NAMES[match.value.stage] ?? match.value.stage : "",
+);
+
+const tieText = computed(() => {
+  const tie = match.value?.tie;
+  if (!tie) return "";
+  const parts: string[] = [];
+  if (tie.leg) parts.push(`第 ${tie.leg}/${tie.total} 回合`);
+  if (tie.firstLeg) parts.push(`首回合 ${tie.firstLeg.home}-${tie.firstLeg.away}`);
+  if (tie.aggregate) parts.push(`总比分 ${tie.aggregate.home}-${tie.aggregate.away}`);
+  return parts.join(" · ");
+});
 const hasIntel = computed(() =>
   Boolean(h2h.value || weather.value || injuries.value || news.value.length),
 );
@@ -149,7 +171,8 @@ onMounted(() => {
             <i aria-hidden="true"></i>
             {{ match.leagueName }}
           </span>
-          <span v-if="match.matchday" class="chip">第 {{ match.matchday }} 轮</span>
+          <span v-if="stageLabel" class="chip chip-stage">{{ stageLabel }}</span>
+          <span v-if="match.matchday && !stageLabel" class="chip">第 {{ match.matchday }} 轮</span>
           <span v-if="match.degraded" class="chip chip-warning">兜底估计</span>
           <span v-if="match.result" class="chip" :class="hit ? 'hit' : 'miss'">
             {{ hit ? "胜平负命中" : "胜平负未中" }}
@@ -161,6 +184,11 @@ onMounted(() => {
           <span v-if="match.venue"> / {{ match.venue }}</span>
         </p>
 
+        <p v-if="stageLabel" class="knockout-note">
+          胜平负为本场 90 分钟结果，不含加时与点球<span v-if="match.neutral"> · 中立场</span>
+        </p>
+        <p v-if="tieText" class="tie-line">{{ tieText }}（比分按本场主客顺序）</p>
+
         <div class="teams">
           <div class="team">
             <span class="role">主队</span>
@@ -168,7 +196,7 @@ onMounted(() => {
               <TeamCrest :name="match.home.name" :crest="match.home.crest" :size="30" />
               <span class="name-text">{{ match.home.name }}</span>
             </span>
-            <span class="rank numeric">联赛第 {{ match.home.rank }}</span>
+            <span v-if="match.home.rank > 0" class="rank numeric">联赛第 {{ match.home.rank }}</span>
             <FormDots :form="match.home.form" label="近况" />
           </div>
 
@@ -186,7 +214,7 @@ onMounted(() => {
               <TeamCrest :name="match.away.name" :crest="match.away.crest" :size="30" />
               <span class="name-text">{{ match.away.name }}</span>
             </span>
-            <span class="rank numeric">联赛第 {{ match.away.rank }}</span>
+            <span v-if="match.away.rank > 0" class="rank numeric">联赛第 {{ match.away.rank }}</span>
             <FormDots :form="match.away.form" label="近况" />
           </div>
         </div>
@@ -479,6 +507,22 @@ onMounted(() => {
   margin-top: 6px;
   color: var(--text-dim);
   font-size: 11px;
+}
+
+.chip-stage {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.knockout-note,
+.tie-line {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.tie-line {
+  color: var(--text-dim);
 }
 
 .teams {
