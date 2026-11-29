@@ -43,7 +43,14 @@ function rate(hit, total) {
 
 const dates = listDates(MATCH_DIR);
 const resultDates = listDates(RESULT_DIR);
-const fixtureDates = listDates(FIXTURE_DIR);
+const fixtureDates = listDates(FIXTURE_DIR).filter((date) => {
+  try {
+    const file = readJson(join(FIXTURE_DIR, `${date}.json`));
+    return (file.matches?.length ?? 0) > 0;
+  } catch {
+    return false;
+  }
+});
 
 if (dates.length === 0) {
   console.warn("警告：data/matches 下没有数据文件");
