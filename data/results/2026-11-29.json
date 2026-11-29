@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T21:43:16+08:00",
+  "generatedAt": "2026-11-29T22:09:42+08:00",
   "source": "football-data.org",
   "count": 11,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 2,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "FL1-2026-11-29-ANG-RCL",
@@ -21,7 +21,7 @@
       "awayGoals": 5,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "FL1-2026-11-29-HAC-RC",
@@ -30,7 +30,7 @@
       "awayGoals": 3,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "FL1-2026-11-29-LMF-LIL",
@@ -39,7 +39,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "FL1-2026-11-29-NIC-ETR",
@@ -48,7 +48,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "FL1-2026-11-29-PSG-FCL",
@@ -57,7 +57,7 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "PD-2026-11-29-ELC-ATL",
@@ -66,7 +66,7 @@
       "awayGoals": 3,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "PD-2026-11-29-RMA-ALA",
@@ -75,7 +75,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "PL-2026-11-29-IPS-AVL",
@@ -84,7 +84,7 @@
       "awayGoals": 2,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "SA-2026-11-29-INT-GEN",
@@ -93,7 +93,7 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     },
     {
       "id": "SA-2026-11-29-TOR-LAZ",
@@ -102,7 +102,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-29T21:43:16+08:00"
+      "updatedAt": "2026-11-29T22:09:42+08:00"
     }
   ]
 }
