@@ -1,10 +1,46 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T19:03:55+08:00",
+  "generatedAt": "2026-11-29T10:03:47+08:00",
   "source": "football-data.org",
-  "count": 5,
+  "count": 14,
   "results": [
+    {
+      "id": "BL1-2026-11-28-HSV-FCB",
+      "league": "BL1",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "BL1-2026-11-28-KOE-ELV",
+      "league": "BL1",
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "BL1-2026-11-28-M05-UNB",
+      "league": "BL1",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "BL1-2026-11-28-SCP-S04",
+      "league": "BL1",
+      "homeGoals": 8,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
     {
       "id": "BL1-2026-11-28-SVW-BMG",
       "league": "BL1",
@@ -12,7 +48,7 @@
       "awayGoals": 3,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-11-28T19:03:55+08:00"
+      "updatedAt": "2026-11-29T10:03:47+08:00"
     },
     {
       "id": "FL1-2026-11-28-BRE-PFC",
@@ -21,7 +57,16 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-28T19:03:55+08:00"
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PD-2026-11-28-BET-RAY",
+      "league": "PD",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
     },
     {
       "id": "PD-2026-11-28-LEV-SAN",
@@ -30,7 +75,34 @@
       "awayGoals": 3,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-11-28T19:03:55+08:00"
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PD-2026-11-28-MAL-ATH",
+      "league": "PD",
+      "homeGoals": 3,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PL-2026-11-28-LEE-COV",
+      "league": "PL",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "PL-2026-11-28-MUN-BRE",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
     },
     {
       "id": "PL-2026-11-28-NOT-CHE",
@@ -39,7 +111,16 @@
       "awayGoals": 2,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-11-28T19:03:55+08:00"
+      "updatedAt": "2026-11-29T10:03:47+08:00"
+    },
+    {
+      "id": "SA-2026-11-28-FRO-PAR",
+      "league": "SA",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-29T10:03:47+08:00"
     },
     {
       "id": "SA-2026-11-28-VEN-BOL",
@@ -48,7 +129,7 @@
       "awayGoals": 0,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-11-28T19:03:55+08:00"
+      "updatedAt": "2026-11-29T10:03:47+08:00"
     }
   ]
 }
