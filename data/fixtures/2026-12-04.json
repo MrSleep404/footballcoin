@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-11-29T22:08:48+08:00",
+  "generatedAt": "2026-11-30T08:16:56+08:00",
   "matchCount": 1,
   "matches": [
     {
@@ -9,6 +9,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-03T20:00:00Z",
+      "stage": null,
       "home": {
         "name": "热刺",
         "crest": "https://crests.football-data.org/73.png",
