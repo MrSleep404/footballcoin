@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-11-29T22:08:42+08:00",
+  "generatedAt": "2026-11-30T08:16:49+08:00",
   "source": "football-data.org",
   "model": "gpt-4o-mini",
-  "promptVersion": "2026-11-28-c",
+  "promptVersion": "2026-11-29-a",
   "matchCount": 1,
   "degradedCount": 0,
   "matches": [
@@ -16,6 +16,8 @@
       "status": "scheduled",
       "matchday": 13,
       "venue": "",
+      "stage": null,
+      "neutral": false,
       "home": {
         "name": "考文垂",
         "nameEn": "Coventry City FC",
@@ -55,55 +57,47 @@
       },
       "prediction": {
         "prob": {
-          "home": 44,
-          "draw": 27,
-          "away": 29
+          "home": 42,
+          "draw": 28,
+          "away": 30
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "考文垂主场6场场均进1.67球，伊普斯维奇客场6场场均失2.5球，主队进攻端有主",
-          "考文垂近5场2胜3负，其中主场3-2胜水晶宫、3-1胜桑德兰，主场进球能力突出。",
-          "伊普斯维奇近5场4平1负，客场2-2平赫尔城、0-2负热刺，客场防守场均失2.5",
-          "双方排名接近（第16对第15），但主队主场攻防（进1.67/失1.83）优于客队"
+          "考文垂主场场均进1.67球，近5场主场两次打入3球，进攻端在主场有保障。",
+          "伊普斯维奇客场场均失2.5球，防守漏洞明显，近5场客场失球达7球。",
+          "伊普斯维奇客场场均进1.5球，考文垂主场场均失1.83球，客队有进球能力，但主队",
+          "双方均无伤病名单，阵容完整；天气降水概率34%可能影响传控，但风速22km/h对"
         ],
         "factors": [
-          "考文垂主场进攻强",
-          "伊普斯维奇客场防守差",
-          "客队近5场4平韧性足",
-          "排名接近实力相当"
+          "主场进攻优势",
+          "客队客场防守差",
+          "双方防守均不稳",
+          "无伤停影响",
+          "天气影响有限"
         ],
-        "risk": "无双方历史交锋记录，无伤停名单，有效样本仅12场"
+        "risk": "无历史交锋记录，伤病名单未提供，有效样本仅12场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.6,
-        "precip": 24,
-        "wind": 25.6
+        "temp": 13.8,
+        "precip": 34,
+        "wind": 22.0
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-11-29T14:07:17Z",
+        "capturedAt": "2026-11-30T00:15:45Z",
         "prob": {
-          "home": 43,
-          "draw": 26,
-          "away": 31
+          "home": 41,
+          "draw": 27,
+          "away": 32
         }
-      },
-      "news": [
-        {
-          "title": "Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
-          "summary": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in the draw at Ipswich.",
-          "link": "https://www.espn.com/soccer/story/_/id/50624953/unai-emery-aston-villa-ipswich",
-          "published": "2026-11-29",
-          "source": "ESPN"
-        }
-      ]
+      }
     }
   ]
 }
