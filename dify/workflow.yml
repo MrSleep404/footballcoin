@@ -6459,7 +6459,8 @@ workflow:
 
           def _goals(match):
               score = match.get("score") or {}
-              for key in ("fullTime", "regularTime"):
+              # 预测口径为 90 分钟，淘汰赛优先取 regularTime，避免加时赛影响命中判断
+              for key in ("regularTime", "fullTime"):
                   part = score.get(key) or {}
                   home, away = part.get("home"), part.get("away")
                   if isinstance(home, int) and isinstance(away, int):
