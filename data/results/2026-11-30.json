@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:17:50+08:00",
+  "source": "football-data.org",
+  "count": 9,
+  "results": [
+    {
+      "id": "BL1-2026-11-30-BVB-B04",
+      "league": "BL1",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "BL1-2026-11-30-TSG-FCA",
+      "league": "BL1",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "FL1-2026-11-30-LYO-ASM",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "FL1-2026-11-30-TOU-REN",
+      "league": "FL1",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "PD-2026-11-30-CEL-VIL",
+      "league": "PD",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "PD-2026-11-30-RSO-SEV",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "PL-2026-11-30-ARS-MCI",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "SA-2026-11-30-COM-JUV",
+      "league": "SA",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    },
+    {
+      "id": "SA-2026-11-30-ROM-MON",
+      "league": "SA",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-11-30T08:17:50+08:00"
+    }
+  ]
+}
