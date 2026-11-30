@@ -57,7 +57,7 @@ workflow:
     selector:
     - env
     - MODEL_NAME
-    value: gpt-4o-mini
+    value: deepseek-flash
     value_type: string
   - description: 是否把生成的数据同步到 GitHub；填 false 时只输出文件内容，便于本地测试
     id: 0b6a0f2e-51a7-4b0a-9f6e-3a5d1c8e7f07
