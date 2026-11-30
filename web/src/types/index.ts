@@ -247,6 +247,9 @@ export interface LeagueStats {
   outcomeRate: number;
   scoreHit: number;
   scoreRate: number;
+  marketTotal?: number;
+  marketOutcomeHit?: number;
+  marketOutcomeRate?: number;
 }
 
 export interface StatsFile {

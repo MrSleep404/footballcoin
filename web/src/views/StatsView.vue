@@ -53,7 +53,7 @@ onMounted(() => {
       <span class="eyebrow">Accuracy</span>
       <h1>预测命中率</h1>
       <p>
-        统计口径：已结束且存在赛前预测的比赛。胜负平按概率最高项判定，比分要求完全一致，数据随赛果回填自动更新。
+        统计口径：已结束且存在赛前预测的比赛。胜负平按概率最高项判定，比分要求完全一致，数据随赛果回填自动更新。市场基准取赔率去水后的最高项，仅统计有赔率的场次，仅作参照。
       </p>
     </header>
 
@@ -86,6 +86,10 @@ onMounted(() => {
           <span class="label">胜负平命中率</span>
           <strong class="value numeric accent">{{ stats.overall.outcomeRate }}<small>%</small></strong>
           <span class="sub numeric">{{ stats.overall.outcomeHit }} / {{ stats.overall.total }}</span>
+          <span v-if="stats.overall.marketTotal" class="compare numeric">
+            市场基准 {{ stats.overall.marketOutcomeRate }}%（{{ stats.overall.marketOutcomeHit }} /
+            {{ stats.overall.marketTotal }}）
+          </span>
           <span class="track" aria-hidden="true">
             <i :style="{ width: `${stats.overall.outcomeRate}%` }"></i>
           </span>
@@ -110,6 +114,7 @@ onMounted(() => {
                 <th scope="col">场次</th>
                 <th scope="col">胜负平命中</th>
                 <th scope="col">胜负平命中率</th>
+                <th scope="col">市场命中率</th>
                 <th scope="col">比分命中</th>
                 <th scope="col">比分命中率</th>
               </tr>
@@ -125,6 +130,13 @@ onMounted(() => {
                 <td class="numeric">{{ row.total }}</td>
                 <td class="numeric">{{ row.outcomeHit }}</td>
                 <td class="numeric strong">{{ row.outcomeRate }}%</td>
+                <td class="numeric market">
+                  <template v-if="row.marketTotal">
+                    {{ row.marketOutcomeRate }}%
+                    <small>{{ row.marketOutcomeHit }} / {{ row.marketTotal }}</small>
+                  </template>
+                  <span v-else class="dash">—</span>
+                </td>
                 <td class="numeric">{{ row.scoreHit }}</td>
                 <td class="numeric">{{ row.scoreRate }}%</td>
               </tr>
@@ -200,6 +212,12 @@ onMounted(() => {
 
 .sub {
   color: var(--text-dim);
+  font-size: 11px;
+}
+
+.compare {
+  margin-top: 3px;
+  color: var(--text-muted);
   font-size: 11px;
 }
 
@@ -292,6 +310,17 @@ tbody tr:hover td {
 tbody .strong {
   color: var(--brand);
   font-weight: 700;
+}
+
+.market small {
+  display: block;
+  margin-top: 1px;
+  color: var(--text-dim);
+  font-size: 10px;
+}
+
+.dash {
+  color: var(--text-dim);
 }
 
 .league {

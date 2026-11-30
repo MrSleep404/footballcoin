@@ -69,13 +69,40 @@ const index = {
 
 writeFileSync(join(DATA, "index.json"), `${JSON.stringify(index, null, 2)}\n`, "utf8");
 
-const overall = { total: 0, outcomeHit: 0, outcomeRate: 0, scoreHit: 0, scoreRate: 0 };
+const overall = {
+  total: 0,
+  outcomeHit: 0,
+  outcomeRate: 0,
+  scoreHit: 0,
+  scoreRate: 0,
+  marketTotal: 0,
+  marketOutcomeHit: 0,
+  marketOutcomeRate: 0,
+};
 const leagueStats = new Map(
   LEAGUES.map((league) => [
     league.code,
-    { league: league.code, total: 0, outcomeHit: 0, outcomeRate: 0, scoreHit: 0, scoreRate: 0 },
+    {
+      league: league.code,
+      total: 0,
+      outcomeHit: 0,
+      outcomeRate: 0,
+      scoreHit: 0,
+      scoreRate: 0,
+      marketTotal: 0,
+      marketOutcomeHit: 0,
+      marketOutcomeRate: 0,
+    },
   ]),
 );
+
+function argmax(prob) {
+  return prob.home >= prob.draw && prob.home >= prob.away
+    ? "home"
+    : prob.away >= prob.draw
+      ? "away"
+      : "draw";
+}
 
 for (const date of resultDates) {
   const matchFile = join(MATCH_DIR, `${date}.json`);
@@ -90,27 +117,42 @@ for (const date of resultDates) {
     const outcomeHit = prediction.pick === result.outcome ? 1 : 0;
     const scoreHit =
       prediction.score.home === result.homeGoals && prediction.score.away === result.awayGoals ? 1 : 0;
+    const marketProb = match.market?.prob;
+    const hasMarket =
+      marketProb &&
+      [marketProb.home, marketProb.draw, marketProb.away].every((value) => Number.isFinite(value));
+    const marketHit = hasMarket && argmax(marketProb) === result.outcome ? 1 : 0;
 
     overall.total += 1;
     overall.outcomeHit += outcomeHit;
     overall.scoreHit += scoreHit;
+    if (hasMarket) {
+      overall.marketTotal += 1;
+      overall.marketOutcomeHit += marketHit;
+    }
 
     const league = leagueStats.get(match.league);
     if (league) {
       league.total += 1;
       league.outcomeHit += outcomeHit;
       league.scoreHit += scoreHit;
+      if (hasMarket) {
+        league.marketTotal += 1;
+        league.marketOutcomeHit += marketHit;
+      }
     }
   }
 }
 
 overall.outcomeRate = rate(overall.outcomeHit, overall.total);
 overall.scoreRate = rate(overall.scoreHit, overall.total);
+overall.marketOutcomeRate = rate(overall.marketOutcomeHit, overall.marketTotal);
 
 const byLeague = [...leagueStats.values()].map((league) => ({
   ...league,
   outcomeRate: rate(league.outcomeHit, league.total),
   scoreRate: rate(league.scoreHit, league.total),
+  marketOutcomeRate: rate(league.marketOutcomeHit, league.marketTotal),
 }));
 
 const stats = {
