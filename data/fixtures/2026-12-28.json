@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "generatedAt": "2026-11-29T22:09:36+08:00",
+  "generatedAt": "2026-11-30T08:17:43+08:00",
   "matchCount": 2,
   "matches": [
     {
@@ -9,6 +9,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-27T16:30:00Z",
+      "stage": null,
       "home": {
         "name": "曼联",
         "crest": "https://crests.football-data.org/66.png",
@@ -25,6 +26,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-27T19:00:00Z",
+      "stage": null,
       "home": {
         "name": "水晶宫",
         "crest": "https://crests.football-data.org/354.png",
