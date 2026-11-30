@@ -5443,10 +5443,12 @@ workflow:
               item = _parse_match(match)
               merged = dict(item)
               _attach_injuries(merged, injuries)
-              # 统计口径只服务提示词，不写入数据文件
-              for key in ("statsHomeOwn", "statsHomeCross", "statsHomeLoad",
-                          "statsAwayOwn", "statsAwayCross", "statsAwayLoad"):
-                  merged.pop(key, None)
+              # 统计口径同时落盘，供公式回测与复盘使用
+              stats_keys = ("statsHomeOwn", "statsHomeCross", "statsHomeLoad",
+                            "statsAwayOwn", "statsAwayCross", "statsAwayLoad")
+              stats = {key: merged.pop(key) for key in stats_keys if key in merged}
+              if stats:
+                  merged["stats"] = stats
               for side in ("home", "away"):
                   team = merged.get(side)
                   if isinstance(team, dict):
