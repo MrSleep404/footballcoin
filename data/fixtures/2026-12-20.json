@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-20",
-  "generatedAt": "2026-11-29T22:09:22+08:00",
+  "generatedAt": "2026-11-30T08:17:28+08:00",
   "matchCount": 21,
   "matches": [
     {
@@ -9,6 +9,7 @@
       "league": "SA",
       "leagueName": "意甲",
       "kickoff": "2026-12-19T17:00:00Z",
+      "stage": null,
       "home": {
         "name": "AC米兰",
         "crest": "https://crests.football-data.org/98.png",
@@ -25,6 +26,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-19T17:30:00Z",
+      "stage": null,
       "home": {
         "name": "利物浦",
         "crest": "https://crests.football-data.org/64.png",
@@ -41,6 +43,7 @@
       "league": "BL1",
       "leagueName": "德甲",
       "kickoff": "2026-12-19T17:30:00Z",
+      "stage": null,
       "home": {
         "name": "莱比锡红牛",
         "crest": "https://crests.football-data.org/721.png",
@@ -57,6 +60,7 @@
       "league": "SA",
       "leagueName": "意甲",
       "kickoff": "2026-12-19T19:45:00Z",
+      "stage": null,
       "home": {
         "name": "罗马",
         "crest": "https://crests.football-data.org/100.png",
@@ -73,6 +77,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "毕尔巴鄂竞技",
         "crest": "https://crests.football-data.org/77.png",
@@ -89,6 +94,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "赫塔菲",
         "crest": "https://crests.football-data.org/82.png",
@@ -105,6 +111,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "阿拉维斯",
         "crest": "https://crests.football-data.org/263.png",
@@ -121,6 +128,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "瓦伦西亚",
         "crest": "https://crests.football-data.org/95.png",
@@ -137,6 +145,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "奥萨苏纳",
         "crest": "https://crests.football-data.org/79.png",
@@ -153,6 +162,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "巴塞罗那",
         "crest": "https://crests.football-data.org/81.png",
@@ -169,6 +179,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "塞尔塔",
         "crest": "https://crests.football-data.org/558.png",
@@ -185,6 +196,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "巴列卡诺",
         "crest": "https://crests.football-data.org/87.png",
@@ -201,6 +213,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "拉科鲁尼亚",
         "crest": "https://crests.football-data.org/560.png",
@@ -217,6 +230,7 @@
       "league": "PD",
       "leagueName": "西甲",
       "kickoff": "2026-12-20T00:00:00Z",
+      "stage": null,
       "home": {
         "name": "塞维利亚",
         "crest": "https://crests.football-data.org/559.png",
@@ -233,6 +247,7 @@
       "league": "SA",
       "leagueName": "意甲",
       "kickoff": "2026-12-20T11:30:00Z",
+      "stage": null,
       "home": {
         "name": "佛罗伦萨",
         "crest": "https://crests.football-data.org/99.png",
@@ -249,6 +264,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-20T14:00:00Z",
+      "stage": null,
       "home": {
         "name": "布莱顿",
         "crest": "https://crests.football-data.org/397.png",
@@ -265,6 +281,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-20T14:00:00Z",
+      "stage": null,
       "home": {
         "name": "诺丁汉森林",
         "crest": "https://crests.football-data.org/351.png",
@@ -281,6 +298,7 @@
       "league": "PL",
       "leagueName": "英超",
       "kickoff": "2026-12-20T14:00:00Z",
+      "stage": null,
       "home": {
         "name": "桑德兰",
         "crest": "https://crests.football-data.org/71.png",
@@ -297,6 +315,7 @@
       "league": "SA",
       "leagueName": "意甲",
       "kickoff": "2026-12-20T14:00:00Z",
+      "stage": null,
       "home": {
         "name": "都灵",
         "crest": "https://crests.football-data.org/586.png",
@@ -313,6 +332,7 @@
       "league": "SA",
       "leagueName": "意甲",
       "kickoff": "2026-12-20T14:00:00Z",
+      "stage": null,
       "home": {
         "name": "威尼斯",
         "crest": "https://crests.football-data.org/454.png",
@@ -329,6 +349,7 @@
       "league": "BL1",
       "leagueName": "德甲",
       "kickoff": "2026-12-20T14:30:00Z",
+      "stage": null,
       "home": {
         "name": "弗赖堡",
         "crest": "https://crests.football-data.org/17.png",
