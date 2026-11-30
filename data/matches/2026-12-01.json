@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "generatedAt": "2026-11-29T22:08:39+08:00",
+  "generatedAt": "2026-11-30T08:16:45+08:00",
   "source": "football-data.org",
   "model": "gpt-4o-mini",
-  "promptVersion": "2026-11-28-c",
+  "promptVersion": "2026-11-29-a",
   "matchCount": 3,
   "degradedCount": 0,
   "matches": [
@@ -16,6 +16,8 @@
       "status": "scheduled",
       "matchday": 13,
       "venue": "",
+      "stage": null,
+      "neutral": false,
       "home": {
         "name": "莱切",
         "nameEn": "US Lecce",
@@ -68,9 +70,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 19,
+          "home": 18,
           "draw": 27,
-          "away": 54
+          "away": 55
         },
         "score": {
           "home": 0,
@@ -79,35 +81,52 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "莱切本赛事场均失2.08球、主场场均失2.4球，近5场1平4负且两场主场共失4球",
-          "亚特兰大本赛事场均进1.75球，近2次交手分别4-1、3-0双杀莱切，往绩与进攻",
-          "莱切伤停I. Ilic、M. Kaba、S. Pierotti三人，中前场轮换受",
-          "亚特兰大客场场均进1.2球、失1.8球，客战效率一般，但莱切近5场仅入3球，客队"
+          "莱切本赛事场均失2.08球，近5场1平4负且两场主场均告负，防守端持续暴露问题。",
+          "亚特兰大近5场2胜3平保持不败，客场5场场均进1.2球，进攻输出稳定。",
+          "近2次交手亚特兰大分别4-1、3-0双杀莱切，往绩与心理优势明显。",
+          "莱切I. Ilic、M. Kaba、S. Pierotti三名球员伤缺，主队概率"
         ],
         "factors": [
-          "莱切防守崩盘",
-          "亚特兰大往绩双杀",
-          "莱切三人伤停",
-          "客队进攻效率占优"
+          "莱切近5场1平4负",
+          "莱切场均失2.08球",
+          "亚特兰大近5场不败",
+          "交手亚特兰大2连胜",
+          "莱切3人伤缺"
         ],
-        "risk": "无有效市场赔率参照，调整幅度有限"
+        "risk": "无亚特兰大伤停名单细节，有效样本仅12场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.7,
+        "temp": 9.8,
         "precip": 0,
-        "wind": 6.1
+        "wind": 5.6
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-11-29T14:07:38Z",
+        "capturedAt": "2026-11-30T00:15:30Z",
         "prob": {
-          "home": 24,
+          "home": 23,
           "draw": 25,
-          "away": 51
+          "away": 52
         }
       },
+      "news": [
+        {
+          "title": "Raspadori joins Atalanta injury list for trip to Lecce",
+          "summary": "The Atalanta injury crisis keeps getting worse, as Giacomo Raspadori is out of the squad...",
+          "link": "https://football-italia.net/raspadori-joins-atalanta-injury-list-lecce/",
+          "published": "2026-11-29",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Watch: De Zerbi’s reaction to an Atalanta fan at Tottenham press conference",
+          "summary": "Roberto De Zerbi found himself face to face with an old enemy at his Tottenham...",
+          "link": "https://football-italia.net/watch-de-zerbis-reaction-to-an-atalanta-fan/",
+          "published": "2026-11-29",
+          "source": "Football Italia"
+        }
+      ],
       "injuries": {
         "date": "2026-11-30",
         "home": [
@@ -138,6 +157,8 @@
       "status": "scheduled",
       "matchday": 13,
       "venue": "",
+      "stage": null,
+      "neutral": false,
       "home": {
         "name": "卡利亚里",
         "nameEn": "Cagliari Calcio",
@@ -157,7 +178,7 @@
         "name": "AC米兰",
         "nameEn": "AC Milan",
         "crest": "https://crests.football-data.org/98.png",
-        "rank": 4,
+        "rank": 5,
         "form": [
           "W",
           "W",
@@ -190,8 +211,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 14,
-          "draw": 27,
+          "home": 15,
+          "draw": 26,
           "away": 59
         },
         "score": {
@@ -201,41 +222,48 @@
         "confidence": 72,
         "pick": "away",
         "reasons": [
-          "米兰近5场4胜1负，赛季场均进2.33失1.17，攻防两端均明显优于卡利亚里（0",
-          "卡利亚里近5场1胜4负，主场场均仅进0.6球，进攻乏力难以对米兰防线构成威胁。",
-          "卡利亚里5人伤停含M. Adopo等中场，受影响一侧下调3pp；米兰5人伤停多为",
-          "近2次交手各胜1场，最近米兰1-2客负，但米兰本季客场场均1.67球仍占优。"
+          "米兰近5场4胜1负，赛季场均进2.33球，客场场均进1.67球，进攻端持续高效。",
+          "卡利亚里近5场1胜4负，主场场均仅进0.6球，赛季场均失1.42球，攻防两端均处",
+          "卡利亚里4人伤停含Winks等，受影响一侧下调3pp；米兰5人伤停但多为轮换，客",
+          "市场客胜55%，最终客胜59%略高，依据是米兰客场进失球与近期状态均优于卡利亚里"
         ],
         "factors": [
+          "米兰近5场4胜状态佳",
           "米兰场均进2.33球",
-          "卡利亚里主场场均0.6球",
-          "卡利亚里5人伤停",
-          "米兰近5场4胜1负",
-          "米兰客场场均1.67球"
+          "卡利亚里近5场4负",
+          "卡利亚里主场场均进0.6",
+          "卡利亚里4人伤停"
         ],
-        "risk": "无历史同主客交手细节，样本有限"
+        "risk": "无历史交手让球盘等深度数据，调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.6,
+        "temp": 9.9,
         "precip": 0,
         "wind": 5.8
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-11-29T14:07:38Z",
+        "capturedAt": "2026-11-30T00:15:30Z",
         "prob": {
-          "home": 19,
+          "home": 20,
           "draw": 25,
-          "away": 56
+          "away": 55
         }
       },
       "news": [
         {
-          "title": "Milan team news: Latest Modric, Ramos and Pavlovic updates ahead of Cagliari",
-          "summary": "Goncalo Ramos and Francesco Camarda will be available for selection when Milan take on Cagliari...",
-          "link": "https://football-italia.net/milan-team-news-latest-modric-ramos-updates/",
+          "title": "Transfer rumors, news: Man United eye January move for defender Calvin Bassey",
+          "summary": "AC Milan have made Real Madrid forward Endrick their top attacking target for January. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+          "published": "2026-11-29",
+          "source": "ESPN"
+        },
+        {
+          "title": "Milan confident of Cissè renewal despite Premier League interest",
+          "summary": "Milan are confident of agreeing a new contract with Alphadjo Cissè, despite growing interest in...",
+          "link": "https://football-italia.net/milan-confident-cisse-renewal-premier-league/",
           "published": "2026-11-29",
           "source": "Football Italia"
         }
@@ -257,11 +285,6 @@
             "player": "H. Winks",
             "type": "Missing Fixture",
             "reason": "Back Injury"
-          },
-          {
-            "player": "M. Adopo",
-            "type": "Questionable",
-            "reason": "Muscle Injury"
           },
           {
             "player": "Y. Mina",
@@ -326,6 +349,8 @@
       "status": "scheduled",
       "matchday": 14,
       "venue": "",
+      "stage": null,
+      "neutral": false,
       "home": {
         "name": "西班牙人",
         "nameEn": "RCD Espanyol de Barcelona",
@@ -386,38 +411,47 @@
           "home": 1,
           "away": 0
         },
-        "confidence": 66,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "赫塔菲客场6场场均进0球失2.33球，近5场客场两场0-2、0-4，客战进攻瘫痪",
-          "西班牙人赛季场均进失1.08/1.08，主场场均失1.17，防守稳定性明显优于赫",
-          "赫塔菲5人伤停含Djene红牌停赛及Abqar等4人伤病，防守端减员严重，客胜概",
-          "市场主胜47%低于预测52%，但赫塔菲客场零进球与5人伤停的非市场事实支持主队优"
+          "赫塔菲客场6场场均进0球失2.33球，近5场客场0-2、0-4连败，客战进攻近乎",
+          "西班牙人赛季场均进1.08失1.08，近5场2胜1平2负，主场防守尚可，整体状态",
+          "赫塔菲5人伤停含Abqar、Djene等防线球员，防守端进一步削弱，故下调客胜2",
+          "市场主胜49%，西班牙人排名第12对第18且客队客场零进球，主胜52%略高于市场"
         ],
         "factors": [
-          "赫塔菲客场零进球",
-          "主队防守更稳",
-          "客队5人伤停",
-          "排名差距明显"
+          "赫塔菲客场场均0进球",
+          "赫塔菲客场场均失2.33",
+          "西班牙人排名与进失球占优",
+          "赫塔菲5人伤停防线受损"
         ],
-        "risk": "无近2次交手以外更多交手记录，有效样本有限"
+        "risk": "无历史同主客交手拆分数据，样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.2,
+        "temp": 11.0,
         "precip": 0,
-        "wind": 4.8
+        "wind": 5.0
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-11-29T14:07:20Z",
+        "capturedAt": "2026-11-30T00:15:52Z",
         "prob": {
-          "home": 47,
-          "draw": 30,
-          "away": 23
+          "home": 49,
+          "draw": 29,
+          "away": 22
         }
       },
+      "news": [
+        {
+          "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+          "summary": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coruña in LaLiga.",
+          "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+          "published": "2026-11-29",
+          "source": "ESPN"
+        }
+      ],
       "injuries": {
         "date": "2026-11-30",
         "home": [],
