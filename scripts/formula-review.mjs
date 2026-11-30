@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-// 用法：node scripts/formula-review.mjs [--k=8] [--ha=1.07]
+// 用法：node scripts/formula-review.mjs [--k=8] [--ha=1.07] [--temp=2]
 const args = Object.fromEntries(
   process.argv.slice(2).map((item) => {
     const [key, value] = item.replace(/^--/, "").split("=");
@@ -10,6 +10,7 @@ const args = Object.fromEntries(
 );
 const K = Number(args.k ?? 8);
 const HA = Number(args.ha ?? 1.07);
+const TEMP = Number(args.temp ?? 2);
 const LAMBDA_MIN = 0.25;
 const LAMBDA_MAX = 3;
 
@@ -159,14 +160,27 @@ function predict(m) {
 }
 
 const argmax = (p) => (p.home >= p.draw && p.home >= p.away ? "home" : p.away >= p.draw ? "away" : "draw");
+
+// 温度校准：T>1 会压低极端概率，修正公式的过度自信
+function calibrate(p) {
+  if (!TEMP || TEMP === 1) return p;
+  const q = ["home", "draw", "away"].map((k) => Math.pow(Math.max(p[k], 1e-6) / 100, 1 / TEMP));
+  const sum = q[0] + q[1] + q[2];
+  return {
+    home: Math.round((q[0] / sum) * 100),
+    draw: Math.round((q[1] / sum) * 100),
+    away: Math.round((q[2] / sum) * 100),
+  };
+}
 const brier = (p, actual) => ["home", "draw", "away"].reduce((s, k) => s + (p[k] / 100 - (actual === k ? 1 : 0)) ** 2, 0);
 const outcomeOf = (r) => (r.homeGoals > r.awayGoals ? "home" : r.homeGoals < r.awayGoals ? "away" : "draw");
 
 const rows = [];
 for (const { match: m, generatedAt } of byId.values()) {
   if (!m.stats || !m.prediction?.prob) continue;
-  const f = predict(m);
-  if (!f) continue;
+  const raw = predict(m);
+  if (!raw) continue;
+  const f = { ...raw, ...calibrate(raw) };
   const result = resultMap.get(m.id);
   const actual = result ? outcomeOf(result) : "";
   rows.push({
