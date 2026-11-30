@@ -183,6 +183,19 @@ for (const { match: m, generatedAt } of byId.values()) {
   const f = { ...raw, ...calibrate(raw) };
   const result = resultMap.get(m.id);
   const actual = result ? outcomeOf(result) : "";
+  const top = Math.max(f.home, f.draw, f.away);
+  const margin = top - f.draw;
+  const market = m.market?.prob || null;
+  const marketDraw = market ? market.draw : null;
+  // 平局专项策略：市场给出强平局信号时，才允许把首选改为平局
+  const drawSignal =
+    marketDraw != null && marketDraw >= 29 && f.draw >= 27
+      ? "high"
+      : marketDraw != null && marketDraw >= 27 && f.draw >= 27 && margin <= 10
+        ? "watch"
+        : "";
+  const formulaPick = argmax(f);
+  const strategyPick = drawSignal === "high" ? "draw" : formulaPick;
   rows.push({
     date: m.kickoff.slice(0, 10),
     league: m.league,
@@ -191,18 +204,21 @@ for (const { match: m, generatedAt } of byId.values()) {
     formula: `${f.home}/${f.draw}/${f.away}`,
     model: `${m.prediction.prob.home}/${m.prediction.prob.draw}/${m.prediction.prob.away}`,
     market: m.market?.prob ? `${m.market.prob.home}/${m.market.prob.draw}/${m.market.prob.away}` : "",
-    formulaPick: argmax(f),
+    formulaPick,
     modelPick: argmax(m.prediction.prob),
     marketPick: m.market?.prob ? argmax(m.market.prob) : "",
     actualScore: result ? `${result.homeGoals}-${result.awayGoals}` : "",
     actual,
-    formulaHit: result ? (argmax(f) === actual ? 1 : 0) : "",
+    formulaHit: result ? (formulaPick === actual ? 1 : 0) : "",
     modelHit: result ? (argmax(m.prediction.prob) === actual ? 1 : 0) : "",
     marketHit: result && m.market?.prob ? (argmax(m.market.prob) === actual ? 1 : 0) : "",
     formulaBrier: result ? brier(f, actual).toFixed(4) : "",
     modelBrier: result ? brier(m.prediction.prob, actual).toFixed(4) : "",
     marketBrier: result && m.market?.prob ? brier(m.market.prob, actual).toFixed(4) : "",
     lambda: `${f.lambdaH.toFixed(2)}/${f.lambdaA.toFixed(2)}`,
+    drawSignal,
+    strategyPick,
+    strategyHit: result ? (strategyPick === actual ? 1 : 0) : "",
     generatedAt,
   });
 }
@@ -216,7 +232,8 @@ const header = [
   "actual_score", "actual_outcome",
   "formula_hit", "model_hit", "market_hit",
   "formula_brier", "model_brier", "market_brier",
-  "lambda_home_away", "generated_at",
+  "lambda_home_away", "draw_signal", "formula_strategy_pick", "formula_strategy_hit",
+  "generated_at",
 ];
 const lines = [header.join(",")];
 for (const r of rows) {
@@ -227,7 +244,8 @@ for (const r of rows) {
     r.actualScore, r.actual,
     r.formulaHit, r.modelHit, r.marketHit,
     r.formulaBrier, r.modelBrier, r.marketBrier,
-    r.lambda, r.generatedAt,
+    r.lambda, r.drawSignal, r.strategyPick, r.strategyHit,
+    r.generatedAt,
   ].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","));
 }
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
@@ -241,8 +259,17 @@ if (finished.length) {
   const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length;
   const hit = (key) => ((finished.filter((r) => r[key] === 1).length / finished.length) * 100).toFixed(1);
   const b = (key) => avg(finished.filter((r) => r[key] !== "").map((r) => Number(r[key]))).toFixed(4);
-  console.log(`命中率 公式 ${hit("formulaHit")}% 模型 ${hit("modelHit")}% 市场 ${hit("marketHit")}%`);
+  console.log(
+    `命中率 公式 ${hit("formulaHit")}% 公式+平局策略 ${hit("strategyHit")}% 模型 ${hit("modelHit")}% 市场 ${hit("marketHit")}%`,
+  );
   console.log(`Brier 公式 ${b("formulaBrier")} 模型 ${b("modelBrier")} 市场 ${b("marketBrier")}`);
+
+  const triggered = finished.filter((r) => r.drawSignal === "high");
+  const drawHits = triggered.filter((r) => r.actual === "draw").length;
+  const lost = triggered.filter((r) => r.formulaHit === 1).length;
+  console.log(
+    `平局策略 触发 ${triggered.length} 场，平局命中 ${drawHits} 场，净变化 ${drawHits - lost >= 0 ? "+" : ""}${drawHits - lost}；预警 ${finished.filter((r) => r.drawSignal === "watch").length} 场`,
+  );
 
   const buckets = [[50, 60], [60, 70], [70, 80], [80, 101]];
   for (const [lo, hi] of buckets) {
