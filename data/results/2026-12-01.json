@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:37:29+08:00",
+  "source": "football-data.org",
+  "count": 3,
+  "results": [
+    {
+      "id": "PD-2026-12-01-ESP-GET",
+      "league": "PD",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-01T09:37:29+08:00"
+    },
+    {
+      "id": "SA-2026-12-01-CAG-MIL",
+      "league": "SA",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-01T09:37:29+08:00"
+    },
+    {
+      "id": "SA-2026-12-01-USL-ATA",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-01T09:37:29+08:00"
+    }
+  ]
+}
