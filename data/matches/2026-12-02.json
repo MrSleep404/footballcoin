@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-02",
-  "generatedAt": "2026-11-30T09:19:14+08:00",
+  "generatedAt": "2026-12-01T09:36:28+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -57,46 +57,55 @@
       },
       "prediction": {
         "prob": {
-          "home": 44,
-          "draw": 27,
-          "away": 29
+          "home": 40,
+          "draw": 28,
+          "away": 32
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 50,
         "pick": "home",
         "reasons": [
-          "考文垂主场场均进1.67球，近5场主场3-2胜水晶宫、3-1胜桑德兰，主场进攻有",
-          "伊普斯维奇客场场均失2.5球，近5场客场0-2负热刺、2-2平赫尔城，客场防守漏",
-          "双方排名接近（第16对第15），但考文垂主场进攻效率高于伊普斯维奇客场防守水平，",
-          "伤病名单未提供，三项调整均为0；市场主胜41%与预测44%相差3pp，在合理范围"
+          "考文垂主场场均进1.67球，近5场两个主场共进6球，主场进攻明显强于客场。",
+          "伊普斯维奇客场场均失2.5球，近5场客场对热刺失2球、对赫尔城失2球，防守漏洞大",
+          "双方排名仅差一位且无历史交锋，市场主胜41%与预测40%接近，平局28%略高于市",
+          "伤病名单未提供，三项调整均为0，未做伤停修正。"
         ],
         "factors": [
-          "主场进攻效率",
+          "主场进攻较强",
           "客队客场防守差",
           "排名接近",
-          "市场参照"
+          "市场略倾主胜"
         ],
-        "risk": "无历史交锋记录，伤病名单未提供，有效样本仅12场"
+        "risk": "无伤停名单、无历史交锋记录，有效样本仅12场，预测不确定性较高"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.8,
-        "precip": 34,
-        "wind": 22.0
+        "temp": 14.0,
+        "precip": 0,
+        "wind": 26.3
       },
       "market": {
-        "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-11-30T01:18:16Z",
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-01T01:35:44Z",
         "prob": {
           "home": 41,
           "draw": 27,
           "away": 32
         }
       },
+      "news": [
+        {
+          "title": "Coventry latest: Yirenkyi closing in on return to squad",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "published": "2026-11-28",
+          "source": "Sky Sports"
+        }
+      ],
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 12 场）：场均进 1.08 / 失 2，合计进 13 / 失 24\n  主场 6 场：场均进 1.67 / 失 1.83\n  客场 6 场：场均进 0.5 / 失 2.17\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 客 0-3 vs 利兹联 L；2026-11-21 主 3-2 vs 水晶宫 W；2026-11-06 客 1-3 vs 埃弗顿 L；2026-10-31 主 3-1 vs 桑德兰 W；2026-10-24 主 0-1 vs 富勒姆 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
