@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-01T09:37:23+08:00",
+  "matchCount": 7,
+  "matches": [
+    {
+      "id": "PL-2026-12-31-FUL-ARS",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "富勒姆",
+        "crest": "https://crests.football-data.org/63.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "阿森纳",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-COV-BRE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "考文垂",
+        "crest": "https://crests.football-data.org/1076.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布伦特福德",
+        "crest": "https://crests.football-data.org/402.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-NEW-NOT",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "纽卡斯尔联",
+        "crest": "https://crests.football-data.org/67.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "诺丁汉森林",
+        "crest": "https://crests.football-data.org/351.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-MUN-SUN",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "曼联",
+        "crest": "https://crests.football-data.org/66.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "桑德兰",
+        "crest": "https://crests.football-data.org/71.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-CRY-BOU",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "水晶宫",
+        "crest": "https://crests.football-data.org/354.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "crest": "https://crests.football-data.org/bournemouth.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-AVL-LIV",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "阿斯顿维拉",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "利物浦",
+        "crest": "https://crests.football-data.org/64.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2026-12-31-IPS-CHE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "伊普斯维奇",
+        "crest": "https://crests.football-data.org/349.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "切尔西",
+        "crest": "https://crests.football-data.org/61.png",
+        "rank": 0
+      }
+    }
+  ]
+}
