@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:46:28+08:00",
+  "source": "football-data.org",
+  "count": 1,
+  "results": [
+    {
+      "id": "PL-2026-12-02-COV-IPS",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-02T08:46:28+08:00"
+    }
+  ]
+}
