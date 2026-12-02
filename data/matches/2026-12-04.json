@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-01T09:36:34+08:00",
+  "generatedAt": "2026-12-02T08:45:27+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -71,68 +71,81 @@
       "prediction": {
         "prob": {
           "home": 58,
-          "draw": 24,
-          "away": 18
+          "draw": 26,
+          "away": 16
         },
         "score": {
           "home": 2,
-          "away": 1
+          "away": 0
         },
-        "confidence": 55,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "热刺近5场4胜1负，进8球失1球，主场6场场均进1.5球，状态与主场进攻均占优。",
-          "富勒姆近5场仅1胜4平，客场6场场均进0.67球、失0.83球，客战进攻乏力。",
-          "近2次交手富勒姆全胜（2-1、2-1），但热刺当前状态与排名优势明显，交手参考权",
-          "无伤病名单，三项调整均为0；市场主胜56%，与预测58%接近，未做大幅偏离。"
+          "热刺近5场4胜1负，进8球失1球，主场6场场均进1.5球，状态与进攻稳定性明显占",
+          "富勒姆近5场仅1胜，客场6场场均进0.67球，且安德森、博布等4人伤停，影响防守",
+          "近2次交手富勒姆全胜，但热刺当前状态与主场优势更突出，交手记录参考权重有限。",
+          "市场主胜54%，热刺基本面支撑更强，故主胜概率略高于市场。"
         ],
         "factors": [
           "热刺近5场4胜",
-          "富勒姆客场场均0.67球",
-          "热刺主场场均1.5球",
-          "富勒姆近2次交手全胜"
+          "富勒姆客场进攻弱",
+          "富勒姆4人伤停",
+          "热刺主场进1.5球",
+          "交手富勒姆2胜"
         ],
-        "risk": "无伤停名单、无市场赔率以外的缺失；有效样本12场，置信度受限"
+        "risk": "无历史同主客交手数据；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.0,
-        "precip": 0,
-        "wind": 13.0
+        "temp": 10.4,
+        "precip": 1,
+        "wind": 9.4
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 56,
-          "draw": 24,
-          "away": 20
+          "home": 54,
+          "draw": 25,
+          "away": 21
         }
       },
       "news": [
         {
-          "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
-          "summary": "Tottenham Hotspur striker Richarlison may be out of favor at his club, but Manchester United are considering a January swoop. Transfer Talk has the latest.",
-          "link": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison",
-          "published": "2026-11-30",
-          "source": "ESPN"
-        },
-        {
-          "title": "Papers: Palace and Sunderland eye Spurs' Richarlison",
-          "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-          "link": "https://www.skysports.com/football/news/11095/13618590/richarlison-transfer-news-crystal-palace-and-sunderland-eye-january-move-for-spurs-striker",
-          "published": "2026-11-30",
+          "title": "The Premier League Big Six is broken – so who belongs in it now?",
+          "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions. But the established order is being disrupted.",
+          "link": "https://www.skysports.com/football/news/11095/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
+          "published": "2026-12-01",
           "source": "Sky Sports"
-        },
-        {
-          "title": "✨ Maddison joins U.S. stars Rapinoe, Pulisic in 'Olimpico' club",
-          "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
-          "link": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
-          "published": "2026-11-30",
-          "source": "ESPN"
         }
       ],
+      "injuries": {
+        "date": "2026-12-03",
+        "home": [],
+        "away": [
+          {
+            "player": "J. Andersen",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          },
+          {
+            "player": "O. Bobb",
+            "type": "Missing Fixture",
+            "reason": "Groin Injury"
+          },
+          {
+            "player": "B. Lecomte",
+            "type": "Missing Fixture",
+            "reason": "Achilles Tendon Injury"
+          },
+          {
+            "player": "E. Smith Rowe",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 12 场）：场均进 1.17 / 失 0.92，合计进 14 / 失 11\n  主场 6 场：场均进 1.5 / 失 1\n  客场 6 场：场均进 0.83 / 失 0.83\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 2-0 vs 桑德兰 W；2026-11-21 主 2-0 vs 伊普斯维奇 W；2026-11-07 客 0-1 vs 利兹联 L；2026-10-31 主 2-0 vs 水晶宫 W；2026-10-24 客 2-0 vs 切尔西 W",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
