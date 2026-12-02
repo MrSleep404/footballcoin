@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-01T09:36:30+08:00",
+  "generatedAt": "2026-12-02T08:45:23+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -76,46 +76,55 @@
       },
       "prediction": {
         "prob": {
-          "home": 13,
-          "draw": 24,
-          "away": 63
+          "home": 12,
+          "draw": 21,
+          "away": 67
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 78,
+        "confidence": 72,
         "pick": "away",
         "reasons": [
-          "皇马联赛场均进2.43失0.93，客场2/1，近5场4胜1负，攻防效率明显占优。",
-          "皇社主场场均进1.43失1.57，近5场2胜3负，主场优势有限。",
-          "交手近3次皇马全胜，最近两次均4-1，心理与实力压制明显。",
-          "皇社5人伤停含主力，下调主胜5pp；皇马4人伤停但阵容深度足，上调客胜3pp。"
+          "皇马联赛场均进2.43失0.93，客场2/1，攻防两端均明显优于皇社的1.79/",
+          "皇社近3次交手全败且每场至少失2球，最近两次均以1-4告负，心理与对位劣势明显。",
+          "皇社伤停4人含Barrenetxea等，进攻端受损，主胜概率下调4pp；皇马5人",
+          "市场客胜68%，与模型67%基本一致，皇马胜面得到非市场数据与市场参照双重支撑。"
         ],
         "factors": [
           "皇马攻防效率占优",
-          "皇社交手三连败",
-          "皇社主场表现平平",
-          "皇马阵容深度更好"
+          "交手三连胜压制",
+          "皇社主场失球偏多",
+          "双方伤停均有影响"
         ],
-        "risk": "影响评估精度；无市场赔率"
+        "risk": "无历史交手盘口细节，阵容深度评估存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.4,
+        "temp": 11.3,
         "precip": 0,
-        "wind": 4.7
+        "wind": 1.4
       },
       "market": {
-        "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-01T01:35:46Z",
+        "bookmaker": "市场均值（20 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 16,
-          "draw": 18,
-          "away": 66
+          "home": 15,
+          "draw": 17,
+          "away": 68
         }
       },
+      "news": [
+        {
+          "title": "Mourinho: Madrid want 'justice' for Bellingham over second yellow",
+          "summary": "Real Madrid manager José Mourinho has called for \"justice\" to be done over Jude Bellingham's sending off.",
+          "link": "https://www.espn.com/soccer/story/_/id/50654284/real-madrid-justice-bellingham-second-yellow-mourinho",
+          "published": "2026-12-01",
+          "source": "ESPN"
+        }
+      ],
       "injuries": {
         "date": "2026-12-02",
         "home": [
@@ -137,12 +146,7 @@
           {
             "player": "A. Odriozola",
             "type": "Missing Fixture",
-            "reason": "Knee Injury"
-          },
-          {
-            "player": "I. Zubeldia",
-            "type": "Questionable",
-            "reason": "Illness"
+            "reason": "Knee Injury - ACL"
           }
         ],
         "away": [
@@ -162,9 +166,14 @@
             "reason": "Groin Injury"
           },
           {
+            "player": "I. Konate",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
             "player": "Rodrygo",
             "type": "Missing Fixture",
-            "reason": "Knee Injury"
+            "reason": "Knee Injury - ACL"
           }
         ]
       },
@@ -239,9 +248,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 66,
-          "draw": 21,
-          "away": 13
+          "home": 69,
+          "draw": 20,
+          "away": 11
         },
         "score": {
           "home": 2,
@@ -250,30 +259,30 @@
         "confidence": 78,
         "pick": "home",
         "reasons": [
-          "利物浦本赛事场均进1.58失0.92，近5场3胜1平1负，主场对桑德兰客场场均失",
-          "桑德兰排名第18，本赛事场均仅进0.67失1.58，客场场均失2.17，近5场仅",
-          "利物浦加克波、埃基蒂克等5人伤停，进攻端受损，主胜概率下调6pp，平局与客胜各上",
-          "交手近2次利物浦1胜1平，最近客场1-0胜，心理优势支撑主胜。"
+          "利物浦本赛事场均进1.58失0.92，主场6场进1.33失1；桑德兰场均进0.6",
+          "近5场利物浦3胜1平1负，含4-0胜曼联、3-1胜水晶宫；桑德兰仅1胜2平2负，",
+          "利物浦5人伤停（Bradley、Ekitike、Gakpo等），影响进攻深度，主",
+          "桑德兰5人伤停（Ballard、Brobbey、Diarra等）且Meunier"
         ],
         "factors": [
-          "排名与状态差距",
-          "攻防数据悬殊",
-          "桑德兰客场防守差",
-          "利物浦伤病减分",
-          "交手占优"
+          "利物浦排名与攻防占优",
+          "桑德兰客场失球率高",
+          "利物浦近5场3胜状态佳",
+          "双方均有5人伤停",
+          "交手利物浦1胜1平"
         ],
-        "risk": "无法精确评估防线影响"
+        "risk": "无有效市场赔率参照；影响评估有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.4,
+        "temp": 6.6,
         "precip": 0,
-        "wind": 8.6
+        "wind": 6.1
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
           "home": 73,
           "draw": 17,
@@ -282,17 +291,24 @@
       },
       "news": [
         {
-          "title": "Draw at Everton was reality check for Liverpool title ambitions",
-          "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
-          "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-          "published": "2026-11-30",
-          "source": "ESPN"
+          "title": "The Premier League Big Six is broken – so who belongs in it now?",
+          "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions. But the established order is being disrupted.",
+          "link": "https://www.skysports.com/football/news/11095/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
+          "published": "2026-12-01",
+          "source": "Sky Sports"
         },
         {
-          "title": "Papers: Palace and Sunderland eye Spurs' Richarlison",
-          "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-          "link": "https://www.skysports.com/football/news/11095/13618590/richarlison-transfer-news-crystal-palace-and-sunderland-eye-january-move-for-spurs-striker",
-          "published": "2026-11-30",
+          "title": "PL talking points: Liverpool need consistency, can it get worse for Man Utd?",
+          "summary": "With a full round of Premier League fixtures coming up and all 10 games live on Sky Sports, here's the lowdown on why you should pick up the remote and tune in this midweek...",
+          "link": "https://www.skysports.com/football/news/11095/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino",
+          "published": "2026-12-01",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Liverpool latest: Iraola reveals plans to change pre-match routine",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-11-29",
           "source": "Sky Sports"
         }
       ],
@@ -411,7 +427,7 @@
         "name": "诺丁汉森林",
         "nameEn": "Nottingham Forest FC",
         "crest": "https://crests.football-data.org/351.png",
-        "rank": 14,
+        "rank": 15,
         "form": [
           "W",
           "L",
@@ -442,29 +458,30 @@
         "confidence": 55,
         "pick": "away",
         "reasons": [
-          "赫尔城主场6场场均仅失0.83球，防守稳固，而森林客场场均失1.83球，主队防守",
-          "赫尔城近5场2胜2平1负，森林近5场2胜1平2负，状态接近，但森林客场近两场共失",
-          "赫尔城5人伤停（Gelhardt、Iroegbunam、Matazo、Morit",
-          "森林仅2人伤停（Dominguez、Savona），影响较小，客胜概率上调5pp"
+          "赫尔城主场6场场均进1.5失0.83，防守效率明显优于森林客场场均失1.83。",
+          "赫尔城5人伤停含Gelhardt、Iroegbunam等，主胜概率因此下调8pp",
+          "森林近5场客场两次0-2落败，客场稳定性不足，但主场曾3-2胜切尔西、3-1胜曼",
+          "市场客胜49%明显高于模型37%，但森林客场失球数据不支持如此高看，故不贴合市场"
         ],
         "factors": [
-          "赫尔城主场失球少",
-          "森林客场防守差",
-          "赫尔城伤停严重",
-          "森林伤停较轻"
+          "赫尔城主场防守稳固",
+          "森林客场场均失1.83",
+          "赫尔城5人伤停",
+          "森林仅2人伤停",
+          "市场偏向客胜"
         ],
-        "risk": "无历史交锋记录"
+        "risk": "无历史交锋记录，调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.7,
-        "precip": 1,
-        "wind": 10.4
+        "temp": 6.4,
+        "precip": 0,
+        "wind": 8.6
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
           "home": 24,
           "draw": 27,
@@ -503,16 +520,6 @@
             "player": "R. Vaz",
             "type": "Missing Fixture",
             "reason": "Inactive"
-          },
-          {
-            "player": "L. Coyle",
-            "type": "Questionable",
-            "reason": "Calf Injury"
-          },
-          {
-            "player": "C. Hughes",
-            "type": "Questionable",
-            "reason": "Groin Injury"
           }
         ],
         "away": [
@@ -600,40 +607,40 @@
       "prediction": {
         "prob": {
           "home": 57,
-          "draw": 24,
-          "away": 19
+          "draw": 25,
+          "away": 18
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "切尔西主场场均进2.33球，水晶宫客场场均失2.33球，主队进攻端优势明显。",
-          "水晶宫近5场全败且场均失2.6球，切尔西近5场仅1胜但主场对曼联零封取胜。",
-          "切尔西缺阵R. James、Joao Pedro等5人，受影响一侧下调3pp；水",
-          "近2次交手切尔西1胜1平，最近客场3-1取胜，心理层面占优。"
+          "切尔西主场场均进2.33球，水晶宫客场场均失2.33球，主队进攻对客队防线优势明",
+          "水晶宫近5场全败且场均失2.6球，切尔西近5场仅1胜但主场曾2-0胜曼联。",
+          "切尔西5人伤停含Joao Pedro等，进攻深度受损，主胜概率下调5pp；水晶宫",
+          "市场主胜61%，最终主胜57%略低，因切尔西状态低迷且伤病较多，但主场与对手防守"
         ],
         "factors": [
-          "主场进攻强势",
-          "客队防守漏洞大",
-          "客队近况全败",
-          "交手切尔西占优",
-          "伤停微调"
+          "切尔西主场火力强",
+          "水晶宫客场防守差",
+          "水晶宫近5场全败",
+          "切尔西5人伤停",
+          "水晶宫4人伤停"
         ],
-        "risk": "无市场赔率；调整幅度有限"
+        "risk": "无交手记录细节，无市场赔率以外的数据缺失"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.1,
-        "precip": 59,
-        "wind": 23.8
+        "temp": 10.0,
+        "precip": 86,
+        "wind": 11.5
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
           "home": 61,
           "draw": 21,
@@ -642,24 +649,10 @@
       },
       "news": [
         {
-          "title": "Merson: Alonso is in trouble if Chelsea lose to Palace",
-          "summary": "In his latest Sky Sports column, Paul Merson previews a \"massive\" game between Chelsea and Crystal Palace, which he believes could have huge ramifications for Xabi Alonso's future.",
-          "link": "https://www.skysports.com/football/news/11095/13618306/xabi-alonso-is-in-trouble-if-chelsea-lose-to-crystal-palace-this-week-says-paul-merson",
-          "published": "2026-11-30",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Palace latest: Frank reveals Henderson led players-only meeting on problems",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "published": "2026-11-30",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Papers: Palace and Sunderland eye Spurs' Richarlison",
-          "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-          "link": "https://www.skysports.com/football/news/11095/13618590/richarlison-transfer-news-crystal-palace-and-sunderland-eye-january-move-for-spurs-striker",
-          "published": "2026-11-30",
+          "title": "The Premier League Big Six is broken – so who belongs in it now?",
+          "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions. But the established order is being disrupted.",
+          "link": "https://www.skysports.com/football/news/11095/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
+          "published": "2026-12-01",
           "source": "Sky Sports"
         }
       ],
@@ -694,9 +687,14 @@
         ],
         "away": [
           {
+            "player": "A. Disasi",
+            "type": "Missing Fixture",
+            "reason": "Loan Agreement"
+          },
+          {
             "player": "C. Riad",
             "type": "Missing Fixture",
-            "reason": "Knee Injury"
+            "reason": "Knee Injury - ACL"
           },
           {
             "player": "I. Sarr",
@@ -781,66 +779,66 @@
       },
       "prediction": {
         "prob": {
-          "home": 53,
+          "home": 52,
           "draw": 26,
-          "away": 21
+          "away": 22
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "曼城近5场联赛仅2平3负，场均失1.33球，状态明显下滑，但赛季场均进2球火力仍",
-          "利兹联近5场3胜1平1负，客场场均进1.17失1球，防守稳固，但对手含考文垂等非",
-          "曼城仅Semenyo膝伤缺阵，非核心主力，故主胜概率下调2pp、平局和客胜各上调",
-          "交手近2次曼城全胜，天气干冷无降水，有利于技术型球队发挥，支持小比分主胜。"
+          "曼城本赛事场均进2失1.33，主场同样2/1.33，进攻稳定但防守有隐患。",
+          "曼城近5场2平3负状态低迷，利兹联近5场3胜1平1负，客队状态明显更好。",
+          "曼城伤停Semenyo（膝伤）与Cherki（教练决定），进攻端轮换受影响，主胜",
+          "交手近2次曼城全胜，天气温和无降水，市场主胜58%与预测52%相差6pp在合理范"
         ],
         "factors": [
-          "曼城赛季场均进2球",
-          "利兹联客场防守稳固",
+          "曼城场均进2球",
+          "利兹联近5场3胜",
           "曼城近5场不胜",
           "交手曼城2连胜",
-          "天气干冷无降水"
+          "曼城两人伤停"
         ],
-        "risk": "利兹联无官方伤停名单，伤病影响评估不完整；样本12场有限"
+        "risk": "利兹联无官方伤停名单，阵容完整度未知；无近期交手以外的历史数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.8,
+        "temp": 6.3,
         "precip": 0,
         "wind": 5.8
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 59,
-          "draw": 22,
+          "home": 58,
+          "draw": 23,
           "away": 19
         }
       },
       "news": [
         {
-          "title": "Sources: Man City unhappy with lack of Pro Ref apology, outline grievances in Arsenal game",
-          "summary": "Manchester City are unhappy that Pro Ref have not issued a public statement following Sunday's 2-2 draw with Arsenal, sources have told ESPN.",
-          "link": "https://www.espn.com/soccer/story/_/id/50647456/man-city-pro-ref-arsenal-var",
-          "published": "2026-11-30",
+          "title": "👀 Erling in orange: Haaland, Man City officially release new fourth kit",
+          "summary": "Manchester City raised eyebrows last week when, unannounced, they ran out against Napoli clad in a new, bright orange kit. Now it's officially released.",
+          "link": "https://www.espn.com/soccer/story/_/id/50653076/manchester-city-kit-erling-haaland",
+          "published": "2026-12-01",
           "source": "ESPN"
         },
         {
-          "title": "Man City complain about five incidents in draw at Arsenal",
-          "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
-          "link": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-          "published": "2026-11-30",
+          "title": "The Premier League Big Six is broken – so who belongs in it now?",
+          "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions. But the established order is being disrupted.",
+          "link": "https://www.skysports.com/football/news/11095/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
+          "published": "2026-12-01",
           "source": "Sky Sports"
         },
         {
-          "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
-          "summary": "The 2026-27 Premier League season is threatening to wreck the reputation of the biggest and most exciting league in the world because nobody can believe what they see anymore.",
-          "link": "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
+          "title": "Arteta: 'Not true' that referees favor Arsenal after Man City VAR row",
+          "summary": "Mikel Arteta has rejected any suggestion Arsenal are unduly favoured by refereeing decisions and insisted the officials \"owe us a lot.\"",
+          "link": "https://www.espn.com/soccer/story/_/id/50653872/arsenal-mikel-arteta-var-man-city",
           "published": "2026-12-01",
           "source": "ESPN"
         }
@@ -852,6 +850,11 @@
             "player": "A. Semenyo",
             "type": "Missing Fixture",
             "reason": "Knee Injury"
+          },
+          {
+            "player": "R. Cherki",
+            "type": "Questionable",
+            "reason": "Coach's Decision"
           }
         ],
         "away": []
@@ -927,9 +930,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 38,
-          "draw": 32,
-          "away": 30
+          "home": 41,
+          "draw": 31,
+          "away": 28
         },
         "score": {
           "home": 2,
@@ -938,49 +941,42 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "维拉本赛事场均进1.33失1.58，主场仅进1失1.17，近5场4平1胜，进攻效",
-          "埃弗顿客场场均进0.67失1.5，近5场2胜1平2负，客场火力不足但防守尚可。",
-          "维拉奥纳纳（ACL）和鲁杰里缺阵，中后场受损，主胜概率下调4pp，平局与客胜各上",
-          "埃弗顿塔科夫斯基红牌停赛，防线核心缺阵，但维拉主场进攻乏力，影响相互抵消。"
+          "维拉本赛事场均进1.33失1.58，主场6场仅进1球失1.17，进攻效率偏低但防",
+          "埃弗顿客场6场场均仅进0.67球失1.5球，近5场客场两负且一球未进，客战乏力。",
+          "维拉奥纳纳和鲁杰里缺阵，中后场受损，主胜概率下调3pp、平局上调1pp。",
+          "埃弗顿塔科夫斯基红牌停赛、诺尔高伤缺，防线削弱，客胜概率上调2pp。"
         ],
         "factors": [
-          "维拉主场场均仅进1球",
-          "埃弗顿客场场均进0.67",
-          "维拉两主力伤缺",
+          "维拉主场防守尚可",
+          "埃弗顿客场进攻乏力",
           "埃弗顿中卫停赛",
-          "近两次交手埃弗顿不败"
+          "维拉中场伤缺",
+          "交手埃弗顿不败"
         ],
-        "risk": "无市场赔率以外的缺失数据；有效样本12场，信心中等"
+        "risk": "无近3场完整数据，交手仅2场样本不足，未提供市场赔率"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.4,
-        "precip": 3,
-        "wind": 13.7
+        "temp": 7.1,
+        "precip": 0,
+        "wind": 12.6
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 48,
+          "home": 49,
           "draw": 26,
-          "away": 26
+          "away": 25
         }
       },
       "news": [
         {
-          "title": "Draw at Everton was reality check for Liverpool title ambitions",
-          "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
-          "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-          "published": "2026-11-30",
-          "source": "ESPN"
-        },
-        {
-          "title": "Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-          "published": "2026-11-29",
+          "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+          "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+          "link": "https://www.skysports.com/football/news/11095/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+          "published": "2026-12-01",
           "source": "Sky Sports"
         }
       ],
@@ -999,6 +995,11 @@
           }
         ],
         "away": [
+          {
+            "player": "C. Norgaard",
+            "type": "Missing Fixture",
+            "reason": "Achilles Tendon Injury"
+          },
           {
             "player": "J. Tarkowski",
             "type": "Missing Fixture",
@@ -1077,9 +1078,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 27,
-          "draw": 30,
-          "away": 43
+          "home": 31,
+          "draw": 31,
+          "away": 38
         },
         "score": {
           "home": 1,
@@ -1088,56 +1089,55 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "布伦特福德主场6场场均进2.33失0.5，但阿森纳客场6场场均进1.17失0.8",
-          "布伦特福德缺Collins、Henry、Hickey等5人，防线受损，主胜概率下",
-          "阿森纳缺Saka、Zubimendi、Rice三名主力，但阵容深度足，客胜概率上",
-          "近2次交手阿森纳1胜1平，最近客场1-1战平，心理略占优。"
+          "布伦特福德主场6场场均进2.33失0.5，攻防效率优于阿森纳客场1.17/0.8",
+          "阿森纳萨卡、祖比门迪、赖斯三名主力伤缺，受影响一侧调整+3pp，削弱客胜概率。",
+          "布伦特福德柯林斯等五人伤停，受影响一侧调整-5pp，防守深度受损。",
+          "近2次交手各1平1负，最近布伦特福德1-1阿森纳，平局概率上调至31%。"
         ],
         "factors": [
-          "布伦特福德主场攻防强",
-          "阿森纳客场防守稳",
-          "主队防线伤停多",
-          "客队中场核心缺阵",
-          "交手阿森纳占优"
+          "主场攻防高效",
+          "阿森纳三主力伤缺",
+          "交手平局率高",
+          "市场略偏客胜"
         ],
-        "risk": "无历史同主客交手数据，天气风速26.3km/h可能影响传控"
+        "risk": "无有效样本不足问题；伤停名单完整，天气数据完整，交手记录仅2场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.1,
-        "precip": 48,
-        "wind": 26.3
+        "temp": 9.7,
+        "precip": 82,
+        "wind": 11.9
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 24,
+          "home": 25,
           "draw": 26,
-          "away": 50
+          "away": 49
         }
       },
       "news": [
+        {
+          "title": "Arteta: 'Not true' that referees favor Arsenal after Man City VAR row",
+          "summary": "Mikel Arteta has rejected any suggestion Arsenal are unduly favoured by refereeing decisions and insisted the officials \"owe us a lot.\"",
+          "link": "https://www.espn.com/soccer/story/_/id/50653872/arsenal-mikel-arteta-var-man-city",
+          "published": "2026-12-01",
+          "source": "ESPN"
+        },
+        {
+          "title": "Inside Renee Slegers' Arsenal exit: How players reacted, what happens now",
+          "summary": "Head coach Renee Slegers departed Arsenal last week, leaving behind a dressing room still searching for answers.",
+          "link": "https://www.espn.com/soccer/story/_/id/50652214/arsenal-renee-slegers-wsl-women-champions-league",
+          "published": "2026-12-01",
+          "source": "ESPN"
+        },
         {
           "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
           "summary": "The 2026-27 Premier League season is threatening to wreck the reputation of the biggest and most exciting league in the world because nobody can believe what they see anymore.",
           "link": "https://www.espn.com/soccer/story/_/id/50643449/premier-league-arsenal-man-city-var-viktor-gyokeres",
           "published": "2026-12-01",
-          "source": "ESPN"
-        },
-        {
-          "title": "How Man City (almost) beat Arsenal by embracing the modern Premier League style",
-          "summary": "Man City can take great encouragement from matching Arsenal's physicality, finally using Erling Haaland as a target man and pressing Arsenal at home.",
-          "link": "https://www.espn.com/soccer/story/_/id/50642037/manchester-city-arsenal-premier-league-tactics-analysis",
-          "published": "2026-12-01",
-          "source": "ESPN"
-        },
-        {
-          "title": "Progress for Man United despite another heavy loss? VAR lets Arsenal, Man City down",
-          "summary": "Yes, Man United lost 4-0 again this weekend, but there is faint progress under Mauricio Pochettino. Also: Arsenal's draw with Man City was let down by the officiating, and things are going from bad to worse for Bayern.",
-          "link": "https://www.espn.com/soccer/story/_/id/50640909/man-united-pochettino-man-city-arsenal-var",
-          "published": "2026-11-30",
           "source": "ESPN"
         }
       ],
@@ -1170,13 +1170,8 @@
             "reason": "Red Card"
           },
           {
-            "player": "A. Milambo",
-            "type": "Questionable",
-            "reason": "Knee Injury"
-          },
-          {
             "player": "C. Wilson",
-            "type": "Questionable",
+            "type": "Missing Fixture",
             "reason": "Foot Injury"
           },
           {
@@ -1274,41 +1269,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 51,
-          "draw": 27,
-          "away": 22
+          "home": 54,
+          "draw": 28,
+          "away": 18
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "曼联近5场1平4负，客场场均仅0.67球，进攻效率极低，难以对纽卡防线构成持续威",
-          "纽卡近5场2胜2平1负，主场曾2-2逼平阿森纳，状态明显优于曼联，主场拿分能力可",
+          "纽卡近5场2胜2平1负，曼联1平4负；曼联客场场均仅0.67球、失2球，进攻效率",
           "曼联5人伤停：Baleba、Maguire、Rashford、Sesko、Uga",
-          "市场主胜41%低于模型51%，但纽卡近5场仅1负且曼联客场持续哑火，非市场数据支"
+          "纽卡无官方伤停，主场场均进1.33失1.5；曼联客场攻防均差，主胜概率上调4pp",
+          "近2次交手各胜1场，最近纽卡2-1曼联；天气4.1℃无降水，对技术型曼联稍不利。"
         ],
         "factors": [
           "曼联近5场1平4负",
           "曼联客场场均0.67球",
-          "纽卡近5场仅1负",
           "曼联5人伤停",
-          "主场状态占优"
+          "纽卡无伤停",
+          "纽卡主场交锋占优"
         ],
-        "risk": "无历史交手让球数据；调整幅度有限"
+        "risk": "无有效市场赔率；调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.9,
+        "temp": 4.1,
         "precip": 0,
-        "wind": 11.9
+        "wind": 11.5
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
           "home": 41,
           "draw": 25,
@@ -1317,24 +1312,24 @@
       },
       "news": [
         {
-          "title": "Pochettino warns Man United cannot spend their way out of trouble",
-          "summary": "Mauricio Pochettino expects to be involved in Manchester United's January transfer activity but insists the club cannot simply recruit their way out of trouble.",
-          "link": "https://www.espn.com/soccer/story/_/id/50645000/mauricio-pochettino-manchester-united-january-transfer-window",
-          "published": "2026-11-30",
+          "title": "Wilcox leaves Man United director of football role",
+          "summary": "Jason Wilcox has left his role as Manchester United's director of football, the club have confirmed.",
+          "link": "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
+          "published": "2026-12-01",
           "source": "ESPN"
         },
         {
-          "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
-          "summary": "Tottenham Hotspur striker Richarlison may be out of favor at his club, but Manchester United are considering a January swoop. Transfer Talk has the latest.",
-          "link": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison",
-          "published": "2026-11-30",
-          "source": "ESPN"
+          "title": "Wilcox sacked after Man Utd internal review",
+          "summary": "Jason Wilcox has been sacked as Manchester United's director of football following the internal review the club held in early November.",
+          "link": "https://www.skysports.com/football/news/11095/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
+          "published": "2026-12-01",
+          "source": "Sky Sports"
         },
         {
-          "title": "Pochettino: We need to stop being toxic at Man Utd",
-          "summary": "Mauricio Pochettino has called on everyone at Manchester United to \"stop being toxic\".",
-          "link": "https://www.skysports.com/football/news/11095/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality",
-          "published": "2026-11-30",
+          "title": "What does Wilcox's exit mean for Man Utd and Pochettino?",
+          "summary": "Manchester United director of football Jason Wilcox has left the club less than three weeks after the sacking of head coach Michael Carrick.",
+          "link": "https://www.skysports.com/football/news/11095/13618720/jason-wilcox-leaves-man-utd-director-of-football-sacked-but-what-now-for-mauricio-pochettino-key-questions-answered",
+          "published": "2026-12-01",
           "source": "Sky Sports"
         }
       ],
@@ -1366,6 +1361,11 @@
             "player": "M. Ugarte",
             "type": "Missing Fixture",
             "reason": "Knee Injury"
+          },
+          {
+            "player": "N. Mazraoui",
+            "type": "Questionable",
+            "reason": "Illness"
           }
         ]
       },
@@ -1440,45 +1440,44 @@
       },
       "prediction": {
         "prob": {
-          "home": 42,
-          "draw": 29,
-          "away": 29
+          "home": 39,
+          "draw": 30,
+          "away": 31
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "伯恩茅斯近5场全胜且进11球失2球，主场6场场均仅失0.67球，防守稳固。",
-          "布莱顿近5场2胜3负，客场场均失1.33球，近两场客战赫尔城和利物浦均告负。",
-          "伯恩茅斯5人伤停，Kluivert红牌停赛、Araujo等4人伤缺，主胜概率下调",
-          "交手近2次伯恩茅斯1胜1平，最近客场1-1战平布莱顿，心理不落下风。"
+          "伯恩茅斯近5场全胜且仅失2球，主场6场场均失0.67球，防守状态明显占优。",
+          "布莱顿近5场2胜3负，客场场均失1.33球，稳定性不如主队。",
+          "伯恩茅斯缺阵Araujo、Kluivert等5人，受影响一侧下调5pp，平局与客",
+          "市场主胜45%略高于模型39%，但伯恩茅斯主场防守与连胜势头支撑主胜方向。"
         ],
         "factors": [
-          "主队近5场全胜",
-          "主队主场防守稳固",
-          "客队近5场3败",
-          "客队客场失球偏多",
-          "交手主队不败"
+          "主队五连胜",
+          "主场防守稳固",
+          "客队状态起伏",
+          "主队伤停偏多"
         ],
-        "risk": "影响评估存在不确定性"
+        "risk": "无历史交手数据以外的缺失；伤停名单完整，天气信息完整，市场赔率已提供"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.9,
-        "precip": 39,
-        "wind": 18.0
+        "temp": 9.6,
+        "precip": 94,
+        "wind": 17.3
       },
       "market": {
-        "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-01T01:35:44Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
-          "home": 44,
+          "home": 45,
           "draw": 26,
-          "away": 30
+          "away": 29
         }
       },
       "injuries": {
@@ -1589,63 +1588,54 @@
       },
       "prediction": {
         "prob": {
-          "home": 59,
-          "draw": 23,
+          "home": 61,
+          "draw": 21,
           "away": 18
         },
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 1
         },
-        "confidence": 72,
+        "confidence": 78,
         "pick": "home",
         "reasons": [
-          "巴萨西甲场均进4球、主场场均3.86球，近5场4胜1负，进攻火力明显占优。",
-          "马竞客场8场场均仅失0.88球，防守韧性足，但场均进2.12球难抵巴萨主场攻势。",
-          "巴萨近3次交手全胜，最近两场均2-1胜马竞，心理与战术对位占优。",
-          "巴萨缺德容等5人，但仅德容属主力，主胜概率下调3pp；马竞缺索尔洛特等4人，客胜"
+          "巴萨联赛场均进4球、主场3.86球，近5场4胜1负，进攻火力明显占优。",
+          "马竞联赛场均仅2.07球，近3次交手全败（1-2、1-2、1-3），心理与对位均",
+          "巴萨缺德容等5人，受影响一侧下调3pp；马竞缺卢克曼等4人，上调2pp。",
+          "市场主胜68%，巴萨进攻与交手优势支撑主胜，但伤停使概率略低于市场。"
         ],
         "factors": [
-          "巴萨场均4球火力",
-          "主场3.86球优势",
-          "近3次交手全胜",
-          "马竞客场防守韧",
-          "巴萨伤停影响有限"
+          "巴萨场均4球",
+          "马竞近3次交手全败",
+          "巴萨5人伤停",
+          "马竞4人伤停",
+          "市场主胜68%"
         ],
-        "risk": "无市场赔率以外的缺失数据；但已按人数与类型评估"
+        "risk": "无历史同主客拆分交手数据；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.1,
-        "precip": 0,
-        "wind": 4.1
+        "temp": 11.4,
+        "precip": 3,
+        "wind": 4.2
       },
       "market": {
-        "bookmaker": "市场均值（20 家）",
-        "capturedAt": "2026-12-01T01:35:46Z",
+        "bookmaker": "市场均值（19 家）",
+        "capturedAt": "2026-12-02T00:44:33Z",
         "prob": {
           "home": 68,
           "draw": 17,
           "away": 15
         }
       },
-      "news": [
-        {
-          "title": "Better than Bellingham: Only one Barcelona midfielder matches Nico Paz’s Como numbers",
-          "summary": "Como star Nico Paz has contributed to 16 goals across all competitions this season, a...",
-          "link": "https://football-italia.net/better-bellingham-1-barcelona-midfielder-paz/",
-          "published": "2026-11-30",
-          "source": "Football Italia"
-        }
-      ],
       "injuries": {
         "date": "2026-12-02",
         "home": [
           {
             "player": "R. Bardghji",
             "type": "Missing Fixture",
-            "reason": "Knee Injury"
+            "reason": "Knee Injury - ACL"
           },
           {
             "player": "M. Bernal",
@@ -1666,11 +1656,6 @@
             "player": "F. Lopez",
             "type": "Missing Fixture",
             "reason": "Red Card"
-          },
-          {
-            "player": "A. Christensen",
-            "type": "Questionable",
-            "reason": "Elbow Injury"
           }
         ],
         "away": [
