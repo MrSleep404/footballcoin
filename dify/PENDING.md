@@ -14,7 +14,7 @@
 | `both`（默认） | 先预测、再回填赛果；留空按 `both` |
 
 - 赛果数据源：`GET /v4/matches?status=FINISHED&dateFrom=&dateTo=`，**1 次请求**覆盖五大联赛
-- 回看窗口：`LOOKBACK_DAYS = 5`（**不能超过 10 天，否则 400**）
+- 回看窗口：写入最近 5 个北京日期；实际拉取多取 1 天（共 6 天），保证最早日期的凌晨场（UTC 前一天）也被覆盖；上限 10 天，否则 400
 - 写入位置：`data/results/{北京日期}.json`，id 规则与预测一致 `{league}-{BJdate}-{homeTLA}-{awayTLA}`
 - 结束节点输出：`summary`（预测 + 赛果两段）、`files`（预测文件）、`resultFiles`（赛果文件）
 

@@ -6275,16 +6275,24 @@ workflow:
           def main(mode: str) -> dict:
               value = (mode or "both").strip().lower()
               if value == "predict":
-                  return {"tasks": []}
+                  return {"tasks": [], "writeFrom": ""}
               today = datetime.now(BJ).date()
-              start = today - timedelta(days=LOOKBACK_DAYS - 1)
-              return {"tasks": [{"from": start.isoformat(), "to": today.isoformat()}]}
+              # 多取一天，保证最早写入日期的凌晨场（UTC 前一天）也被覆盖
+              fetch_start = today - timedelta(days=LOOKBACK_DAYS)
+              write_from = today - timedelta(days=LOOKBACK_DAYS - 1)
+              return {
+                  "tasks": [{"from": fetch_start.isoformat(), "to": today.isoformat()}],
+                  "writeFrom": write_from.isoformat(),
+              }
         code_language: python3
         desc: ''
         outputs:
           tasks:
             children: null
             type: array[object]
+          writeFrom:
+            children: null
+            type: string
         selected: false
         title: 赛果回填计划
         type: code
@@ -6478,8 +6486,9 @@ workflow:
               return kickoff.astimezone(BJ).strftime("%Y-%m-%d")
 
 
-          def main(responses: list) -> dict:
+          def main(responses: list, write_from: str) -> dict:
               now = datetime.now(BJ).isoformat(timespec="seconds")
+              write_from = str(write_from or "")[:10]
               grouped = {}
               for raw in responses or []:
                   for match in _parse(raw).get("matches") or []:
@@ -6514,6 +6523,8 @@ workflow:
 
               days = []
               for date in sorted(grouped):
+                  if write_from and date < write_from:
+                      continue
                   results = [grouped[date][key] for key in sorted(grouped[date])]
                   payload = {
                       "schemaVersion": 1,
@@ -6547,6 +6558,10 @@ workflow:
           - iter_results_fetch
           - output
           variable: responses
+        - value_selector:
+          - code_results_plan
+          - writeFrom
+          variable: write_from
       height: 90
       id: code_results_build
       position:

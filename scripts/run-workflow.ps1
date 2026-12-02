@@ -104,6 +104,11 @@ if ($failedNodes.Count -gt 0) {
   foreach ($item in $failedNodes) { Write-Host ("  " + $item) -ForegroundColor Red }
 }
 
+$synced = $false
+if ($finished.outputs -and $finished.outputs.summary) {
+  $synced = [string]$finished.outputs.summary -match "已同步"
+}
+
 if ($status -eq "succeeded") {
   Write-Host ("Workflow status: " + $status) -ForegroundColor Green
 } elseif ($status -eq "partial-succeeded" -and $failedNodes.Count -eq 0) {
@@ -111,8 +116,11 @@ if ($status -eq "succeeded") {
 } else {
   Write-Host ("Workflow status: " + $status) -ForegroundColor Red
   if ($finished.error) { Write-Host ("Error: " + $finished.error) -ForegroundColor Red }
-  Write-Host "Check the failed node in Dify, then run again."
-  exit 1
+  if (-not $synced) {
+    Write-Host "Check the failed node in Dify, then run again."
+    exit 1
+  }
+  Write-Host "存在非关键节点失败，但汇总显示数据已同步；继续刷新本地数据。" -ForegroundColor Yellow
 }
 
 if ($null -ne $finished.elapsed_time) { Write-Host ("Elapsed: " + $finished.elapsed_time + " s") }
