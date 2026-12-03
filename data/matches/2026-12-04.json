@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-02T09:49:46+08:00",
+  "generatedAt": "2026-12-03T09:52:40+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -22,7 +22,7 @@
         "name": "热刺",
         "nameEn": "Tottenham Hotspur FC",
         "crest": "https://crests.football-data.org/73.png",
-        "rank": 8,
+        "rank": 11,
         "form": [
           "W",
           "W",
@@ -78,47 +78,37 @@
           "home": 2,
           "away": 1
         },
-        "confidence": 76,
+        "confidence": 68,
         "pick": "home",
         "reasons": [
-          "热刺近5场4胜1负，主场6场场均进1.5失1，进攻稳定性明显优于富勒姆客场场均0",
-          "富勒姆近5场仅1胜但4场不败，客场6场场均失0.83，防守韧性支撑平局概率至26",
-          "富勒姆4人伤停（Andersen、Bobb、Lecomte、Smith Rowe",
-          "交手近2次富勒姆全胜，但热刺近期状态与主场进失球优势更大，市场主胜54%与预测5"
+          "热刺近5场4胜1负，主场场均进1.5球失1球，进攻端表现稳定。",
+          "富勒姆近5场仅1胜，客场场均进0.67球，且安德森、史密斯-罗等4人伤停，调整客",
+          "历史交手富勒姆近2次全胜，但热刺近期状态明显占优，市场主胜55%与预测方向一致。"
         ],
         "factors": [
-          "热刺近5场4胜",
-          "主场进1.5失1",
-          "富勒姆客场进0.67",
-          "富勒姆4人伤停"
+          "热刺状态佳",
+          "富勒姆伤停多",
+          "主场进攻稳",
+          "客队客场进球少"
         ],
-        "risk": "无历史同主客交手细分数据，有效样本有限"
+        "risk": "无历史同主客交手细分数据，样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.0,
-        "precip": 1,
-        "wind": 2.2
+        "temp": 10.4,
+        "precip": 8,
+        "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-02T01:48:48Z",
+        "capturedAt": "2026-12-03T01:51:34Z",
         "prob": {
-          "home": 54,
+          "home": 55,
           "draw": 25,
-          "away": 21
+          "away": 20
         }
       },
-      "news": [
-        {
-          "title": "The Premier League Big Six is broken – so who belongs in it now?",
-          "summary": "Is the era of the Big Six over? For nearly two decades, Arsenal, Chelsea, Liverpool, Manchester City, Manchester United and Spurs dominated the Premier League's top positions. But the established order is being disrupted.",
-          "link": "https://www.skysports.com/football/news/11095/13618664/is-the-big-six-era-over-in-the-premier-league-spurs-man-utd-chelsea-at-risk-as-aston-villa-rise-between-the-lines",
-          "published": "2026-12-01",
-          "source": "Sky Sports"
-        }
-      ],
       "injuries": {
         "date": "2026-12-03",
         "home": [],
