@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-01",
-  "generatedAt": "2026-12-02T09:50:44+08:00",
+  "generatedAt": "2026-12-03T09:53:42+08:00",
   "source": "football-data.org",
   "count": 3,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 0,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-02T09:50:44+08:00"
+      "updatedAt": "2026-12-03T09:53:42+08:00"
     },
     {
       "id": "SA-2026-12-01-CAG-MIL",
@@ -21,7 +21,7 @@
       "awayGoals": 1,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-02T09:50:44+08:00"
+      "updatedAt": "2026-12-03T09:53:42+08:00"
     },
     {
       "id": "SA-2026-12-01-USL-ATA",
@@ -30,7 +30,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-02T09:50:44+08:00"
+      "updatedAt": "2026-12-03T09:53:42+08:00"
     }
   ]
 }
