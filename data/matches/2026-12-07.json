@@ -1,0 +1,968 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-04T09:41:08+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 8,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "FL1-2026-12-07-REN-BRE",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2026-12-06T16:15:00Z",
+      "status": "scheduled",
+      "matchday": 13,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "雷恩",
+        "nameEn": "Stade Rennais FC 1901",
+        "crest": "https://crests.football-data.org/529.png",
+        "rank": 11,
+        "form": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "goalsFor": 24,
+        "goalsAgainst": 25
+      },
+      "away": {
+        "name": "布雷斯特",
+        "nameEn": "Stade Brestois 29",
+        "crest": "https://crests.football-data.org/512.png",
+        "rank": 4,
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "goalsFor": 20,
+        "goalsAgainst": 12
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 2,
+        "draws": 0,
+        "awayWins": 0,
+        "last": [
+          {
+            "date": "2026-04-04",
+            "home": "Brest",
+            "away": "Stade Rennais",
+            "score": "3-4"
+          },
+          {
+            "date": "2025-12-13",
+            "home": "Stade Rennais",
+            "away": "Brest",
+            "score": "3-1"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 42,
+          "draw": 27,
+          "away": 31
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 55,
+        "pick": "home",
+        "reasons": [
+          "布雷斯特近5场4胜1负，客场场均进1.5失1，状态与防守明显占优。",
+          "雷恩近5场1胜1平3负，但主场场均进2.33失1.17，主场攻防远好于客场。",
+          "交手近2次雷恩全胜且共进7球，心理与对攻经验占优，支撑主胜倾向。",
+          "伤病名单未提供，三项调整均为0pp；市场主胜47%与预测42%差5pp，在合理区"
+        ],
+        "factors": [
+          "布雷斯特近5场4胜",
+          "雷恩主场场均2.33球",
+          "交手雷恩两连胜",
+          "无伤停名单调整0pp"
+        ],
+        "risk": "无伤停名单，无法评估关键球员缺阵影响；无市场赔率以外的其他缺失"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 5.5,
+        "precip": 0,
+        "wind": 9.7
+      },
+      "market": {
+        "bookmaker": "市场均值（21 家）",
+        "capturedAt": "2026-12-04T01:39:47Z",
+        "prob": {
+          "home": 47,
+          "draw": 26,
+          "away": 27
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 FL1，样本 12 场）：场均进 2 / 失 2.08，合计进 24 / 失 25\n  主场 6 场：场均进 2.33 / 失 1.17\n  客场 6 场：场均进 1.67 / 失 3\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 2-3 vs 图卢兹 L；2026-11-22 客 1-1 vs 洛里昂 D；2026-11-08 主 1-2 vs 里尔 L；2026-10-30 客 2-5 vs 尼斯 L；2026-10-25 主 3-0 vs 斯特拉斯堡 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 FL1，样本 12 场）：场均进 1.67 / 失 1，合计进 20 / 失 12\n  主场 6 场：场均进 1.83 / 失 1\n  客场 6 场：场均进 1.5 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-27 主 1-0 vs 巴黎FC W；2026-11-21 客 1-0 vs 斯特拉斯堡 W；2026-11-08 主 2-0 vs 里昂 W；2026-11-02 客 2-0 vs 洛里昂 W；2026-10-23 主 1-2 vs 尼斯 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-07-TOT-ARS",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-06T16:30:00Z",
+      "status": "scheduled",
+      "matchday": 14,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "热刺",
+        "nameEn": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png",
+        "rank": 8,
+        "form": [
+          "D",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "goalsFor": 15,
+        "goalsAgainst": 12
+      },
+      "away": {
+        "name": "阿森纳",
+        "nameEn": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 1,
+        "form": [
+          "D",
+          "D",
+          "D",
+          "W",
+          "W"
+        ],
+        "goalsFor": 20,
+        "goalsAgainst": 10
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2026-02-22",
+            "home": "Tottenham",
+            "away": "Arsenal",
+            "score": "1-4"
+          },
+          {
+            "date": "2025-11-23",
+            "home": "Arsenal",
+            "away": "Tottenham",
+            "score": "4-1"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 23,
+          "draw": 28,
+          "away": 49
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 55,
+        "pick": "away",
+        "reasons": [
+          "阿森纳联赛场均进1.54失0.77，防守优于热刺的1.15/0.92，客场7场场",
+          "热刺近5场3胜1平1负，主场场均进1.43，但近2次交手全败且总比分2-8。",
+          "阿森纳近5场3平，但联赛排名第1，客场曾1-0利物浦，硬仗能力仍占优。",
+          "伤病无名单，三项调整均为0；阿森纳3.1天后有欧冠，赛程消耗略增但未改判。"
+        ],
+        "factors": [
+          "阿森纳防守更稳",
+          "热刺主场进攻尚可",
+          "交手阿森纳两连胜",
+          "阿森纳赛程略密"
+        ],
+        "risk": "无伤停名单；无市场赔率；热刺跨赛事无数据"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 8.9,
+        "precip": 0,
+        "wind": 6.1
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-04T01:39:40Z",
+        "prob": {
+          "home": 24,
+          "draw": 27,
+          "away": 49
+        }
+      },
+      "news": [
+        {
+          "title": "Arsenal are too sloppy and chaotic - it's not just their attack",
+          "summary": "You could see it coming. And when it happened, it wasn't a surprise. Dango Ouattara broke through and scored for Brentford, leaving Arsenal dejected as two more points were thrown away. It has become a theme of late.",
+          "link": "https://www.skysports.com/football/news/11095/13619611/arsenals-recent-issues-are-not-just-in-attack-mikel-artetas-side-are-too-sloppy-and-chaotic-at-the-other-end-too",
+          "published": "2026-12-03",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Pro Ref admits VAR should've recommended on-field review for Gyokeres handball",
+          "summary": "Pro Ref has admitted that VAR should have recommended an on-field review for a possible handball penalty during injury time between Arsenal and Manchester City - but the referees body has not answered City’s demand for an apology.",
+          "link": "https://www.skysports.com/football/news/11095/13619500/pro-ref-admit-on-field-review-on-viktor-gyokeres-handball-should-have-been-recommended",
+          "published": "2026-12-03",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Papers: Arsenal enter Paz race with Man Utd also keen on teen star Page",
+          "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+          "link": "https://www.skysports.com/football/news/11095/13619466/manchester-united-transfer-news-arsenal-ready-to-rival-man-utd-for-como-star-nico-paz-with-united-also-keen-on-teenager-louis-page-paper-talk",
+          "published": "2026-12-03",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 13 场）：场均进 1.15 / 失 0.92，合计进 15 / 失 12\n  主场 7 场：场均进 1.43 / 失 1\n  客场 6 场：场均进 0.83 / 失 0.83\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-03 主 1-1 vs 富勒姆 D；2026-11-29 客 2-0 vs 桑德兰 W；2026-11-21 主 2-0 vs 伊普斯维奇 W；2026-11-07 客 0-1 vs 利兹联 L；2026-10-31 主 2-0 vs 水晶宫 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 13 场）：场均进 1.54 / 失 0.77，合计进 20 / 失 10\n  主场 6 场：场均进 2 / 失 0.67\n  客场 7 场：场均进 1.14 / 失 0.86\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-02 客 1-1 vs 布伦特福德 D；2026-11-29 主 2-2 vs 曼城 D；2026-11-21 客 2-2 vs 纽卡斯尔联 D；2026-11-07 主 1-0 vs 赫尔城 W；2026-11-01 客 1-0 vs 利物浦 W",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 5 场）：场均进 1.8 / 失 0.8，合计进 9 / 失 4\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-24 主 1-1 vs Dortmund D；2026-11-04 客 2-1 vs Slavia Praha W；2026-10-21 客 2-2 vs Bayern D；2026-10-13 主 3-0 vs Lille W；2026-09-09 客 1-0 vs Napoli W",
+        "statsAwayLoad": "3.1 天后（2026-12-09 CL 主）"
+      }
+    },
+    {
+      "id": "BL1-2026-12-07-ELV-VFB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2026-12-06T16:30:00Z",
+      "status": "scheduled",
+      "matchday": 12,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "埃尔弗斯贝格",
+        "nameEn": "SV 07 Elversberg",
+        "crest": "https://crests.football-data.org/719.png",
+        "rank": 13,
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 24
+      },
+      "away": {
+        "name": "斯图加特",
+        "nameEn": "VfB Stuttgart",
+        "crest": "https://crests.football-data.org/10.png",
+        "rank": 9,
+        "form": [
+          "D",
+          "D",
+          "W",
+          "W",
+          "L"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 17
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 27,
+          "draw": 25,
+          "away": 48
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 55,
+        "pick": "away",
+        "reasons": [
+          "埃尔弗斯贝格近5场1胜4负，且客场0-5、0-4惨败，防守端失球达24个，状态低",
+          "斯图加特近5场2胜2平1负，客场曾4-2胜勒沃库森，客场场均进1.33球具备拿分",
+          "埃尔弗斯贝格主场场均进2.4球，但斯图加特客场失1.67球，主队有进球可能，但整",
+          "伤病名单未提供，三项调整均为0；市场客胜52%与预测48%接近，无重大偏离。"
+        ],
+        "factors": [
+          "主队近5场1胜4负",
+          "客队客场曾4-2胜药厂",
+          "主队主场场均进2.4球",
+          "客队3天后有欧冠分心",
+          "市场客胜52%"
+        ],
+        "risk": "无伤停名单、无交手记录，有效样本有限"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 1.4,
+        "precip": 0,
+        "wind": 3.3
+      },
+      "market": {
+        "bookmaker": "市场均值（22 家）",
+        "capturedAt": "2026-12-04T01:39:43Z",
+        "prob": {
+          "home": 26,
+          "draw": 22,
+          "away": 52
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 BL1，样本 11 场）：场均进 1.55 / 失 2.18，合计进 17 / 失 24\n  主场 5 场：场均进 2.4 / 失 1.8\n  客场 6 场：场均进 0.83 / 失 2.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 客 0-5 vs 科隆 L；2026-11-21 主 0-1 vs 弗赖堡 L；2026-11-07 客 1-2 vs 多特蒙德 L；2026-10-30 主 4-1 vs 美因茨 W；2026-10-24 客 0-4 vs 莱比锡红牛 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 BL1，样本 11 场）：场均进 1.55 / 失 1.55，合计进 17 / 失 17\n  主场 5 场：场均进 1.8 / 失 1.4\n  客场 6 场：场均进 1.33 / 失 1.67\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 主 2-2 vs 法兰克福 D；2026-11-21 客 0-0 vs 沙尔克04 D；2026-11-07 主 1-0 vs 云达不莱梅 W；2026-10-31 客 4-2 vs 勒沃库森 W；2026-10-23 主 2-3 vs 门兴格拉德巴赫 L",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 5 场）：场均进 1.4 / 失 1.2，合计进 7 / 失 6\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-25 客 0-2 vs Inter L；2026-11-03 客 0-2 vs Galatasaray L；2026-10-20 主 1-1 vs Atleti D；2026-10-14 客 3-0 vs Sl. Bratislava W；2026-09-09 主 3-1 vs Viking W",
+        "statsAwayLoad": "3.1 天后（2026-12-09 CL 主）"
+      }
+    },
+    {
+      "id": "SA-2026-12-07-JUV-UDI",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2026-12-06T17:00:00Z",
+      "status": "scheduled",
+      "matchday": 14,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "尤文图斯",
+        "nameEn": "Juventus FC",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 7,
+        "form": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "goalsFor": 19,
+        "goalsAgainst": 15
+      },
+      "away": {
+        "name": "乌迪内斯",
+        "nameEn": "Udinese Calcio",
+        "crest": "https://crests.football-data.org/115.png",
+        "rank": 17,
+        "form": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "goalsFor": 14,
+        "goalsAgainst": 26
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 2,
+        "draws": 0,
+        "awayWins": 0,
+        "last": [
+          {
+            "date": "2026-03-14",
+            "home": "Udinese",
+            "away": "Juventus",
+            "score": "0-1"
+          },
+          {
+            "date": "2025-10-29",
+            "home": "Juventus",
+            "away": "Udinese",
+            "score": "3-1"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 68,
+          "draw": 20,
+          "away": 12
+        },
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "confidence": 78,
+        "pick": "home",
+        "reasons": [
+          "尤文本赛季主场6场场均进1.83失0.67，攻防两端远优于乌迪内斯客场场均失2球",
+          "乌迪内斯排名第17且赛季场均失2球，近5场仅1胜，防守漏洞明显。",
+          "近2次交手尤文全胜，包括主场3-1，心理优势显著。",
+          "无伤病名单，三项调整均为0；市场主胜67%与预测方向一致，仅高1pp。"
+        ],
+        "factors": [
+          "主场攻防效率高",
+          "客队防守差排名低",
+          "交手两战全胜",
+          "无伤停影响",
+          "市场倾向主胜"
+        ],
+        "risk": "无伤停名单，无法评估具体缺阵影响"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 3.4,
+        "precip": 0,
+        "wind": 3.8
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-04T01:39:43Z",
+        "prob": {
+          "home": 67,
+          "draw": 20,
+          "away": 13
+        }
+      },
+      "news": [
+        {
+          "title": "Milik makes Juventus comeback for first time since April 6",
+          "summary": "There was something special to celebrate for Juventus this evening, as Arkadiusz Milik made his...",
+          "link": "https://football-italia.net/milik-juventus-first-time-since-april-6/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Spalletti: ‘Juventus could defend better, would love three McKennies’",
+          "summary": "Luciano Spalletti admits Juventus ‘could’ve defended a lot better’ in the 2-1 Coppa Italia victory...",
+          "link": "https://football-italia.net/spalletti-juventus-can-defend-better-mckennie/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        },
+        {
+          "title": "D’Aversa: ‘Sassuolo regret at defeat to Juventus, waiting for Turati tests’",
+          "summary": "Roberto D’Aversa admits Sassuolo leave with ‘regret’ after their 2-1 Coppa Italia loss to Juventus,...",
+          "link": "https://football-italia.net/daversa-sassuolo-regret-at-defeat-to-juventus/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 1.46 / 失 1.15，合计进 19 / 失 15\n  主场 6 场：场均进 1.83 / 失 0.67\n  客场 7 场：场均进 1.14 / 失 1.57\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 0-3 vs 科莫 L；2026-11-22 主 4-0 vs 威尼斯 W；2026-11-08 客 2-2 vs 佛罗伦萨 D；2026-11-01 主 2-0 vs 那不勒斯 W；2026-10-28 客 0-2 vs 热那亚 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 1.08 / 失 2，合计进 14 / 失 26\n  主场 7 场：场均进 0.71 / 失 2\n  客场 6 场：场均进 1.5 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 主 1-0 vs 佛罗伦萨 W；2026-11-22 客 1-1 vs 博洛尼亚 D；2026-11-06 客 1-2 vs 威尼斯 L；2026-10-31 主 2-5 vs 罗马 L；2026-10-28 客 0-0 vs 帕尔马 D",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PD-2026-12-07-GET-VAL",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2026-12-06T17:30:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "赫塔菲",
+        "nameEn": "Getafe CF",
+        "crest": "https://crests.football-data.org/82.png",
+        "rank": 17,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "goalsFor": 8,
+        "goalsAgainst": 21
+      },
+      "away": {
+        "name": "瓦伦西亚",
+        "nameEn": "Valencia CF",
+        "crest": "https://crests.football-data.org/95.png",
+        "rank": 16,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "goalsFor": 10,
+        "goalsAgainst": 21
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2026-01-18",
+            "home": "Getafe",
+            "away": "Valencia",
+            "score": "0-1"
+          },
+          {
+            "date": "2025-08-29",
+            "home": "Valencia",
+            "away": "Getafe",
+            "score": "3-0"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 36,
+          "draw": 32,
+          "away": 32
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 45,
+        "pick": "home",
+        "reasons": [
+          "赫塔菲主场场均进1.14失1，明显优于其客场0进球2失球，主场是主要抢分依仗。",
+          "瓦伦西亚客场场均进1失1，近5场客场两胜，但对手实力有限，含金量一般。",
+          "赫塔菲近5场仅1胜且3场被零封，进攻端不稳定；瓦伦西亚近5场2胜1平2负稍好。",
+          "交手近2次瓦伦西亚全胜且零封，但赫塔菲主场优势与保级战意可部分抵消。"
+        ],
+        "factors": [
+          "赫塔菲主场攻防优于客场",
+          "瓦伦西亚客场表现尚可",
+          "赫塔菲近期进攻乏力",
+          "瓦伦西亚交手两连胜",
+          "保级战主场优势"
+        ],
+        "risk": "无伤停名单、无市场赔率，有效样本仅14场，预测不确定性较高"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 9.4,
+        "precip": 0,
+        "wind": 9.4
+      },
+      "market": {
+        "bookmaker": "市场均值（20 家）",
+        "capturedAt": "2026-12-04T01:39:42Z",
+        "prob": {
+          "home": 39,
+          "draw": 32,
+          "away": 29
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 0.57 / 失 1.5，合计进 8 / 失 21\n  主场 7 场：场均进 1.14 / 失 1\n  客场 7 场：场均进 0 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-30 客 0-0 vs 西班牙人 D；2026-11-22 主 0-3 vs 马德里竞技 L；2026-11-08 客 0-2 vs 比利亚雷亚尔 L；2026-11-01 主 3-1 vs 塞维利亚 W；2026-10-25 客 0-4 vs 毕尔巴鄂竞技 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 0.71 / 失 1.5，合计进 10 / 失 21\n  主场 8 场：场均进 0.5 / 失 1.88\n  客场 6 场：场均进 1 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 主 1-1 vs 奥萨苏纳 D；2026-11-21 客 1-0 vs 巴列卡诺 W；2026-11-07 主 0-3 vs 皇家马德里 L；2026-11-01 客 1-0 vs 埃尔切 W；2026-10-24 主 1-2 vs 比利亚雷亚尔 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "SA-2026-12-07-MIL-PAR",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "status": "scheduled",
+      "matchday": 14,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "AC米兰",
+        "nameEn": "AC Milan",
+        "crest": "https://crests.football-data.org/98.png",
+        "rank": 4,
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "goalsFor": 29,
+        "goalsAgainst": 14
+      },
+      "away": {
+        "name": "帕尔马",
+        "nameEn": "Parma Calcio 1913",
+        "crest": "https://crests.football-data.org/112.png",
+        "rank": 19,
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "goalsFor": 10,
+        "goalsAgainst": 25
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 1,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-02-22",
+            "home": "Milan",
+            "away": "Parma",
+            "score": "0-1"
+          },
+          {
+            "date": "2025-11-08",
+            "home": "Parma",
+            "away": "Milan",
+            "score": "2-2"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 78,
+          "draw": 14,
+          "away": 8
+        },
+        "score": {
+          "home": 3,
+          "away": 0
+        },
+        "confidence": 82,
+        "pick": "home",
+        "reasons": [
+          "米兰本赛事场均进2.23失1.08，主场场均进3球，近5场4胜1负，进攻火力稳定",
+          "帕尔马场均进0.77失1.92，客场场均失2球，近5场1胜1平3负，防守漏洞明显",
+          "伤病名单该日无提供，三项调整均为0pp，不改变实力对比判断。",
+          "市场主胜79%与预测78%接近，但帕尔马曾爆冷击败米兰，需防小胜可能。"
+        ],
+        "factors": [
+          "主场火力强劲",
+          "客队防守薄弱",
+          "排名差距悬殊",
+          "无伤停影响"
+        ],
+        "risk": "无伤停名单、无市场赔率，历史交手样本仅2场，参考有限"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 2.0,
+        "precip": 0,
+        "wind": 2.6
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-04T01:39:43Z",
+        "prob": {
+          "home": 79,
+          "draw": 14,
+          "away": 7
+        }
+      },
+      "news": [
+        {
+          "title": "Report Mazraoui would prefer Milan, but Fenerbahce in advanced Man Utd talks",
+          "summary": "French reports claim that Milan and Fenerbahce are interested in Manchester United defender Noussair Mazraoui,...",
+          "link": "https://football-italia.net/report-mazraoui-milan-fenerbahce-man-utd-talks/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Football Italia Show: What Krosche’s first Milan press conference really told us",
+          "summary": "Lorenzo Bettoni sits down with SempreMilan writer Ben Dixon to analyse the key themes that...",
+          "link": "https://football-italia.net/football-italia-what-krosche-presser-1st-milan/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Report Endrick meeting set up by Milan, but strong competition from Chelsea",
+          "summary": "There are reports Milan have set up a meeting with the entourage of Real Madrid...",
+          "link": "https://football-italia.net/report-endrick-meeting-set-up-by-milan-chelsea/",
+          "published": "2026-12-03",
+          "source": "Football Italia"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 2.23 / 失 1.08，合计进 29 / 失 14\n  主场 6 场：场均进 3 / 失 1.33\n  客场 7 场：场均进 1.57 / 失 0.86\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-30 客 1-0 vs 卡利亚里 W；2026-11-22 主 5-1 vs 弗罗西诺内 W；2026-11-08 客 2-1 vs 热那亚 W；2026-10-31 主 3-1 vs 国际米兰 W；2026-10-28 主 2-4 vs 博洛尼亚 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 0.77 / 失 1.92，合计进 10 / 失 25\n  主场 7 场：场均进 0.71 / 失 1.86\n  客场 6 场：场均进 0.83 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 客 0-3 vs 弗罗西诺内 L；2026-11-21 主 1-5 vs 罗马 L；2026-11-07 主 1-2 vs 博洛尼亚 L；2026-11-02 客 3-0 vs 亚特兰大 W；2026-10-28 主 0-0 vs 乌迪内斯 D",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "FL1-2026-12-07-MAR-NIC",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "status": "scheduled",
+      "matchday": 13,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "马赛",
+        "nameEn": "Olympique de Marseille",
+        "crest": "https://crests.football-data.org/516.png",
+        "rank": 3,
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "goalsFor": 26,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "name": "尼斯",
+        "nameEn": "OGC Nice",
+        "crest": "https://crests.football-data.org/522.png",
+        "rank": 6,
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "goalsFor": 21,
+        "goalsAgainst": 16
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 1,
+        "draws": 1,
+        "awayWins": 0,
+        "last": [
+          {
+            "date": "2026-04-26",
+            "home": "Marseille",
+            "away": "Nice",
+            "score": "1-1"
+          },
+          {
+            "date": "2025-11-21",
+            "home": "Nice",
+            "away": "Marseille",
+            "score": "1-5"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 52,
+          "draw": 25,
+          "away": 23
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 55,
+        "pick": "home",
+        "reasons": [
+          "马赛本赛事场均进2.17球，主场6场场均进2.5球，进攻火力明显强于尼斯客场场均",
+          "尼斯近5场4胜1负，但客场5场仅场均进1球、失1.4球，客战进攻效率偏低。",
+          "近2次交手马赛1胜1平，最近一次1-1，2025年11月曾5-1大胜，心理优势在",
+          "伤病名单该日无，三项调整均为0；天气7.6℃无降水，对比赛影响有限。"
+        ],
+        "factors": [
+          "马赛主场场均进2.5球",
+          "尼斯客场场均仅进1球",
+          "近2次交手马赛不败",
+          "无伤停名单调整"
+        ],
+        "risk": "无伤停名单，无法评估具体缺阵影响；样本12场有限，预测置信度受限"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.6,
+        "precip": 0,
+        "wind": 13.0
+      },
+      "market": {
+        "bookmaker": "市场均值（21 家）",
+        "capturedAt": "2026-12-04T01:39:47Z",
+        "prob": {
+          "home": 49,
+          "draw": 24,
+          "away": 27
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 FL1，样本 12 场）：场均进 2.17 / 失 1.42，合计进 26 / 失 17\n  主场 6 场：场均进 2.5 / 失 1.83\n  客场 6 场：场均进 1.83 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 2-0 vs 欧塞尔 W；2026-11-22 主 2-3 vs 勒芒 L；2026-11-08 客 2-1 vs 朗斯 W；2026-11-01 主 2-0 vs 图卢兹 W；2026-10-25 主 4-3 vs 勒阿弗尔 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 FL1，样本 12 场）：场均进 1.75 / 失 1.33，合计进 21 / 失 16\n  主场 7 场：场均进 2.29 / 失 1.29\n  客场 5 场：场均进 1 / 失 1.4\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 主 4-1 vs 特鲁瓦 W；2026-11-21 主 2-3 vs 巴黎圣日耳曼 L；2026-11-08 客 2-0 vs 昂热 W；2026-10-30 主 5-2 vs 雷恩 W；2026-10-23 客 2-1 vs 布雷斯特 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PD-2026-12-07-ATL-BET",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2026-12-06T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "马德里竞技",
+        "nameEn": "Club Atlético de Madrid",
+        "crest": "https://crests.football-data.org/78.png",
+        "rank": 3,
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "goalsFor": 30,
+        "goalsAgainst": 14
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "nameEn": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 4,
+        "form": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "goalsFor": 21,
+        "goalsAgainst": 17
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 1,
+        "draws": 0,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-02-08",
+            "home": "Atleti",
+            "away": "Real Betis",
+            "score": "0-1"
+          },
+          {
+            "date": "2025-10-27",
+            "home": "Real Betis",
+            "away": "Atleti",
+            "score": "0-2"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 58,
+          "draw": 24,
+          "away": 18
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 62,
+        "pick": "home",
+        "reasons": [
+          "马竞联赛场均进2失0.93，主场6场场均失0.83，防守稳固且进攻输出稳定。",
+          "贝蒂斯客场场均进1.29失1.14，近5场仅1胜且两场零封，客战火力有限。",
+          "双方3天后均有欧冠，赛程消耗接近，马竞主场优势未被明显削弱。",
+          "市场主胜58%与模型一致，但贝蒂斯近2次交手1胜，平局概率略上调至24%。"
+        ],
+        "factors": [
+          "马竞主场防守强",
+          "贝蒂斯客场进攻弱",
+          "赛程密度接近",
+          "交手互有胜负"
+        ],
+        "risk": "该日无伤停名单，无法评估关键球员缺阵影响；跨赛事样本不足3场未用于主客场拆分"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 5.4,
+        "precip": 1,
+        "wind": 10.0
+      },
+      "market": {
+        "bookmaker": "市场均值（19 家）",
+        "capturedAt": "2026-12-04T01:39:42Z",
+        "prob": {
+          "home": 58,
+          "draw": 22,
+          "away": 20
+        }
+      },
+      "news": [
+        {
+          "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+          "summary": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday.",
+          "link": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+          "published": "2026-12-04",
+          "source": "ESPN"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 15 场）：场均进 2 / 失 0.93，合计进 30 / 失 14\n  主场 6 场：场均进 2 / 失 0.83\n  客场 9 场：场均进 2 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-02 客 1-2 vs 巴塞罗那 L；2026-11-28 客 3-2 vs 埃尔切 W；2026-11-22 客 3-0 vs 赫塔菲 W；2026-11-08 主 1-2 vs 巴塞罗那 L；2026-10-31 客 2-0 vs 莱万特 W",
+        "statsHomeCross": "跨赛事（来源赛事 CL，样本 5 场）：场均进 1.2 / 失 1，合计进 6 / 失 5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-25 主 2-0 vs Viking W；2026-11-03 主 0-2 vs Bayern L；2026-10-20 客 1-1 vs Stuttgart D；2026-10-13 主 2-0 vs Man United W；2026-09-09 客 1-2 vs Liverpool L",
+        "statsHomeLoad": "3.0 天后（2026-12-09 CL 客）",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.5 / 失 1.21，合计进 21 / 失 17\n  主场 7 场：场均进 1.71 / 失 1.29\n  客场 7 场：场均进 1.29 / 失 1.14\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 主 0-1 vs 巴列卡诺 L；2026-11-21 客 1-1 vs 塞维利亚 D；2026-11-08 客 2-0 vs 埃尔切 W；2026-10-31 主 2-1 vs 马拉加 W；2026-10-25 客 0-0 vs 塞尔塔 D",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 5 场）：场均进 2 / 失 1.2，合计进 10 / 失 6\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-24 客 2-0 vs Sl. Bratislava W；2026-11-04 客 1-2 vs Dortmund L；2026-10-21 主 1-0 vs Feyenoord W；2026-10-14 主 3-2 vs Porto W；2026-09-08 客 3-2 vs Lille W",
+        "statsAwayLoad": "2.9 天后（2026-12-09 CL 主）"
+      }
+    }
+  ]
+}
