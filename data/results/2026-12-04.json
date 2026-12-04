@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T09:42:06+08:00",
+  "source": "football-data.org",
+  "count": 1,
+  "results": [
+    {
+      "id": "PL-2026-12-04-TOT-FUL",
+      "league": "PL",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-04T09:42:06+08:00"
+    }
+  ]
+}
