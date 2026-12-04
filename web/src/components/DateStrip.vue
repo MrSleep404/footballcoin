@@ -69,7 +69,6 @@ onMounted(() => {
   padding: 8px 6px 8px 2px;
   scrollbar-color: var(--border-strong) transparent;
   scrollbar-width: thin;
-  scroll-behavior: smooth;
 }
 
 .strip::-webkit-scrollbar {
