@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:50:36+08:00",
+  "updatedAt": "2026-12-04T09:37:18+08:00",
   "leagues": [
     {
       "code": "PL",
       "name": "英超",
-      "matchday": 13,
+      "matchday": 14,
       "table": [
         {
           "rank": 1,
@@ -156,6 +156,27 @@
         },
         {
           "rank": 8,
+          "name": "热刺",
+          "tla": "TOT",
+          "crest": "https://crests.football-data.org/73.png",
+          "played": 13,
+          "won": 5,
+          "draw": 4,
+          "lost": 4,
+          "goalsFor": 15,
+          "goalsAgainst": 12,
+          "goalDiff": 3,
+          "points": 19,
+          "form": [
+            "D",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "rank": 9,
           "name": "切尔西",
           "tla": "CHE",
           "crest": "https://crests.football-data.org/61.png",
@@ -176,7 +197,7 @@
           ]
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "纽卡斯尔联",
           "tla": "NEW",
           "crest": "https://crests.football-data.org/67.png",
@@ -197,7 +218,7 @@
           ]
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "赫尔城",
           "tla": "HUL",
           "crest": "https://crests.football-data.org/322.png",
@@ -215,27 +236,6 @@
             "W",
             "L",
             "D"
-          ]
-        },
-        {
-          "rank": 11,
-          "name": "热刺",
-          "tla": "TOT",
-          "crest": "https://crests.football-data.org/73.png",
-          "played": 12,
-          "won": 5,
-          "draw": 3,
-          "lost": 4,
-          "goalsFor": 14,
-          "goalsAgainst": 11,
-          "goalDiff": 3,
-          "points": 18,
-          "form": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
           ]
         },
         {
@@ -324,6 +324,27 @@
         },
         {
           "rank": 16,
+          "name": "富勒姆",
+          "tla": "FUL",
+          "crest": "https://crests.football-data.org/63.png",
+          "played": 13,
+          "won": 2,
+          "draw": 6,
+          "lost": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 16,
+          "goalDiff": -3,
+          "points": 12,
+          "form": [
+            "D",
+            "L",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "rank": 17,
           "name": "伊普斯维奇",
           "tla": "IPS",
           "crest": "https://crests.football-data.org/349.png",
@@ -341,27 +362,6 @@
             "L",
             "L",
             "D"
-          ]
-        },
-        {
-          "rank": 17,
-          "name": "富勒姆",
-          "tla": "FUL",
-          "crest": "https://crests.football-data.org/63.png",
-          "played": 12,
-          "won": 2,
-          "draw": 5,
-          "lost": 5,
-          "goalsFor": 12,
-          "goalsAgainst": 15,
-          "goalDiff": -3,
-          "points": 11,
-          "form": [
-            "L",
-            "D",
-            "D",
-            "D",
-            "W"
           ]
         },
         {
@@ -452,7 +452,7 @@
             "W",
             "W",
             "W",
-            "L"
+            "W"
           ]
         },
         {
@@ -469,8 +469,8 @@
           "goalDiff": 25,
           "points": 36,
           "form": [
-            "L",
             "W",
+            "L",
             "W",
             "W",
             "W"
@@ -490,10 +490,10 @@
           "goalDiff": 16,
           "points": 34,
           "form": [
+            "L",
             "W",
             "W",
             "L",
-            "W",
             "W"
           ]
         },
@@ -555,9 +555,9 @@
           "form": [
             "L",
             "L",
-            "W",
             "L",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
@@ -1929,7 +1929,7 @@
           "rank": 13,
           "name": "勒芒",
           "tla": "LMF",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "played": 12,
           "won": 3,
           "draw": 5,
