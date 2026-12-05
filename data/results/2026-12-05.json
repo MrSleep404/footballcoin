@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T09:22:22+08:00",
+  "source": "football-data.org",
+  "count": 4,
+  "results": [
+    {
+      "id": "BL1-2026-12-05-FCB-SCP",
+      "league": "BL1",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-05T09:22:22+08:00"
+    },
+    {
+      "id": "FL1-2026-12-05-TOU-PSG",
+      "league": "FL1",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-05T09:22:22+08:00"
+    },
+    {
+      "id": "PD-2026-12-05-ALA-ESP",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-05T09:22:22+08:00"
+    },
+    {
+      "id": "SA-2026-12-05-BOL-ROM",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-05T09:22:22+08:00"
+    }
+  ]
+}
