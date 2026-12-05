@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "generatedAt": "2026-12-04T09:42:00+08:00",
-  "matchCount": 18,
+  "generatedAt": "2026-12-05T09:22:12+08:00",
+  "matchCount": 23,
   "matches": [
     {
       "id": "FL1-2027-01-03-BRE-MAR",
@@ -307,6 +307,91 @@
       "away": {
         "name": "马德里竞技",
         "crest": "https://crests.football-data.org/78.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-03-INT-SAS",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "国际米兰",
+        "crest": "https://crests.football-data.org/108.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "萨索洛",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-03-CHE-NEW",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "切尔西",
+        "crest": "https://crests.football-data.org/61.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "纽卡斯尔联",
+        "crest": "https://crests.football-data.org/67.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-03-UDI-ATA",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "乌迪内斯",
+        "crest": "https://crests.football-data.org/115.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "亚特兰大",
+        "crest": "https://crests.football-data.org/102.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-03-COM-USL",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "科莫",
+        "crest": "https://crests.football-data.org/7397.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "莱切",
+        "crest": "https://crests.football-data.org/5890.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-03-LMF-LYO",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "勒芒",
+        "crest": "https://crests.football-data.org/535.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "里昂",
+        "crest": "https://crests.football-data.org/523.png",
         "rank": 0
       }
     }
