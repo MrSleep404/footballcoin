@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-05T09:21:21+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 3,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "SA-2026-12-08-VEN-SAS",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "status": "scheduled",
+      "matchday": 14,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "威尼斯",
+        "nameEn": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png",
+        "rank": 20,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "goalsFor": 8,
+        "goalsAgainst": 25
+      },
+      "away": {
+        "name": "萨索洛",
+        "nameEn": "US Sassuolo Calcio",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 18,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "goalsFor": 16,
+        "goalsAgainst": 31
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 40,
+          "draw": 29,
+          "away": 31
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 48,
+        "pick": "home",
+        "reasons": [
+          "威尼斯本赛事场均进0.62失1.92，主场场均失1.57优于客场2.33，主场防",
+          "萨索洛场均进1.23失2.38，近5场仅入4球失15球，客场场均进1失2.5，状",
+          "双方近5场胜率均低，威尼斯主场有1胜，萨索洛客场无胜，平局概率不低。",
+          "伤病名单未提供，三项调整均为0；市场主胜43%与预测40%接近，未过度偏离。"
+        ],
+        "factors": [
+          "主队主场失球较少",
+          "客队防守漏洞大",
+          "客队近期状态差",
+          "市场主胜略高"
+        ],
+        "risk": "无历史交锋记录，伤病名单未提供，有效样本仅13场"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 3.0,
+        "precip": 0,
+        "wind": 4.2
+      },
+      "market": {
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-05T01:19:40Z",
+        "prob": {
+          "home": 43,
+          "draw": 27,
+          "away": 30
+        }
+      },
+      "news": [
+        {
+          "title": "Juventus confirm Cabal needs surgery after 2-1 Coppa Italia victory over Sassuolo",
+          "summary": "Juventus have confirmed that full-back Juan Cabal is set for a spell on the sidelines,...",
+          "link": "https://football-italia.net/juventus-confirm-cabal-needs-surgery/",
+          "published": "2026-12-04",
+          "source": "Football Italia"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 0.62 / 失 1.92，合计进 8 / 失 25\n  主场 7 场：场均进 0.71 / 失 1.57\n  客场 6 场：场均进 0.5 / 失 2.33\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-27 主 0-0 vs 博洛尼亚 D；2026-11-22 客 0-4 vs 尤文图斯 L；2026-11-06 主 2-1 vs 乌迪内斯 W；2026-11-01 客 0-1 vs 科莫 L；2026-10-28 主 0-2 vs 国际米兰 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 1.23 / 失 2.38，合计进 16 / 失 31\n  主场 7 场：场均进 1.43 / 失 2.29\n  客场 6 场：场均进 1 / 失 2.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 主 0-0 vs 那不勒斯 D；2026-11-22 主 0-2 vs 热那亚 L；2026-11-07 客 0-3 vs 罗马 L；2026-11-02 主 2-4 vs 佛罗伦萨 L；2026-10-27 主 2-6 vs 拉齐奥 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "SA-2026-12-08-FIO-CAG",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2026-12-07T19:45:00Z",
+      "status": "scheduled",
+      "matchday": 14,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "佛罗伦萨",
+        "nameEn": "ACF Fiorentina",
+        "crest": "https://crests.football-data.org/99.png",
+        "rank": 16,
+        "form": [
+          "L",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 29
+      },
+      "away": {
+        "name": "卡利亚里",
+        "nameEn": "Cagliari Calcio",
+        "crest": "https://crests.football-data.org/104.png",
+        "rank": 12,
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "goalsFor": 10,
+        "goalsAgainst": 18
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 1,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-01-24",
+            "home": "Fiorentina",
+            "away": "Cagliari",
+            "score": "1-2"
+          },
+          {
+            "date": "2025-08-24",
+            "home": "Cagliari",
+            "away": "Fiorentina",
+            "score": "1-1"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 48,
+          "draw": 27,
+          "away": 25
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 52,
+        "pick": "home",
+        "reasons": [
+          "佛罗伦萨本赛事场均失2.23球，防守漏洞明显，但卡利亚里场均仅进0.77球，客队",
+          "卡利亚里近5场1胜4负，客场场均失1.86球，且近2次交手1胜1平占优，但客战防",
+          "佛罗伦萨主场场均进1.17球，卡利亚里客场场均进1球，主队主场进攻略优，结合市场",
+          "伤病名单未提供，三项调整均为0，基准概率维持不变。"
+        ],
+        "factors": [
+          "主队防守差但客队进攻弱",
+          "客队近5场1胜4负状态差",
+          "交手客队1胜1平占优",
+          "市场主胜57%参照"
+        ],
+        "risk": "无伤停名单，无市场赔率以外的缺失数据，但样本有限"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 0.2,
+        "precip": 0,
+        "wind": 5.2
+      },
+      "market": {
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-05T01:19:40Z",
+        "prob": {
+          "home": 57,
+          "draw": 24,
+          "away": 19
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 1.31 / 失 2.23，合计进 17 / 失 29\n  主场 6 场：场均进 1.17 / 失 2.17\n  客场 7 场：场均进 1.43 / 失 2.29\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 0-1 vs 乌迪内斯 L；2026-11-23 客 0-3 vs 蒙扎 L；2026-11-08 主 2-2 vs 尤文图斯 D；2026-11-02 客 4-2 vs 萨索洛 W；2026-10-29 主 2-2 vs 亚特兰大 D",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 0.77 / 失 1.38，合计进 10 / 失 18\n  主场 6 场：场均进 0.5 / 失 0.83\n  客场 7 场：场均进 1 / 失 1.86\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-30 主 0-1 vs AC米兰 L；2026-11-21 客 0-2 vs 科莫 L；2026-11-07 主 1-0 vs 弗罗西诺内 W；2026-11-01 客 1-2 vs 拉齐奥 L；2026-10-27 客 2-4 vs 罗马 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PD-2026-12-08-SEV-MAL",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2026-12-07T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 15,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "塞维利亚",
+        "nameEn": "Sevilla FC",
+        "crest": "https://crests.football-data.org/559.png",
+        "rank": 5,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 22
+      },
+      "away": {
+        "name": "马拉加",
+        "nameEn": "Málaga CF",
+        "crest": "https://crests.football-data.org/84.png",
+        "rank": 20,
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "goalsFor": 12,
+        "goalsAgainst": 28
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 62,
+          "draw": 23,
+          "away": 15
+        },
+        "score": {
+          "home": 2,
+          "away": 0
+        },
+        "confidence": 78,
+        "pick": "home",
+        "reasons": [
+          "马拉加近5场1平4负，客场场均仅进0.43球、失1.71球，进攻乏力且防守漏洞明",
+          "塞维利亚排名第5，赛季场均进失1.57球，主场场均仅失1.14球，防守端较为稳固",
+          "本场无伤停名单，伤病调整三项均为0，基线概率直接作为最终预测。",
+          "市场主胜66%，与预测62%相差4pp，在合理范围内，故维持主胜倾向。"
+        ],
+        "factors": [
+          "排名差距大",
+          "客队近5场1平4负",
+          "客队客场场均0.43球",
+          "主队主场防守尚可"
+        ],
+        "risk": "无历史交锋记录，且无伤停名单，阵容完整性未知"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 13.7,
+        "precip": 0,
+        "wind": 4.0
+      },
+      "market": {
+        "bookmaker": "市场均值（20 家）",
+        "capturedAt": "2026-12-05T01:19:37Z",
+        "prob": {
+          "home": 66,
+          "draw": 21,
+          "away": 13
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.57 / 失 1.57，合计进 22 / 失 22\n  主场 7 场：场均进 1.14 / 失 1.14\n  客场 7 场：场均进 2 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 4-2 vs 皇家社会 W；2026-11-21 主 1-1 vs 皇家贝蒂斯 D；2026-11-06 主 0-0 vs 阿拉维斯 D；2026-11-01 客 1-3 vs 赫塔菲 L；2026-10-26 主 2-0 vs 奥萨苏纳 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 0.86 / 失 2，合计进 12 / 失 28\n  主场 7 场：场均进 1.29 / 失 2.29\n  客场 7 场：场均进 0.43 / 失 1.71\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-28 主 3-4 vs 毕尔巴鄂竞技 L；2026-11-22 客 0-1 vs 奥萨苏纳 L；2026-11-07 主 1-2 vs 桑坦德竞技 L；2026-10-31 客 1-2 vs 皇家贝蒂斯 L；2026-10-23 客 1-1 vs 阿拉维斯 D",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
