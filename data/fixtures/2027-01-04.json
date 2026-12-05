@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-04",
+  "generatedAt": "2026-12-05T09:22:15+08:00",
+  "matchCount": 6,
+  "matches": [
+    {
+      "id": "FL1-2027-01-04-PFC-HAC",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "巴黎FC",
+        "crest": "https://crests.football-data.org/1045.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "勒阿弗尔",
+        "crest": "https://crests.football-data.org/533.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-04-LIL-RC",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-03T16:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "里尔",
+        "crest": "https://crests.football-data.org/521.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "斯特拉斯堡",
+        "crest": "https://crests.football-data.org/576.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-04-MCI-TOT",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-03T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "曼城",
+        "crest": "https://crests.football-data.org/65.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "热刺",
+        "crest": "https://crests.football-data.org/73.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-04-PAR-NAP",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-03T17:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "帕尔马",
+        "crest": "https://crests.football-data.org/112.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "那不勒斯",
+        "crest": "https://crests.football-data.org/113.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-04-BOL-JUV",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "博洛尼亚",
+        "crest": "https://crests.football-data.org/103.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "尤文图斯",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-04-RCL-PSG",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "朗斯",
+        "crest": "https://crests.football-data.org/546.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "巴黎圣日耳曼",
+        "crest": "https://crests.football-data.org/524.png",
+        "rank": 0
+      }
+    }
+  ]
+}
