@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:19:26+08:00",
+  "updatedAt": "2026-12-05T09:35:32+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -1929,7 +1929,7 @@
           "rank": 13,
           "name": "勒芒",
           "tla": "LMF",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "played": 12,
           "won": 3,
           "draw": 5,
