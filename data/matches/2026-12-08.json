@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-05T09:37:27+08:00",
+  "generatedAt": "2026-12-06T09:40:38+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -57,8 +57,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 38,
-          "draw": 30,
+          "home": 36,
+          "draw": 32,
           "away": 32
         },
         "score": {
@@ -68,44 +68,97 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "威尼斯本赛事场均进0.62失1.92，主场场均失1.57优于客场2.33，主场防",
-          "萨索洛本赛事场均失2.38，客场场均失2.5，近5场1平4负且多次大比分失利。",
-          "双方近5场胜率均低，威尼斯主场有1胜1平，萨索洛客场无胜，平局权重较高。",
-          "伤病名单未提供，三项调整均为0；市场主胜43%略高于模型，但基于进失球数据维持主"
+          "威尼斯本赛事场均进0.62球、失1.92球，主场场均失1.57球，进攻乏力但主场",
+          "萨索洛本赛事场均失2.38球，近5场仅入4球失15球，防守漏洞大但进攻略强于主队",
+          "威尼斯4名球员伤停（Correia、Franjic、Sverko、Moreno）",
+          "萨索洛5名球员伤停（Adzic、Boloca、Kone、Leysen、Turat"
         ],
         "factors": [
-          "威尼斯主场防守略稳",
-          "萨索洛客场防守差",
-          "双方进攻效率低",
-          "平局权重较高"
+          "主队进攻极弱",
+          "客队防守差",
+          "主队伤病减分",
+          "双方状态低迷"
         ],
-        "risk": "无历史交锋记录，伤病名单未提供，有效样本有限"
+        "risk": "无历史交锋记录，有效样本仅13场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.0,
+        "temp": 5.9,
         "precip": 0,
-        "wind": 4.2
+        "wind": 4.6
       },
       "market": {
-        "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-05T01:35:47Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
-          "home": 43,
+          "home": 44,
           "draw": 27,
-          "away": 30
+          "away": 29
         }
       },
-      "news": [
-        {
-          "title": "Juventus confirm Cabal needs surgery after 2-1 Coppa Italia victory over Sassuolo",
-          "summary": "Juventus have confirmed that full-back Juan Cabal is set for a spell on the sidelines,...",
-          "link": "https://football-italia.net/juventus-confirm-cabal-needs-surgery/",
-          "published": "2026-12-04",
-          "source": "Football Italia"
-        }
-      ],
+      "injuries": {
+        "date": "2026-12-07",
+        "home": [
+          {
+            "player": "T. Correia",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "B. Franjic",
+            "type": "Missing Fixture",
+            "reason": "Shoulder Injury"
+          },
+          {
+            "player": "M. Sverko",
+            "type": "Missing Fixture",
+            "reason": "Hip Injury"
+          },
+          {
+            "player": "M. Moreno",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "V. Adzic",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "D. Boloca",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "I. Kone",
+            "type": "Missing Fixture",
+            "reason": "Broken Leg"
+          },
+          {
+            "player": "F. Leysen",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "S. Turati",
+            "type": "Missing Fixture",
+            "reason": "Head Injury"
+          },
+          {
+            "player": "D. Berardi",
+            "type": "Questionable",
+            "reason": "Illness"
+          },
+          {
+            "player": "K. Thorstvedt",
+            "type": "Questionable",
+            "reason": "Inactive"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 0.62 / 失 1.92，合计进 8 / 失 25\n  主场 7 场：场均进 0.71 / 失 1.57\n  客场 6 场：场均进 0.5 / 失 2.33\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-27 主 0-0 vs 博洛尼亚 D；2026-11-22 客 0-4 vs 尤文图斯 L；2026-11-06 主 2-1 vs 乌迪内斯 W；2026-11-01 客 0-1 vs 科莫 L；2026-10-28 主 0-2 vs 国际米兰 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -177,46 +230,71 @@
       },
       "prediction": {
         "prob": {
-          "home": 44,
-          "draw": 28,
-          "away": 28
+          "home": 57,
+          "draw": 25,
+          "away": 18
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 50,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "佛罗伦萨本赛事场均进1.31失2.23，主场场均进1.17失2.17，防守漏洞明",
-          "卡利亚里本赛事场均进0.77失1.38，客场场均进1失1.86，近5场1胜4负且",
-          "近2次交手卡利亚里1胜1平保持不败，最近一次客场2-1取胜，心理层面不处下风。",
-          "伤病名单未提供，三项调整均为0；市场主胜57%高于我的44%，但佛罗伦萨防守差且"
+          "佛罗伦萨本赛事场均进1.31失2.23，主场进1.17失2.17，防守漏洞明显但",
+          "卡利亚里场均仅进0.77球，近5场1胜4负且3场被零封，攻击力严重不足。",
+          "卡利亚里4人伤停（费利奇ACL、利泰塔膝伤、米纳大腿伤、科夫勒膝伤），阵容深度受",
+          "交手近2次卡利亚里1胜1平占优，但佛罗伦萨主场仍具一定优势，市场主胜57%与最终"
         ],
         "factors": [
-          "佛罗伦萨场均失2.23",
-          "卡利亚里近5场1胜4负",
-          "卡利亚里客场失1.86",
-          "交手卡利亚里1胜1平",
-          "市场主胜57%"
+          "主队防守差",
+          "客队进攻弱",
+          "客队4人伤停",
+          "主场交锋略优"
         ],
-        "risk": "无伤停名单，无市场赔率以外的缺失数据；有效样本13场尚可"
+        "risk": "无市场赔率缺失；伤停名单完整；交手记录完整；天气数据完整；有效样本充足"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 0.2,
+        "temp": 2.9,
         "precip": 0,
-        "wind": 5.2
+        "wind": 3.7
       },
       "market": {
-        "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-05T01:35:47Z",
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
           "home": 57,
           "draw": 24,
           "away": 19
         }
+      },
+      "injuries": {
+        "date": "2026-12-07",
+        "home": [],
+        "away": [
+          {
+            "player": "M. Felici",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "J. Liteta",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "Y. Mina",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "R. Kofler",
+            "type": "Questionable",
+            "reason": "Knee Injury"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 13 场）：场均进 1.31 / 失 2.23，合计进 17 / 失 29\n  主场 6 场：场均进 1.17 / 失 2.17\n  客场 7 场：场均进 1.43 / 失 2.29\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 0-1 vs 乌迪内斯 L；2026-11-23 客 0-3 vs 蒙扎 L；2026-11-08 主 2-2 vs 尤文图斯 D；2026-11-02 客 4-2 vs 萨索洛 W；2026-10-29 主 2-2 vs 亚特兰大 D",
@@ -276,46 +354,93 @@
       },
       "prediction": {
         "prob": {
-          "home": 62,
-          "draw": 24,
-          "away": 14
+          "home": 59,
+          "draw": 25,
+          "away": 16
         },
         "score": {
-          "home": 2,
+          "home": 1,
           "away": 0
         },
-        "confidence": 72,
+        "confidence": 68,
         "pick": "home",
         "reasons": [
-          "塞维利亚排名第5，近5场2胜2平1负，主场曾2-0胜奥萨苏纳，状态明显优于客队。",
-          "马拉加排名第20，近5场1平4负，客场场均仅进0.43球、失1.71球，攻防两端",
-          "塞维利亚赛季场均进1.57球、失1.57球，面对场均失2球的马拉加，进攻端有望打",
-          "伤病名单未提供，三项伤病调整均为0；市场主胜66%与预测62%接近，无显著偏离。"
+          "马拉加近5场1平4负，客场场均仅0.43球，进攻乏力难威胁主队。",
+          "塞维利亚主场场均失1.14球，防守稳健，面对弱旅有望零封或小胜。",
+          "塞维利亚4人伤停含防线球员，主胜概率下调3pp；马拉加4人伤停，客胜上调1pp。",
+          "市场主胜66%，但塞维利亚主场进攻一般且伤停多，故主胜略低至59%。"
         ],
         "factors": [
-          "排名差距明显",
-          "马拉加近5场1平4负",
+          "排名差距大",
+          "客队近5场1平4负",
           "客队客场场均0.43球",
-          "主队主场防守尚可",
-          "市场主胜66%参照"
+          "主队主场防守稳",
+          "双方伤停均多"
         ],
-        "risk": "无双方历史交锋数据，且无伤病名单，阵容变化可能影响最终赛果"
+        "risk": "无历史交锋记录，阵容深度影响难精确评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.7,
+        "temp": 13.6,
         "precip": 0,
-        "wind": 4.0
+        "wind": 3.8
       },
       "market": {
         "bookmaker": "市场均值（20 家）",
-        "capturedAt": "2026-12-05T01:35:37Z",
+        "capturedAt": "2026-12-06T01:39:31Z",
         "prob": {
           "home": 66,
           "draw": 21,
           "away": 13
         }
+      },
+      "injuries": {
+        "date": "2026-12-07",
+        "home": [
+          {
+            "player": "J. A. Carmona",
+            "type": "Missing Fixture",
+            "reason": "Broken Leg"
+          },
+          {
+            "player": "A. Gonzalez",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "Marcao",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "M. Sierra",
+            "type": "Missing Fixture",
+            "reason": "Shoulder Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "R. Garrido Hierro",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "J. Lobete",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "A. Ochoa",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "C. Dotor",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.57 / 失 1.57，合计进 22 / 失 22\n  主场 7 场：场均进 1.14 / 失 1.14\n  客场 7 场：场均进 2 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-29 客 4-2 vs 皇家社会 W；2026-11-21 主 1-1 vs 皇家贝蒂斯 D；2026-11-06 主 0-0 vs 阿拉维斯 D；2026-11-01 客 1-3 vs 赫塔菲 L；2026-10-26 主 2-0 vs 奥萨苏纳 W",
