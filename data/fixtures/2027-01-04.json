@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-04",
-  "generatedAt": "2026-12-05T09:38:17+08:00",
-  "matchCount": 6,
+  "generatedAt": "2026-12-06T09:41:29+08:00",
+  "matchCount": 9,
   "matches": [
     {
       "id": "FL1-2027-01-04-PFC-HAC",
@@ -73,6 +73,40 @@
       }
     },
     {
+      "id": "PD-2027-01-04-SAN-ATH",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "桑坦德竞技",
+        "crest": "https://crests.football-data.org/5335.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "毕尔巴鄂竞技",
+        "crest": "https://crests.football-data.org/77.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-04-MAL-ELC",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "马拉加",
+        "crest": "https://crests.football-data.org/84.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "埃尔切",
+        "crest": "https://crests.football-data.org/285.png",
+        "rank": 0
+      }
+    },
+    {
       "id": "SA-2027-01-04-BOL-JUV",
       "league": "SA",
       "leagueName": "意甲",
@@ -103,6 +137,23 @@
       "away": {
         "name": "巴黎圣日耳曼",
         "crest": "https://crests.football-data.org/524.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-04-CEL-DEP",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-03T20:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "塞尔塔",
+        "crest": "https://crests.football-data.org/558.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "拉科鲁尼亚",
+        "crest": "https://crests.football-data.org/560.png",
         "rank": 0
       }
     }
