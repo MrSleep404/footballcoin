@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-05",
+  "generatedAt": "2026-12-06T09:41:32+08:00",
+  "matchCount": 1,
+  "matches": [
+    {
+      "id": "PD-2027-01-05-BET-ALA",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-04T20:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "皇家贝蒂斯",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "阿拉维斯",
+        "crest": "https://crests.football-data.org/263.png",
+        "rank": 0
+      }
+    }
+  ]
+}
