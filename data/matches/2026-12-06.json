@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T09:37:20+08:00",
+  "generatedAt": "2026-12-06T09:40:30+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -1911,9 +1911,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 48,
-          "draw": 30,
-          "away": 22
+          "home": 44,
+          "draw": 32,
+          "away": 24
         },
         "score": {
           "home": 1,
@@ -1922,10 +1922,10 @@
         "confidence": 62,
         "pick": "home",
         "reasons": [
-          "热那亚近5场3胜2负，主场场均进1.14失1.43；都灵近5场2平3负且仅进3球",
-          "都灵伤停5人：Cacciamani、Ismajli、Israel、Rodrigu",
-          "都灵客场场均失1.17优于主场，但近5场客场两连败且一球未进，进攻端难寄厚望。",
-          "最近交手热那亚主场3-0胜都灵，心理占优；市场主胜42%，最终主胜48%略高，基"
+          "热那亚近5场3胜2负，主场2-0胜尤文，状态明显好于都灵近5场1平4负。",
+          "都灵赛季客场场均进1.17失1.17尚可，但近5场仅进3球，进攻效率下滑。",
+          "都灵5人伤停，含3名大腿伤及1名膝伤，阵容深度受损，客胜概率下调2pp。",
+          "热那亚无官方伤停，主场对都灵最近一次3-0，主场优势与往绩支撑主胜。"
         ],
         "factors": [
           "热那亚近5场3胜",
@@ -1933,18 +1933,18 @@
           "都灵5人伤停",
           "热那亚主场交锋3-0"
         ],
-        "risk": "无历史同主客场拆分交手数据，样本有限"
+        "risk": "无历史交手完整统计，市场赔率仅作参照；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.4,
+        "temp": 12.5,
         "precip": 0,
-        "wind": 14.1
+        "wind": 13.7
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-05T01:35:47Z",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
           "home": 42,
           "draw": 30,
@@ -2005,7 +2005,7 @@
         "name": "奥萨苏纳",
         "nameEn": "CA Osasuna",
         "crest": "https://crests.football-data.org/79.png",
-        "rank": 12,
+        "rank": 14,
         "form": [
           "D",
           "W",
@@ -2053,8 +2053,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 45,
-          "draw": 32,
+          "home": 48,
+          "draw": 29,
           "away": 23
         },
         "score": {
@@ -2064,32 +2064,33 @@
         "confidence": 62,
         "pick": "home",
         "reasons": [
-          "奥萨苏纳主场7场场均仅失0.57球，防守稳固，而埃尔切客场场均失1球，主队有望零",
-          "埃尔切缺少Buonanotte（停赛）、R. Sanchez（腹股沟伤）和T. ",
-          "近5场奥萨苏纳2平1胜2负状态一般，埃尔切1胜1平3负更差，且埃尔切客场虽进1.",
-          "历史近2次交手均战平（0-0、1-1），平局可能性仍存，但市场主胜48%略高于模"
+          "奥萨苏纳主场7场场均仅失0.57球，防守稳固；埃尔切客场场均进1.57球但本场三",
+          "埃尔切缺少Buonanotte（停赛）、Sanchez（腹股沟伤）和Lemar（",
+          "奥萨苏纳近5场2平2负1胜状态一般，但主场曾1-0胜马拉加；埃尔切近5场1胜1平",
+          "交手近2次均平（0-0、1-1），市场主胜47%与预测48%接近，平局29%略高"
         ],
         "factors": [
           "主场防守稳固",
-          "埃尔切伤停影响",
-          "历史交手多平",
-          "客队状态低迷"
+          "埃尔切三主力伤停",
+          "交手近两次均平",
+          "埃尔切客场进攻不俗",
+          "市场主胜47%"
         ],
-        "risk": "无历史同主客交手数据，样本有限；市场赔率已提供，无其他缺失"
+        "risk": "无历史同主客交手细分数据，有效样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.6,
+        "temp": 10.9,
         "precip": 0,
-        "wind": 0.4
+        "wind": 1.8
       },
       "market": {
         "bookmaker": "市场均值（20 家）",
-        "capturedAt": "2026-12-05T01:35:37Z",
+        "capturedAt": "2026-12-06T01:39:31Z",
         "prob": {
-          "home": 48,
-          "draw": 27,
+          "home": 47,
+          "draw": 28,
           "away": 25
         }
       },
@@ -2137,7 +2138,7 @@
         "name": "纽卡斯尔联",
         "nameEn": "Newcastle United FC",
         "crest": "https://crests.football-data.org/67.png",
-        "rank": 10,
+        "rank": 11,
         "form": [
           "W",
           "W",
@@ -2152,7 +2153,7 @@
         "name": "桑德兰",
         "nameEn": "Sunderland AFC",
         "crest": "https://crests.football-data.org/71.png",
-        "rank": 18,
+        "rank": 19,
         "form": [
           "L",
           "L",
@@ -2186,60 +2187,66 @@
       "prediction": {
         "prob": {
           "home": 58,
-          "draw": 26,
-          "away": 16
+          "draw": 27,
+          "away": 15
         },
         "score": {
           "home": 2,
-          "away": 0
+          "away": 1
         },
-        "confidence": 72,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "纽卡本赛事场均进1.38失1.46，主场场均进1.43失1.43，攻防均衡；桑德",
+          "纽卡近5场2胜2平1负，主场场均进1.43失1.43；桑德兰客场场均失2.14，",
           "桑德兰5人伤停（Ballard、Brobbey、Diarra、Le Fee、Mu",
-          "近5场纽卡2胜2平1负，桑德兰1胜1平3负，状态差距明显；但桑德兰近2次交手全胜",
-          "市场主胜54%，纽卡主场对降级区球队胜率较高，且桑德兰伤停严重，主胜概率略高于市"
+          "桑德兰近2次交手全胜（1-0、2-1），但本赛季客场对利物浦、考文垂均失2球以上",
+          "市场主胜53%，纽卡主场对下游球队应占优，但桑德兰交手心理优势使主胜不宜过高，故"
         ],
         "factors": [
-          "纽卡主场攻防均衡",
+          "纽卡主场攻守均衡",
           "桑德兰客场防守差",
           "桑德兰5人伤停",
-          "纽卡近5场状态占优",
-          "市场主胜54%"
+          "交手桑德兰占优"
         ],
-        "risk": "无历史同主客交手细分数据，影响评估精度"
+        "risk": "无市场赔率以外的缺失数据块；但人数与类型已计入调整"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.9,
-        "precip": 0,
-        "wind": 5.0
+        "temp": 7.6,
+        "precip": 3,
+        "wind": 4.7
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-05T01:35:38Z",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
-          "home": 54,
-          "draw": 25,
+          "home": 53,
+          "draw": 26,
           "away": 21
         }
       },
       "news": [
         {
-          "title": "Pochettino warns Fernandes to improve his 'manners' with referees",
-          "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle",
-          "link": "https://www.skysports.com/football/news/11095/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
-          "published": "2026-12-04",
-          "source": "Sky Sports"
+          "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
+          "summary": "Mauricio Pochettino said he wants to \"build a bridge\" with Man United fans after protests forced a delay to their Premier League fixture against Coventry.",
+          "link": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
+          "published": "2026-12-06",
+          "source": "ESPN"
         },
         {
-          "title": "Newcastle latest: Jaissle told by fans about Tyne-Wear derby importance",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-04",
-          "source": "Sky Sports"
+          "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
+          "summary": "One man was arrested and two police officers were injured, police said, after protesting fans blocked Manchester United's bus from leaving the team's training base.",
+          "link": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+          "published": "2026-12-06",
+          "source": "ESPN"
+        },
+        {
+          "title": "Man United stormed past Coventry, but one win won't stop fan protests",
+          "summary": "Mauricio Pochettino's Manchester United reign can finally begin after his first win in charge, but it's unlikely to be the end of the fan protests that threatened to postpone the game.",
+          "link": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
+          "published": "2026-12-05",
+          "source": "ESPN"
         }
       ],
       "injuries": {
@@ -2360,39 +2367,40 @@
       "prediction": {
         "prob": {
           "home": 42,
-          "draw": 30,
-          "away": 28
+          "draw": 32,
+          "away": 26
         },
         "score": {
-          "home": 2,
-          "away": 1
+          "home": 1,
+          "away": 0
         },
-        "confidence": 58,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "埃弗顿主场6场场均进1.5失1，富勒姆客场7场场均进0.71失0.86，主队主场",
-          "富勒姆近5场联赛4平1负未尝胜绩，且4人伤停（Bobb、Lecomte、Smit",
-          "埃弗顿仅Norgaard一名伤停，影响有限，主胜概率仅下调2pp，平局与客胜各上",
-          "近2次交手埃弗顿全胜（2-0、2-1），心理优势明显，但市场主胜41%与模型42"
+          "埃弗顿主场6场场均进1.5失1，富勒姆客场7场场均仅进0.71，主队主场攻防效率",
+          "近2次交手埃弗顿全胜且零封一次，最近客场2-1、主场2-0富勒姆，心理与战术对位",
+          "富勒姆4人伤停（Bobb、Lecomte、Smith Rowe、Andersen",
+          "埃弗顿Norgaard缺阵影响有限，主胜仅下调2pp至42%，仍高于市场41%但"
         ],
         "factors": [
-          "主场进攻效率高",
-          "富勒姆客场进攻弱",
-          "富勒姆伤停4人",
-          "交手埃弗顿2连胜"
+          "主场场均进1.5失1",
+          "富勒姆客场场均进0.71",
+          "近2次交手埃弗顿全胜",
+          "富勒姆4人伤停",
+          "埃弗顿仅1人伤停"
         ],
-        "risk": "无市场赔率缺失；但人数与类型已给出，影响评估有限"
+        "risk": "无市场赔率缺失，影响评估精度"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.6,
-        "precip": 1,
+        "temp": 10.3,
+        "precip": 2,
         "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-05T01:35:38Z",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
           "home": 41,
           "draw": 28,
@@ -2503,8 +2511,8 @@
       "prediction": {
         "prob": {
           "home": 52,
-          "draw": 24,
-          "away": 24
+          "draw": 27,
+          "away": 21
         },
         "score": {
           "home": 2,
@@ -2513,42 +2521,41 @@
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "拉齐奥赛季场均进2.31失0.77，近5场4胜1平，主场场均进2.17失0.83",
-          "亚特兰大客场场均进1.33失1.67，近5场2胜2平1负，客场防守不稳，难以零封",
+          "拉齐奥本赛事场均进2.31失0.77，主场6场场均进2.17失0.83，攻防效率",
+          "拉齐奥近5场4胜1平，包括6-2大胜萨索洛和3-0莱切；亚特兰大近5场2胜2平1",
           "拉齐奥5人伤停（Furlanetto、Marusic、Sutalo、Tavare",
-          "近2次交手拉齐奥0胜1平1负，最近主场0-2告负，但市场主胜48%与预测52%仅"
+          "近2次交手拉齐奥0胜1平1负，最近0-2告负，交手心理不占优，但市场主胜47%仍"
         ],
         "factors": [
-          "拉齐奥排名第1且攻防效率",
-          "亚特兰大客场场均失1.6",
-          "拉齐奥5人伤停削弱阵容",
-          "近2次交手拉齐奥不胜",
-          "市场主胜48%参照"
+          "拉齐奥攻防效率占优",
+          "亚特兰大客场防守不稳",
+          "拉齐奥5人伤停减分",
+          "交手历史略处下风"
         ],
-        "risk": "无法精确评估缺阵影响"
+        "risk": "亚特兰大无官方伤停名单，伤病影响评估存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.7,
+        "temp": 13.1,
         "precip": 0,
-        "wind": 6.6
+        "wind": 6.3
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-05T01:35:47Z",
+        "capturedAt": "2026-12-06T01:39:33Z",
         "prob": {
-          "home": 48,
-          "draw": 24,
+          "home": 47,
+          "draw": 25,
           "away": 28
         }
       },
       "news": [
         {
-          "title": "Official: Lazio’s Gattuso named Serie A Coach of the Month again",
-          "summary": "Lazio coach Gennaro Gattuso has been named Serie A Coach of the Month for November,...",
-          "link": "https://football-italia.net/official-lazios-gattuso-named-serie-a-cotm/",
-          "published": "2026-12-04",
+          "title": "Sarri responds to Gila criticism ahead of Lazio return: ‘Lotito doesn’t interest me’",
+          "summary": "Maurizio Sarri has shared his thoughts ahead of his return to Lazio with Atalanta coming...",
+          "link": "https://football-italia.net/sarri-responds-to-gila-criticism-lazio-return/",
+          "published": "2026-12-05",
           "source": "Football Italia"
         }
       ],
@@ -2606,7 +2613,7 @@
         "name": "特鲁瓦",
         "nameEn": "ES Troyes AC",
         "crest": "https://crests.football-data.org/531.png",
-        "rank": 15,
+        "rank": 16,
         "form": [
           "L",
           "W",
@@ -2621,7 +2628,7 @@
         "name": "里昂",
         "nameEn": "Olympique Lyonnais",
         "crest": "https://crests.football-data.org/523.png",
-        "rank": 7,
+        "rank": 8,
         "form": [
           "L",
           "W",
@@ -2641,40 +2648,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 27,
-          "draw": 28,
-          "away": 45
+          "home": 28,
+          "draw": 30,
+          "away": 42
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 55,
+        "confidence": 50,
         "pick": "away",
         "reasons": [
-          "特鲁瓦赛季场均失1.83球，近5场失球达8个，防守端问题突出。",
-          "里昂赛季场均进1.42球，但客场场均仅0.67球，客场进攻效率偏低。",
-          "双方排名差距明显（第15 vs 第7），里昂整体实力占优。",
-          "市场共识客胜49%，与模型概率45%接近，无显著偏离。"
+          "特鲁瓦本赛事场均进0.92失1.83，主场6场场均进1.33失2，防守漏洞明显但",
+          "里昂本赛事场均进1.42失1，客场6场场均仅进0.67失1，客场进攻效率偏低，近",
+          "双方近5场均为2胜1平2负，状态接近；特鲁瓦近5场进6失6，里昂近5场进4失7，",
+          "伤病名单未提供，三项调整均为0；市场客胜49%高于我的42%，但里昂客场进球数据"
         ],
         "factors": [
-          "特鲁瓦防守差",
-          "里昂排名高",
-          "里昂客场弱",
-          "市场倾向客胜"
+          "特鲁瓦主场场均进1.33",
+          "里昂客场场均仅进0.67",
+          "双方近5场战绩持平",
+          "里昂客场两次被零封",
+          "无伤病名单调整"
         ],
-        "risk": "无双方历史交锋记录；无伤停名单；市场赔率已提供"
+        "risk": "无历史交锋记录，伤病名单未提供，有效样本仅12场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 2.2,
+        "temp": 2.1,
         "precip": 0,
-        "wind": 4.7
+        "wind": 7.9
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-05T01:35:46Z",
+        "capturedAt": "2026-12-06T01:39:34Z",
         "prob": {
           "home": 25,
           "draw": 26,
@@ -2719,7 +2727,7 @@
         "name": "多特蒙德",
         "nameEn": "Borussia Dortmund",
         "crest": "https://crests.football-data.org/4.png",
-        "rank": 2,
+        "rank": 4,
         "form": [
           "L",
           "W",
@@ -2739,40 +2747,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 12,
-          "draw": 24,
+          "home": 10,
+          "draw": 26,
           "away": 64
         },
         "score": {
           "home": 0,
-          "away": 1
+          "away": 2
         },
-        "confidence": 72,
+        "confidence": 78,
         "pick": "away",
         "reasons": [
-          "沙尔克赛季场均仅进0.55球、失1.73球，近5场1-8惨败帕德博恩，进攻端持续",
-          "多特赛季场均进1.64球、失0.82球，客场5场场均进1.4球失0.8球，攻防两",
-          "沙尔克5人伤停（Becker、Dina Ebimbe等），中前场受损，主胜概率下",
-          "多特5人伤停（Can、Inacio等），但阵容深度足以应对，客胜概率上调2pp。"
+          "沙尔克赛季场均仅进0.55球、失1.73球，主场5场0进球，近5场LDLD仅2平",
+          "多特赛季场均进1.64球、失0.82球，客场5场1.4/0.8，近5场3胜1平1",
+          "沙尔克5人伤停含Becker、Dina Ebimbe等，受影响一侧下调4pp；多",
+          "市场客胜59%，模型给64%略高，依据是多特客场稳定进失与沙尔克主场零进球，而非"
         ],
         "factors": [
           "沙尔克主场0进球",
-          "多特客场攻守均衡",
+          "多特客场1.4/0.8",
+          "多特近5场3胜",
           "沙尔克5人伤停",
-          "多特阵容深度足"
+          "多特3.2天后欧冠"
         ],
-        "risk": "无历史交锋记录"
+        "risk": "无历史交锋记录；影响评估有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 2.8,
+        "temp": 3.8,
         "precip": 0,
-        "wind": 4.0
+        "wind": 2.5
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-05T01:35:41Z",
+        "capturedAt": "2026-12-06T01:39:32Z",
         "prob": {
           "home": 19,
           "draw": 22,
@@ -2785,20 +2794,6 @@
           "summary": "Niko Kovac says Borussia Dortmund produced their best possession performance of the season in Frankfurt, only to undermine it with their worst work without the ball. BVB now head into Sunday’s Revierderby needing a response after back-to-ba",
           "link": "https://www.getfootballnewsgermany.com/2026/dortmund-pokal-schalke-kovac/",
           "published": "2026-12-04",
-          "source": "Get German Football News"
-        },
-        {
-          "title": "PLAYER RATINGS | Eintracht Frankfurt 5-2 Borussia Dortmund – Younes Ebnoutalib stars as BVB eliminated in DFB Pokal last 16",
-          "summary": "Borussia Dortmund lost their second game in a row in all competitions in a matter of days as the team succumbed to a 5-2 loss away to Eintracht Frankfurt in…",
-          "link": "https://www.getfootballnewsgermany.com/2026/player-ratings-eintracht-frankfurt-borussia-dortmund-ebnoutalib-nmecha/",
-          "published": "2026-12-02",
-          "source": "Get German Football News"
-        },
-        {
-          "title": "DFB Pokal last 16 results: Eintracht Frankfurt thrash Borussia Dortmund as holders Bayern Munich advance",
-          "summary": "The DFB Pokal last 16 certainly didn’t disappoint. With goals galore and cup upsets, recap the round’s action and find out who’s in the hat for the quarter-final draw below……",
-          "link": "https://www.getfootballnewsgermany.com/2026/dfb-pokal-last-16-results-bayern-munich-borussia-dortmund-ebnoutalib/",
-          "published": "2026-12-02",
           "source": "Get German Football News"
         }
       ],
@@ -2887,7 +2882,7 @@
         "name": "毕尔巴鄂竞技",
         "nameEn": "Athletic Club",
         "crest": "https://crests.football-data.org/77.png",
-        "rank": 9,
+        "rank": 10,
         "form": [
           "W",
           "L",
@@ -2935,54 +2930,54 @@
       },
       "prediction": {
         "prob": {
-          "home": 18,
+          "home": 15,
           "draw": 25,
-          "away": 57
+          "away": 60
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 62,
+        "confidence": 78,
         "pick": "away",
         "reasons": [
-          "皇马赛季场均进2.53失0.87，客场2.25球；毕尔巴鄂主场场均失0.86，客",
-          "近5场皇马4胜1负，毕尔巴鄂3胜1平1负；但毕尔巴鄂主场近5场有0-1负西班牙人",
-          "毕尔巴鄂5人伤停，含Vivian等主力，受影响一侧下调4pp；皇马3人伤停，但R",
-          "近2次交手皇马全胜（4-2、3-0），心理优势明显；天气11.5℃无降水，对技术"
+          "皇马本赛事场均进2.53失0.87，客场8场场均进2.25，近5场4胜1负，进攻",
+          "毕尔巴鄂近5场2胜1平2负，主场虽场均仅失0.86，但对手皇马客场场均进2.25",
+          "毕尔巴鄂伤停5人，Vivian等主力缺阵，主胜概率下调6pp、客胜上调5pp；皇",
+          "近2次交手皇马全胜（4-2、3-0），心理优势明显；天气温和无降水，利于技术型皇"
         ],
         "factors": [
-          "皇马进攻效率高",
-          "毕尔巴鄂主场防守稳",
-          "毕尔巴鄂伤停更重",
-          "皇马交手占优",
-          "皇马赛程稍密"
+          "皇马场均进球2.53",
+          "毕尔巴鄂5人伤停",
+          "交锋皇马2连胜",
+          "皇马客场场均2.25球",
+          "毕尔巴鄂主场失球少"
         ],
-        "risk": "无法精确评估防线影响；无市场赔率参照"
+        "risk": "皇马3.2天后有欧冠客场比赛，可能轮换；影响评估精度"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.5,
+        "temp": 12.2,
         "precip": 0,
-        "wind": 3.7
+        "wind": 4.4
       },
       "market": {
         "bookmaker": "市场均值（20 家）",
-        "capturedAt": "2026-12-05T01:35:37Z",
+        "capturedAt": "2026-12-06T01:39:31Z",
         "prob": {
-          "home": 18,
-          "draw": 21,
-          "away": 61
+          "home": 17,
+          "draw": 20,
+          "away": 63
         }
       },
       "news": [
         {
-          "title": "Latest reports claim Milan willing to pay €80m for Real Madrid’s Endrick",
-          "summary": "Friday’s reports claim that Milan are now willing to pay a fee in the region...",
-          "link": "https://football-italia.net/reports-milan-willing-to-pay-80m-endrick/",
-          "published": "2026-12-04",
-          "source": "Football Italia"
+          "title": "Mourinho addresses Endrick reports: Real Madrid players don't want exit",
+          "summary": "José Mourinho has insisted that \"none\" of his Real Madrid players want to leave in January, after reports this week that Endrick had informed the club of his wish to depart in the winter window.",
+          "link": "https://www.espn.com/soccer/story/_/id/50693190/jose-mourinho-endrick-real-madrid-la-liga",
+          "published": "2026-12-06",
+          "source": "ESPN"
         }
       ],
       "injuries": {
