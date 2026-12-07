@@ -197,6 +197,7 @@ export interface IndexFile {
 
 export interface ResultItem {
   id: string;
+  league: LeagueCode;
   homeGoals: number;
   awayGoals: number;
   outcome: Outcome;

@@ -77,6 +77,17 @@ export async function loadBracket(code: LeagueCode = "CL"): Promise<BracketFile>
   return file;
 }
 
+const resultCache = new Map<string, ResultFile>();
+
+/** 加载指定日期的赛果 */
+export async function loadResult(date: string): Promise<ResultFile> {
+  const cached = resultCache.get(date);
+  if (cached) return cached;
+  const file = await fetchJson<ResultFile>(`/results/${date}.json`);
+  resultCache.set(date, file);
+  return file;
+}
+
 /** 拉取指定日期的预测，并在存在赛果时合并进 result 字段 */
 export async function loadMatchDayWithResults(date: string, resultDates: string[]): Promise<MatchDayFile> {
   const day = await loadMatchDay(date);

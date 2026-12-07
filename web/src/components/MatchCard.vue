@@ -35,6 +35,20 @@ const predictedText = computed(() => {
   return score ? `${score.home} : ${score.away}` : "";
 });
 
+// 模型首选与市场赔率去水后的最高项是否相反
+const marketPick = computed<"home" | "draw" | "away" | null>(() => {
+  const prob = props.match.market?.prob;
+  if (!prob) return null;
+  if (prob.home >= prob.draw && prob.home >= prob.away) return "home";
+  if (prob.away >= prob.draw) return "away";
+  return "draw";
+});
+
+const disagreesWithMarket = computed(() => {
+  const pick = marketPick.value;
+  return pick !== null && pick !== props.match.prediction.pick;
+});
+
 // 移动端列宽有限，队名按固定规则截断：超过 6 个字符保留前 5 个再补省略号
 const isNarrow = ref(false);
 let media: MediaQueryList | null = null;
@@ -73,6 +87,7 @@ const displayName = (name: string) => {
       </span>
       <span class="time numeric">{{ formatKickoffTime(match.kickoff) }}</span>
       <span v-if="match.degraded" class="tag warn">兜底</span>
+      <span v-if="disagreesWithMarket" class="tag diverge" title="模型首选与市场赔率最高项相反">与市场分歧</span>
     </div>
 
     <div class="matchup">
@@ -209,6 +224,11 @@ const displayName = (name: string) => {
 .tag.warn {
   background: var(--warning-soft);
   color: var(--warning);
+}
+
+.tag.diverge {
+  background: rgba(255, 159, 67, 0.16);
+  color: #ff9f43;
 }
 
 .matchup {

@@ -1,6 +1,6 @@
 ﻿<script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
-import { useRoute } from "vue-router";
+import { RouterLink, useRoute } from "vue-router";
 import { loadStandings } from "../api/data";
 import type { LeagueCode, StandingsFile, StandingsLeague } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
@@ -192,7 +192,7 @@ onMounted(() => {
               <td>
                 <div class="team">
                   <TeamCrest :name="row.name" :crest="row.crest" :size="22" />
-                  <span class="name">{{ row.name }}</span>
+                  <RouterLink class="name" :to="{ name: 'team', params: { league: current.code, name: row.name } }">{{ row.name }}</RouterLink>
                 </div>
               </td>
               <td class="num numeric">{{ row.played }}</td>
@@ -494,9 +494,15 @@ tbody td:last-child .form {
 
 .name {
   overflow: hidden;
+  color: var(--text);
   font-weight: 700;
+  text-decoration: none;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.name:hover {
+  color: var(--brand);
 }
 
 .points {
