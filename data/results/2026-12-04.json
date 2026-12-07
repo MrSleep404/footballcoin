@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-07T17:15:21+08:00",
+  "generatedAt": "2026-12-07T18:54:06+08:00",
   "source": "football-data.org",
   "count": 1,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-07T17:15:21+08:00"
+      "updatedAt": "2026-12-07T18:54:06+08:00"
     }
   ]
 }
