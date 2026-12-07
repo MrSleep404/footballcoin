@@ -43,6 +43,7 @@
 | `SYNC_TO_GITHUB` | `true` | 同步开关：`true` 推送到 GitHub；`false` 只在运行结果中输出文件内容，供本地测试 |
 | `RUN_MODE` | `both` | 运行模式：`predict` 只更新预测、`results` 只更新赛果、`both` 两者都更新（留空按 `both`） |
 | `COMPETITION_SET` | `domestic` | 赛事范围：`domestic` 五大联赛、`europe` 欧冠、`all` 全部（留空按 `domestic`） |
+| `RUN_SCORERS` | `false` | 射手榜同步开关：填 `true` 才拉取五大联赛+欧冠射手榜并写入 `data/scorers.json`；默认关闭，建议单独一条定时任务开启 |
 
 如果当前 Dify 版本不支持工作流环境变量，请升级，或改用「开始节点输入变量」并在每次运行前手动/通过 API 传入（注意输入值会出现在运行日志中）。
 
@@ -221,7 +222,8 @@ Content-Type: application/json
 
 - 数据源：`GET https://api.football-data.org/v4/competitions/{{item}}/scorers`，免费版固定返回 top 10，含 `goals`、`assists`（可能为 `null`）、`playedMatches`、`team.tla`、`team.crest`。
 - 请求量：6 个赛事（五大联赛 + 欧冠）= 6 次/分钟，与赛程/积分榜错峰运行（建议放在单独一条定时任务，避免撞 10 次/分钟限流）。
-- 节点链：`射手迭代`（遍历 6 个赛事，并发 1）→ `拉射手榜`（HTTP）→ 收集为 `league_scorers`（`[{code, scorers}]`）→ `汇总射手榜`（代码）→ 读 `contents/data/scorers.json` 取 sha → PUT 覆盖。
+- 开关：由环境变量 `RUN_SCORERS` 控制，默认 `false`（关闭，射手链空跑 0 次）；填 `true` 才会拉取并写入，避免和主流程抢 football-data 限流。
+- 节点链：`射手赛事列表`（代码，读 `RUN_SCORERS`）→ `射手迭代`（遍历 6 个赛事，并发 1）→ `拉射手榜`（HTTP）→ `打包射手` 收集为 `league_scorers`（`[{code, scorers}]`）→ `汇总射手榜`（代码）→ `射手同步迭代`：读 `contents/data/scorers.json` 取 sha → PUT 覆盖。
 - 代码见 [code/normalize_scorers.py](code/normalize_scorers.py)：输入 `league_scorers`，输出 `scorers`（明文）与 `syncTasks`（`contentBase64` + 提交信息）。
 - 文件：`data/scorers.json`，单文件整体覆盖；队名映射与 `normalize_fixtures.py` 共用一份（同步 `team_names.json`）。
 - 站点入口：积分榜页「射手」视图（内含射手榜 / 助攻榜切换，助攻榜按同一批 top 10 的 `assists` 重排）。

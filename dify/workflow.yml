@@ -99,6 +99,14 @@ workflow:
     - ODDS_API_KEY
     value: ''
     value_type: secret
+  - description: 是否同步射手榜；填 true 时拉取五大联赛与欧冠射手榜并写入 data/scorers.json
+    id: 7c1d4a90-2f63-4e8b-9b57-9d0e6a3c2f14
+    name: RUN_SCORERS
+    selector:
+    - env
+    - RUN_SCORERS
+    value: 'false'
+    value_type: string
   features:
     file_upload:
       allowed_file_extensions: []
@@ -693,9 +701,21 @@ workflow:
         isInIteration: true
         iteration_id: iter_standings_sync
         sourceType: http-request
-        targetType: code
-      id: http_standings_put-source-code_standings_done-target
+        targetType: http-request
+      id: http_standings_put-source-http_snapshot_put-target
       source: http_standings_put
+      sourceHandle: source
+      target: http_snapshot_put
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: http-request
+        targetType: code
+      id: http_snapshot_put-source-code_standings_done-target
+      source: http_snapshot_put
       sourceHandle: source
       target: code_standings_done
       targetHandle: target
@@ -1140,6 +1160,133 @@ workflow:
       source: if_sha
       sourceHandle: 'false'
       target: http_put_create
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInLoop: false
+        sourceType: start
+        targetType: code
+      id: start-source-code_scorers_list-target
+      source: start
+      sourceHandle: source
+      target: code_scorers_list
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: iteration
+      id: code_scorers_list-source-iter_scorers-target
+      source: code_scorers_list
+      sourceHandle: source
+      target: iter_scorers
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: iteration
+        targetType: code
+      id: iter_scorers-source-code_scorers_normalize-target
+      source: iter_scorers
+      sourceHandle: source
+      target: code_scorers_normalize
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: iteration
+      id: code_scorers_normalize-source-iter_scorers_sync-target
+      source: code_scorers_normalize
+      sourceHandle: source
+      target: iter_scorers_sync
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: iteration
+        targetType: end
+      id: iter_scorers_sync-source-end-target
+      source: iter_scorers_sync
+      sourceHandle: source
+      target: end
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers
+        sourceType: iteration-start
+        targetType: http-request
+      id: iter_scorers_start-source-http_scorers-target
+      source: iter_scorers_start
+      sourceHandle: source
+      target: http_scorers
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers
+        sourceType: http-request
+        targetType: code
+      id: http_scorers-source-code_scorers_pack-target
+      source: http_scorers
+      sourceHandle: source
+      target: code_scorers_pack
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        sourceType: iteration-start
+        targetType: http-request
+      id: iter_scorers_sync_start-source-http_scorers_get-target
+      source: iter_scorers_sync_start
+      sourceHandle: source
+      target: http_scorers_get
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        sourceType: http-request
+        targetType: code
+      id: http_scorers_get-source-code_scorers_sha-target
+      source: http_scorers_get
+      sourceHandle: source
+      target: code_scorers_sha
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        sourceType: code
+        targetType: http-request
+      id: code_scorers_sha-source-http_scorers_put-target
+      source: code_scorers_sha
+      sourceHandle: source
+      target: http_scorers_put
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        sourceType: http-request
+        targetType: code
+      id: http_scorers_put-source-code_scorers_done-target
+      source: http_scorers_put
+      sourceHandle: source
+      target: code_scorers_done
       targetHandle: target
       type: custom
       zIndex: 1002
@@ -4761,7 +4908,9 @@ workflow:
         code: |
           import base64
           import json
+          from datetime import datetime, timedelta, timezone
 
+          BJ = timezone(timedelta(hours=8))
           ORDER = ("PL", "PD", "SA", "BL1", "FL1", "CL")
 
 
@@ -4812,9 +4961,26 @@ workflow:
                   "leagues": leagues,
               }
               text = json.dumps(data, ensure_ascii=False, indent=2)
+
+              snapshot_leagues = [
+                  {
+                      "code": league.get("code"),
+                      "table": [
+                          {"rank": row.get("rank"), "name": row.get("name"), "points": row.get("points")}
+                          for row in (league.get("table") or [])
+                      ],
+                  }
+                  for league in leagues if isinstance(league, dict)
+              ]
+              snapshot_date = datetime.now(BJ).strftime("%Y-%m-%d")
+              snapshot = {"schemaVersion": 1, "date": snapshot_date, "leagues": snapshot_leagues}
+              snapshot_text = json.dumps(snapshot, ensure_ascii=False, indent=2)
+
               return {
                   "sha": sha,
                   "contentBase64": base64.b64encode(text.encode("utf-8")).decode("ascii"),
+                  "snapshotDate": snapshot_date,
+                  "snapshotBase64": base64.b64encode(snapshot_text.encode("utf-8")).decode("ascii"),
               }
         code_language: python3
         desc: ''
@@ -4825,6 +4991,12 @@ workflow:
             children: null
             type: string
           contentBase64:
+            children: null
+            type: string
+          snapshotDate:
+            children: null
+            type: string
+          snapshotBase64:
             children: null
             type: string
         selected: false
@@ -4888,6 +5060,49 @@ workflow:
       position:
         x: 736
         y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+          type: json
+        desc: ''
+        error_handle_mode: continue-on-error
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          Content-Type: application/json
+          User-Agent: footballcoin-dify
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 归档积分榜快照
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
+        variables: []
+      height: 113
+      id: http_snapshot_put
+      parentId: iter_standings_sync
+      position:
+        x: 736
+        y: 210
       selected: false
       sourcePosition: right
       targetPosition: left
@@ -6932,6 +7147,537 @@ workflow:
       targetPosition: left
       type: custom
       width: 244
+    - data:
+        code: |
+          def main(run_scorers: str) -> dict:
+              codes = ["PL", "PD", "SA", "BL1", "FL1", "CL"]
+              return {"codes": codes if (run_scorers or "").strip().lower() == "true" else []}
+        code_language: python3
+        desc: ''
+        outputs:
+          codes:
+            children: null
+            type: array[string]
+        selected: false
+        title: 射手赛事列表
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - RUN_SCORERS
+          variable: run_scorers
+      height: 90
+      id: code_scorers_list
+      position:
+        x: 40
+        y: 820
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        error_handle_mode: continue-on-error
+        height: 201
+        is_parallel: false
+        iterator_input_type: array[string]
+        iterator_selector:
+        - code_scorers_list
+        - codes
+        output_selector:
+        - code_scorers_pack
+        - item
+        output_type: array[object]
+        parallel_nums: 1
+        selected: false
+        start_node_id: iter_scorers_start
+        title: 射手迭代
+        type: iteration
+        width: 996
+      height: 201
+      id: iter_scorers
+      position:
+        x: 340
+        y: 820
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 996
+      zIndex: 1
+    - data:
+        desc: ''
+        isInIteration: true
+        selected: false
+        title: ''
+        type: iteration-start
+      draggable: false
+      height: 48
+      id: iter_scorers_start
+      parentId: iter_scorers
+      position:
+        x: 24
+        y: 68
+      selectable: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom-iteration-start
+      width: 44
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          X-Auth-Token: {{#env.FD_TOKEN#}}
+          Accept: application/json
+          User-Agent: footballcoin-dify
+        isInIteration: true
+        iteration_id: iter_scorers
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 拉射手榜
+        type: http-request
+        url: 'https://api.football-data.org/v4/competitions/{{#iter_scorers.item#}}/scorers'
+        variables: []
+      height: 113
+      id: http_scorers
+      parentId: iter_scorers
+      position:
+        x: 128
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          def main(code: str, body) -> dict:
+              return {"item": {"code": code, "scorers": body}}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_scorers
+        outputs:
+          item:
+            children: null
+            type: object
+        selected: false
+        title: 打包射手
+        type: code
+        variables:
+        - value_selector:
+          - iter_scorers
+          - item
+          variable: code
+        - value_selector:
+          - http_scorers
+          - body
+          variable: body
+      height: 90
+      id: code_scorers_pack
+      parentId: iter_scorers
+      position:
+        x: 432
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import base64
+          import json
+          from datetime import datetime, timedelta, timezone
+
+          BJ = timezone(timedelta(hours=8))
+
+          LEAGUE_NAMES = {
+              "PL": "英超",
+              "PD": "西甲",
+              "SA": "意甲",
+              "BL1": "德甲",
+              "FL1": "法甲",
+              "CL": "欧冠",
+          }
+
+          # 队名映射与 normalize_fixtures.py / team_names.json 保持一致；新增球队需同步三处。
+          TEAM_TLA = {
+              "ARS": "阿森纳", "AVL": "阿斯顿维拉", "BOU": "伯恩茅斯", "BRE": "布伦特福德",
+              "BHA": "布莱顿", "CHE": "切尔西", "CRY": "水晶宫", "EVE": "埃弗顿",
+              "FUL": "富勒姆", "LEE": "利兹联", "LIV": "利物浦", "MCI": "曼城",
+              "MUN": "曼联", "NEW": "纽卡斯尔联", "NFO": "诺丁汉森林", "SUN": "桑德兰",
+              "TOT": "热刺", "WHU": "西汉姆联", "WOL": "狼队", "BUR": "伯恩利",
+              "ALA": "阿拉维斯", "ATH": "毕尔巴鄂竞技", "ATM": "马德里竞技", "BAR": "巴塞罗那",
+              "BET": "皇家贝蒂斯", "CEL": "塞尔塔", "ESP": "西班牙人", "GET": "赫塔菲",
+              "GIR": "赫罗纳", "LEG": "莱加内斯", "MLL": "马略卡", "OSA": "奥萨苏纳",
+              "RAY": "巴列卡诺", "RMA": "皇家马德里", "RSO": "皇家社会", "SEV": "塞维利亚",
+              "VAL": "瓦伦西亚", "VIL": "比利亚雷亚尔", "VLL": "巴拉多利德", "LPA": "拉斯帕尔马斯",
+              "ATA": "亚特兰大", "BOL": "博洛尼亚", "CAG": "卡利亚里", "COM": "科莫",
+              "EMP": "恩波利", "FIO": "佛罗伦萨", "GEN": "热那亚", "VER": "维罗纳",
+              "INT": "国际米兰", "JUV": "尤文图斯", "LAZ": "拉齐奥", "LEC": "莱切",
+              "MIL": "AC米兰", "MON": "蒙扎", "NAP": "那不勒斯", "PAR": "帕尔马",
+              "ROM": "罗马", "TOR": "都灵", "UDI": "乌迪内斯", "VEN": "威尼斯",
+              "B04": "勒沃库森", "BAY": "拜仁慕尼黑", "BOC": "波鸿", "BMG": "门兴格拉德巴赫",
+              "BVB": "多特蒙德", "FCA": "奥格斯堡", "FCU": "柏林联合", "M05": "美因茨",
+              "HDH": "海登海姆", "KIE": "荷尔斯泰因基尔", "RBL": "莱比锡红牛", "SCF": "弗赖堡",
+              "SGE": "法兰克福", "STP": "圣保利", "SVW": "云达不莱梅", "TSG": "霍芬海姆",
+              "VFB": "斯图加特", "WOB": "沃尔夫斯堡",
+              "AJA": "欧塞尔", "SCO": "昂热", "ASM": "摩纳哥", "ASSE": "圣埃蒂安",
+              "FCN": "南特", "HAC": "勒阿弗尔", "LIL": "里尔", "MHSC": "蒙彼利埃",
+              "NIC": "尼斯", "OL": "里昂", "OM": "马赛", "PSG": "巴黎圣日耳曼",
+              "RCL": "朗斯", "RCSA": "斯特拉斯堡", "SDR": "兰斯", "SB29": "布雷斯特",
+              "SRFC": "雷恩", "TFC": "图卢兹",
+          }
+
+          TEAM_TLA_BY_LEAGUE = {
+              "PL": {"HUL": "赫尔城", "COV": "考文垂", "IPS": "伊普斯维奇", "NOT": "诺丁汉森林"},
+              "PD": {
+                  "FCB": "巴塞罗那", "ATL": "马德里竞技", "SAN": "桑坦德竞技", "DEP": "拉科鲁尼亚",
+                  "LEV": "莱万特", "ELC": "埃尔切", "MAL": "马拉加",
+              },
+              "SA": {"FRO": "弗罗西诺内", "USL": "莱切", "SAS": "萨索洛"},
+              "BL1": {
+                  "FCB": "拜仁慕尼黑", "KOE": "科隆", "ELV": "埃尔弗斯贝格", "HSV": "汉堡",
+                  "SCP": "帕德博恩", "S04": "沙尔克04", "UNB": "柏林联合",
+              },
+              "FL1": {
+                  "PFC": "巴黎FC", "LYO": "里昂", "MAR": "马赛", "REN": "雷恩", "FCL": "洛里昂",
+                  "TOU": "图卢兹", "LMF": "勒芒", "ETR": "特鲁瓦", "RC": "斯特拉斯堡", "ANG": "昂热",
+                  "BRE": "布雷斯特",
+              },
+              "CL": {
+                  "BRU": "布鲁日", "SPO": "葡萄牙体育", "LIN": "LASK林茨", "GAL": "加拉塔萨雷",
+                  "FEN": "费内巴切", "SHD": "顿涅茨克矿工", "VIK": "维京", "ATL": "马德里竞技",
+                  "PSV": "埃因霍温", "FCP": "波尔图", "AEK": "AEK雅典", "SAB": "萨巴巴库",
+                  "FEY": "费耶诺德", "SLP": "布拉格斯拉维亚", "SBA": "布拉迪斯拉发", "FK": "博多格林特",
+              },
+          }
+
+          NAME_HINTS = (
+              ("bayern", "拜仁慕尼黑"),
+              ("barcelona", "巴塞罗那"),
+              ("barça", "巴塞罗那"),
+              ("atleti", "马德里竞技"),
+              ("bodø", "博多格林特"),
+              ("bodo", "博多格林特"),
+              ("slavia", "布拉格斯拉维亚"),
+              ("bratislava", "布拉迪斯拉发"),
+              ("shak", "顿涅茨克矿工"),
+              ("lask", "LASK林茨"),
+              ("aek", "AEK雅典"),
+          )
+
+
+          def _parse(raw):
+              if isinstance(raw, (dict, list)):
+                  return raw
+              if not raw:
+                  return {}
+              try:
+                  return json.loads(raw)
+              except (TypeError, ValueError):
+                  return {}
+
+
+          def _team_name(team, league=None):
+              team = team or {}
+              tla = str(team.get("tla") or "").strip().upper()
+              names = TEAM_TLA_BY_LEAGUE.get(league or "", {})
+              if tla and tla in names:
+                  return names[tla]
+              if tla and tla in TEAM_TLA:
+                  return TEAM_TLA[tla]
+              hint_text = f"{team.get('shortName') or ''} {team.get('name') or ''}".lower()
+              for keyword, value in NAME_HINTS:
+                  if keyword in hint_text:
+                      return value
+              return team.get("shortName") or team.get("name") or "未知球队"
+
+
+          def main(league_scorers: list) -> dict:
+              leagues = []
+              for item in league_scorers or []:
+                  if not isinstance(item, dict):
+                      continue
+                  code = str(item.get("code") or "").strip().upper()
+                  raw = _parse(item.get("scorers"))
+                  scorers = []
+                  # 免费版固定返回 top 10；这里只取前 10 并同时保留助攻字段
+                  for index, row in enumerate((raw.get("scorers") or [])[:10], start=1):
+                      if not isinstance(row, dict):
+                          continue
+                      player = row.get("player") or {}
+                      team = row.get("team") or {}
+                      scorers.append({
+                          "rank": index,
+                          "player": player.get("name") or "Unknown",
+                          "team": _team_name(team, code),
+                          "teamTla": str(team.get("tla") or "").upper() or None,
+                          "crest": team.get("crest") or "",
+                          "goals": int(row.get("goals") or 0),
+                          "assists": int(row.get("assists") or 0),
+                          "played": int(row.get("playedMatches") or 0),
+                      })
+                  if scorers:
+                      leagues.append({"league": code, "name": LEAGUE_NAMES.get(code, code), "scorers": scorers})
+
+              payload = {
+                  "schemaVersion": 1,
+                  "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
+                  "leagues": leagues,
+              }
+              text = json.dumps(payload, ensure_ascii=False, indent=2)
+              return {
+                  "scorers": payload,
+                  "syncTasks": [{
+                      "contentBase64": base64.b64encode(text.encode("utf-8")).decode("ascii"),
+                      "commitMessage": "data: 五大联赛与欧冠射手榜",
+                  }],
+              }
+        code_language: python3
+        desc: ''
+        outputs:
+          scorers:
+            children: null
+            type: object
+          syncTasks:
+            children: null
+            type: array[object]
+        selected: false
+        title: 汇总射手榜
+        type: code
+        variables:
+        - value_selector:
+          - iter_scorers
+          - output
+          variable: league_scorers
+      height: 90
+      id: code_scorers_normalize
+      position:
+        x: 1680
+        y: 820
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        error_handle_mode: continue-on-error
+        height: 201
+        is_parallel: false
+        iterator_input_type: array[object]
+        iterator_selector:
+        - code_scorers_normalize
+        - syncTasks
+        output_selector:
+        - code_scorers_done
+        - result
+        output_type: array[string]
+        parallel_nums: 1
+        selected: false
+        start_node_id: iter_scorers_sync_start
+        title: 射手同步迭代
+        type: iteration
+        width: 1400
+      height: 201
+      id: iter_scorers_sync
+      position:
+        x: 1980
+        y: 820
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 1400
+      zIndex: 1
+    - data:
+        desc: ''
+        isInIteration: true
+        selected: false
+        title: ''
+        type: iteration-start
+      draggable: false
+      height: 48
+      id: iter_scorers_sync_start
+      parentId: iter_scorers_sync
+      position:
+        x: 24
+        y: 68
+      selectable: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom-iteration-start
+      width: 44
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 读取射手榜文件
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/scorers.json?ref={{#env.GH_BRANCH#}}'
+        variables: []
+      height: 113
+      id: http_scorers_get
+      parentId: iter_scorers_sync
+      position:
+        x: 128
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import json
+
+
+          def _as_dict(raw):
+              if isinstance(raw, dict):
+                  return raw
+              try:
+                  value = json.loads(raw or "{}")
+              except (TypeError, ValueError):
+                  return {}
+              return value if isinstance(value, dict) else {}
+
+
+          def main(body) -> dict:
+              return {"sha": str(_as_dict(body).get("sha") or "")}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        outputs:
+          sha:
+            children: null
+            type: string
+        selected: false
+        title: 解析射手榜sha
+        type: code
+        variables:
+        - value_selector:
+          - http_scorers_get
+          - body
+          variable: body
+      height: 90
+      id: code_scorers_sha
+      parentId: iter_scorers_sync
+      position:
+        x: 432
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "{{#iter_scorers_sync.item.commitMessage#}}", "content": "{{#iter_scorers_sync.item.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_scorers_sha.sha#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          Content-Type: application/json
+          User-Agent: footballcoin-dify
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 写入射手榜
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/scorers.json'
+        variables: []
+      height: 113
+      id: http_scorers_put
+      parentId: iter_scorers_sync
+      position:
+        x: 736
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          def main() -> dict:
+              return {"result": "ok"}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_scorers_sync
+        outputs:
+          result:
+            children: null
+            type: string
+        selected: false
+        title: 射手写入完成
+        type: code
+        variables: []
+      height: 90
+      id: code_scorers_done
+      parentId: iter_scorers_sync
+      position:
+        x: 1040
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
     - data:
         desc: ''
         outputs:
