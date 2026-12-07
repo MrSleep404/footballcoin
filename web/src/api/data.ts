@@ -9,6 +9,7 @@ import type {
   ScorersFile,
   StandingsFile,
   StandingsSnapshot,
+  StandingsTrendFile,
   StatsFile,
 } from "../types";
 
@@ -88,6 +89,16 @@ export async function loadStandingsHistory(): Promise<StandingsSnapshot[]> {
   return snapshots
     .filter((snapshot): snapshot is StandingsSnapshot => snapshot !== null)
     .sort((a, b) => a.date.localeCompare(b.date));
+}
+
+/** 加载赛季逐轮走势（新方案），文件缺失时返回 null，由调用方回退到每日快照 */
+export async function loadStandingsTrend(): Promise<StandingsTrendFile | null> {
+  try {
+    const file = await fetchJson<StandingsTrendFile>("/standings-season.json");
+    return file.leagues?.length ? file : null;
+  } catch {
+    return null;
+  }
 }
 
 /** 加载全部未来赛程（跨日期拍平），用于夺冠/降级模拟 */

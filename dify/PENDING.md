@@ -53,6 +53,8 @@
 - 新增代码节点 [normalize_scorers.py](./code/normalize_scorers.py)：汇总 6 个赛事的射手响应 → `data/scorers.json`；队名走内置 `TEAM_NAME_ZH`（英文 → 中文），未命中回退英文名。
 - 写入：单文件 `data/scorers.json`，读 sha → PUT 覆盖；`leagues` 为空时不产出写入任务，避免空表覆盖；`RUN_SCORERS` 默认 `false`，需要时再开。
 - 排名走势：`积分榜同步迭代` 写 `data/standings.json` 时顺带归档 `data/standings-history/{北京日期}.json`（只保留 rank/name/points），数据需多天积累。
+- **排名走势（2026-12-07 追加）**：新增按轮次回填整季的走势链（**无开关，默认执行**），用 `GET /v4/competitions/{code}/matches?season={year}` 拉整季赛程，代码节点按 `积分 → 净胜球 → 进球` 逐轮累计，写入 `data/standings-season.json`（紧凑存储：每联赛 `teams` + 每轮 `points`）。固定 6 个赛事、6 次请求，全部走「等待配额」串行；前端优先读该文件，缺失或不足 2 轮时回退每日快照。代码见 [build_standings_trend.py](./code/build_standings_trend.py)。
+  - 原设计用环境变量 `RUN_TREND` 做开关，但 Dify 实例保存该变量时报「Environment variable names must be unique」且删除后无法重建，故去掉开关改为默认执行（每天多 6 次请求，总计 18 次仍合规）。
 - 前端：积分榜页新增「射手」「走势」两个视图；`index.json` 新增 `standingsHistoryDates`。
 - 仓库已内置占位 `data/scorers.json` 与首份快照 `data/standings-history/2026-12-07.json`，供前端联调；真实数据由工作流跑出后覆盖。
 - **限流（429）**：免费版 10 次/分钟；已在 5 个 football-data 请求前各插入「等待配额」代码节点（`FD_PACE_SECONDS`，默认 7 秒），并把射手链改挂在「赛果汇总」之后串行执行，手动运行不要同时勾选多个分支（射手榜已改用 API-Football，不受此限制）。

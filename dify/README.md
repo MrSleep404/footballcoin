@@ -236,11 +236,25 @@ Content-Type: application/json
 - 文件：`data/scorers.json`，单文件整体覆盖；`teamTla` 置空，`crest` 用 API-Football 的 `team.logo`。
 - 站点入口：积分榜页「射手」视图（内含射手榜 / 助攻榜切换，助攻榜按同一批 top 10 的 `assists` 重排）。
 
-### 4.16 积分榜历史快照（三期，排名走势）
+### 4.16 排名走势（三期：赛季逐轮 / 每日快照）
 
-- 「积分榜同步迭代」在写入 `data/standings.json` 时，顺带写一份当日快照 `data/standings-history/{北京日期}.json`。
-- 快照只保留走势所需字段：`{schemaVersion, date, leagues:[{code, table:[{rank, name, points}]}]}`，避免重复存储完整积分榜。
-- 前端：积分榜页「走势」视图读取 `index.json` 的 `standingsHistoryDates`，逐份拉取快照画积分走势；数据需要多天积累才有图可看。
+**主方案：按轮次回填整季（2026-12-07 新增）**
+
+- 开关：**无开关，默认执行**（每天固定 6 次请求，约 42 秒；总请求 18 次仍低于 10 次/分钟）。若当日无可算数据，`汇总走势` 返回 `hasData=false`，不写文件。
+- 节点链：`走势赛事列表`（代码，固定 6 个赛事 + 赛季）→ `走势迭代`（并发 1）→ `等待配额（走势）` → `拉整季赛程`（`GET /v4/competitions/{code}/matches?season={season}`）→ `打包走势` → `汇总走势`（代码）→ `走势是否有数据` → `读取数据目录` → `解析走势 sha` → `走势文件是否已存在` → 覆盖 / 新建 → `走势写入完成`。
+- 计算逻辑：逐场累计胜 3 平 1 负 0，按 `积分 → 净胜球 → 进球` 排序，产出每轮结束后的积分；欧冠联赛阶段同样适用。
+- 队名：代码内置 `TEAM_TLA` / `TEAM_TLA_BY_LEAGUE`（与 `normalize_fixtures.py` 同源），先按英文名识别再用 tla 兜底，未命中回退英文名；不依赖 `standings.json`，避免占位数据污染。
+- 文件：`data/standings-season.json`，按轮次紧凑存储（每联赛一份 `teams` + 每轮 `points` 数组），6 个赛事整季约 50KB。
+- 终点校准：前端读取 `data/standings.json`，用实时积分覆盖最后一轮，避免因官方扣分导致走势终点与「积分」视图不一致。
+- 轮次跳号属正常：西甲等联赛会把部分轮次提前（如第 23 轮提前到 12 月，常见于超级杯档期），football-data 按原轮次记账，因此走势 x 轴可能出现 15 → 23 的跳变，积分数据本身正确。
+- 代码见 [code/build_standings_trend.py](code/build_standings_trend.py)。
+- 请求量：固定 6 次（不看 `COMPETITION_SET`，保证单文件是完整赛季），每个请求前有 7 秒等待。
+
+**兼容方案：每日快照（保留）**
+
+- 「积分榜同步迭代」在写入 `data/standings.json` 时，仍会顺带写一份当日快照 `data/standings-history/{北京日期}.json`。
+- 快照只保留走势所需字段：`{schemaVersion, date, leagues:[{code, table:[{rank, name, points}]}]}`。
+- 前端：优先读 `standings-season.json`；文件缺失或不足 2 轮时，自动回退到 `index.json` 的 `standingsHistoryDates` 逐份拉取每日快照。
 - 写入方式：先 GET `contents/data/standings-history` 目录列表 → `解析快照 sha` 按 `{日期}.json` 匹配 → `快照是否已存在` 分支：存在则带 `sha` PUT 覆盖，不存在则新建（不带 `sha`）。**同日重复运行时文件已存在，漏传 `sha` 会返回 422。**
 - 首次归档：仓库已内置首份快照 `data/standings-history/2026-12-07.json`，后续由工作流每天追加。
 
@@ -249,7 +263,7 @@ Content-Type: application/json
 `football-data.org` 免费版限制 **10 次/分钟**，超过即返回 429。工作流用两层措施规避：
 
 1. **串行**：所有 football-data 请求位于同一条主链上，射手链固定在「赛果汇总」之后执行，不再与联赛迭代并发；手动运行也不要同时勾选多个分支节点。
-2. **节流**：每个 football-data 请求前都有一个「等待配额」代码节点，按环境变量 `FD_PACE_SECONDS`（默认 7 秒，上限 9 秒）`time.sleep` 后再发请求。覆盖 `拉赛程`、`拉积分榜`、`拉赛季（欧冠）`、`拉参考赛程`、`拉赛果` 五个接口（射手榜已改用 API-Football，不在此列）。
+2. **节流**：每个 football-data 请求前都有一个「等待配额」代码节点，按环境变量 `FD_PACE_SECONDS`（默认 7 秒，上限 9 秒）`time.sleep` 后再发请求。覆盖 `拉赛程`、`拉积分榜`、`拉赛季（欧冠）`、`拉参考赛程`、`拉赛果`、`拉整季赛程（走势）` 六个接口（射手榜已改用 API-Football，不在此列）。
 
 单轮请求量与耗时（`RUN_MODE=both`，domestic）：
 
@@ -259,7 +273,8 @@ Content-Type: application/json
 | 拉积分榜（5 联赛） | 5 |
 | 拉参考赛程（CL） | 1 |
 | 拉赛果（近 5 天一次拉完） | 1 |
-| 合计 | 12（约 12 × 7 ≈ 84 秒纯等待） |
+| 走势回填（固定 6 赛事，默认执行） | 6 |
+| 合计 | 18（约 18 × 7 ≈ 126 秒纯等待） |
 
 - 同理，`europe` 与 `all` 也不会超过 10 次/分钟。
 - 若你的代码节点沙箱超时小于 10 秒，`time.sleep` 可能被中断：把 `FD_PACE_SECONDS` 调到 5 左右，或调大 Dify 沙箱的 `CODE_EXECUTION_TIMEOUT`。

@@ -311,3 +311,25 @@ export interface StandingsSnapshot {
   date: string;
   leagues: StandingsSnapshotLeague[];
 }
+
+export interface StandingsTrendRound {
+  round: number;
+  /** 与 teams 下标一一对应；null 表示该队本轮尚未出场 */
+  points: (number | null)[];
+}
+
+export interface StandingsTrendLeague {
+  code: LeagueCode;
+  name: string;
+  /** 球队顺序按最后一轮排名排列 */
+  teams: string[];
+  rounds: StandingsTrendRound[];
+}
+
+export interface StandingsTrendFile {
+  schemaVersion: number;
+  season: number;
+  updatedAt: string;
+  source: string;
+  leagues: StandingsTrendLeague[];
+}

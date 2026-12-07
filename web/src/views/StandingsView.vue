@@ -1,7 +1,7 @@
 ﻿<script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory } from "../api/data";
+import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory, loadStandingsTrend } from "../api/data";
 import type {
   FixtureMatch,
   LeagueCode,
@@ -10,6 +10,7 @@ import type {
   StandingsFile,
   StandingsLeague,
   StandingsSnapshot,
+  StandingsTrendFile,
 } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
 import BracketBoard from "../components/BracketBoard.vue";
@@ -46,6 +47,7 @@ const fixturesLoading = ref(false);
 const scorers = ref<ScorersFile | null>(null);
 const scorersLoading = ref(false);
 const history = ref<StandingsSnapshot[] | null>(null);
+const seasonTrend = ref<StandingsTrendFile | null>(null);
 const historyLoading = ref(false);
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
@@ -140,8 +142,15 @@ async function ensureHistory() {
   if (history.value || historyLoading.value) return;
   historyLoading.value = true;
   try {
-    history.value = await loadStandingsHistory();
+    // 赛季逐轮文件优先；缺失时回退到每日快照，两者都不影响页面其他视图
+    const [trend, snapshots] = await Promise.all([
+      loadStandingsTrend(),
+      loadStandingsHistory().catch(() => [] as StandingsSnapshot[]),
+    ]);
+    seasonTrend.value = trend;
+    history.value = snapshots;
   } catch {
+    seasonTrend.value = null;
     history.value = [];
   } finally {
     historyLoading.value = false;
@@ -274,7 +283,14 @@ onMounted(() => {
 
       <ScorersBoard v-else-if="SHOW_SCORERS && view === 'scorers' && current" :scorers="activeScorers" :loading="scorersLoading" />
 
-      <TrendBoard v-else-if="view === 'trend' && current" :league="current.code" :history="history" :loading="historyLoading" />
+      <TrendBoard
+        v-else-if="view === 'trend' && current"
+        :league="current.code"
+        :history="history"
+        :season="seasonTrend"
+        :latest="current.table"
+        :loading="historyLoading"
+      />
 
       <section
         v-else-if="current"

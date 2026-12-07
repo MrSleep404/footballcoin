@@ -1,11 +1,15 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { LeagueCode, StandingsSnapshot } from "../types";
+import type { LeagueCode, StandingsSnapshot, StandingsTrendFile } from "../types";
 import { monthDayLabel } from "../utils/format";
 
 const props = defineProps<{
   league: LeagueCode;
   history: StandingsSnapshot[] | null;
+  /** 赛季逐轮走势（优先使用），缺失时回退到每日快照 */
+  season: StandingsTrendFile | null;
+  /** 实时积分榜，用于校准最后一轮 */
+  latest: { name: string; points: number }[] | null;
   loading: boolean;
 }>();
 
@@ -34,6 +38,13 @@ interface Series {
   color: string;
 }
 
+interface Dataset {
+  labels: string[];
+  series: Series[];
+  xStart: string;
+  xEnd: string;
+}
+
 const W = 720;
 const H = 360;
 const PAD_L = 44;
@@ -41,9 +52,34 @@ const PAD_R = 118;
 const PAD_T = 18;
 const PAD_B = 30;
 
-const chart = computed(() => {
+function lastValue(points: (number | null)[]): number {
+  for (let i = points.length - 1; i >= 0; i -= 1) {
+    if (points[i] !== null) return points[i] as number;
+  }
+  return 0;
+}
+
+/** 按轮次的整季数据 */
+function seasonDataset(): Dataset | null {
+  const leagueTrend = props.season?.leagues.find((item) => item.code === props.league);
+  if (!leagueTrend || leagueTrend.rounds.length < 2) return null;
+  const rounds = leagueTrend.rounds;
+  const labels = rounds.map((round) => `第${round.round}轮`);
+  // 反算不包含官方扣分，最后一轮用实时积分榜覆盖，保证与「积分」视图一致
+  const latestByName = new Map((props.latest ?? []).map((row) => [row.name, row.points]));
+  const series: Series[] = leagueTrend.teams.map((name, index) => {
+    const points = rounds.map((round) => round.points[index] ?? null);
+    const actual = latestByName.get(name);
+    if (actual !== undefined) points[points.length - 1] = actual;
+    return { name, points, color: PALETTE[index % PALETTE.length] };
+  });
+  return { labels, series, xStart: labels[0], xEnd: labels[labels.length - 1] };
+}
+
+/** 旧方案：按日期的积分榜快照 */
+function snapshotDataset(): Dataset {
   const snapshots = props.history ?? [];
-  const dates = snapshots.map((snapshot) => snapshot.date);
+  const labels = snapshots.map((snapshot) => snapshot.date);
   const tables = snapshots.map(
     (snapshot) => snapshot.leagues.find((league) => league.code === props.league)?.table ?? [],
   );
@@ -60,29 +96,37 @@ const chart = computed(() => {
     }
   }
 
-  // 按最近一期积分降序，仅保留至少两个快照出现的球队
-  const series: Series[] = order
-    .map((name, index) => ({
-      name,
-      points: byName.get(name)!,
-      color: PALETTE[index % PALETTE.length],
-    }))
+  const series: Series[] = order.map((name, index) => ({
+    name,
+    points: byName.get(name)!,
+    color: PALETTE[index % PALETTE.length],
+  }));
+  return {
+    labels,
+    series,
+    xStart: labels.length ? monthDayLabel(labels[0]) : "",
+    xEnd: labels.length ? monthDayLabel(labels[labels.length - 1]) : "",
+  };
+}
+
+const chart = computed(() => {
+  const dataset = seasonDataset() ?? snapshotDataset();
+  const labels = dataset.labels;
+
+  // 仅保留至少两个数据点的球队，按最近一期积分降序
+  const series = dataset.series
     .filter((item) => item.points.filter((value) => value !== null).length >= 2)
-    .sort((a, b) => {
-      const la = a.points[a.points.length - 1] ?? 0;
-      const lb = b.points[b.points.length - 1] ?? 0;
-      return lb - la;
-    });
+    .sort((a, b) => lastValue(b.points) - lastValue(a.points));
 
   const allPoints = series.flatMap((item) => item.points.filter((value): value is number => value !== null));
-  const minP = Math.min(...allPoints);
-  const maxP = Math.max(...allPoints);
+  const minP = allPoints.length ? Math.min(...allPoints) : 0;
+  const maxP = allPoints.length ? Math.max(...allPoints) : 0;
   const span = maxP - minP || 1;
 
   const plotW = W - PAD_L - PAD_R;
   const plotH = H - PAD_T - PAD_B;
 
-  const xAt = (i: number) => PAD_L + (i / Math.max(dates.length - 1, 1)) * plotW;
+  const xAt = (i: number) => PAD_L + (i / Math.max(labels.length - 1, 1)) * plotW;
   const yAt = (points: number) => PAD_T + (1 - (points - minP) / span) * plotH;
 
   // 把每个序列拆成连续片段（缺失处断开）
@@ -109,20 +153,35 @@ const chart = computed(() => {
 
   const yTicks = [maxP, minP + (maxP - minP) / 2, minP];
 
-  return { dates, series, segments, minP, maxP, yTicks, plotW, plotH, xAt, yAt };
+  return {
+    series,
+    segments,
+    minP,
+    maxP,
+    yTicks,
+    plotH,
+    xAt,
+    yAt,
+    xStart: dataset.xStart,
+    xEnd: dataset.xEnd,
+  };
 });
+
+const hasData = computed(() => chart.value.series.length > 0);
 </script>
 
 <template>
   <div class="trend">
     <p v-if="loading" class="empty">加载中…</p>
-    <p v-else-if="!history || history.length < 2" class="empty">
-      排名走势需要积累多期积分榜历史快照，目前{{ history && history.length > 0 ? "仅 1 期" : "暂无快照" }}，还画不出走势。
+    <p v-else-if="!hasData" class="empty">
+      排名走势需要至少 2 轮已完赛数据；工作流回填赛季走势（RUN_TREND=true）后即可查看整季逐轮变化。
     </p>
 
     <section v-else class="card chart-card">
       <h2>积分走势</h2>
-      <p class="sub">各队累计积分随时间变化，右侧标签按最近一期积分从高到低排序。</p>
+      <p class="sub">
+        各队累计积分逐轮变化，右侧标签按最近一期积分从高到低排序；按轮次排序，个别联赛存在提前进行的场次（如西甲第 23 轮提前到 12 月），轮次可能跳号。
+      </p>
       <div class="chart-wrap">
         <svg :viewBox="`0 0 ${W} ${H}`" role="img" aria-label="积分走势图">
           <g class="grid">
@@ -142,7 +201,7 @@ const chart = computed(() => {
               class="tick"
               text-anchor="end"
             >
-              {{ tick }}
+              {{ Math.round(tick) }}
             </text>
           </g>
 
@@ -169,8 +228,8 @@ const chart = computed(() => {
           </g>
 
           <g class="x-labels">
-            <text :x="PAD_L" :y="H - 8" class="tick" text-anchor="start">{{ monthDayLabel(chart.dates[0]) }}</text>
-            <text :x="W - PAD_R" :y="H - 8" class="tick" text-anchor="end">{{ monthDayLabel(chart.dates[chart.dates.length - 1]) }}</text>
+            <text :x="PAD_L" :y="H - 8" class="tick" text-anchor="start">{{ chart.xStart }}</text>
+            <text :x="W - PAD_R" :y="H - 8" class="tick" text-anchor="end">{{ chart.xEnd }}</text>
           </g>
         </svg>
       </div>
