@@ -104,14 +104,27 @@ function argmax(prob) {
       : "draw";
 }
 
+// id 形如 PL-2026-12-05-MUN-COV，去掉日期段得到「联赛+队名」键，用于跨天比赛兜底匹配
+function stripDate(id) {
+  const parts = String(id).split("-");
+  return [parts[0], ...parts.slice(4)].join("-");
+}
+
+// 全局预测索引：跨日期文件收集，先按 id 精确匹配，失败再按「联赛+队名」兜底
+const matchById = new Map();
+const matchByTeam = new Map();
+for (const date of dates) {
+  const day = readJson(join(MATCH_DIR, `${date}.json`));
+  for (const match of day.matches) {
+    matchById.set(match.id, match);
+    matchByTeam.set(stripDate(match.id), match);
+  }
+}
+
 for (const date of resultDates) {
-  const matchFile = join(MATCH_DIR, `${date}.json`);
-  if (!existsSync(matchFile)) continue;
-  const day = readJson(matchFile);
-  const byId = new Map(day.matches.map((match) => [match.id, match]));
   const resultFile = readJson(join(RESULT_DIR, `${date}.json`));
   for (const result of resultFile.results) {
-    const match = byId.get(result.id);
+    const match = matchById.get(result.id) || matchByTeam.get(stripDate(result.id));
     if (!match) continue;
     const prediction = match.prediction;
     const outcomeHit = prediction.pick === result.outcome ? 1 : 0;

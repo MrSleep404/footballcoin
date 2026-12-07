@@ -35,12 +35,22 @@ for (const code of Object.keys(standings.leagues)) {
   leagueAvg.set(code, played ? gf / played : 1.35);
 }
 
+// id 形如 PL-2026-12-05-MUN-COV，去掉日期段得到「联赛+队名」键，用于跨天比赛兜底匹配
+const stripDate = (id) => {
+  const parts = String(id).split("-");
+  return [parts[0], ...parts.slice(4)].join("-");
+};
+
 // 赛果
 const resultMap = new Map();
+const resultByTeam = new Map();
 if (fs.existsSync(RESULT_DIR)) {
   for (const f of fs.readdirSync(RESULT_DIR).filter((x) => x.endsWith(".json"))) {
     const j = JSON.parse(fs.readFileSync(path.join(RESULT_DIR, f), "utf8"));
-    for (const r of j.results || []) resultMap.set(r.id, r);
+    for (const r of j.results || []) {
+      resultMap.set(r.id, r);
+      resultByTeam.set(stripDate(r.id), r);
+    }
   }
 }
 
@@ -181,7 +191,7 @@ for (const { match: m, generatedAt } of byId.values()) {
   const raw = predict(m);
   if (!raw) continue;
   const f = { ...raw, ...calibrate(raw) };
-  const result = resultMap.get(m.id);
+  const result = resultMap.get(m.id) || resultByTeam.get(stripDate(m.id));
   const actual = result ? outcomeOf(result) : "";
   const top = Math.max(f.home, f.draw, f.away);
   const margin = top - f.draw;
