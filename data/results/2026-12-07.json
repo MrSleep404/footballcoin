@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T09:50:34+08:00",
+  "source": "football-data.org",
+  "count": 8,
+  "results": [
+    {
+      "id": "BL1-2026-12-07-ELV-VFB",
+      "league": "BL1",
+      "homeGoals": 5,
+      "awayGoals": 2,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "FL1-2026-12-07-MAR-NIC",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "FL1-2026-12-07-REN-BRE",
+      "league": "FL1",
+      "homeGoals": 4,
+      "awayGoals": 3,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "PD-2026-12-07-ATL-BET",
+      "league": "PD",
+      "homeGoals": 5,
+      "awayGoals": 6,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "PD-2026-12-07-GET-VAL",
+      "league": "PD",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "PL-2026-12-07-TOT-ARS",
+      "league": "PL",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "SA-2026-12-07-JUV-UDI",
+      "league": "SA",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    },
+    {
+      "id": "SA-2026-12-07-MIL-PAR",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-07T09:50:34+08:00"
+    }
+  ]
+}
