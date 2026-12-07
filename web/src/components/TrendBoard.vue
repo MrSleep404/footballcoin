@@ -1,15 +1,22 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
+import * as echarts from "echarts/core";
+import { LineChart } from "echarts/charts";
+import { DataZoomComponent, GridComponent, LegendComponent, TooltipComponent } from "echarts/components";
+import { CanvasRenderer } from "echarts/renderers";
+import type { EChartsCoreOption } from "echarts/core";
 import type { LeagueCode, StandingsSnapshot, StandingsTrendFile } from "../types";
 import { monthDayLabel } from "../utils/format";
+
+echarts.use([LineChart, GridComponent, TooltipComponent, DataZoomComponent, LegendComponent, CanvasRenderer]);
 
 const props = defineProps<{
   league: LeagueCode;
   history: StandingsSnapshot[] | null;
   /** 赛季逐轮走势（优先使用），缺失时回退到每日快照 */
   season: StandingsTrendFile | null;
-  /** 实时积分榜，用于校准最后一轮 */
-  latest: { name: string; points: number }[] | null;
+  /** 实时积分榜，用于校准最后一轮的名次 */
+  latest: { rank: number; name: string; points: number }[] | null;
   loading: boolean;
 }>();
 
@@ -30,10 +37,15 @@ const PALETTE = [
   "#eab308",
   "#14b8a6",
   "#fb7185",
+  "#60a5fa",
+  "#c084fc",
+  "#4ade80",
+  "#fbbf24",
 ];
 
 interface Series {
   name: string;
+  ranks: (number | null)[];
   points: (number | null)[];
   color: string;
 }
@@ -41,22 +53,13 @@ interface Series {
 interface Dataset {
   labels: string[];
   series: Series[];
-  xStart: string;
-  xEnd: string;
 }
 
-const W = 720;
-const H = 360;
-const PAD_L = 44;
-const PAD_R = 118;
-const PAD_T = 18;
-const PAD_B = 30;
-
-function lastValue(points: (number | null)[]): number {
-  for (let i = points.length - 1; i >= 0; i -= 1) {
-    if (points[i] !== null) return points[i] as number;
+function lastValue(values: (number | null)[]): number {
+  for (let i = values.length - 1; i >= 0; i -= 1) {
+    if (values[i] !== null) return values[i] as number;
   }
-  return 0;
+  return Number.MAX_SAFE_INTEGER;
 }
 
 /** 按轮次的整季数据 */
@@ -65,174 +68,250 @@ function seasonDataset(): Dataset | null {
   if (!leagueTrend || leagueTrend.rounds.length < 2) return null;
   const rounds = leagueTrend.rounds;
   const labels = rounds.map((round) => `第${round.round}轮`);
-  // 反算不包含官方扣分，最后一轮用实时积分榜覆盖，保证与「积分」视图一致
-  const latestByName = new Map((props.latest ?? []).map((row) => [row.name, row.points]));
-  const series: Series[] = leagueTrend.teams.map((name, index) => {
-    const points = rounds.map((round) => round.points[index] ?? null);
-    const actual = latestByName.get(name);
-    if (actual !== undefined) points[points.length - 1] = actual;
-    return { name, points, color: PALETTE[index % PALETTE.length] };
+
+  // 每轮按积分降序排名；同分时用最后一轮的球队顺序（含净胜球）兜底
+  const ranksByRound = rounds.map((round) => {
+    const entries = leagueTrend.teams
+      .map((_, index) => ({ index, points: round.points[index] }))
+      .filter((item) => item.points !== null);
+    entries.sort((a, b) => (b.points as number) - (a.points as number) || a.index - b.index);
+    const ranks: (number | null)[] = leagueTrend.teams.map(() => null);
+    entries.forEach((item, i) => {
+      ranks[item.index] = i + 1;
+    });
+    return ranks;
   });
-  return { labels, series, xStart: labels[0], xEnd: labels[labels.length - 1] };
+
+  // 反算不包含官方扣分，最后一轮用实时积分榜的名次覆盖，保证与「积分」视图一致
+  const latestRank = new Map((props.latest ?? []).map((row) => [row.name, row.rank]));
+  const lastRound = ranksByRound.length - 1;
+  leagueTrend.teams.forEach((name, index) => {
+    const actual = latestRank.get(name);
+    if (actual !== undefined) ranksByRound[lastRound][index] = actual;
+  });
+
+  const series: Series[] = leagueTrend.teams.map((name, index) => ({
+    name,
+    ranks: ranksByRound.map((ranks) => ranks[index]),
+    points: rounds.map((round) => round.points[index] ?? null),
+    color: PALETTE[index % PALETTE.length],
+  }));
+  return { labels, series };
 }
 
 /** 旧方案：按日期的积分榜快照 */
 function snapshotDataset(): Dataset {
   const snapshots = props.history ?? [];
-  const labels = snapshots.map((snapshot) => snapshot.date);
+  const labels = snapshots.map((snapshot) => monthDayLabel(snapshot.date));
   const tables = snapshots.map(
     (snapshot) => snapshot.leagues.find((league) => league.code === props.league)?.table ?? [],
   );
 
-  const byName = new Map<string, (number | null)[]>();
+  const byName = new Map<string, { ranks: (number | null)[]; points: (number | null)[] }>();
   const order: string[] = [];
   for (let i = 0; i < tables.length; i += 1) {
     for (const row of tables[i]) {
       if (!byName.has(row.name)) {
-        byName.set(row.name, new Array(tables.length).fill(null));
+        byName.set(row.name, {
+          ranks: new Array(tables.length).fill(null),
+          points: new Array(tables.length).fill(null),
+        });
         order.push(row.name);
       }
-      byName.get(row.name)![i] = row.points;
+      const entry = byName.get(row.name)!;
+      entry.ranks[i] = row.rank;
+      entry.points[i] = row.points;
     }
   }
 
   const series: Series[] = order.map((name, index) => ({
     name,
-    points: byName.get(name)!,
+    ranks: byName.get(name)!.ranks,
+    points: byName.get(name)!.points,
     color: PALETTE[index % PALETTE.length],
   }));
-  return {
-    labels,
-    series,
-    xStart: labels.length ? monthDayLabel(labels[0]) : "",
-    xEnd: labels.length ? monthDayLabel(labels[labels.length - 1]) : "",
-  };
+  return { labels, series };
 }
 
-const chart = computed(() => {
+const chartData = computed(() => {
   const dataset = seasonDataset() ?? snapshotDataset();
-  const labels = dataset.labels;
-
-  // 仅保留至少两个数据点的球队，按最近一期积分降序
+  // 仅保留至少两个名次数据点的球队，按最近一轮名次排序（靠前的先画）
   const series = dataset.series
-    .filter((item) => item.points.filter((value) => value !== null).length >= 2)
-    .sort((a, b) => lastValue(b.points) - lastValue(a.points));
-
-  const allPoints = series.flatMap((item) => item.points.filter((value): value is number => value !== null));
-  const minP = allPoints.length ? Math.min(...allPoints) : 0;
-  const maxP = allPoints.length ? Math.max(...allPoints) : 0;
-  const span = maxP - minP || 1;
-
-  const plotW = W - PAD_L - PAD_R;
-  const plotH = H - PAD_T - PAD_B;
-
-  const xAt = (i: number) => PAD_L + (i / Math.max(labels.length - 1, 1)) * plotW;
-  const yAt = (points: number) => PAD_T + (1 - (points - minP) / span) * plotH;
-
-  // 把每个序列拆成连续片段（缺失处断开）
-  const segments = series.map((item) => {
-    const segs: { d: string; color: string; lastX: number; lastY: number }[] = [];
-    let current: { x: number; y: number }[] = [];
-    const flush = () => {
-      if (current.length >= 2) {
-        const d = current.map((pt, idx) => `${idx === 0 ? "M" : "L"}${pt.x.toFixed(1)},${pt.y.toFixed(1)}`).join("");
-        segs.push({ d, color: item.color, lastX: current[current.length - 1].x, lastY: current[current.length - 1].y });
-      }
-      current = [];
-    };
-    item.points.forEach((value, i) => {
-      if (value === null) {
-        flush();
-      } else {
-        current.push({ x: xAt(i), y: yAt(value) });
-      }
-    });
-    flush();
-    return segs;
-  });
-
-  const yTicks = [maxP, minP + (maxP - minP) / 2, minP];
-
-  return {
-    series,
-    segments,
-    minP,
-    maxP,
-    yTicks,
-    plotH,
-    xAt,
-    yAt,
-    xStart: dataset.xStart,
-    xEnd: dataset.xEnd,
-  };
+    .filter((item) => item.ranks.filter((value) => value !== null).length >= 2)
+    .sort((a, b) => lastValue(a.ranks) - lastValue(b.ranks));
+  const teamCount = Math.max(
+    ...series.map((item) => Math.max(...item.ranks.filter((v): v is number => v !== null), 1)),
+    1,
+  );
+  return { labels: dataset.labels, series, teamCount };
 });
 
-const hasData = computed(() => chart.value.series.length > 0);
+const hasData = computed(() => chartData.value.series.length > 0);
+
+function formatTooltip(params: unknown): string {
+  const list = (Array.isArray(params) ? params : [params]) as {
+    axisValueLabel?: string;
+    seriesName?: string;
+    value?: number | null;
+    color?: string;
+    data?: { points?: number | null };
+  }[];
+  const rows = list
+    .filter((item) => item && item.value !== null && item.value !== undefined)
+    .sort((a, b) => Number(a.value) - Number(b.value));
+  const title = list[0]?.axisValueLabel ?? "";
+  const body = rows
+    .map((item) => {
+      const points = item.data?.points;
+      const suffix = points === null || points === undefined ? "" : ` <span style="color:#8b93a7">${points}分</span>`;
+      return (
+        `<div style="display:flex;justify-content:space-between;gap:14px;padding:1px 0;">` +
+        `<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${item.color};margin-right:6px;"></i>${item.seriesName}</span>` +
+        `<b style="font-variant-numeric:tabular-nums;">第${item.value}名</b>${suffix}</div>`
+      );
+    })
+    .join("");
+  return `<div style="min-width:170px"><div style="margin-bottom:6px;font-weight:600;">${title}</div>${body}</div>`;
+}
+
+const option = computed<EChartsCoreOption>(() => {
+  const { labels, series } = chartData.value;
+  const dense = labels.length > 16;
+  return {
+    animationDuration: 250,
+    grid: {
+      left: 6,
+      right: 16,
+      top: 44,
+      bottom: dense ? 64 : 48,
+      containLabel: true,
+    },
+    legend: {
+      type: "scroll",
+      top: 0,
+      left: 0,
+      right: 0,
+      icon: "roundRect",
+      itemWidth: 10,
+      itemHeight: 4,
+      itemGap: 10,
+      textStyle: { fontSize: 10, color: "#8b93a7" },
+      inactiveColor: "#3a4152",
+      pageIconColor: "#8b93a7",
+      pageIconSize: 9,
+      pageTextStyle: { fontSize: 9, color: "#8b93a7" },
+    },
+    tooltip: {
+      trigger: "axis",
+      confine: true,
+      backgroundColor: "rgba(15, 20, 32, 0.94)",
+      borderWidth: 0,
+      padding: [10, 12],
+      textStyle: { color: "#e5e7eb", fontSize: 12 },
+      extraCssText: "max-height:260px;overflow:auto;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35);",
+      formatter: formatTooltip,
+      axisPointer: { type: "line", lineStyle: { color: "rgba(148,163,184,.45)", width: 1 } },
+    },
+    xAxis: {
+      type: "category",
+      data: labels,
+      boundaryGap: false,
+      axisLine: { lineStyle: { color: "rgba(148,163,184,.25)" } },
+      axisTick: { show: false },
+      axisLabel: {
+        interval: 0,
+        rotate: dense ? 45 : 0,
+        fontSize: 10,
+        color: "#8b93a7",
+        margin: 10,
+      },
+    },
+    yAxis: {
+      type: "value",
+      inverse: true,
+      min: 1,
+      max: chartData.value.teamCount,
+      minInterval: 1,
+      splitLine: { lineStyle: { color: "rgba(148,163,184,.12)" } },
+      axisLabel: { fontSize: 10, color: "#8b93a7", formatter: "{value}" },
+    },
+    dataZoom: [
+      { type: "inside", xAxisIndex: 0, zoomOnMouseWheel: true, moveOnMouseMove: true, moveOnMouseWheel: false },
+      {
+        type: "slider",
+        xAxisIndex: 0,
+        height: 16,
+        bottom: 6,
+        borderColor: "transparent",
+        backgroundColor: "rgba(148,163,184,.08)",
+        fillerColor: "rgba(79,140,255,.16)",
+        handleStyle: { color: "#4f8cff" },
+        moveHandleSize: 0,
+        textStyle: { color: "#8b93a7", fontSize: 9 },
+        dataBackground: {
+          lineStyle: { color: "rgba(148,163,184,.35)", opacity: 0.4 },
+          areaStyle: { color: "rgba(148,163,184,.12)", opacity: 0.3 },
+        },
+      },
+    ],
+    series: series.map((item) => ({
+      name: item.name,
+      type: "line",
+      data: item.ranks.map((rank, index) => (rank === null ? null : { value: rank, points: item.points[index] })),
+      showSymbol: false,
+      symbol: "circle",
+      symbolSize: 6,
+      connectNulls: false,
+      lineStyle: { width: 1.6, color: item.color },
+      itemStyle: { color: item.color },
+      emphasis: { focus: "series", lineStyle: { width: 3 } },
+    })),
+  } as EChartsCoreOption;
+});
+
+const el = ref<HTMLDivElement | null>(null);
+let chart: ReturnType<typeof echarts.init> | null = null;
+let observer: ResizeObserver | null = null;
+
+function render() {
+  if (!el.value) return;
+  if (!chart) {
+    chart = echarts.init(el.value, undefined, { renderer: "canvas" });
+    observer = new ResizeObserver(() => chart?.resize());
+    observer.observe(el.value);
+  }
+  chart.setOption(option.value, true);
+}
+
+watch(
+  [option, hasData],
+  () => {
+    void nextTick(render);
+  },
+  { immediate: true },
+);
+
+onBeforeUnmount(() => {
+  observer?.disconnect();
+  chart?.dispose();
+  chart = null;
+});
 </script>
 
 <template>
   <div class="trend">
     <p v-if="loading" class="empty">加载中…</p>
     <p v-else-if="!hasData" class="empty">
-      排名走势需要至少 2 轮已完赛数据；工作流回填赛季走势（RUN_TREND=true）后即可查看整季逐轮变化。
+      排名走势需要至少 2 轮已完赛数据；工作流回填赛季走势后即可查看整季逐轮变化。
     </p>
 
     <section v-else class="card chart-card">
-      <h2>积分走势</h2>
+      <h2>排名走势</h2>
       <p class="sub">
-        各队累计积分逐轮变化，右侧标签按最近一期积分从高到低排序；按轮次排序，个别联赛存在提前进行的场次（如西甲第 23 轮提前到 12 月），轮次可能跳号。
+        纵轴为联赛名次（越靠上名次越高），按轮次排序；个别联赛存在提前进行的场次（如西甲第 23 轮提前到 12 月），轮次可能跳号。
       </p>
-      <div class="chart-wrap">
-        <svg :viewBox="`0 0 ${W} ${H}`" role="img" aria-label="积分走势图">
-          <g class="grid">
-            <line
-              v-for="tick in chart.yTicks"
-              :key="`y${tick}`"
-              :x1="PAD_L"
-              :x2="W - PAD_R"
-              :y1="chart.yAt(tick)"
-              :y2="chart.yAt(tick)"
-            />
-            <text
-              v-for="tick in chart.yTicks"
-              :key="`yt${tick}`"
-              :x="PAD_L - 8"
-              :y="chart.yAt(tick) + 4"
-              class="tick"
-              text-anchor="end"
-            >
-              {{ Math.round(tick) }}
-            </text>
-          </g>
-
-          <g v-for="(segs, i) in chart.segments" :key="chart.series[i].name">
-            <path
-              v-for="(seg, j) in segs"
-              :key="j"
-              :d="seg.d"
-              :stroke="seg.color"
-              fill="none"
-              stroke-width="1.6"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-            />
-            <text
-              v-if="segs.length"
-              :x="segs[segs.length - 1].lastX + 6"
-              :y="segs[segs.length - 1].lastY + 3.5"
-              class="label"
-              :fill="chart.series[i].color"
-            >
-              {{ chart.series[i].name }}
-            </text>
-          </g>
-
-          <g class="x-labels">
-            <text :x="PAD_L" :y="H - 8" class="tick" text-anchor="start">{{ chart.xStart }}</text>
-            <text :x="W - PAD_R" :y="H - 8" class="tick" text-anchor="end">{{ chart.xEnd }}</text>
-          </g>
-        </svg>
-      </div>
+      <div ref="el" class="chart" />
+      <p class="hint">上方图例可切换球队显示，悬停线条会高亮该队；滚轮或双指缩放、拖动平移，悬停查看该轮全部球队的名次与积分。</p>
     </section>
   </div>
 </template>
@@ -250,7 +329,7 @@ const hasData = computed(() => chart.value.series.length > 0);
 }
 
 .chart-card {
-  padding: 16px 18px 18px;
+  padding: 16px 18px 12px;
 }
 
 .chart-card h2 {
@@ -263,35 +342,30 @@ const hasData = computed(() => chart.value.series.length > 0);
 }
 
 .sub {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   color: var(--text-dim);
   font-size: 12px;
+  line-height: 1.6;
 }
 
-.chart-wrap {
+.chart {
   width: 100%;
-  overflow-x: auto;
+  height: 400px;
 }
 
-svg {
-  display: block;
-  width: 100%;
-  min-width: 640px;
-  height: auto;
-}
-
-.grid line {
-  stroke: var(--border);
-  stroke-width: 1;
-}
-
-.tick {
-  font-size: 10px;
-  fill: var(--text-dim);
-}
-
-.label {
+.hint {
+  margin-top: 4px;
+  color: var(--text-dim);
   font-size: 11px;
-  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .chart-card {
+    padding: 14px 12px 8px;
+  }
+
+  .chart {
+    height: 320px;
+  }
 }
 </style>

@@ -1,5 +1,5 @@
 ﻿<script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, defineAsyncComponent, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory, loadStandingsTrend } from "../api/data";
 import type {
@@ -20,7 +20,9 @@ import SimulationBoard from "../components/SimulationBoard.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
 import TeamCrest from "../components/TeamCrest.vue";
-import TrendBoard from "../components/TrendBoard.vue";
+
+// 走势图依赖 ECharts，切到「走势」时才加载，避免影响积分榜首屏
+const TrendBoard = defineAsyncComponent(() => import("../components/TrendBoard.vue"));
 
 const route = useRoute();
 
