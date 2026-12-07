@@ -422,6 +422,15 @@ const displayName = (name: string) => {
     margin-right: auto;
   }
 
+  /* 让「时间」始终靠最右、标签排在时间左侧，避免标签有无导致时间列垂直错位 */
+  .side .tag {
+    order: 1;
+  }
+
+  .side .time {
+    order: 2;
+  }
+
   .team {
     gap: 6px;
   }

@@ -11,6 +11,12 @@ const LEAGUE_ORDER: LeagueCode[] = ["PL", "PD", "SA", "BL1", "FL1", "CL"];
 const stats = ref<StatsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
+const tab = ref<"accuracy" | "review">("accuracy");
+
+function formatBrier(value: number | undefined): string {
+  if (value === undefined || !Number.isFinite(value)) return "—";
+  return value.toFixed(3);
+}
 
 const rows = computed<LeagueStats[]>(() => {
   const byLeague = new Map((stats.value?.byLeague ?? []).map((item) => [item.league, item]));
@@ -73,77 +79,166 @@ onMounted(() => {
     />
 
     <template v-else>
-      <p v-if="stats.overall.total === 0" class="empty-hint">
-        目前还没有已结算的比赛，下方按联赛列出累计口径（含欧冠），赛果回填后自动更新。
-      </p>
-      <div class="cards">
-        <section class="card kpi">
-          <span class="label">已统计场次</span>
-          <strong class="value numeric">{{ stats.overall.total }}</strong>
-          <span class="sub">场</span>
-        </section>
-        <section class="card kpi">
-          <span class="label">胜负平命中率</span>
-          <strong class="value numeric accent">{{ stats.overall.outcomeRate }}<small>%</small></strong>
-          <span class="sub numeric">{{ stats.overall.outcomeHit }} / {{ stats.overall.total }}</span>
-          <span v-if="stats.overall.marketTotal" class="compare numeric">
-            市场基准 {{ stats.overall.marketOutcomeRate }}%（{{ stats.overall.marketOutcomeHit }} /
-            {{ stats.overall.marketTotal }}）
-          </span>
-          <span class="track" aria-hidden="true">
-            <i :style="{ width: `${stats.overall.outcomeRate}%` }"></i>
-          </span>
-        </section>
-        <section class="card kpi">
-          <span class="label">比分命中率</span>
-          <strong class="value numeric">{{ stats.overall.scoreRate }}<small>%</small></strong>
-          <span class="sub numeric">{{ stats.overall.scoreHit }} / {{ stats.overall.total }}</span>
-          <span class="track dim" aria-hidden="true">
-            <i :style="{ width: `${stats.overall.scoreRate}%` }"></i>
-          </span>
-        </section>
+      <div class="switch" role="tablist" aria-label="统计视图">
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: tab === 'accuracy' }"
+          :aria-selected="tab === 'accuracy'"
+          @click="tab = 'accuracy'"
+        >
+          命中率
+        </button>
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: tab === 'review' }"
+          :aria-selected="tab === 'review'"
+          @click="tab = 'review'"
+        >
+          复盘
+        </button>
       </div>
 
-      <section class="card table-card">
-        <h2>分联赛统计</h2>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">联赛</th>
-                <th scope="col">场次</th>
-                <th scope="col">胜负平命中</th>
-                <th scope="col">胜负平命中率</th>
-                <th scope="col">市场命中率</th>
-                <th scope="col">比分命中</th>
-                <th scope="col">比分命中率</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="row in rows" :key="row.league">
-                <td>
-                  <span class="league">
-                    <i :style="{ background: LEAGUE_COLOR[row.league] }" aria-hidden="true"></i>
-                    {{ LEAGUE_NAME[row.league] ?? row.league }}
-                  </span>
-                </td>
-                <td class="numeric">{{ row.total }}</td>
-                <td class="numeric">{{ row.outcomeHit }}</td>
-                <td class="numeric strong">{{ row.outcomeRate }}%</td>
-                <td class="numeric market">
-                  <template v-if="row.marketTotal">
-                    {{ row.marketOutcomeRate }}%
-                    <small>{{ row.marketOutcomeHit }} / {{ row.marketTotal }}</small>
-                  </template>
-                  <span v-else class="dash">—</span>
-                </td>
-                <td class="numeric">{{ row.scoreHit }}</td>
-                <td class="numeric">{{ row.scoreRate }}%</td>
-              </tr>
-            </tbody>
-          </table>
+      <template v-if="tab === 'accuracy'">
+        <p v-if="stats.overall.total === 0" class="empty-hint">
+          目前还没有已结算的比赛，下方按联赛列出累计口径（含欧冠），赛果回填后自动更新。
+        </p>
+        <div class="cards">
+          <section class="card kpi">
+            <span class="label">已统计场次</span>
+            <strong class="value numeric">{{ stats.overall.total }}</strong>
+            <span class="sub">场</span>
+          </section>
+          <section class="card kpi">
+            <span class="label">胜负平命中率</span>
+            <strong class="value numeric accent">{{ stats.overall.outcomeRate }}<small>%</small></strong>
+            <span class="sub numeric">{{ stats.overall.outcomeHit }} / {{ stats.overall.total }}</span>
+            <span v-if="stats.overall.marketTotal" class="compare numeric">
+              市场基准 {{ stats.overall.marketOutcomeRate }}%（{{ stats.overall.marketOutcomeHit }} /
+              {{ stats.overall.marketTotal }}）
+            </span>
+            <span class="track" aria-hidden="true">
+              <i :style="{ width: `${stats.overall.outcomeRate}%` }"></i>
+            </span>
+          </section>
+          <section class="card kpi">
+            <span class="label">比分命中率</span>
+            <strong class="value numeric">{{ stats.overall.scoreRate }}<small>%</small></strong>
+            <span class="sub numeric">{{ stats.overall.scoreHit }} / {{ stats.overall.total }}</span>
+            <span class="track dim" aria-hidden="true">
+              <i :style="{ width: `${stats.overall.scoreRate}%` }"></i>
+            </span>
+          </section>
         </div>
-      </section>
+
+        <section class="card table-card">
+          <h2>分联赛统计</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">联赛</th>
+                  <th scope="col">场次</th>
+                  <th scope="col">胜负平命中</th>
+                  <th scope="col">胜负平命中率</th>
+                  <th scope="col">市场命中率</th>
+                  <th scope="col">比分命中</th>
+                  <th scope="col">比分命中率</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="row in rows" :key="row.league">
+                  <td>
+                    <span class="league">
+                      <i :style="{ background: LEAGUE_COLOR[row.league] }" aria-hidden="true"></i>
+                      {{ LEAGUE_NAME[row.league] ?? row.league }}
+                    </span>
+                  </td>
+                  <td class="numeric">{{ row.total }}</td>
+                  <td class="numeric">{{ row.outcomeHit }}</td>
+                  <td class="numeric strong">{{ row.outcomeRate }}%</td>
+                  <td class="numeric market">
+                    <template v-if="row.marketTotal">
+                      {{ row.marketOutcomeRate }}%
+                      <small>{{ row.marketOutcomeHit }} / {{ row.marketTotal }}</small>
+                    </template>
+                    <span v-else class="dash">—</span>
+                  </td>
+                  <td class="numeric">{{ row.scoreHit }}</td>
+                  <td class="numeric">{{ row.scoreRate }}%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </template>
+
+      <template v-else>
+        <p class="review-hint">
+          复盘口径：对每一场有赛果的比赛，分别用「公式（泊松复算 + 温度校准）」「模型预测」「市场去水赔率」三套概率计算命中率与 Brier 分数（0=完美、2=最差，越低越准）。公式仅统计有进失球样本的比赛。
+        </p>
+        <div class="cards">
+          <section class="card kpi">
+            <span class="label">公式命中率</span>
+            <strong class="value numeric">{{ stats.overall.formulaRate ?? 0 }}<small>%</small></strong>
+            <span class="sub numeric">{{ stats.overall.formulaHit ?? 0 }} / {{ stats.overall.formulaTotal ?? 0 }} 场</span>
+            <span class="brier">Brier {{ formatBrier(stats.overall.formulaBrier) }}</span>
+          </section>
+          <section class="card kpi">
+            <span class="label">模型命中率</span>
+            <strong class="value numeric accent">{{ stats.overall.outcomeRate }}<small>%</small></strong>
+            <span class="sub numeric">{{ stats.overall.outcomeHit }} / {{ stats.overall.total }} 场</span>
+            <span class="brier">Brier {{ formatBrier(stats.overall.modelBrier) }}</span>
+          </section>
+          <section class="card kpi">
+            <span class="label">市场命中率</span>
+            <strong class="value numeric">{{ stats.overall.marketOutcomeRate ?? 0 }}<small>%</small></strong>
+            <span class="sub numeric">{{ stats.overall.marketOutcomeHit ?? 0 }} / {{ stats.overall.marketTotal ?? 0 }} 场</span>
+            <span class="brier">Brier {{ formatBrier(stats.overall.marketBrier) }}</span>
+          </section>
+        </div>
+
+        <section class="card table-card">
+          <h2>分联赛复盘</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">联赛</th>
+                  <th scope="col">公式命中</th>
+                  <th scope="col">公式 Brier</th>
+                  <th scope="col">模型命中</th>
+                  <th scope="col">模型 Brier</th>
+                  <th scope="col">市场命中</th>
+                  <th scope="col">市场 Brier</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="row in rows" :key="row.league">
+                  <td>
+                    <span class="league">
+                      <i :style="{ background: LEAGUE_COLOR[row.league] }" aria-hidden="true"></i>
+                      {{ LEAGUE_NAME[row.league] ?? row.league }}
+                    </span>
+                  </td>
+                  <td class="numeric strong">{{ row.formulaRate ?? 0 }}%</td>
+                  <td class="numeric">{{ formatBrier(row.formulaBrier) }}</td>
+                  <td class="numeric strong">{{ row.outcomeRate }}%</td>
+                  <td class="numeric">{{ formatBrier(row.modelBrier) }}</td>
+                  <td class="numeric market">
+                    <template v-if="row.marketTotal">
+                      {{ row.marketOutcomeRate }}%
+                    </template>
+                    <span v-else class="dash">—</span>
+                  </td>
+                  <td class="numeric">{{ formatBrier(row.marketBrier) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </template>
 
       <p class="note">最近更新：{{ formatGeneratedAt(stats.updatedAt) }} / 仅供参考，不构成投注建议。</p>
     </template>
@@ -219,6 +314,54 @@ onMounted(() => {
   margin-top: 3px;
   color: var(--text-muted);
   font-size: 11px;
+}
+
+.switch {
+  display: inline-flex;
+  gap: 2px;
+  margin-bottom: 12px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.switch button {
+  padding: 5px 16px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.switch button:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.switch button.active {
+  background: var(--brand);
+  color: var(--brand-ink);
+}
+
+.brier {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.review-hint {
+  margin-bottom: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 12px;
 }
 
 .track {

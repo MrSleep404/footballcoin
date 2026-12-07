@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { argmax, brier, calibrate, computeLeagueAvg, predict } from "./formula.mjs";
 
 const startedAt = Date.now();
 const SCALE_FILES = 120;
@@ -69,6 +70,10 @@ const index = {
 
 writeFileSync(join(DATA, "index.json"), `${JSON.stringify(index, null, 2)}\n`, "utf8");
 
+// 联赛场均进球先验，供公式概率复算（口径与 formula-review.mjs 一致）
+const standingsPath = join(DATA, "standings.json");
+const leagueAvg = existsSync(standingsPath) ? computeLeagueAvg(readJson(standingsPath)) : new Map();
+
 const overall = {
   total: 0,
   outcomeHit: 0,
@@ -78,6 +83,15 @@ const overall = {
   marketTotal: 0,
   marketOutcomeHit: 0,
   marketOutcomeRate: 0,
+  formulaTotal: 0,
+  formulaHit: 0,
+  formulaRate: 0,
+  formulaBrier: 0,
+  modelBrier: 0,
+  marketBrier: 0,
+  formulaBrierSum: 0,
+  modelBrierSum: 0,
+  marketBrierSum: 0,
 };
 const leagueStats = new Map(
   LEAGUES.map((league) => [
@@ -92,17 +106,18 @@ const leagueStats = new Map(
       marketTotal: 0,
       marketOutcomeHit: 0,
       marketOutcomeRate: 0,
+      formulaTotal: 0,
+      formulaHit: 0,
+      formulaRate: 0,
+      formulaBrier: 0,
+      modelBrier: 0,
+      marketBrier: 0,
+      formulaBrierSum: 0,
+      modelBrierSum: 0,
+      marketBrierSum: 0,
     },
   ]),
 );
-
-function argmax(prob) {
-  return prob.home >= prob.draw && prob.home >= prob.away
-    ? "home"
-    : prob.away >= prob.draw
-      ? "away"
-      : "draw";
-}
 
 // id 形如 PL-2026-12-05-MUN-COV，去掉日期段得到「联赛+队名」键，用于跨天比赛兜底匹配
 function stripDate(id) {
@@ -136,12 +151,31 @@ for (const date of resultDates) {
       [marketProb.home, marketProb.draw, marketProb.away].every((value) => Number.isFinite(value));
     const marketHit = hasMarket && argmax(marketProb) === result.outcome ? 1 : 0;
 
+    // 公式概率：先泊松复算再温度校准，口径与 formula-review.mjs 一致
+    const rawFormula = predict(match, leagueAvg);
+    let formulaHit = 0;
+    let formulaBrierVal = 0;
+    let hasFormula = false;
+    if (rawFormula) {
+      const calibrated = calibrate(rawFormula);
+      formulaHit = argmax(calibrated) === result.outcome ? 1 : 0;
+      formulaBrierVal = brier(calibrated, result.outcome);
+      hasFormula = true;
+    }
+
     overall.total += 1;
     overall.outcomeHit += outcomeHit;
     overall.scoreHit += scoreHit;
+    overall.modelBrierSum += brier(prediction.prob, result.outcome);
     if (hasMarket) {
       overall.marketTotal += 1;
       overall.marketOutcomeHit += marketHit;
+      overall.marketBrierSum += brier(marketProb, result.outcome);
+    }
+    if (hasFormula) {
+      overall.formulaTotal += 1;
+      overall.formulaHit += formulaHit;
+      overall.formulaBrierSum += formulaBrierVal;
     }
 
     const league = leagueStats.get(match.league);
@@ -149,24 +183,38 @@ for (const date of resultDates) {
       league.total += 1;
       league.outcomeHit += outcomeHit;
       league.scoreHit += scoreHit;
+      league.modelBrierSum += brier(prediction.prob, result.outcome);
       if (hasMarket) {
         league.marketTotal += 1;
         league.marketOutcomeHit += marketHit;
+        league.marketBrierSum += brier(marketProb, result.outcome);
+      }
+      if (hasFormula) {
+        league.formulaTotal += 1;
+        league.formulaHit += formulaHit;
+        league.formulaBrierSum += formulaBrierVal;
       }
     }
   }
 }
 
-overall.outcomeRate = rate(overall.outcomeHit, overall.total);
-overall.scoreRate = rate(overall.scoreHit, overall.total);
-overall.marketOutcomeRate = rate(overall.marketOutcomeHit, overall.marketTotal);
+const roundBrier = (value) => Math.round(value * 10000) / 10000;
+function finalizeStats(obj) {
+  obj.outcomeRate = rate(obj.outcomeHit, obj.total);
+  obj.scoreRate = rate(obj.scoreHit, obj.total);
+  obj.marketOutcomeRate = rate(obj.marketOutcomeHit, obj.marketTotal);
+  obj.formulaRate = rate(obj.formulaHit, obj.formulaTotal);
+  obj.formulaBrier = roundBrier(obj.formulaBrierSum / Math.max(obj.formulaTotal, 1));
+  obj.modelBrier = roundBrier(obj.modelBrierSum / Math.max(obj.total, 1));
+  obj.marketBrier = roundBrier(obj.marketBrierSum / Math.max(obj.marketTotal, 1));
+  delete obj.formulaBrierSum;
+  delete obj.modelBrierSum;
+  delete obj.marketBrierSum;
+  return obj;
+}
 
-const byLeague = [...leagueStats.values()].map((league) => ({
-  ...league,
-  outcomeRate: rate(league.outcomeHit, league.total),
-  scoreRate: rate(league.scoreHit, league.total),
-  marketOutcomeRate: rate(league.marketOutcomeHit, league.marketTotal),
-}));
+finalizeStats(overall);
+const byLeague = [...leagueStats.values()].map(finalizeStats);
 
 const stats = {
   schemaVersion: 1,

@@ -251,6 +251,14 @@ export interface LeagueStats {
   marketTotal?: number;
   marketOutcomeHit?: number;
   marketOutcomeRate?: number;
+  /** 公式概率（泊松复算 + 温度校准）的样本数与命中率 */
+  formulaTotal?: number;
+  formulaHit?: number;
+  formulaRate?: number;
+  /** Brier 分数（0=完美 ~ 2=最差），越小越好 */
+  formulaBrier?: number;
+  modelBrier?: number;
+  marketBrier?: number;
 }
 
 export interface StatsFile {

@@ -1,6 +1,7 @@
 import type {
   BracketFile,
   FixtureDayFile,
+  FixtureMatch,
   IndexFile,
   LeagueCode,
   MatchDayFile,
@@ -63,6 +64,13 @@ export async function loadFixtures(date: string): Promise<FixtureDayFile> {
 
 export function loadStandings(): Promise<StandingsFile> {
   return fetchJson<StandingsFile>("/standings.json");
+}
+
+/** 加载全部未来赛程（跨日期拍平），用于夺冠/降级模拟 */
+export async function loadAllFixtures(): Promise<FixtureMatch[]> {
+  const index = await loadIndex();
+  const days = await Promise.all(index.fixtureDates.map((date) => loadFixtures(date)));
+  return days.flatMap((day) => day.matches);
 }
 
 const bracketCache = new Map<string, BracketFile>();

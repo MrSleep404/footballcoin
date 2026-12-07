@@ -1,11 +1,12 @@
 ﻿<script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadStandings } from "../api/data";
-import type { LeagueCode, StandingsFile, StandingsLeague } from "../types";
+import { loadAllFixtures, loadStandings } from "../api/data";
+import type { FixtureMatch, LeagueCode, StandingsFile, StandingsLeague } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
 import BracketBoard from "../components/BracketBoard.vue";
 import FormDots from "../components/FormDots.vue";
+import SimulationBoard from "../components/SimulationBoard.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
 import TeamCrest from "../components/TeamCrest.vue";
@@ -23,7 +24,9 @@ const data = ref<StandingsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
 const active = ref<LeagueCode>(queryCode() ?? "PL");
-const view = ref<"table" | "bracket">(route.query.view === "knockout" ? "bracket" : "table");
+const view = ref<"table" | "bracket" | "sim">(route.query.view === "knockout" ? "bracket" : "table");
+const fixtures = ref<FixtureMatch[]>([]);
+const fixturesLoading = ref(false);
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
 const domesticCount = computed(() => leagues.value.filter((item) => item.code !== "CL").length);
@@ -81,7 +84,24 @@ async function init() {
 
 function selectLeague(code: LeagueCode) {
   active.value = code;
-  if (code !== "CL") view.value = "table";
+  view.value = "table";
+}
+
+async function ensureFixtures() {
+  if (fixtures.value.length > 0 || fixturesLoading.value) return;
+  fixturesLoading.value = true;
+  try {
+    fixtures.value = await loadAllFixtures();
+  } catch {
+    fixtures.value = [];
+  } finally {
+    fixturesLoading.value = false;
+  }
+}
+
+function setView(next: "table" | "bracket" | "sim") {
+  view.value = next;
+  if (next === "sim") void ensureFixtures();
 }
 
 onMounted(() => {
@@ -136,28 +156,51 @@ onMounted(() => {
         </template>
       </div>
 
-      <div v-if="active === 'CL'" class="switch" role="tablist" aria-label="欧冠视图">
+      <div class="switch" role="tablist" aria-label="视图">
         <button
           type="button"
           role="tab"
           :class="{ active: view === 'table' }"
           :aria-selected="view === 'table'"
-          @click="view = 'table'"
+          @click="setView('table')"
         >
           积分
         </button>
         <button
+          v-if="active === 'CL'"
           type="button"
           role="tab"
           :class="{ active: view === 'bracket' }"
           :aria-selected="view === 'bracket'"
-          @click="view = 'bracket'"
+          @click="setView('bracket')"
         >
           淘汰赛
+        </button>
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: view === 'sim' }"
+          :aria-selected="view === 'sim'"
+          @click="setView('sim')"
+        >
+          模拟
         </button>
       </div>
 
       <BracketBoard v-if="active === 'CL' && view === 'bracket'" code="CL" />
+
+      <template v-else-if="view === 'sim' && current">
+        <div v-if="fixturesLoading" class="card loading">
+          <div class="skeleton" style="width: 42%; height: 16px"></div>
+          <div class="skeleton" style="width: 100%; height: 260px; margin-top: 18px"></div>
+        </div>
+        <SimulationBoard
+          v-else
+          :league="current"
+          :fixtures="fixtures"
+          :config="ZONE_RULES[current.code]"
+        />
+      </template>
 
       <section
         v-else-if="current"
