@@ -39,10 +39,12 @@ function queryCode(): LeagueCode | null {
   return (CODES as string[]).includes(value) ? (value as LeagueCode) : null;
 }
 
+type TabCode = LeagueCode | "COEF";
+
 const data = ref<StandingsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
-const active = ref<LeagueCode>(queryCode() ?? "PL");
+const active = ref<TabCode>(queryCode() ?? "PL");
 const view = ref<"table" | "bracket" | "sim" | "scorers" | "trend">(
   route.query.view === "knockout" ? "bracket" : "table",
 );
@@ -58,9 +60,10 @@ const coefficientsLoading = ref(false);
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
 const domesticCount = computed(() => leagues.value.filter((item) => item.code !== "CL").length);
-const current = computed(
-  () => leagues.value.find((item) => item.code === active.value) ?? leagues.value[0] ?? null,
-);
+const current = computed(() => {
+  if (active.value === "COEF") return null;
+  return leagues.value.find((item) => item.code === active.value) ?? leagues.value[0] ?? null;
+});
 
 const activeScorers = computed<ScorerItem[] | null>(() => {
   const league = scorers.value?.leagues.find((item) => item.league === active.value);
@@ -104,7 +107,11 @@ async function init() {
   try {
     const file = await loadStandings();
     data.value = file;
-    if (file.leagues.length > 0 && !file.leagues.some((item) => item.code === active.value)) {
+    if (
+      active.value !== "COEF" &&
+      file.leagues.length > 0 &&
+      !file.leagues.some((item) => item.code === active.value)
+    ) {
       active.value = file.leagues[0].code;
       view.value = "table";
     }
@@ -118,7 +125,12 @@ async function init() {
 function selectLeague(code: LeagueCode) {
   active.value = code;
   view.value = "table";
-  if (code === "CL") void ensureCoefficients();
+}
+
+function selectCoefficients() {
+  active.value = "COEF";
+  view.value = "table";
+  void ensureCoefficients();
 }
 
 async function ensureFixtures() {
@@ -185,16 +197,15 @@ function setView(next: "table" | "bracket" | "sim" | "scorers" | "trend") {
 
 onMounted(() => {
   void init();
-  if (active.value === "CL") void ensureCoefficients();
 });
 </script>
 
 <template>
-  <div class="standings" :class="{ wide: view === 'table' && current?.code === 'CL' }">
+  <div class="standings">
     <header class="head">
       <span class="eyebrow">Standings</span>
-      <h1>五大联赛与欧冠积分榜</h1>
-      <p>排名与积分来自 football-data.org，随每日预测任务自动更新；欧冠联赛阶段为 36 队单表，淘汰赛阶段以对阵图展示。</p>
+      <h1>五大联赛、欧冠与欧战积分</h1>
+      <p>排名与积分来自 football-data.org，随每日预测任务自动更新；欧冠联赛阶段为 36 队单表，淘汰赛阶段以对阵图展示；欧战积分为各国近 5 季系数，来自 kassiesa.net。</p>
       <p v-if="data?.updatedAt" class="updated numeric">更新于 {{ formatGeneratedAt(data.updatedAt) }}</p>
     </header>
 
@@ -234,9 +245,21 @@ onMounted(() => {
             <span v-if="league.matchday" class="md numeric">第 {{ league.matchday }} 轮</span>
           </button>
         </template>
+        <button
+          type="button"
+          role="tab"
+          class="tab"
+          :class="{ active: active === 'COEF' }"
+          :aria-selected="active === 'COEF'"
+          style="--league: var(--brand)"
+          @click="selectCoefficients()"
+        >
+          <i aria-hidden="true"></i>
+          欧战积分
+        </button>
       </div>
 
-      <div class="switch" role="tablist" aria-label="视图">
+      <div v-if="active !== 'COEF'" class="switch" role="tablist" aria-label="视图">
         <button
           type="button"
           role="tab"
@@ -312,8 +335,17 @@ onMounted(() => {
         :loading="historyLoading"
       />
 
-      <div v-else-if="current" class="board" :class="{ wide: current.code === 'CL' }">
-        <section class="card table-card" :style="{ '--league': LEAGUE_COLOR[current.code] }">
+      <UefaCoefficients
+        v-else-if="active === 'COEF'"
+        :file="coefficients"
+        :loading="coefficientsLoading"
+      />
+
+      <section
+        v-else-if="current"
+        class="card table-card"
+        :style="{ '--league': LEAGUE_COLOR[current.code] }"
+      >
         <table>
           <thead>
             <tr>
@@ -376,14 +408,7 @@ onMounted(() => {
           </template>
           <span class="src">数据来源：football-data.org</span>
         </p>
-        </section>
-
-        <UefaCoefficients
-          v-if="current.code === 'CL'"
-          :file="coefficients"
-          :loading="coefficientsLoading"
-        />
-      </div>
+      </section>
     </template>
   </div>
 </template>
@@ -392,26 +417,6 @@ onMounted(() => {
 .standings {
   max-width: 920px;
   margin: 0 auto;
-}
-
-.standings.wide {
-  max-width: var(--max-width);
-}
-
-.board {
-  display: grid;
-  gap: 14px;
-}
-
-.board.wide {
-  grid-template-columns: minmax(0, 1fr) 288px;
-  align-items: start;
-}
-
-@media (max-width: 1180px) {
-  .board.wide {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 .head {
