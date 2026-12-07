@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from "vue";
-import { useRoute } from "vue-router";
+import { RouterLink, useRoute } from "vue-router";
 import { loadIndex, loadMatchDayWithResults, loadStandings } from "../api/data";
 import type { IndexFile, LeagueCode, Match, StandingsRow } from "../types";
 import { LEAGUE_COLOR, formatKickoff, outcomeFromScore } from "../utils/format";
@@ -19,6 +19,10 @@ const loading = ref(true);
 const error = ref("");
 
 const teamName = computed(() => String(route.params.name ?? ""));
+
+const backTo = computed(() =>
+  league.value ? { name: "standings", query: { league: league.value } } : { name: "standings" },
+);
 
 async function init() {
   loading.value = true;
@@ -82,6 +86,15 @@ watch(() => route.params.name, () => void init());
 
 <template>
   <div class="team">
+    <div class="back">
+      <RouterLink :to="backTo">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+          <path d="M13 8H4M8.5 3.5L4 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        返回积分榜
+      </RouterLink>
+    </div>
+
     <StateError v-if="error" :message="error" @retry="init" />
 
     <div v-else-if="loading" class="card loading">
@@ -153,6 +166,22 @@ watch(() => route.params.name, () => void init());
 .team {
   max-width: 720px;
   margin: 0 auto;
+}
+
+.back {
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+.back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+}
+
+.back a:hover {
+  color: var(--brand);
 }
 
 .loading {
