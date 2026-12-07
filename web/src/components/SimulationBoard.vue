@@ -17,6 +17,11 @@ const result = computed(() => runSimulation(props.league, props.fixtures, props.
 function pctBar(value: number): { width: string } {
   return { width: `${Math.max(0, Math.min(100, value))}%` };
 }
+
+// 概率做减法（如 100 - uel）会出现 62.699999999999996 这类浮点误差，统一保留 1 位小数
+function pctText(value: number): string {
+  return `${Math.round(value * 10) / 10}%`;
+}
 </script>
 
 <template>
@@ -57,25 +62,25 @@ function pctBar(value: number): { width: string } {
               <td class="num numeric hide-sm">{{ row.expectedPoints }}</td>
               <td class="num">
                 <div class="prob">
-                  <span class="val numeric strong">{{ row.champion }}%</span>
+                  <span class="val numeric strong">{{ pctText(row.champion) }}</span>
                   <span class="bar" aria-hidden="true"><i :style="pctBar(row.champion)"></i></span>
                 </div>
               </td>
               <td class="num">
                 <div class="prob">
-                  <span class="val numeric">{{ row.ucl }}%</span>
+                  <span class="val numeric">{{ pctText(row.ucl) }}</span>
                   <span class="bar" aria-hidden="true"><i :style="pctBar(row.ucl)"></i></span>
                 </div>
               </td>
               <td v-if="isCL" class="num hide-xs">
                 <div class="prob">
-                  <span class="val numeric">{{ row.uel - row.ucl }}%</span>
+                  <span class="val numeric">{{ pctText(row.uel - row.ucl) }}</span>
                   <span class="bar" aria-hidden="true"><i :style="pctBar(row.uel - row.ucl)"></i></span>
                 </div>
               </td>
               <td class="num">
                 <div class="prob">
-                  <span class="val numeric danger">{{ isCL ? 100 - row.uel : row.relegation }}%</span>
+                  <span class="val numeric danger">{{ pctText(isCL ? 100 - row.uel : row.relegation) }}</span>
                   <span class="bar" aria-hidden="true">
                     <i class="danger" :style="pctBar(isCL ? 100 - row.uel : row.relegation)"></i>
                   </span>
