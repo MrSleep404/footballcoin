@@ -11,6 +11,7 @@ import type {
   StandingsSnapshot,
   StandingsTrendFile,
   StatsFile,
+  UefaCoefficientsFile,
 } from "../types";
 
 const BASE = `${import.meta.env.BASE_URL}data`;
@@ -96,6 +97,16 @@ export async function loadStandingsTrend(): Promise<StandingsTrendFile | null> {
   try {
     const file = await fetchJson<StandingsTrendFile>("/standings-season.json");
     return file.leagues?.length ? file : null;
+  } catch {
+    return null;
+  }
+}
+
+/** 加载 UEFA 国家系数排名，文件缺失时返回 null */
+export async function loadUefaCoefficients(): Promise<UefaCoefficientsFile | null> {
+  try {
+    const file = await fetchJson<UefaCoefficientsFile>("/uefa-coefficients.json");
+    return file.countries?.length ? file : null;
   } catch {
     return null;
   }

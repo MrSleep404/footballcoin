@@ -1,0 +1,39 @@
+name: Update UEFA coefficients
+
+on:
+  schedule:
+    # 每天北京时间 11:00 更新；kassiesa 在每个欧战比赛日后刷新
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uefa-coefficients
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch UEFA country coefficients
+        run: node scripts/fetch-uefa-coefficients.mjs
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- data/uefa-coefficients.json; then
+            echo "数据无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/uefa-coefficients.json
+          git commit -m "data: 更新 UEFA 国家系数排名"
+          git push

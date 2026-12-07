@@ -1,7 +1,7 @@
 ﻿<script setup lang="ts">
 import { computed, defineAsyncComponent, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory, loadStandingsTrend } from "../api/data";
+import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory, loadStandingsTrend, loadUefaCoefficients } from "../api/data";
 import type {
   FixtureMatch,
   LeagueCode,
@@ -11,6 +11,7 @@ import type {
   StandingsLeague,
   StandingsSnapshot,
   StandingsTrendFile,
+  UefaCoefficientsFile,
 } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
 import BracketBoard from "../components/BracketBoard.vue";
@@ -20,6 +21,7 @@ import SimulationBoard from "../components/SimulationBoard.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
 import TeamCrest from "../components/TeamCrest.vue";
+import UefaCoefficients from "../components/UefaCoefficients.vue";
 
 // 走势图依赖 ECharts，切到「走势」时才加载，避免影响积分榜首屏
 const TrendBoard = defineAsyncComponent(() => import("../components/TrendBoard.vue"));
@@ -51,6 +53,8 @@ const scorersLoading = ref(false);
 const history = ref<StandingsSnapshot[] | null>(null);
 const seasonTrend = ref<StandingsTrendFile | null>(null);
 const historyLoading = ref(false);
+const coefficients = ref<UefaCoefficientsFile | null>(null);
+const coefficientsLoading = ref(false);
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
 const domesticCount = computed(() => leagues.value.filter((item) => item.code !== "CL").length);
@@ -114,6 +118,7 @@ async function init() {
 function selectLeague(code: LeagueCode) {
   active.value = code;
   view.value = "table";
+  if (code === "CL") void ensureCoefficients();
 }
 
 async function ensureFixtures() {
@@ -137,6 +142,18 @@ async function ensureScorers() {
     scorers.value = null;
   } finally {
     scorersLoading.value = false;
+  }
+}
+
+async function ensureCoefficients() {
+  if (coefficients.value || coefficientsLoading.value) return;
+  coefficientsLoading.value = true;
+  try {
+    coefficients.value = await loadUefaCoefficients();
+  } catch {
+    coefficients.value = null;
+  } finally {
+    coefficientsLoading.value = false;
   }
 }
 
@@ -168,11 +185,12 @@ function setView(next: "table" | "bracket" | "sim" | "scorers" | "trend") {
 
 onMounted(() => {
   void init();
+  if (active.value === "CL") void ensureCoefficients();
 });
 </script>
 
 <template>
-  <div class="standings">
+  <div class="standings" :class="{ wide: view === 'table' && current?.code === 'CL' }">
     <header class="head">
       <span class="eyebrow">Standings</span>
       <h1>五大联赛与欧冠积分榜</h1>
@@ -294,11 +312,8 @@ onMounted(() => {
         :loading="historyLoading"
       />
 
-      <section
-        v-else-if="current"
-        class="card table-card"
-        :style="{ '--league': LEAGUE_COLOR[current.code] }"
-      >
+      <div v-else-if="current" class="board" :class="{ wide: current.code === 'CL' }">
+        <section class="card table-card" :style="{ '--league': LEAGUE_COLOR[current.code] }">
         <table>
           <thead>
             <tr>
@@ -361,7 +376,14 @@ onMounted(() => {
           </template>
           <span class="src">数据来源：football-data.org</span>
         </p>
-      </section>
+        </section>
+
+        <UefaCoefficients
+          v-if="current.code === 'CL'"
+          :file="coefficients"
+          :loading="coefficientsLoading"
+        />
+      </div>
     </template>
   </div>
 </template>
@@ -370,6 +392,26 @@ onMounted(() => {
 .standings {
   max-width: 920px;
   margin: 0 auto;
+}
+
+.standings.wide {
+  max-width: var(--max-width);
+}
+
+.board {
+  display: grid;
+  gap: 14px;
+}
+
+.board.wide {
+  grid-template-columns: minmax(0, 1fr) 288px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .board.wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .head {

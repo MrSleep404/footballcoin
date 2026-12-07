@@ -333,3 +333,26 @@ export interface StandingsTrendFile {
   source: string;
   leagues: StandingsTrendLeague[];
 }
+
+/** UEFA 国家系数排名（欧战积分） */
+export interface UefaCoefficientCountry {
+  rank: number;
+  country: string;
+  countryZh: string;
+  iso2: string;
+  /** 与 seasons 一一对应的近 5 季得分 */
+  scores: number[];
+  total: number;
+  teams: number;
+}
+
+export interface UefaCoefficientsFile {
+  schemaVersion: number;
+  /** 例如 2026/27 */
+  season: string;
+  updatedAt: string;
+  source: string;
+  /** 例如 ["22/23", "23/24", "24/25", "25/26", "26/27"] */
+  seasons: string[];
+  countries: UefaCoefficientCountry[];
+}
