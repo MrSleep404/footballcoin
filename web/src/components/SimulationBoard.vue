@@ -28,61 +28,63 @@ function pctBar(value: number): { width: string } {
     </p>
 
     <section class="card table-card">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col" class="rank-col">#</th>
-            <th scope="col">球队</th>
-            <th scope="col" class="num">当前积分</th>
-            <th scope="col" class="num hide-sm">预计积分</th>
-            <th scope="col" class="num">{{ isCL ? "榜首" : "夺冠" }}</th>
-            <th scope="col" class="num">{{ isCL ? "直接晋级" : "欧冠" }}</th>
-            <th v-if="isCL" scope="col" class="num">附加赛</th>
-            <th scope="col" class="num">{{ isCL ? "淘汰" : "降级" }}</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="row in result.teams" :key="row.rank">
-            <td class="rank-col">
-              <span class="numeric rank">{{ row.rank }}</span>
-            </td>
-            <td>
-              <div class="team">
-                <TeamCrest :name="row.name" :crest="row.crest" :size="22" />
-                <span class="name">{{ row.name }}</span>
-              </div>
-            </td>
-            <td class="num numeric">{{ row.points }}</td>
-            <td class="num numeric hide-sm">{{ row.expectedPoints }}</td>
-            <td class="num">
-              <div class="prob">
-                <span class="val numeric strong">{{ row.champion }}%</span>
-                <span class="bar" aria-hidden="true"><i :style="pctBar(row.champion)"></i></span>
-              </div>
-            </td>
-            <td class="num">
-              <div class="prob">
-                <span class="val numeric">{{ row.ucl }}%</span>
-                <span class="bar" aria-hidden="true"><i :style="pctBar(row.ucl)"></i></span>
-              </div>
-            </td>
-            <td v-if="isCL" class="num">
-              <div class="prob">
-                <span class="val numeric">{{ row.uel - row.ucl }}%</span>
-                <span class="bar" aria-hidden="true"><i :style="pctBar(row.uel - row.ucl)"></i></span>
-              </div>
-            </td>
-            <td class="num">
-              <div class="prob">
-                <span class="val numeric danger">{{ isCL ? 100 - row.uel : row.relegation }}%</span>
-                <span class="bar" aria-hidden="true">
-                  <i class="danger" :style="pctBar(isCL ? 100 - row.uel : row.relegation)"></i>
-                </span>
-              </div>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" class="rank-col">#</th>
+              <th scope="col">球队</th>
+              <th scope="col" class="num hide-xs">当前积分</th>
+              <th scope="col" class="num hide-sm">预计积分</th>
+              <th scope="col" class="num">{{ isCL ? "榜首" : "夺冠" }}</th>
+              <th scope="col" class="num">{{ isCL ? "直接晋级" : "欧冠" }}</th>
+              <th v-if="isCL" scope="col" class="num hide-xs">附加赛</th>
+              <th scope="col" class="num">{{ isCL ? "淘汰" : "降级" }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="row in result.teams" :key="row.rank">
+              <td class="rank-col">
+                <span class="numeric rank">{{ row.rank }}</span>
+              </td>
+              <td>
+                <div class="team">
+                  <TeamCrest :name="row.name" :crest="row.crest" :size="22" />
+                  <span class="name">{{ row.name }}</span>
+                </div>
+              </td>
+              <td class="num numeric hide-xs">{{ row.points }}</td>
+              <td class="num numeric hide-sm">{{ row.expectedPoints }}</td>
+              <td class="num">
+                <div class="prob">
+                  <span class="val numeric strong">{{ row.champion }}%</span>
+                  <span class="bar" aria-hidden="true"><i :style="pctBar(row.champion)"></i></span>
+                </div>
+              </td>
+              <td class="num">
+                <div class="prob">
+                  <span class="val numeric">{{ row.ucl }}%</span>
+                  <span class="bar" aria-hidden="true"><i :style="pctBar(row.ucl)"></i></span>
+                </div>
+              </td>
+              <td v-if="isCL" class="num hide-xs">
+                <div class="prob">
+                  <span class="val numeric">{{ row.uel - row.ucl }}%</span>
+                  <span class="bar" aria-hidden="true"><i :style="pctBar(row.uel - row.ucl)"></i></span>
+                </div>
+              </td>
+              <td class="num">
+                <div class="prob">
+                  <span class="val numeric danger">{{ isCL ? 100 - row.uel : row.relegation }}%</span>
+                  <span class="bar" aria-hidden="true">
+                    <i class="danger" :style="pctBar(isCL ? 100 - row.uel : row.relegation)"></i>
+                  </span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </div>
 </template>
@@ -104,8 +106,15 @@ function pctBar(value: number): { width: string } {
   padding: 0;
 }
 
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
 .table-card table {
   width: 100%;
+  min-width: 480px;
   border-collapse: collapse;
   font-size: 13px;
 }
@@ -211,6 +220,10 @@ tbody tr:hover {
     display: none;
   }
 
+  .table-card table {
+    min-width: 420px;
+  }
+
   thead th,
   tbody td {
     padding: 8px 6px;
@@ -220,8 +233,36 @@ tbody tr:hover {
     font-size: 13px;
   }
 
+  .prob {
+    min-width: 46px;
+  }
+
   .bar {
     width: 40px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hide-xs {
+    display: none;
+  }
+
+  /* 小屏先隐藏次要列，剩余列直接铺满，避免横向滚动 */
+  .table-card table {
+    min-width: 0;
+  }
+
+  .rank-col {
+    width: 32px;
+    padding-left: 10px !important;
+  }
+
+  .prob {
+    min-width: 42px;
+  }
+
+  .bar {
+    width: 32px;
   }
 }
 </style>
