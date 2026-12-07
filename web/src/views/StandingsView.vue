@@ -1,15 +1,25 @@
 ﻿<script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadAllFixtures, loadStandings } from "../api/data";
-import type { FixtureMatch, LeagueCode, StandingsFile, StandingsLeague } from "../types";
+import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory } from "../api/data";
+import type {
+  FixtureMatch,
+  LeagueCode,
+  ScorerItem,
+  ScorersFile,
+  StandingsFile,
+  StandingsLeague,
+  StandingsSnapshot,
+} from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatGeneratedAt } from "../utils/format";
 import BracketBoard from "../components/BracketBoard.vue";
 import FormDots from "../components/FormDots.vue";
+import ScorersBoard from "../components/ScorersBoard.vue";
 import SimulationBoard from "../components/SimulationBoard.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
 import TeamCrest from "../components/TeamCrest.vue";
+import TrendBoard from "../components/TrendBoard.vue";
 
 const route = useRoute();
 
@@ -24,15 +34,26 @@ const data = ref<StandingsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
 const active = ref<LeagueCode>(queryCode() ?? "PL");
-const view = ref<"table" | "bracket" | "sim">(route.query.view === "knockout" ? "bracket" : "table");
+const view = ref<"table" | "bracket" | "sim" | "scorers" | "trend">(
+  route.query.view === "knockout" ? "bracket" : "table",
+);
 const fixtures = ref<FixtureMatch[]>([]);
 const fixturesLoading = ref(false);
+const scorers = ref<ScorersFile | null>(null);
+const scorersLoading = ref(false);
+const history = ref<StandingsSnapshot[] | null>(null);
+const historyLoading = ref(false);
 
 const leagues = computed<StandingsLeague[]>(() => data.value?.leagues ?? []);
 const domesticCount = computed(() => leagues.value.filter((item) => item.code !== "CL").length);
 const current = computed(
   () => leagues.value.find((item) => item.code === active.value) ?? leagues.value[0] ?? null,
 );
+
+const activeScorers = computed<ScorerItem[] | null>(() => {
+  const league = scorers.value?.leagues.find((item) => item.league === active.value);
+  return league?.scorers ?? null;
+});
 
 interface ZoneRule {
   ucl: number;
@@ -99,9 +120,35 @@ async function ensureFixtures() {
   }
 }
 
-function setView(next: "table" | "bracket" | "sim") {
+async function ensureScorers() {
+  if (scorers.value || scorersLoading.value) return;
+  scorersLoading.value = true;
+  try {
+    scorers.value = await loadScorers();
+  } catch {
+    scorers.value = null;
+  } finally {
+    scorersLoading.value = false;
+  }
+}
+
+async function ensureHistory() {
+  if (history.value || historyLoading.value) return;
+  historyLoading.value = true;
+  try {
+    history.value = await loadStandingsHistory();
+  } catch {
+    history.value = [];
+  } finally {
+    historyLoading.value = false;
+  }
+}
+
+function setView(next: "table" | "bracket" | "sim" | "scorers" | "trend") {
   view.value = next;
   if (next === "sim") void ensureFixtures();
+  if (next === "scorers") void ensureScorers();
+  if (next === "trend") void ensureHistory();
 }
 
 onMounted(() => {
@@ -179,6 +226,24 @@ onMounted(() => {
         <button
           type="button"
           role="tab"
+          :class="{ active: view === 'scorers' }"
+          :aria-selected="view === 'scorers'"
+          @click="setView('scorers')"
+        >
+          射手
+        </button>
+        <button
+          type="button"
+          role="tab"
+          :class="{ active: view === 'trend' }"
+          :aria-selected="view === 'trend'"
+          @click="setView('trend')"
+        >
+          走势
+        </button>
+        <button
+          type="button"
+          role="tab"
           :class="{ active: view === 'sim' }"
           :aria-selected="view === 'sim'"
           @click="setView('sim')"
@@ -201,6 +266,10 @@ onMounted(() => {
           :config="ZONE_RULES[current.code]"
         />
       </template>
+
+      <ScorersBoard v-else-if="view === 'scorers' && current" :scorers="activeScorers" :loading="scorersLoading" />
+
+      <TrendBoard v-else-if="view === 'trend' && current" :league="current.code" :history="history" :loading="historyLoading" />
 
       <section
         v-else-if="current"

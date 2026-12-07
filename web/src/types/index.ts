@@ -192,6 +192,8 @@ export interface IndexFile {
   resultDates: string[];
   /** 仅有赛程、尚未生成预测的日期 */
   fixtureDates: string[];
+  /** 已归档的积分榜历史快照日期（排名走势图用） */
+  standingsHistoryDates?: string[];
   leagues: LeagueOption[];
 }
 
@@ -266,4 +268,46 @@ export interface StatsFile {
   updatedAt: string;
   overall: Omit<LeagueStats, "league">;
   byLeague: LeagueStats[];
+}
+
+/** 射手/助攻榜单条记录 */
+export interface ScorerItem {
+  rank: number;
+  player: string;
+  team: string;
+  teamTla?: string;
+  crest?: string;
+  goals: number;
+  assists: number;
+  played?: number;
+}
+
+export interface ScorerLeague {
+  league: LeagueCode;
+  name: string;
+  scorers: ScorerItem[];
+}
+
+export interface ScorersFile {
+  schemaVersion: number;
+  updatedAt: string;
+  leagues: ScorerLeague[];
+}
+
+/** 积分榜历史快照（排名走势图用，仅保留排名/队名/积分） */
+export interface StandingsSnapshotRow {
+  rank: number;
+  name: string;
+  points: number;
+}
+
+export interface StandingsSnapshotLeague {
+  code: LeagueCode;
+  table: StandingsSnapshotRow[];
+}
+
+export interface StandingsSnapshot {
+  schemaVersion: number;
+  date: string;
+  leagues: StandingsSnapshotLeague[];
 }

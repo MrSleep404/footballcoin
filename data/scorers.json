@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-07T12:00:00+08:00",
+  "leagues": [
+    {
+      "league": "PL",
+      "name": "英超",
+      "scorers": [
+        { "rank": 1, "player": "Erling Haaland", "team": "曼城", "teamTla": "MCI", "goals": 14, "assists": 2, "played": 14 },
+        { "rank": 2, "player": "Mohamed Salah", "team": "利物浦", "teamTla": "LIV", "goals": 12, "assists": 8, "played": 14 },
+        { "rank": 3, "player": "Cole Palmer", "team": "切尔西", "teamTla": "CHE", "goals": 10, "assists": 5, "played": 14 },
+        { "rank": 4, "player": "Alexander Isak", "team": "纽卡斯尔", "teamTla": "NEW", "goals": 9, "assists": 3, "played": 13 },
+        { "rank": 5, "player": "Bukayo Saka", "team": "阿森纳", "teamTla": "ARS", "goals": 8, "assists": 7, "played": 14 },
+        { "rank": 6, "player": "Ollie Watkins", "team": "阿斯顿维拉", "teamTla": "AVL", "goals": 8, "assists": 4, "played": 14 },
+        { "rank": 7, "player": "Bruno Fernandes", "team": "曼联", "teamTla": "MUN", "goals": 7, "assists": 6, "played": 14 },
+        { "rank": 8, "player": "Son Heung-min", "team": "热刺", "teamTla": "TOT", "goals": 7, "assists": 4, "played": 13 }
+      ]
+    },
+    {
+      "league": "PD",
+      "name": "西甲",
+      "scorers": [
+        { "rank": 1, "player": "Kylian Mbappé", "team": "皇家马德里", "teamTla": "RMA", "goals": 13, "assists": 3, "played": 14 },
+        { "rank": 2, "player": "Robert Lewandowski", "team": "巴塞罗那", "teamTla": "BAR", "goals": 12, "assists": 2, "played": 14 },
+        { "rank": 3, "player": "Lamine Yamal", "team": "巴塞罗那", "teamTla": "BAR", "goals": 9, "assists": 8, "played": 14 },
+        { "rank": 4, "player": "Alexander Sørloth", "team": "马德里竞技", "teamTla": "ATM", "goals": 8, "assists": 2, "played": 14 },
+        { "rank": 5, "player": "Antoine Griezmann", "team": "马德里竞技", "teamTla": "ATM", "goals": 7, "assists": 5, "played": 14 },
+        { "rank": 6, "player": "Vinícius Júnior", "team": "皇家马德里", "teamTla": "RMA", "goals": 7, "assists": 6, "played": 13 },
+        { "rank": 7, "player": "Mikel Oyarzabal", "team": "皇家社会", "teamTla": "RSO", "goals": 6, "assists": 4, "played": 14 },
+        { "rank": 8, "player": "Ayoze Pérez", "team": "比利亚雷亚尔", "teamTla": "VIL", "goals": 6, "assists": 3, "played": 13 }
+      ]
+    },
+    {
+      "league": "SA",
+      "name": "意甲",
+      "scorers": [
+        { "rank": 1, "player": "Lautaro Martínez", "team": "国际米兰", "teamTla": "INT", "goals": 11, "assists": 3, "played": 14 },
+        { "rank": 2, "player": "Marcus Thuram", "team": "国际米兰", "teamTla": "INT", "goals": 10, "assists": 6, "played": 14 },
+        { "rank": 3, "player": "Moise Kean", "team": "佛罗伦萨", "teamTla": "FIO", "goals": 10, "assists": 2, "played": 14 },
+        { "rank": 4, "player": "Ademola Lookman", "team": "亚特兰大", "teamTla": "ATA", "goals": 9, "assists": 4, "played": 13 },
+        { "rank": 5, "player": "Romelu Lukaku", "team": "那不勒斯", "teamTla": "NAP", "goals": 8, "assists": 5, "played": 14 },
+        { "rank": 6, "player": "Dusan Vlahovic", "team": "尤文图斯", "teamTla": "JUV", "goals": 8, "assists": 1, "played": 14 },
+        { "rank": 7, "player": "Christian Pulisic", "team": "AC米兰", "teamTla": "MIL", "goals": 7, "assists": 6, "played": 14 },
+        { "rank": 8, "player": "Paulo Dybala", "team": "罗马", "teamTla": "ROM", "goals": 6, "assists": 4, "played": 13 }
+      ]
+    },
+    {
+      "league": "BL1",
+      "name": "德甲",
+      "scorers": [
+        { "rank": 1, "player": "Harry Kane", "team": "拜仁慕尼黑", "teamTla": "FCB", "goals": 15, "assists": 5, "played": 13 },
+        { "rank": 2, "player": "Patrik Schick", "team": "勒沃库森", "teamTla": "B04", "goals": 11, "assists": 2, "played": 13 },
+        { "rank": 3, "player": "Deniz Undav", "team": "斯图加特", "teamTla": "VFB", "goals": 9, "assists": 3, "played": 13 },
+        { "rank": 4, "player": "Hugo Ekitiké", "team": "法兰克福", "teamTla": "SGE", "goals": 9, "assists": 4, "played": 13 },
+        { "rank": 5, "player": "Jonathan Burkardt", "team": "美因茨", "teamTla": "M05", "goals": 8, "assists": 2, "played": 13 },
+        { "rank": 6, "player": "Lois Openda", "team": "RB莱比锡", "teamTla": "RBL", "goals": 8, "assists": 3, "played": 13 },
+        { "rank": 7, "player": "Serhou Guirassy", "team": "多特蒙德", "teamTla": "BVB", "goals": 7, "assists": 2, "played": 12 },
+        { "rank": 8, "player": "Florian Wirtz", "team": "勒沃库森", "teamTla": "B04", "goals": 6, "assists": 7, "played": 13 }
+      ]
+    },
+    {
+      "league": "FL1",
+      "name": "法甲",
+      "scorers": [
+        { "rank": 1, "player": "Ousmane Dembélé", "team": "巴黎圣日耳曼", "teamTla": "PSG", "goals": 12, "assists": 6, "played": 13 },
+        { "rank": 2, "player": "Bradley Barcola", "team": "巴黎圣日耳曼", "teamTla": "PSG", "goals": 10, "assists": 5, "played": 13 },
+        { "rank": 3, "player": "Jonathan David", "team": "里尔", "teamTla": "LIL", "goals": 9, "assists": 2, "played": 13 },
+        { "rank": 4, "player": "Mason Greenwood", "team": "马赛", "teamTla": "OLM", "goals": 9, "assists": 3, "played": 13 },
+        { "rank": 5, "player": "Evann Guessand", "team": "尼斯", "teamTla": "NIC", "goals": 8, "assists": 2, "played": 13 },
+        { "rank": 6, "player": "Alexandre Lacazette", "team": "里昂", "teamTla": "LYO", "goals": 7, "assists": 4, "played": 13 },
+        { "rank": 7, "player": "Maghnes Akliouche", "team": "摩纳哥", "teamTla": "ASM", "goals": 6, "assists": 5, "played": 13 },
+        { "rank": 8, "player": "Ludovic Ajorque", "team": "雷恩", "teamTla": "REN", "goals": 6, "assists": 2, "played": 13 }
+      ]
+    },
+    {
+      "league": "CL",
+      "name": "欧冠",
+      "scorers": [
+        { "rank": 1, "player": "Robert Lewandowski", "team": "巴塞罗那", "teamTla": "BAR", "goals": 9, "assists": 1, "played": 6 },
+        { "rank": 2, "player": "Harry Kane", "team": "拜仁慕尼黑", "teamTla": "FCB", "goals": 8, "assists": 2, "played": 6 },
+        { "rank": 3, "player": "Erling Haaland", "team": "曼城", "teamTla": "MCI", "goals": 7, "assists": 1, "played": 6 },
+        { "rank": 4, "player": "Kylian Mbappé", "team": "皇家马德里", "teamTla": "RMA", "goals": 7, "assists": 2, "played": 6 },
+        { "rank": 5, "player": "Serhou Guirassy", "team": "多特蒙德", "teamTla": "BVB", "goals": 6, "assists": 1, "played": 6 },
+        { "rank": 6, "player": "Vinícius Júnior", "team": "皇家马德里", "teamTla": "RMA", "goals": 6, "assists": 3, "played": 6 },
+        { "rank": 7, "player": "Mohamed Salah", "team": "利物浦", "teamTla": "LIV", "goals": 5, "assists": 4, "played": 6 },
+        { "rank": 8, "player": "Lautaro Martínez", "team": "国际米兰", "teamTla": "INT", "goals": 5, "assists": 2, "played": 6 }
+      ]
+    }
+  ]
+}

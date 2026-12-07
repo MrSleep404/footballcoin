@@ -44,6 +44,15 @@
 - 欧冠积分榜为 36 队单表（联赛阶段），`season.currentMatchday` 为空，轮次由未赛比赛推导
 - **实测不可用**：欧联 EL 返回 403（免费套餐不含）；欧协联 football-data 返回 404（不提供）
 
+### 1.3 射手榜 / 助攻榜 + 排名走势（三期，2026-12-07）
+
+- **射手榜数据源已实测可用**：`GET /v4/competitions/{code}/scorers` 返回 top 10，含 `assists`（可能为 `null`）、`team.tla`、`team.crest`；6 个赛事 = 6 次请求。
+- 新增代码节点 [normalize_scorers.py](./code/normalize_scorers.py)：汇总 6 个赛事的射手响应 → `data/scorers.json`；队名映射与 `normalize_fixtures.py` 共用一份。
+- 写入：单文件 `data/scorers.json`，读 sha → PUT 覆盖；建议单独一条定时任务错峰跑（避免撞 10 次/分钟限流）。
+- 排名走势：`积分榜同步迭代` 写 `data/standings.json` 时顺带归档 `data/standings-history/{北京日期}.json`（只保留 rank/name/points），数据需多天积累。
+- 前端：积分榜页新增「射手」「走势」两个视图；`index.json` 新增 `standingsHistoryDates`。
+- 仓库已内置占位 `data/scorers.json` 与首份快照 `data/standings-history/2026-12-07.json`，供前端联调；真实数据由工作流跑出后覆盖。
+
 ## 2. 已实测的 football-data.org 结论（2026-11-24）
 
 | 接口 | 结果 |

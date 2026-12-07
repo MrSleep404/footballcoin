@@ -6,7 +6,9 @@ import type {
   LeagueCode,
   MatchDayFile,
   ResultFile,
+  ScorersFile,
   StandingsFile,
+  StandingsSnapshot,
   StatsFile,
 } from "../types";
 
@@ -64,6 +66,28 @@ export async function loadFixtures(date: string): Promise<FixtureDayFile> {
 
 export function loadStandings(): Promise<StandingsFile> {
   return fetchJson<StandingsFile>("/standings.json");
+}
+
+export function loadScorers(): Promise<ScorersFile> {
+  return fetchJson<ScorersFile>("/scorers.json");
+}
+
+/** 加载积分榜历史快照（按日期升序），用于排名走势图 */
+export async function loadStandingsHistory(): Promise<StandingsSnapshot[]> {
+  const index = await loadIndex();
+  const dates = index.standingsHistoryDates ?? [];
+  const snapshots = await Promise.all(
+    dates.map(async (date) => {
+      try {
+        return await fetchJson<StandingsSnapshot>(`/standings-history/${date}.json`);
+      } catch {
+        return null;
+      }
+    }),
+  );
+  return snapshots
+    .filter((snapshot): snapshot is StandingsSnapshot => snapshot !== null)
+    .sort((a, b) => a.date.localeCompare(b.date));
 }
 
 /** 加载全部未来赛程（跨日期拍平），用于夺冠/降级模拟 */

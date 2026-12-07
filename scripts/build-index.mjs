@@ -12,6 +12,7 @@ const DATA = join(ROOT, "data");
 const MATCH_DIR = join(DATA, "matches");
 const RESULT_DIR = join(DATA, "results");
 const FIXTURE_DIR = join(DATA, "fixtures");
+const STANDINGS_HISTORY_DIR = join(DATA, "standings-history");
 
 const LEAGUES = [
   { code: "PL", name: "英超" },
@@ -52,6 +53,7 @@ const fixtureDates = listDates(FIXTURE_DIR).filter((date) => {
     return false;
   }
 });
+const standingsHistoryDates = listDates(STANDINGS_HISTORY_DIR);
 
 if (dates.length === 0) {
   console.warn("警告：data/matches 下没有数据文件");
@@ -65,6 +67,7 @@ const index = {
   dates,
   resultDates,
   fixtureDates,
+  standingsHistoryDates,
   leagues: LEAGUES,
 };
 

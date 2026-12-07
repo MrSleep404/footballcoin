@@ -217,6 +217,22 @@ Content-Type: application/json
 - 欧冠一个联赛阶段比赛日约 18 场，会带来 18 次模型调用，注意成本。
 - 欧联（EL）当前 token 返回 403（套餐不含），欧协联 football-data 不提供（404）；如需接入要换数据源。
 
+### 4.15 射手榜 / 助攻榜（三期）
+
+- 数据源：`GET https://api.football-data.org/v4/competitions/{{item}}/scorers`，免费版固定返回 top 10，含 `goals`、`assists`（可能为 `null`）、`playedMatches`、`team.tla`、`team.crest`。
+- 请求量：6 个赛事（五大联赛 + 欧冠）= 6 次/分钟，与赛程/积分榜错峰运行（建议放在单独一条定时任务，避免撞 10 次/分钟限流）。
+- 节点链：`射手迭代`（遍历 6 个赛事，并发 1）→ `拉射手榜`（HTTP）→ 收集为 `league_scorers`（`[{code, scorers}]`）→ `汇总射手榜`（代码）→ 读 `contents/data/scorers.json` 取 sha → PUT 覆盖。
+- 代码见 [code/normalize_scorers.py](code/normalize_scorers.py)：输入 `league_scorers`，输出 `scorers`（明文）与 `syncTasks`（`contentBase64` + 提交信息）。
+- 文件：`data/scorers.json`，单文件整体覆盖；队名映射与 `normalize_fixtures.py` 共用一份（同步 `team_names.json`）。
+- 站点入口：积分榜页「射手」视图（内含射手榜 / 助攻榜切换，助攻榜按同一批 top 10 的 `assists` 重排）。
+
+### 4.16 积分榜历史快照（三期，排名走势）
+
+- 「积分榜同步迭代」在写入 `data/standings.json` 时，顺带写一份当日快照 `data/standings-history/{北京日期}.json`。
+- 快照只保留走势所需字段：`{schemaVersion, date, leagues:[{code, table:[{rank, name, points}]}]}`，避免重复存储完整积分榜。
+- 前端：积分榜页「走势」视图读取 `index.json` 的 `standingsHistoryDates`，逐份拉取快照画积分走势；数据需要多天积累才有图可看。
+- 首次归档：仓库已内置首份快照 `data/standings-history/2026-12-07.json`，后续由工作流每天追加。
+
 ## 5. 首次联调
 
 1. 单独运行「联赛列表 → 联赛迭代 → 拉赛程」三个节点，确认能拿到 5 个联赛的数据。
