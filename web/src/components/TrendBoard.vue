@@ -53,6 +53,8 @@ interface Series {
 interface Dataset {
   labels: string[];
   series: Series[];
+  /** 有值时 x 轴用纯数字，并用这个名称做轴标题 */
+  axisName?: string;
 }
 
 function lastValue(values: (number | null)[]): number {
@@ -67,7 +69,8 @@ function seasonDataset(): Dataset | null {
   const leagueTrend = props.season?.leagues.find((item) => item.code === props.league);
   if (!leagueTrend || leagueTrend.rounds.length < 2) return null;
   const rounds = leagueTrend.rounds;
-  const labels = rounds.map((round) => `第${round.round}轮`);
+  // 只显示轮次数字，避免「第10轮」在密集刻度下互相覆盖
+  const labels = rounds.map((round) => String(round.round));
 
   // 每轮按积分降序排名；同分时用最后一轮的球队顺序（含净胜球）兜底
   const ranksByRound = rounds.map((round) => {
@@ -96,7 +99,7 @@ function seasonDataset(): Dataset | null {
     points: rounds.map((round) => round.points[index] ?? null),
     color: PALETTE[index % PALETTE.length],
   }));
-  return { labels, series };
+  return { labels, series, axisName: "轮次" };
 }
 
 /** 旧方案：按日期的积分榜快照 */
@@ -143,7 +146,7 @@ const chartData = computed(() => {
     ...series.map((item) => Math.max(...item.ranks.filter((v): v is number => v !== null), 1)),
     1,
   );
-  return { labels: dataset.labels, series, teamCount };
+  return { labels: dataset.labels, series, teamCount, axisName: dataset.axisName };
 });
 
 const hasData = computed(() => chartData.value.series.length > 0);
@@ -160,6 +163,7 @@ function formatTooltip(params: unknown): string {
     .filter((item) => item && item.value !== null && item.value !== undefined)
     .sort((a, b) => Number(a.value) - Number(b.value));
   const title = list[0]?.axisValueLabel ?? "";
+  const heading = /^\d+$/.test(title) ? `第${title}轮` : title;
   const columns = rows.length > 10 ? 2 : 1;
   const body = rows
     .map((item) => {
@@ -174,14 +178,14 @@ function formatTooltip(params: unknown): string {
     .join("");
   return (
     `<div style="min-width:${columns === 2 ? 280 : 160}px">` +
-    `<div style="margin-bottom:6px;font-weight:600;position:sticky;top:0;background:rgba(15,20,32,.96);padding-bottom:4px;">${title}</div>` +
+    `<div style="margin-bottom:6px;font-weight:600;position:sticky;top:0;background:rgba(15,20,32,.96);padding-bottom:4px;">${heading}</div>` +
     `<div style="display:grid;grid-template-columns:repeat(${columns},minmax(0,1fr));column-gap:16px;">${body}</div>` +
     `</div>`
   );
 }
 
 const option = computed<EChartsCoreOption>(() => {
-  const { labels, series } = chartData.value;
+  const { labels, series, axisName } = chartData.value;
   const dense = labels.length > 16;
   return {
     animationDuration: 250,
@@ -189,7 +193,7 @@ const option = computed<EChartsCoreOption>(() => {
       left: 6,
       right: 16,
       top: 44,
-      bottom: dense ? 64 : 48,
+      bottom: dense ? 52 : 42,
       containLabel: true,
     },
     legend: {
@@ -225,11 +229,16 @@ const option = computed<EChartsCoreOption>(() => {
       type: "category",
       data: labels,
       boundaryGap: false,
+      name: axisName ?? "",
+      nameLocation: "end",
+      nameGap: 6,
+      nameTextStyle: { fontSize: 10, color: "#8b93a7", padding: [0, 0, 0, 4] },
       axisLine: { lineStyle: { color: "rgba(148,163,184,.25)" } },
       axisTick: { show: false },
       axisLabel: {
         interval: 0,
-        rotate: dense ? 45 : 0,
+        // 纯轮次数字不会挤，只有日期标签在密集时才倾斜
+        rotate: !axisName && dense ? 45 : 0,
         fontSize: 10,
         color: "#8b93a7",
         margin: 10,
