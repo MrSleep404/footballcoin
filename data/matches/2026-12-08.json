@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-06T09:40:38+08:00",
+  "generatedAt": "2026-12-07T09:49:31+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -37,7 +37,7 @@
         "name": "萨索洛",
         "nameEn": "US Sassuolo Calcio",
         "crest": "https://crests.football-data.org/471.png",
-        "rank": 18,
+        "rank": 17,
         "form": [
           "D",
           "L",
@@ -57,44 +57,44 @@
       },
       "prediction": {
         "prob": {
-          "home": 36,
-          "draw": 32,
-          "away": 32
+          "home": 41,
+          "draw": 30,
+          "away": 29
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 52,
         "pick": "home",
         "reasons": [
-          "威尼斯本赛事场均进0.62球、失1.92球，主场场均失1.57球，进攻乏力但主场",
-          "萨索洛本赛事场均失2.38球，近5场仅入4球失15球，防守漏洞大但进攻略强于主队",
-          "威尼斯4名球员伤停（Correia、Franjic、Sverko、Moreno）",
-          "萨索洛5名球员伤停（Adzic、Boloca、Kone、Leysen、Turat"
+          "威尼斯赛季场均进0.62失1.92，主场失球降至1.57，近5场有主场2-1胜乌",
+          "萨索洛赛季场均失2.38，客场场均失2.5，近5场1平4负且多次大比分失利，防守",
+          "威尼斯4人伤停，其中Correia、Sverko等中后场球员缺阵，主胜概率下调3",
+          "萨索洛5人伤停含Kone断腿、Leysen十字韧带伤，但多为长期缺阵，对即时战力"
         ],
         "factors": [
-          "主队进攻极弱",
-          "客队防守差",
-          "主队伤病减分",
-          "双方状态低迷"
+          "主队主场失球较少",
+          "客队近5场1平4负",
+          "客队客场场均失2.5",
+          "主队中后场4人伤停"
         ],
         "risk": "无历史交锋记录，有效样本仅13场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.9,
+        "temp": 5.7,
         "precip": 0,
-        "wind": 4.6
+        "wind": 4.2
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-06T01:39:33Z",
+        "capturedAt": "2026-12-07T01:48:41Z",
         "prob": {
-          "home": 44,
-          "draw": 27,
-          "away": 29
+          "home": 42,
+          "draw": 28,
+          "away": 30
         }
       },
       "injuries": {
@@ -146,16 +146,6 @@
             "player": "S. Turati",
             "type": "Missing Fixture",
             "reason": "Head Injury"
-          },
-          {
-            "player": "D. Berardi",
-            "type": "Questionable",
-            "reason": "Illness"
-          },
-          {
-            "player": "K. Thorstvedt",
-            "type": "Questionable",
-            "reason": "Inactive"
           }
         ]
       },
@@ -230,9 +220,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 57,
-          "draw": 25,
-          "away": 18
+          "home": 51,
+          "draw": 27,
+          "away": 22
         },
         "score": {
           "home": 2,
@@ -241,29 +231,30 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "佛罗伦萨本赛事场均进1.31失2.23，主场进1.17失2.17，防守漏洞明显但",
-          "卡利亚里场均仅进0.77球，近5场1胜4负且3场被零封，攻击力严重不足。",
-          "卡利亚里4人伤停（费利奇ACL、利泰塔膝伤、米纳大腿伤、科夫勒膝伤），阵容深度受",
-          "交手近2次卡利亚里1胜1平占优，但佛罗伦萨主场仍具一定优势，市场主胜57%与最终"
+          "佛罗伦萨本赛事场均失2.23球防守差，但卡利亚里客场场均失1.86且近5场仅1胜",
+          "卡利亚里四名伤停（费利奇ACL、科弗勒膝伤、利泰塔膝伤、米纳大腿伤），受影响一侧",
+          "交手近2次佛罗伦萨0胜1平1负，最近主场1-2负于卡利亚里，平局概率保留27%。",
+          "市场主胜57%，最终主胜51%略低，因主队防守漏洞大且交手不占优，但客队伤病多仍"
         ],
         "factors": [
-          "主队防守差",
-          "客队进攻弱",
-          "客队4人伤停",
-          "主场交锋略优"
+          "主队场均失2.23",
+          "客队客场失1.86",
+          "客队四名伤停",
+          "交手客队1胜1平",
+          "市场主胜57%"
         ],
-        "risk": "无市场赔率缺失；伤停名单完整；交手记录完整；天气数据完整；有效样本充足"
+        "risk": "无有效样本不足问题；伤停名单完整，天气完整，交手记录完整，市场赔率已提供"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 2.9,
+        "temp": 3.8,
         "precip": 0,
         "wind": 3.7
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-06T01:39:33Z",
+        "capturedAt": "2026-12-07T01:48:41Z",
         "prob": {
           "home": 57,
           "draw": 24,
@@ -280,6 +271,11 @@
             "reason": "Knee Injury - ACL"
           },
           {
+            "player": "R. Kofler",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
             "player": "J. Liteta",
             "type": "Missing Fixture",
             "reason": "Knee Injury"
@@ -288,11 +284,6 @@
             "player": "Y. Mina",
             "type": "Missing Fixture",
             "reason": "Thigh Injury"
-          },
-          {
-            "player": "R. Kofler",
-            "type": "Questionable",
-            "reason": "Knee Injury"
           }
         ]
       },
@@ -354,41 +345,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 59,
-          "draw": 25,
-          "away": 16
+          "home": 64,
+          "draw": 22,
+          "away": 14
         },
         "score": {
-          "home": 1,
+          "home": 2,
           "away": 0
         },
-        "confidence": 68,
+        "confidence": 78,
         "pick": "home",
         "reasons": [
-          "马拉加近5场1平4负，客场场均仅0.43球，进攻乏力难威胁主队。",
-          "塞维利亚主场场均失1.14球，防守稳健，面对弱旅有望零封或小胜。",
-          "塞维利亚4人伤停含防线球员，主胜概率下调3pp；马拉加4人伤停，客胜上调1pp。",
-          "市场主胜66%，但塞维利亚主场进攻一般且伤停多，故主胜略低至59%。"
+          "塞维利亚主场7场场均仅失1.14球，防守稳健；马拉加客场7场场均仅进0.43球，",
+          "马拉加近5场1平4负，其中客场0-1、1-2、1-1，赛季客场失球达1.71，状",
+          "塞维利亚伤停4人（Carmona骨折、Gonzalez十字韧带、Marcao肌肉",
+          "市场主胜66%，与最终主胜64%仅差2pp，基本一致；天气13℃无降水、风速3."
         ],
         "factors": [
-          "排名差距大",
+          "排名第5对第20",
+          "主队主场失球少",
+          "客队客场进球少",
           "客队近5场1平4负",
-          "客队客场场均0.43球",
-          "主队主场防守稳",
-          "双方伤停均多"
+          "主队4人伤停"
         ],
-        "risk": "无历史交锋记录，阵容深度影响难精确评估"
+        "risk": "无双方历史交锋记录，且两队均无跨赛事样本，主客场拆分仅基于本赛事14场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.6,
+        "temp": 13.0,
         "precip": 0,
-        "wind": 3.8
+        "wind": 3.9
       },
       "market": {
         "bookmaker": "市场均值（20 家）",
-        "capturedAt": "2026-12-06T01:39:31Z",
+        "capturedAt": "2026-12-07T01:48:39Z",
         "prob": {
           "home": 66,
           "draw": 21,
@@ -421,6 +412,11 @@
         ],
         "away": [
           {
+            "player": "C. Dotor",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
             "player": "R. Garrido Hierro",
             "type": "Missing Fixture",
             "reason": "Hamstring Injury"
@@ -434,11 +430,6 @@
             "player": "A. Ochoa",
             "type": "Missing Fixture",
             "reason": "Knee Injury"
-          },
-          {
-            "player": "C. Dotor",
-            "type": "Questionable",
-            "reason": "Muscle Injury"
           }
         ]
       },
