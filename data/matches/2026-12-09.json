@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-09",
-  "generatedAt": "2026-12-07T20:24:59+08:00",
+  "generatedAt": "2026-12-07T22:42:15+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -58,28 +58,29 @@
       "prediction": {
         "prob": {
           "home": 62,
-          "draw": 22,
-          "away": 16
+          "draw": 23,
+          "away": 15
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "比利亚雷亚尔欧冠主场场均失3.5球，但萨巴巴库客场场均仅进0.5球失4球，客队进",
-          "主队近5场2胜3负，欧冠场均进1.8球；客队近5场1胜4负，欧冠场均进1球失2.",
+          "比利亚雷亚尔欧冠场均进1.8失2.8，主场2场场均进1.5失3.5，进攻端仍有输",
+          "萨巴巴库欧冠客场2场场均仅进0.5失4，近5场1胜4负且两场客场共失8球，客战能",
           "比利亚雷亚尔5人伤停（Akhomach、Diatta、Foyth、Saliba、",
-          "市场主胜82%明显高于预测62%，但客队欧冠客场1平1负且场均失4球，主队仍占优"
+          "市场主胜82%高于模型62%，但客队欧冠客场进失0.5/4的硬数据支撑主队优势，"
         ],
         "factors": [
           "客队欧冠客场场均失4球",
           "主队欧冠场均进1.8球",
           "主队5人伤停削弱防守",
-          "客队近5场1胜4负"
+          "客队近5场1胜4负",
+          "市场主胜82%作参照"
         ],
-        "risk": "无历史交锋记录；萨巴巴库无跨赛事数据，有效样本不足"
+        "risk": "无双方历史交锋记录；萨巴巴库跨赛事无已结束场次数据"
       },
       "degraded": false,
       "result": null,
@@ -90,7 +91,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
           "home": 82,
           "draw": 11,
@@ -186,44 +187,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 45,
+          "home": 48,
           "draw": 25,
-          "away": 30
+          "away": 27
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "维京本赛事主场2场场均进3.5球，费耶诺德客场2场场均仅进0.5球、失3球，主队",
-          "维京近5场2主进7球，费耶诺德近5场2客进1球失6球，主队近期主场火力远强于客队",
-          "该日无伤停名单，伤病调整三项均为0，未改变基于进失球与主客场差异的判断。",
-          "市场主胜40%低于模型45%，但维京主场高进球与费耶诺德客场低进球形成支撑，故维"
+          "维京本赛事主场2场场均进3.5球失2球，主场进攻火力强劲，而费耶诺德客场2场场均",
+          "费耶诺德近5场仅1胜4负，合计进4球失12球，进攻端场均仅0.8球，客场更是场均",
+          "双方均无伤病名单，阵容完整度未知，因此未做伤停调整，概率维持基线。",
+          "市场主胜41%，维京主场进攻数据支撑更高主胜概率，但费耶诺德欧冠经验丰富，故未过"
         ],
         "factors": [
-          "主场场均3.5球",
-          "客队客场场均0.5球",
-          "客队客场场均失3球",
-          "无伤停调整"
+          "维京主场场均进3.5球",
+          "费耶诺德客场场均失3球",
+          "费耶诺德近5场仅1胜",
+          "双方无伤病名单",
+          "市场主胜41%参照"
         ],
-        "risk": "无双方历史交锋记录，且无伤停名单，样本仅5场，预测存在不确定性"
+        "risk": "无历史交锋记录，无伤病名单，市场赔率仅作参照，样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 3.8,
         "precip": 59,
-        "wind": 15.5
+        "wind": 14.8
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
-          "home": 40,
+          "home": 41,
           "draw": 24,
-          "away": 36
+          "away": 35
         }
       },
       "stats": {
@@ -284,30 +286,30 @@
       },
       "prediction": {
         "prob": {
-          "home": 45,
-          "draw": 25,
-          "away": 30
+          "home": 47,
+          "draw": 24,
+          "away": 29
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 68,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "巴萨本赛事主场2场场均进4失0.5，近5场4胜1负，主场攻防效率明显高于曼城客场",
-          "巴萨伤停5人，德容（小腿）与克里斯滕森（肌肉）缺阵，中后场组织受损，主胜概率下调",
-          "曼城仅科瓦契奇伤缺，阵容相对完整；但欧冠客场2场均有失球，面对巴萨主场火力难保零",
-          "市场主胜48%与最终主胜45%仅差3pp，平局25%高于市场22%，依据是巴萨中"
+          "巴萨本赛事主场2场场均进4失0.5，近5场4胜1负，主场攻防效率突出。",
+          "曼城本赛事客场2场场均进2.5失1，但近5场仅2胜2平1负，状态稳定性不及巴萨。",
+          "巴萨5人伤停含德容等，但非全主力，故主胜下调5pp、平局与客胜各上调2-3pp。",
+          "市场主胜48%与最终概率47%仅差1pp，平局24%对22%、客胜29%对30%"
         ],
         "factors": [
-          "巴萨主场场均进4球",
-          "曼城客场场均失1球",
-          "巴萨5人伤停",
-          "曼城仅1人伤缺",
-          "赛程密度相同"
+          "巴萨主场进4失0.5",
+          "曼城客场防守尚可",
+          "巴萨伤停5人",
+          "曼城仅1人伤停",
+          "市场主胜48%"
         ],
-        "risk": "无历史交锋记录，无法验证对阵风格"
+        "risk": "无历史交锋记录；调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
@@ -318,7 +320,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
           "home": 48,
           "draw": 22,
@@ -327,25 +329,25 @@
       },
       "news": [
         {
-          "title": "Barcelona's Pedri out of Man City Champions League clash with groin injury",
-          "summary": "Pedri will miss Barcelona's Champions League game against Manchester City on Tuesday after injuring his groin in Saturday's win over Celta Vigo.",
-          "link": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game",
-          "published": "2026-12-07",
-          "source": "ESPN"
-        },
-        {
-          "title": "Mancini says 'not my problem' after Premier League's 958-page Man City report",
-          "summary": "Roberto Mancini has distanced himself from Manchester City's rule-breaches after being repeatedly named in the Premier League's unredacted findings.",
-          "link": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
-          "published": "2026-12-07",
-          "source": "ESPN"
-        },
-        {
           "title": "Premier League releases full judgement behind Man City guilty verdict",
           "summary": "Manchester City executives \"repeatedly lied\" to and \"sought to mislead\" an independent commission into financial irregularities against Premier League rules, according to newly-unredacted findings.",
           "link": "https://www.skysports.com/football/news/11095/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
           "published": "2026-12-06",
           "source": "Sky Sports"
+        },
+        {
+          "title": "Man City officials assessed for 'suitability' by football regulator",
+          "summary": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the guilty verdict.",
+          "link": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
+          "published": "2026-12-07",
+          "source": "ESPN"
+        },
+        {
+          "title": "What the Premier League's 958-page report tells us, and what it doesn't",
+          "summary": "On Sunday, the Premier League released the full report of the case that resulted in Man City being found guilty of hundreds of financial charges.",
+          "link": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
+          "published": "2026-12-07",
+          "source": "ESPN"
         }
       ],
       "injuries": {
@@ -458,45 +460,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 23,
-          "draw": 26,
-          "away": 51
+          "home": 19,
+          "draw": 25,
+          "away": 56
         },
         "score": {
           "home": 1,
-          "away": 2
+          "away": 3
         },
-        "confidence": 72,
+        "confidence": 78,
         "pick": "away",
         "reasons": [
-          "巴黎本赛事场均进4.4失1.4，客场2场场均进5球，进攻火力明显强于维拉。",
-          "维拉本赛事主场2场场均进4.5失0.5，但近5场2胜3负且两客场0进球，状态起伏",
-          "维拉伤停5人含奥纳纳、明斯等主力，防守受影响，故主胜下调5pp、平局与客胜各上调",
-          "巴黎缺杜埃与克瓦拉茨赫利亚两名攻击手，进攻打折，但整体阵容深度仍占优。"
+          "巴黎本赛事场均进4.4失1.4，近5场4胜1平，客场2场场均进5球，进攻火力明显",
+          "维拉本赛事主场2场场均进4.5失0.5，但近5场2负且客场0-1、0-3，状态起",
+          "维拉5人伤停，Onana、Mings等中后场缺阵，主胜概率下调5pp、平局与客胜",
+          "巴黎Doue、Kvaratskhelia等3人伤停，但阵容深度足，客胜概率仍上调"
         ],
         "factors": [
-          "巴黎场均4.4球",
-          "维拉主场强势",
-          "维拉5人伤停",
-          "巴黎2攻击手缺阵",
-          "市场客胜52%"
+          "巴黎场均4.4球火力强",
+          "维拉主场场均4.5球",
+          "维拉5人伤停防线受损",
+          "巴黎近5场4胜1平",
+          "市场客胜51%作参照"
         ],
-        "risk": "无历史交锋记录，维拉主场样本仅2场，参考有限"
+        "risk": "无双方历史交锋记录，调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.0,
+        "temp": 9.9,
         "precip": 3,
-        "wind": 8.3
+        "wind": 8.6
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
-          "home": 25,
+          "home": 26,
           "draw": 23,
-          "away": 52
+          "away": 51
         }
       },
       "injuries": {
@@ -605,29 +607,28 @@
       "prediction": {
         "prob": {
           "home": 74,
-          "draw": 17,
-          "away": 9
+          "draw": 16,
+          "away": 10
         },
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 1
         },
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "拜仁本赛事场均进2.6失1.4，主场2场场均进3.5，进攻火力明显强于斯拉维亚场",
-          "斯拉维亚近5场1平4负，本赛事场均失2球，客场2场同样场均失2，防守端持续承压。",
-          "拜仁Kane、Musiala、Davies、Gnabry、Laimer共5人伤停",
-          "市场主胜84%高于预测74%，但拜仁主场进球效率与斯拉维亚低迷状态支持主胜方向，"
+          "拜仁本赛事主场2场场均进3.5失1，近5场2胜2平1负，进攻端火力明显占优。",
+          "斯拉维亚本赛事场均进1失2，近5场1平4负且两场被零封，客战难挡拜仁。",
+          "拜仁凯恩、穆西亚拉、戴维斯等5人伤停，受影响一侧主胜下调6pp、平局与客胜各上调",
+          "市场主胜84%高于模型74%，但拜仁主场进失球与斯拉维亚低迷近况支持主胜方向。"
         ],
         "factors": [
           "拜仁主场场均3.5球",
-          "斯拉维亚场均失2球",
           "斯拉维亚近5场1平4负",
-          "拜仁5人伤停下调",
-          "市场主胜84%参照"
+          "拜仁5人伤停削锋线",
+          "斯拉维亚场均失2球"
         ],
-        "risk": "无历史交锋记录；调整幅度存在不确定性"
+        "risk": "无历史交手记录；调整幅度按人数与类型估算"
       },
       "degraded": false,
       "result": null,
@@ -638,13 +639,22 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
           "home": 84,
           "draw": 10,
           "away": 6
         }
       },
+      "news": [
+        {
+          "title": "Jürgen Klopp calls for calm and patience in the case of Jamal Musiala",
+          "summary": "Jürgen Klopp has urged calm and patience around Jamal Musiala, stressing that Germany will place no pressure on the Bayern midfielder as he continues his recovery.",
+          "link": "https://www.getfootballnewsgermany.com/2026/jurgen-klopp-musiala-germany/",
+          "published": "2026-12-07",
+          "source": "Get German Football News"
+        }
+      ],
       "injuries": {
         "date": "2026-12-08",
         "home": [
@@ -805,8 +815,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 34,
-          "draw": 29,
+          "home": 35,
+          "draw": 28,
           "away": 37
         },
         "score": {
@@ -816,19 +826,18 @@
         "confidence": 55,
         "pick": "away",
         "reasons": [
-          "那不勒斯欧冠场均失2.6球，近5场1胜1平3负，防守漏洞明显。",
-          "布鲁日欧冠场均进2.2球，客场场均进3球，曾客场4-3胜国际米兰。",
-          "那不勒斯5人伤停含门将Meret、中卫Buongiorno、中场Lobotka，",
-          "布鲁日仅Ordonez伤缺，影响较小，客胜概率上调5pp。"
+          "那不勒斯本赛事场均失2.6球，近5场仅1胜且两主场1胜1负，防守漏洞明显。",
+          "布鲁日场均进2.2球，客场曾4-3胜国际米兰，进攻火力足以威胁主队防线。",
+          "那不勒斯伤停5人：门将Meret、中卫Buongiorno、中场Lobotka等",
+          "布鲁日仅Ordonez伤缺，阵容相对完整，客胜概率上调5pp。"
         ],
         "factors": [
-          "主队欧冠场均失2.6球",
-          "客队欧冠场均进2.2球",
-          "主队5人伤停防线受损",
-          "客队客场场均进3球",
-          "主队赛程密度高"
+          "主队防守差",
+          "客队进攻强",
+          "主队伤停严重",
+          "客队阵容完整"
         ],
-        "risk": "无历史交锋记录，有效样本仅5场"
+        "risk": "无历史交锋记录，且那不勒斯跨赛事样本与欧冠表现差异大"
       },
       "degraded": false,
       "result": null,
@@ -839,11 +848,11 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
-          "home": 55,
-          "draw": 22,
-          "away": 23
+          "home": 53,
+          "draw": 23,
+          "away": 24
         }
       },
       "news": [
@@ -970,29 +979,29 @@
       "prediction": {
         "prob": {
           "home": 38,
-          "draw": 29,
-          "away": 33
+          "draw": 30,
+          "away": 32
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 55,
         "pick": "home",
         "reasons": [
-          "罗马欧冠主场2场场均进3.5球，但佩莱格里尼（大腿伤）等4人缺阵，中场组织受损，",
-          "葡萄牙体育欧冠客场2场全胜且零封，场均失0球，防守韧性突出，客胜概率上调4pp。",
-          "罗马近5场欧冠仅1胜（D L W L D），葡萄牙体育近5场3胜（D W L W",
-          "市场主胜64%明显高估罗马，但罗马主场进攻火力与葡萄牙体育客场零封形成对冲，平局"
+          "罗马欧冠主场2场场均进3.5球，但防守失2球，主场进攻强而防守不稳。",
+          "葡萄牙体育欧冠客场2场进1.5球失0球，客场防守稳固，具备拿分能力。",
+          "罗马佩莱格里尼（大腿伤）、伦施（肌肉伤）等4人缺阵，中场组织受损，主胜概率下调6",
+          "市场主胜64%明显高于模型，但罗马近5场仅1胜且防守漏洞大，不支撑高主胜概率。"
         ],
         "factors": [
-          "罗马主场场均进3.5球",
-          "葡萄牙体育客场零封",
-          "罗马4人伤缺",
-          "客队近5场3胜",
-          "市场高估主胜"
+          "罗马主场场均进3.5",
+          "葡体客场场均失0",
+          "罗马4人伤停",
+          "罗马近5场仅1胜",
+          "葡体近5场3胜"
         ],
-        "risk": "无历史交锋记录；调整幅度存在不确定性"
+        "risk": "无历史交锋记录，有效样本仅5场"
       },
       "degraded": false,
       "result": null,
@@ -1003,7 +1012,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
           "home": 64,
           "draw": 20,
@@ -1011,6 +1020,13 @@
         }
       },
       "news": [
+        {
+          "title": "Gasperini: ‘Roma need 6 points from next 3 games to qualify for Champions League knock-outs’",
+          "summary": "Gian Piero Gasperini is not hiding the fact that Roma need to start picking up...",
+          "link": "https://football-italia.net/gasp-roma-need-six-points-next-three-games/",
+          "published": "2026-12-07",
+          "source": "Football Italia"
+        },
         {
           "title": "The best football games in Italy in December 2026",
           "summary": "Lazio lead the Serie A table, followed by city rivals Roma, and in December the...",
@@ -1104,64 +1120,64 @@
       "prediction": {
         "prob": {
           "home": 45,
-          "draw": 26,
-          "away": 29
+          "draw": 27,
+          "away": 28
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 65,
+        "confidence": 60,
         "pick": "home",
         "reasons": [
-          "曼联本赛事主场2场场均进3.5失1，莱比锡客场2场场均失4，主队进攻端优势明显。",
-          "曼联近5场2胜1平2负，莱比锡近5场2胜3负，且莱比锡客场曾1-4惨败科莫和皇马",
-          "曼联5人伤停（Baleba、Rashford、Sesko、Tielemans、U",
-          "莱比锡3人伤停（Guiu、Ouedraogo、Seiwald），但影响相对较小，"
+          "曼联本赛事主场2场场均进3.5失1，莱比锡客场2场场均进1失4，主队攻防优势明显",
+          "曼联近5场2胜1平2负，莱比锡近5场2胜3负，且莱比锡客场曾1-4负科莫和皇马，",
+          "曼联伤停5人，其中乌加特ACL、蒂勒曼斯红牌停赛，中场受损，主胜概率下调3pp，",
+          "市场主胜50%，曼联主场强势但伤病拖累，故主胜45%略低于市场，仍看好主队小胜。"
         ],
         "factors": [
-          "曼联主场火力强",
-          "莱比锡客场防守差",
-          "曼联伤停更严重",
-          "莱比锡客场连败"
+          "主场攻防强势",
+          "客队客场防守差",
+          "主队中场伤停",
+          "市场主胜略高"
         ],
-        "risk": "无历史交锋记录；调整幅度基于人数估算"
+        "risk": "无历史交锋记录，样本量有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 10.7,
         "precip": 45,
-        "wind": 15.5
+        "wind": 11.9
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
-          "home": 48,
-          "draw": 23,
-          "away": 29
+          "home": 50,
+          "draw": 22,
+          "away": 28
         }
       },
       "news": [
         {
-          "title": "Avram Glazer 'doesn't blame' Man United fans for frustration and protests",
-          "summary": "Manchester United co-chairman Avram Glazer has said he was disappointed by fan protests which delayed Saturday's match against Coventry and left two police officers injured.",
-          "link": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe",
+          "title": "Man United blame Yoro injury on Premier League decision to shorten the warm-up",
+          "summary": "Manchester United are unhappy that a request for a longer warm up ahead of the delayed kick-off against Coventry was rejected by the Premier League and believe the decision contributed to the injury suffered by Leny Yoro.",
+          "link": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
           "published": "2026-12-07",
           "source": "ESPN"
         },
         {
           "title": "Transfer rumors, news: Igor Thiago, Rayan on seven-man Man United shortlist",
-          "summary": "Manchester United have a seven-man shortlist for the January transfer window. Transfer Talk has the latest.",
+          "summary": "Manchester United have a seven-man short list for the January transfer window. Transfer Talk has the latest.",
           "link": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
           "published": "2026-12-07",
           "source": "ESPN"
         },
         {
-          "title": "Merson: I can't believe Coventry played the game at Man Utd",
-          "summary": "In his latest Sky Sports column, Paul Merson dissects the dramatic Saturday at Manchester United, who beat Coventry after their fans tried to stop them turning up to Old Trafford.",
-          "link": "https://www.skysports.com/football/news/11095/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
+          "title": "Man Utd latest: Poch speaks ahead of RB Leipzig meeting LIVE!",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "published": "2026-12-07",
           "source": "Sky Sports"
         }
@@ -1307,28 +1323,28 @@
       "prediction": {
         "prob": {
           "home": 33,
-          "draw": 26,
-          "away": 41
+          "draw": 27,
+          "away": 40
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 55,
+        "confidence": 50,
         "pick": "away",
         "reasons": [
-          "AEK雅典本赛事场均失2.4球，近5场1胜4负，防守端问题突出。",
-          "加拉塔萨雷本赛事场均进1.8球，客场场均进2.5球，进攻效率更高。",
-          "双方均无伤病名单，伤病调整三项为0，实力对比不受影响。",
-          "市场主胜37%与模型33%相差4pp，在合理范围内，模型略偏向客队。"
+          "AEK雅典本赛事场均失2.4球，近5场1胜4负且4场至少失2球，防守漏洞明显。",
+          "加拉塔萨雷本赛事场均进1.8球，近5场3胜2负，客场场均进2.5球，进攻效率更高",
+          "AEK雅典主场2场场均进1.5失1.5，加拉塔萨雷客场2场场均进2.5失2.5，",
+          "双方均无伤停名单，伤病调整三项为0；无历史交锋与市场赔率参照，维持基础概率。"
         ],
         "factors": [
           "AEK防守差",
-          "加拉塔萨雷客场强",
-          "无伤病影响",
-          "市场略偏主队"
+          "加拉塔萨雷进攻强",
+          "客队状态占优",
+          "无伤停调整"
         ],
-        "risk": "无历史交锋记录，且双方均无伤停名单，阵容信息缺失"
+        "risk": "无历史交锋记录、无伤停名单、无市场赔率，有效样本仅5场，预测不确定性较高"
       },
       "degraded": false,
       "result": null,
@@ -1339,7 +1355,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-07T12:23:32Z",
+        "capturedAt": "2026-12-07T14:40:42Z",
         "prob": {
           "home": 37,
           "draw": 26,
