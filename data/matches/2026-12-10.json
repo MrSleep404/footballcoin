@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-07T09:56:31+08:00",
+  "generatedAt": "2026-12-07T16:58:53+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -283,51 +283,44 @@
       },
       "prediction": {
         "prob": {
-          "home": 38,
+          "home": 35,
           "draw": 30,
-          "away": 32
+          "away": 35
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 50,
         "pick": "home",
         "reasons": [
-          "巴列卡诺主场场均进1.57失1.29，毕尔巴鄂客场场均失1.5，主队有进球基础。",
-          "毕尔巴鄂近5场2胜2平1负，但客场曾4-3险胜马拉加，防守不稳。",
-          "近2次交手毕尔巴鄂1胜1平，最近1-1，平局权重较高。",
-          "伤病名单未提供，三项调整均为0，最终概率与基线一致。"
+          "巴列卡诺主场场均进1.57失1.29，主场表现明显优于客场，具备拿分能力。",
+          "毕尔巴鄂竞技客场场均失1.5球，防守不如主场稳固，近5场客场有2场平局。",
+          "近2次交手毕尔巴鄂1胜1平，最近一次1-1平局，心理优势有限。",
+          "该日无伤停名单，伤病调整三项均为0，双方阵容信息不足。"
         ],
         "factors": [
-          "主场进攻稳定",
-          "客队客场防守差",
-          "交手平局多",
-          "排名差距不大"
+          "主场攻防均衡",
+          "客队客场防守一般",
+          "交手平局率高",
+          "无伤停影响"
         ],
         "risk": "无伤停名单、无市场赔率，有效样本仅14场，预测置信度受限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.3,
+        "temp": 6.5,
         "precip": 0,
-        "wind": 1.8
+        "wind": 2.9
       },
       "news": [
         {
           "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
           "summary": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's 1-1 draw at Athletic",
           "link": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-          "published": "2026-12-06",
+          "published": "2026-12-07",
           "source": "ESPN"
-        },
-        {
-          "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "published": "2026-12-06",
-          "source": "Sky Sports"
         }
       ],
       "stats": {
