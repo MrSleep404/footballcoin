@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-07T18:53:00+08:00",
+  "generatedAt": "2026-12-07T19:55:52+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -57,9 +57,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 33,
+          "home": 34,
           "draw": 26,
-          "away": 41
+          "away": 40
         },
         "score": {
           "home": 1,
@@ -68,49 +68,42 @@
         "confidence": 55,
         "pick": "away",
         "reasons": [
-          "科莫本赛事场均进4球、失1.2球，近5场轰入20球，攻击力明显占优。",
-          "贝蒂斯本赛事场均进2球、失1.2球，主场2场场均进2失1，火力不及科莫。",
-          "科莫近5场4胜1负，包括客场9-1大胜朗斯；贝蒂斯近5场4胜1负但对手强度不同。",
-          "伤病名单未提供，三项调整均为0；市场客胜40%略高于主胜35%，与基线方向一致。"
+          "科莫本赛事场均进4球，近5场轰入20球，攻击力碾压贝蒂斯场均2球。",
+          "贝蒂斯主场2场场均仅失1球，防守稳固，但科莫客场场均进5.5球，火力难挡。",
+          "贝蒂斯2.9天前刚踢完PD客场比赛，科莫休整充分，赛程密度对主队不利。",
+          "市场客胜39%略高于主胜36%，与科莫本赛事更强进攻表现一致，但贝蒂斯主场防守或"
         ],
         "factors": [
-          "科莫场均4球火力强",
-          "贝蒂斯主场防守尚可",
-          "科莫近5场4胜1负",
-          "无伤病名单调整0",
+          "科莫场均4球攻击力强",
+          "贝蒂斯主场防守稳固",
+          "科莫客场防守存隐患",
+          "贝蒂斯赛程密集",
           "市场略倾向客胜"
         ],
-        "risk": "无历史交锋记录，伤病名单未提供，样本仅5场，预测不确定性较高"
+        "risk": "无双方历史交锋记录；无伤停名单；科莫客场样本仅2场，有效样本不足"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 16.8,
         "precip": 0,
-        "wind": 3.1
+        "wind": 2.7
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
-          "home": 35,
+          "home": 36,
           "draw": 25,
-          "away": 40
+          "away": 39
         }
       },
       "news": [
         {
-          "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic",
-          "summary": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.",
-          "link": "https://www.espn.com/soccer/report/_/gameId/401882784",
-          "published": "2026-12-06",
-          "source": "ESPN"
-        },
-        {
-          "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
+          "title": "Euro Debrief: Comeback for the ages by Betis and Schalke struggle explained",
           "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "published": "2026-12-06",
+          "link": "https://www.skysports.com/football/news/11095/13618379/real-betis-beat-atletico-madrid-in-11-goal-classic-inter-stage-latest-comeback-and-schalke-lose-again-in-the-euro-debrief",
+          "published": "2026-12-07",
           "source": "Sky Sports"
         }
       ],
@@ -173,39 +166,39 @@
       "prediction": {
         "prob": {
           "home": 15,
-          "draw": 24,
-          "away": 61
+          "draw": 25,
+          "away": 60
         },
         "score": {
           "home": 0,
           "away": 2
         },
-        "confidence": 78,
+        "confidence": 75,
         "pick": "away",
         "reasons": [
-          "布拉迪斯拉发近5场全败，本赛事场均失3.8球，主场2场0进球失5球，攻防两端均无",
-          "顿涅茨克矿工本赛事场均仅失1球，客场2场场均失1球，防守稳定性远胜主队。",
-          "天气气温1.5℃、降水概率94%，湿冷环境不利于主队本就薄弱的进攻组织。",
-          "市场客胜58%与模型61%接近，但主胜15%低于市场19%，基于主队主场0进球的"
+          "布拉迪斯拉发近5场全败，本赛事场均进0.2失3.8，主场2场0进球失5球，攻防崩",
+          "顿涅茨克矿工本赛事场均进0.8失1，近5场仅1负，防守稳固，客场2场仅失2球。",
+          "天气0.7℃且降水概率100%，不利于技术发挥，但矿工整体实力和状态仍明显占优。",
+          "伤病名单未提供，三项调整均为0；市场客胜58%与预测60%接近，无显著偏离。"
         ],
         "factors": [
-          "主队近5场全败",
-          "主队场均失3.8球",
-          "客队场均仅失1球",
-          "湿冷降水天气"
+          "主队欧冠全败",
+          "主队主场0进球",
+          "客队防守稳固",
+          "天气恶劣"
         ],
-        "risk": "无伤停名单、无历史交手记录；主队主场样本仅2场，有效样本不足"
+        "risk": "无伤停名单、无交手记录，有效样本仅5场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 1.5,
-        "precip": 94,
-        "wind": 10.2
+        "temp": 0.7,
+        "precip": 100,
+        "wind": 8.7
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 19,
           "draw": 23,
@@ -382,8 +375,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 38,
-          "draw": 28,
+          "home": 40,
+          "draw": 26,
           "away": 34
         },
         "score": {
@@ -393,30 +386,29 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "皇马欧冠5战全胜、场均进3.6球，但客场场均失2.5球，防守有隐患。",
-          "阿森纳本赛事主场2场场均进2失0.5，主场防守稳固，具备抗衡能力。",
-          "阿森纳近5场2胜3平不败，皇马近5场全胜，状态客队更佳但主队韧性足。",
-          "双方均无伤停名单，伤病调整均为0；市场主胜43%略高于平局24%，与预测方向一致"
+          "阿森纳欧冠主场2场场均进2失0.5，防守稳固；皇马客场2场场均失2.5，主队有望",
+          "皇马欧冠5战全胜、场均进3.6球，攻击力强劲，但客场防守漏洞可能限制其取胜。",
+          "双方近期赛程密度相近（阿森纳3.1天前、皇马3.2天前），体能影响基本对等。",
+          "市场主胜43%略高于平局24%，与阿森纳主场防守及皇马客场失球偏多的事实吻合。"
         ],
         "factors": [
-          "皇马欧冠全胜但客场失球多",
           "阿森纳主场防守稳固",
-          "阿森纳近期不败韧性强",
-          "双方赛程密度接近",
+          "皇马欧冠全胜但客场失球多",
+          "赛程密度相当",
           "市场略倾主胜"
         ],
-        "risk": "无历史交锋记录；无伤停名单，伤病影响无法量化"
+        "risk": "无双方历史交锋记录；无伤停名单，伤病调整设为0"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.2,
+        "temp": 10.5,
         "precip": 6,
-        "wind": 14.8
+        "wind": 10.4
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 43,
           "draw": 24,
@@ -428,21 +420,21 @@
           "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
           "summary": "Mikel Arteta defended Arsenal's form after their fifth successive draw at Tottenham Hotspur on Sunday, but urged his players to \"break the cycle\" by beating Real Madrid next up.",
           "link": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
-          "published": "2026-12-06",
+          "published": "2026-12-07",
           "source": "ESPN"
         },
         {
           "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
           "summary": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's 1-1 draw at Athletic",
           "link": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-          "published": "2026-12-06",
+          "published": "2026-12-07",
           "source": "ESPN"
         },
         {
           "title": "Derby draw would dent Arsenal's title hopes -- if they had any title challengers",
           "summary": "Arsenal's North London derby draw was another moment for a title rival to capitalize on, except no one in the Premier League looks capable of doing so.",
           "link": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
-          "published": "2026-12-06",
+          "published": "2026-12-07",
           "source": "ESPN"
         }
       ],
@@ -511,9 +503,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 37,
+          "home": 38,
           "draw": 26,
-          "away": 37
+          "away": 36
         },
         "score": {
           "home": 2,
@@ -522,29 +514,30 @@
         "confidence": 52,
         "pick": "home",
         "reasons": [
-          "多特本赛事主场场均进2.5失1.5，进攻强但防守漏洞明显，主场优势被防守拖累。",
-          "国米本赛事场均进2失1.2，客场2场全胜且进5球，客场战力与多特主场形成对冲。",
-          "近1次交手多特0-2负于国米，心理层面客队占优，但样本仅1场参考有限。",
-          "该日无伤停名单，三项伤病调整均为0pp；天气降水83%可能降低比赛节奏。"
+          "多特本赛事主场2场场均进2.5失1.5，主场进攻火力明显强于客场场均1球。",
+          "国米本赛事客场2场场均进2失1，但近5场欧冠客场曾1-2负皇马，客战强队有隐患。",
+          "双方近5场欧冠均3胜2负，多特进8失6、国米进10失6，攻防接近，主场优势成关键",
+          "伤停无名单，三项调整均为0；市场主胜38%与基线一致，未做偏离。"
         ],
         "factors": [
-          "多特主场进攻强",
-          "国米客场全胜",
-          "交手国米占优",
-          "降水影响节奏"
+          "多特主场场均2.5球",
+          "国米客场曾负皇马",
+          "双方攻防数据接近",
+          "无伤停调整",
+          "市场与基线一致"
         ],
-        "risk": "无伤停名单；交手仅1场样本不足；无市场赔率"
+        "risk": "无伤停名单，无法评估关键球员缺阵影响；交手记录仅1场样本不足"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.6,
-        "precip": 83,
-        "wind": 20.7
+        "temp": 7.5,
+        "precip": 86,
+        "wind": 18.7
       },
       "market": {
-        "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（22 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 38,
           "draw": 25,
@@ -553,16 +546,23 @@
       },
       "news": [
         {
-          "title": "FEATURE | Three things we learned as Borussia Dortmund beat Schalke in the Revierderby",
-          "summary": "Borussia Dortmund returned to the Bundesliga summit thanks to a narrow 1-0 win over rivals Schalke in Sunday’s Revierderby, thanks to a first-half strike from Serhou Guirassy, who netted his…",
-          "link": "https://www.getfootballnewsgermany.com/2026/feature-three-things-we-learned-as-borussia-dortmund-beat-schalke-in-the-revierderby/",
-          "published": "2026-12-06",
+          "title": "Borussia Dortmund’s Luca Reggiani to be sidelined for up to three months with injury",
+          "summary": "Borussia Dortmund’s Italian centre-back Luca Reggiani suffered an injury in training this week, Sky Germany reports. The 18-year-old has broken his fifth metatarsal and is expected to be out of…",
+          "link": "https://www.getfootballnewsgermany.com/2026/borussia-dortmunds-luca-reggiani-to-be-sidelined-for-up-to-three-months-with-injury/",
+          "published": "2026-12-07",
           "source": "Get German Football News"
         },
         {
-          "title": "PLAYER RATINGS | Schalke 0-1 Borussia Dortmund – An early Serhou Guirassy goal sends Dortmund back to the top of the Bundesliga",
-          "summary": "Schalke hosted Borussia Dortmund at the Veltins Arena, making it the first Revier Derby in three years, as well as it’s 101st edition; both teams were looking to bounce back…",
-          "link": "https://www.getfootballnewsgermany.com/2026/ratings-schalke-dortmund/",
+          "title": "FEATURE | Five things we learnt from Bundesliga Matchday 12",
+          "summary": "The Bundesliga returned with matchday 12 after a hectic DFB Pokal round in midweek, which saw Borussia Dortmund and Bayer Leverkusen knocked out in high-scoring affairs. Get German Football News…",
+          "link": "https://www.getfootballnewsgermany.com/2026/5-things-bundesliga-md-12/",
+          "published": "2026-12-07",
+          "source": "Get German Football News"
+        },
+        {
+          "title": "FEATURE | Three things we learned as Borussia Dortmund beat Schalke in the Revierderby",
+          "summary": "Borussia Dortmund returned to the Bundesliga summit thanks to a narrow 1-0 win over rivals Schalke in Sunday’s Revierderby, thanks to a first-half strike from Serhou Guirassy, who netted his…",
+          "link": "https://www.getfootballnewsgermany.com/2026/feature-three-things-we-learned-as-borussia-dortmund-beat-schalke-in-the-revierderby/",
           "published": "2026-12-06",
           "source": "Get German Football News"
         }
@@ -640,54 +640,39 @@
           "home": 1,
           "away": 2
         },
-        "confidence": 55,
+        "confidence": 52,
         "pick": "away",
         "reasons": [
-          "埃因霍温本赛事场均进0.8失1.8，近5场1胜1平3负，防守漏洞明显。",
-          "马竞本赛事场均进1.2失1，近5场2胜1平2负，整体表现更稳。",
-          "无伤停名单，三项调整均为0pp；马竞3天前刚踢联赛，赛程略密。",
-          "市场客胜49%与预测48%接近，但埃因霍温主场场均失1.5球，客胜倾向合理。"
+          "埃因霍温本赛事5场进4失9、场均失1.8球，近5场仅1胜1平3负，防守端持续漏球",
+          "马竞本赛事场均进1.2失1，客场2场场均进1失1.5，攻守平衡优于主队。",
+          "最近交手2025-12-09 PSV 2-3 Atleti，马竞在直接对话中取胜",
+          "伤病名单未提供，三项调整均为0，概率维持基线；市场客胜49%与模型48%基本一致"
         ],
         "factors": [
-          "主队防守差",
-          "客队欧战更稳",
-          "马竞赛程略密",
-          "市场倾向客胜"
+          "PSV场均失1.8球",
+          "马竞场均失1球",
+          "交手马竞取胜",
+          "PSV近5场仅1胜",
+          "市场客胜49%"
         ],
-        "risk": "无伤停名单，无法评估具体缺阵影响；埃因霍温跨赛事样本不足"
+        "risk": "无伤停名单，无法评估人员缺阵影响；样本仅5场，参考有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.6,
-        "precip": 25,
-        "wind": 16.7
+        "temp": 8.5,
+        "precip": 15,
+        "wind": 13.9
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 28,
           "draw": 23,
           "away": 49
         }
       },
-      "news": [
-        {
-          "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic",
-          "summary": "Abde Ezzalzouli struck in the ninth minute of stoppage time to earn Real Betis a quite remarkable 6-5 victory over Atletico Madrid.",
-          "link": "https://www.espn.com/soccer/report/_/gameId/401882784",
-          "published": "2026-12-06",
-          "source": "ESPN"
-        },
-        {
-          "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "published": "2026-12-06",
-          "source": "Sky Sports"
-        }
-      ],
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 CL，样本 5 场）：场均进 0.8 / 失 1.8，合计进 4 / 失 9\n  主场 2 场：场均进 1 / 失 1.5\n  客场 3 场：场均进 0.67 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-24 客 1-5 vs 皇家马德里 L；2026-11-04 主 1-2 vs 布鲁日 L；2026-10-20 客 1-0 vs 波尔图 W；2026-10-13 客 0-1 vs 莱比锡红牛 L；2026-09-10 主 1-1 vs 顿涅茨克矿工 D",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -757,36 +742,52 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "利物浦本赛事场均进3.4球，近5场4胜1负，进攻火力强劲；波尔图场均仅进1.4球",
-          "利物浦主场2场场均进3球失2球，进攻稳定但防守有隐患；波尔图客场2场场均进1.5",
-          "伤停名单未提供，无法评估具体影响，三项调整均为0。",
-          "利物浦2.8天后有联赛，可能轮换；波尔图无赛程压力。市场主胜64%，与预测62%"
+          "利物浦本赛事场均进3.4球、失2球，近5场4胜1负，进攻火力明显占优。",
+          "波尔图本赛事场均进1.4球、失1.4球，近5场2胜3负且两场被零封，状态不稳。",
+          "利物浦主场2场场均进3球，波尔图客场2场场均失1.5球，主队主场进攻有保障。",
+          "无伤停名单，三项调整均为0；市场主胜64%与预测62%接近，未做大幅偏离。"
         ],
         "factors": [
-          "利物浦进攻火力强",
-          "波尔图状态起伏",
-          "利物浦防守不稳",
-          "利物浦赛程密集",
+          "利物浦场均进3.4球",
+          "波尔图近5场2胜3负",
+          "主场进攻稳定",
+          "无伤停调整",
           "市场主胜64%"
         ],
-        "risk": "无伤停名单，无历史交锋，利物浦赛程密集可能轮换"
+        "risk": "无双方历史交锋数据；无伤停名单；波尔图跨赛事数据缺失，有效样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.4,
-        "precip": 64,
-        "wind": 14.8
+        "temp": 9.9,
+        "precip": 65,
+        "wind": 18.0
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 64,
           "draw": 20,
           "away": 16
         }
       },
+      "news": [
+        {
+          "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
+          "summary": "Liverpool have confirmed regulatory approval has been granted for a consortium which includes Amazon founder Jeff Bezos to complete its purchase of 38% of the club.",
+          "link": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+          "published": "2026-12-07",
+          "source": "ESPN"
+        },
+        {
+          "title": "Liverpool latest: Bezos-backed consortium gets approval to buy stake",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-07",
+          "source": "Sky Sports"
+        }
+      ],
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 CL，样本 5 场）：场均进 3.4 / 失 2，合计进 17 / 失 10\n  主场 2 场：场均进 3 / 失 2\n  客场 3 场：场均进 3.67 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-11-25 客 3-0 vs 布鲁日 W；2026-11-04 客 2-3 vs 费内巴切 L；2026-10-20 主 4-3 vs 比利亚雷亚尔 W；2026-10-14 客 6-3 vs LASK林茨 W；2026-09-09 主 2-1 vs 马德里竞技 W",
         "statsHomeCross": "跨赛事（来源赛事 PL，样本 14 场）：场均进 1.5 / 失 1.07，合计进 21 / 失 15\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-05 客 0-3 vs Chelsea L；2026-12-02 主 2-1 vs Sunderland W；2026-11-29 客 1-1 vs Everton D；2026-11-22 主 4-0 vs Man United W；2026-11-08 客 3-1 vs Crystal Palace W",
@@ -846,8 +847,8 @@
       "prediction": {
         "prob": {
           "home": 33,
-          "draw": 26,
-          "away": 41
+          "draw": 27,
+          "away": 40
         },
         "score": {
           "home": 1,
@@ -857,32 +858,32 @@
         "pick": "away",
         "reasons": [
           "朗斯本赛事场均失3.8球，主场2场场均失5.5球，防守漏洞极大。",
-          "博多格林特本赛事场均仅失1.8球，主场3场零封，防守明显更稳。",
-          "朗斯近5场1胜4负且刚踢完联赛，3天后还有联赛，赛程消耗更大。",
-          "市场客胜35%低于我的41%，但基于朗斯主场失球数据，客胜概率仍略高。"
+          "博多格林特近5场2胜1平2负，客场虽失4.5球但曾3-4惜败那不勒斯，进攻有威胁",
+          "朗斯近5场1胜4负且3天后有联赛，赛程密集可能分心。",
+          "双方无历史交锋，伤病无名单，市场主胜42%略高估朗斯，但朗斯防守数据不支持。"
         ],
         "factors": [
-          "朗斯主场失球多",
-          "博多格林特防守更稳",
+          "朗斯场均失3.8球",
+          "博多格林特状态略优",
           "朗斯赛程密集",
-          "客队无赛程压力"
+          "博多格林特客场进攻尚可"
         ],
-        "risk": "无伤停名单，无历史交锋记录，朗斯主场样本仅2场"
+        "risk": "无伤停名单、无交手记录，有效样本仅5场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.2,
+        "temp": 9.9,
         "precip": 15,
-        "wind": 11.7
+        "wind": 12.6
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
-          "home": 41,
+          "home": 42,
           "draw": 24,
-          "away": 35
+          "away": 34
         }
       },
       "stats": {
@@ -943,9 +944,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 40,
+          "home": 38,
           "draw": 27,
-          "away": 33
+          "away": 35
         },
         "score": {
           "home": 2,
@@ -954,25 +955,24 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "LASK本赛事主场2场场均进3.5球，进攻火力突出，但场均失3球防守漏洞明显。",
-          "费内巴切本赛事客场2场场均仅进0.5球、失3球，客场攻防两端表现均不理想。",
-          "LASK近5场2胜3负，费内巴切近5场2胜2平1负，状态接近但主队主场优势明显。",
-          "伤病名单未提供，三项调整均为0；市场主胜34%低于我的40%，差异源于主场进失球"
+          "LASK本赛事主场2场场均进3.5球失3球，进攻火力强但防守不稳，主场优势明显。",
+          "费内巴切客场2场场均仅进0.5球失3球，客场攻防俱差，近5场客场1胜1负。",
+          "双方近期状态接近，但LASK主场进攻效率更高，且费内巴切客场失球严重。",
+          "伤病名单未提供，无法评估伤停影响，基准概率未做调整。"
         ],
         "factors": [
-          "主场场均进3.5",
-          "客队客场场均进0.5",
-          "客队客场场均失3",
-          "无伤病调整",
-          "市场主胜34%"
+          "主场进攻强",
+          "客队客场疲软",
+          "主队防守漏洞",
+          "无伤停数据"
         ],
-        "risk": "无伤停名单、无交手记录、无天气数据，有效样本仅5场"
+        "risk": "无双方历史交锋数据，无伤病名单，天气未提供"
       },
       "degraded": false,
       "result": null,
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 34,
           "draw": 26,
@@ -1037,9 +1037,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 55,
+          "home": 56,
           "draw": 24,
-          "away": 21
+          "away": 20
         },
         "score": {
           "home": 2,
@@ -1048,30 +1048,30 @@
         "confidence": 55,
         "pick": "home",
         "reasons": [
-          "斯图加特本赛事主场场均进2球失1球，里尔客场场均进0球失1.5球，主队攻防两端均",
-          "里尔近5场欧冠1胜1平3负，场均失2.2球，客场两战0进球，进攻端持续哑火。",
-          "斯图加特近5场2胜1平2负，主场对马竞和维京共进4球，主场进攻稳定性优于客场。",
-          "伤病名单未提供，三项调整均为0；市场主胜53%与预测55%接近，未做大幅偏离。"
+          "斯图加特本赛事主场2场场均进2失1，里尔客场2场0进球失1.5，主队主场攻防明显",
+          "里尔本赛事场均失2.2球、合计失11球，近5场2-4、0-3、2-3三场大比分失",
+          "斯图加特近5场2胜1平2负，主场1-1马竞、3-1维京，主场拿分能力尚可；里尔近",
+          "伤病名单未提供，三项调整均为0；市场主胜53%，模型主胜56%略高，主要基于里尔"
         ],
         "factors": [
-          "斯图加特主场场均进2球",
-          "里尔客场场均0进球",
-          "里尔欧冠场均失2.2球",
-          "里尔近5场仅1胜",
-          "市场主胜53%作参照"
+          "主队主场场均进2球",
+          "客队客场0进球",
+          "客队场均失2.2球",
+          "客队近5场3负",
+          "无伤停名单调整"
         ],
-        "risk": "无伤停名单、无交手记录，有效样本仅5场，预测存在不确定性"
+        "risk": "无双方历史交锋记录；无伤停名单，伤病影响未纳入；样本仅5场，有效样本偏少"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.5,
-        "precip": 93,
-        "wind": 13.1
+        "temp": 4.8,
+        "precip": 100,
+        "wind": 9.7
       },
       "market": {
-        "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-07T01:55:43Z",
+        "bookmaker": "市场均值（23 家）",
+        "capturedAt": "2026-12-07T11:54:20Z",
         "prob": {
           "home": 53,
           "draw": 23,
@@ -1079,6 +1079,13 @@
         }
       },
       "news": [
+        {
+          "title": "Sebastian Hoeneß takes responsibility for disastrous Ameen Al-Dakhil tactical deployment, insists fans remain behind VfB Stuttgart project",
+          "summary": "Sebastian Hoeneß, Deniz Undav, and Fabian Wohlgemuth appealed for collective accountability following VfB Stuttgart's humbling 5-2 defeat at newly promoted SV Elversberg.",
+          "link": "https://www.getfootballnewsgermany.com/2026/stuttgart-al-dakhil-hoeness/",
+          "published": "2026-12-07",
+          "source": "Get German Football News"
+        },
         {
           "title": "Elversberg gratefully accept VfB Stuttgart’s St. Nicholas Day Gifts: “We’ll happily take them.”",
           "summary": "SV Elversberg professionals Maximilian Rohr, Nicolas Kristof, and Maurice Krattenmacher discussed the tactical circumstances behind Stuttgart's generous St. Nicholas Day gifts with Get German Football News and other journalists on Sunday ev",
@@ -1090,13 +1097,6 @@
           "title": "PLAYER RATINGS | Elversberg 5-2 VfB Stuttgart – Noel Futkeu arrives at Bundesliga level with spectacular ‘birthday brace’",
           "summary": "Get German Football News is pleased to supply full live player ratings from yet another goal-laden affair at the home ground of Bundesliga newcomers Sv Elversberg 07.",
           "link": "https://www.getfootballnewsgermany.com/2026/elversberg-stuttgart-bundesliga-26-ratings-futkeu/",
-          "published": "2026-12-06",
-          "source": "Get German Football News"
-        },
-        {
-          "title": "Elversberg’s Noel Futkeu reflects on ‘an unforgettable’ day after birthday serenade",
-          "summary": "SV Elversberg's Noel Futkeu spoke to Get German Football News and other journalists about his memorable 24th birthday, downplaying the significance of his Bundesliga breakthrough against Stuttgart.",
-          "link": "https://www.getfootballnewsgermany.com/2026/elversbergs-futkeu-brace-reaction/",
           "published": "2026-12-06",
           "source": "Get German Football News"
         }
