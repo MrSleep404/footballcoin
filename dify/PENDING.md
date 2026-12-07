@@ -46,12 +46,15 @@
 
 ### 1.3 射手榜 / 助攻榜 + 排名走势（三期，2026-12-07）
 
-- **射手榜数据源已实测可用**：`GET /v4/competitions/{code}/scorers` 返回 top 10，含 `assists`（可能为 `null`）、`team.tla`、`team.crest`；6 个赛事 = 6 次请求。
-- 新增代码节点 [normalize_scorers.py](./code/normalize_scorers.py)：汇总 6 个赛事的射手响应 → `data/scorers.json`；队名映射与 `normalize_fixtures.py` 共用一份。
-- 写入：单文件 `data/scorers.json`，读 sha → PUT 覆盖；建议单独一条定时任务错峰跑（避免撞 10 次/分钟限流）。
+- **数据源更正（2026-12-07）**：football-data 免费套餐**不含** Goal scorers（需 €29/月 Deep Data），`/v4/competitions/{code}/scorers` 返回 403，迭代 `continue-on-error` 静默跳过，导致 `data/scorers.json` 被写成空表。
+- 现已改用 **API-Football** `GET /players/topscorers?league={id}&season={year}`（英超 39、西甲 140、意甲 135、德甲 78、法甲 61、欧冠 2），复用 `API_FOOTBALL_KEY`，免费 100 次/天，每轮 6 次；返回 `goals.total`、`goals.assists`、`games.appearences`。
+- 新增代码节点 [normalize_scorers.py](./code/normalize_scorers.py)：汇总 6 个赛事的射手响应 → `data/scorers.json`；队名走内置 `TEAM_NAME_ZH`（英文 → 中文），未命中回退英文名。
+- 写入：单文件 `data/scorers.json`，读 sha → PUT 覆盖；`leagues` 为空时不产出写入任务，避免空表覆盖；`RUN_SCORERS` 默认 `false`，需要时再开。
 - 排名走势：`积分榜同步迭代` 写 `data/standings.json` 时顺带归档 `data/standings-history/{北京日期}.json`（只保留 rank/name/points），数据需多天积累。
 - 前端：积分榜页新增「射手」「走势」两个视图；`index.json` 新增 `standingsHistoryDates`。
 - 仓库已内置占位 `data/scorers.json` 与首份快照 `data/standings-history/2026-12-07.json`，供前端联调；真实数据由工作流跑出后覆盖。
+- **限流（429）**：免费版 10 次/分钟；已在 5 个 football-data 请求前各插入「等待配额」代码节点（`FD_PACE_SECONDS`，默认 7 秒），并把射手链改挂在「赛果汇总」之后串行执行，手动运行不要同时勾选多个分支（射手榜已改用 API-Football，不受此限制）。
+- **快照 422**：`data/standings-history/{日期}.json` 首份已入库，当天重跑时直接 PUT 会因缺 `sha` 报 422；现已改为读目录取 sha → 存在则覆盖、不存在则新建。
 
 ## 2. 已实测的 football-data.org 结论（2026-11-24）
 

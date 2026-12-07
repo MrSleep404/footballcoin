@@ -43,7 +43,9 @@
 | `SYNC_TO_GITHUB` | `true` | 同步开关：`true` 推送到 GitHub；`false` 只在运行结果中输出文件内容，供本地测试 |
 | `RUN_MODE` | `both` | 运行模式：`predict` 只更新预测、`results` 只更新赛果、`both` 两者都更新（留空按 `both`） |
 | `COMPETITION_SET` | `domestic` | 赛事范围：`domestic` 五大联赛、`europe` 欧冠、`all` 全部（留空按 `domestic`） |
-| `RUN_SCORERS` | `false` | 射手榜同步开关：填 `true` 才拉取五大联赛+欧冠射手榜并写入 `data/scorers.json`；默认关闭，建议单独一条定时任务开启 |
+| `API_FOOTBALL_KEY` | `xxxx` | API-Football 的 `x-apisports-key`，用于伤停与射手榜；留空则无伤病/射手数据 |
+| `FD_PACE_SECONDS` | `7` | 每个 football-data 请求前的等待秒数（上限 9），用于规避免费版 10 次/分钟限流；沙箱超时较小时可调小 |
+| `RUN_SCORERS` | `false` | 射手榜同步开关：填 `true` 才拉取五大联赛+欧冠射手榜并写入 `data/scorers.json` |
 
 如果当前 Dify 版本不支持工作流环境变量，请升级，或改用「开始节点输入变量」并在每次运行前手动/通过 API 传入（注意输入值会出现在运行日志中）。
 
@@ -93,7 +95,7 @@ Header  X-Auth-Token: {{env.FD_TOKEN}}
 
 - `dateFrom` = 今天减 45 天，`dateTo` = 今天加 10 天，可用代码节点预先算好。
 - 超时 30 秒；失败重试 1 次。
-- 免费版限流 10 次/分钟，联赛迭代并发设为 1。
+- 免费版限流 10 次/分钟：联赛迭代并发保持 1，且每个请求前都有「等待配额」节点按 `FD_PACE_SECONDS` 停顿，详见 4.17。
 
 ### 4.3 拉积分榜（HTTP）
 
@@ -220,12 +222,16 @@ Content-Type: application/json
 
 ### 4.15 射手榜 / 助攻榜（三期）
 
-- 数据源：`GET https://api.football-data.org/v4/competitions/{{item}}/scorers`，免费版固定返回 top 10，含 `goals`、`assists`（可能为 `null`）、`playedMatches`、`team.tla`、`team.crest`。
-- 请求量：6 个赛事（五大联赛 + 欧冠）= 6 次/分钟，与赛程/积分榜错峰运行（建议放在单独一条定时任务，避免撞 10 次/分钟限流）。
-- 开关：由环境变量 `RUN_SCORERS` 控制，默认 `false`（关闭，射手链空跑 0 次）；填 `true` 才会拉取并写入，避免和主流程抢 football-data 限流。
-- 节点链：`射手赛事列表`（代码，读 `RUN_SCORERS`）→ `射手迭代`（遍历 6 个赛事，并发 1）→ `拉射手榜`（HTTP）→ `打包射手` 收集为 `league_scorers`（`[{code, scorers}]`）→ `汇总射手榜`（代码）→ `射手同步迭代`：读 `contents/data/scorers.json` 取 sha → PUT 覆盖。
-- 代码见 [code/normalize_scorers.py](code/normalize_scorers.py)：输入 `league_scorers`，输出 `scorers`（明文）与 `syncTasks`（`contentBase64` + 提交信息）。
-- 文件：`data/scorers.json`，单文件整体覆盖；队名映射与 `normalize_fixtures.py` 共用一份（同步 `team_names.json`）。
+- 数据源：`GET https://v3.football.api-sports.io/players/topscorers?league={id}&season={season}`，请求头 `x-apisports-key: {{env.API_FOOTBALL_KEY}}`。响应含 `player.name`、`statistics[0].team.name/logo`、`goals.total`、`goals.assists`、`games.appearences`（接口原拼写），取每个赛事前 10。
+- 为什么不用 football-data：免费套餐**不含 Goal scorers**（€29/月的 Deep Data 才有），调用 `/competitions/{code}/scorers` 会返回 403，迭代 `continue-on-error` 会静默跳过，最终写出空表。
+- 联赛 ID：英超 39、西甲 140、意甲 135、德甲 78、法甲 61、欧冠 2；赛季按自然年推导（7 月后算新赛季）。
+- 配额：API-Football 免费版 100 次/天，一次跑 6 个请求，与 football-data 的 10 次/分钟互不影响，因此**不需要**等待配额节点。
+- 写入保护：`汇总射手榜` 在 `leagues` 为空（限流、开关关闭或接口报错）时**不产出写入任务**，不会用空表覆盖线上已有数据；排查时先看代码节点输出的 `leagues` 长度与 HTTP 节点状态码。
+- 开关：由环境变量 `RUN_SCORERS` 控制，默认 `false`（关闭，射手链空跑 0 次）；填 `true` 才会拉取并写入。
+- 位置：射手链挂在「赛果汇总」之后、`结束` 之前，与预测/赛果主链**串行**。
+- 节点链：`射手赛事列表`（代码，读 `RUN_SCORERS`，输出联赛 ID 与赛季）→ `射手迭代`（遍历 6 个赛事，并发 1）→ `拉射手榜`（HTTP）→ `打包射手` 收集为 `league_scorers`（`[{code, scorers}]`）→ `汇总射手榜`（代码）→ `射手同步迭代`：读 `contents/data/scorers.json` 取 sha → PUT 覆盖。
+- 代码见 [code/normalize_scorers.py](code/normalize_scorers.py)：输入 `league_scorers`，输出 `scorers`（明文）与 `syncTasks`（`contentBase64` + 提交信息）；队名用内置 `TEAM_NAME_ZH`（英文 → 中文）映射，未命中回退英文名，新增球队只需补一行。
+- 文件：`data/scorers.json`，单文件整体覆盖；`teamTla` 置空，`crest` 用 API-Football 的 `team.logo`。
 - 站点入口：积分榜页「射手」视图（内含射手榜 / 助攻榜切换，助攻榜按同一批 top 10 的 `assists` 重排）。
 
 ### 4.16 积分榜历史快照（三期，排名走势）
@@ -233,7 +239,30 @@ Content-Type: application/json
 - 「积分榜同步迭代」在写入 `data/standings.json` 时，顺带写一份当日快照 `data/standings-history/{北京日期}.json`。
 - 快照只保留走势所需字段：`{schemaVersion, date, leagues:[{code, table:[{rank, name, points}]}]}`，避免重复存储完整积分榜。
 - 前端：积分榜页「走势」视图读取 `index.json` 的 `standingsHistoryDates`，逐份拉取快照画积分走势；数据需要多天积累才有图可看。
+- 写入方式：先 GET `contents/data/standings-history` 目录列表 → `解析快照 sha` 按 `{日期}.json` 匹配 → `快照是否已存在` 分支：存在则带 `sha` PUT 覆盖，不存在则新建（不带 `sha`）。**同日重复运行时文件已存在，漏传 `sha` 会返回 422。**
 - 首次归档：仓库已内置首份快照 `data/standings-history/2026-12-07.json`，后续由工作流每天追加。
+
+### 4.17 接口限流（429）与节流
+
+`football-data.org` 免费版限制 **10 次/分钟**，超过即返回 429。工作流用两层措施规避：
+
+1. **串行**：所有 football-data 请求位于同一条主链上，射手链固定在「赛果汇总」之后执行，不再与联赛迭代并发；手动运行也不要同时勾选多个分支节点。
+2. **节流**：每个 football-data 请求前都有一个「等待配额」代码节点，按环境变量 `FD_PACE_SECONDS`（默认 7 秒，上限 9 秒）`time.sleep` 后再发请求。覆盖 `拉赛程`、`拉积分榜`、`拉赛季（欧冠）`、`拉参考赛程`、`拉赛果` 五个接口（射手榜已改用 API-Football，不在此列）。
+
+单轮请求量与耗时（`RUN_MODE=both`，domestic）：
+
+| 环节 | 次数 |
+| --- | --- |
+| 拉赛程（5 联赛） | 5 |
+| 拉积分榜（5 联赛） | 5 |
+| 拉参考赛程（CL） | 1 |
+| 拉赛果（近 5 天一次拉完） | 1 |
+| 合计 | 12（约 12 × 7 ≈ 84 秒纯等待） |
+
+- 同理，`europe` 与 `all` 也不会超过 10 次/分钟。
+- 若你的代码节点沙箱超时小于 10 秒，`time.sleep` 可能被中断：把 `FD_PACE_SECONDS` 调到 5 左右，或调大 Dify 沙箱的 `CODE_EXECUTION_TIMEOUT`。
+- 迭代节点的「并发数」只影响并行度、不等于限流；不要为了提速把联赛/射手迭代改成并行。
+- 已被 429 时，等 1 分钟再重跑即可；迭代是 `continue-on-error`，单次失败只会缺该联赛数据，不会中断整个流程。
 
 ## 5. 首次联调
 
@@ -255,10 +284,12 @@ Content-Type: application/json
 | 问题 | 处理 |
 | --- | --- |
 | 404 中断工作流 | 把查询 sha 节点的错误处理改成「失败时继续」并映射为空 sha |
-| 422 写入失败 | 新建分支里误带了空 `sha` 字段，删除该字段 |
+| 422 写入失败 | 新建分支里误带了空 `sha` 字段，删除该字段；覆盖已存在的文件（如当日快照）必须先读到 `sha`，参考 4.16 的分支写法 |
 | 中文变成 `\uXXXX` | 代码节点使用 `ensure_ascii=False` + UTF-8 |
 | 概率之和不等于 100 | 校验节点会归一化，若仍失败检查 prompt 是否被改动 |
 | 某联赛无数据 | 检查该联赛迭代的错误输出，其他联赛会继续提交 |
 | 不想写入仓库只想本地测试 | 把 `SYNC_TO_GITHUB` 设为 `false`，从结束节点的 `files` 复制数据 |
 | 队名是英文 | 在 `team_names.json` 补充对应 `tla`，重新粘贴到代码节点 |
 | 运行时间过长 | 把比赛迭代并发从 3 调到 5；不要提高联赛迭代并发 |
+| 429 Too Many Requests | 免费版 10 次/分钟；确认 `FD_PACE_SECONDS` 未被改成 0，且没有同时运行多个分支节点，详见 4.17 |
+| 射手榜为空 | 先确认 `API_FOOTBALL_KEY` 有值；football-data 免费版不含 `/scorers`（403），射手链已改用 API-Football，详见 4.15 |

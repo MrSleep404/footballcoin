@@ -83,7 +83,7 @@ workflow:
     - COMPETITION_SET
     value: domestic
     value_type: string
-  - description: API-Football 的 x-apisports-key，用于拉取最近 3 个比赛日的伤停；留空则无伤病数据
+  - description: API-Football 的 x-apisports-key，用于拉取最近 3 个比赛日的伤停与射手榜；留空则无伤病/射手数据
     id: 7c1d4a90-2f63-4e8b-9b57-9d0e6a3c2f12
     name: API_FOOTBALL_KEY
     selector:
@@ -99,6 +99,14 @@ workflow:
     - ODDS_API_KEY
     value: ''
     value_type: secret
+  - description: football-data 免费版 10 次/分钟限流；每次 football-data 请求前的等待秒数，默认 7，建议 6.5-9
+    id: 7c1d4a90-2f63-4e8b-9b57-9d0e6a3c2f15
+    name: FD_PACE_SECONDS
+    selector:
+    - env
+    - FD_PACE_SECONDS
+    value: '7'
+    value_type: string
   - description: 是否同步射手榜；填 true 时拉取五大联赛与欧冠射手榜并写入 data/scorers.json
     id: 7c1d4a90-2f63-4e8b-9b57-9d0e6a3c2f14
     name: RUN_SCORERS
@@ -229,10 +237,21 @@ workflow:
     - data:
         isInLoop: false
         sourceType: if-else
-        targetType: http-request
-      id: if_bracket-true-source-http_cl_season-target
+        targetType: code
+      id: if_bracket-true-source-wait_cl_season-target
       source: if_bracket
       sourceHandle: 'true'
+      target: wait_cl_season
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: http-request
+      id: wait_cl_season-source-http_cl_season-target
+      source: wait_cl_season
+      sourceHandle: source
       target: http_cl_season
       targetHandle: target
       type: custom
@@ -606,9 +625,21 @@ workflow:
         isInIteration: true
         iteration_id: iter_refs
         sourceType: iteration-start
-        targetType: http-request
-      id: iter_refs_start-source-http_ref_matches-target
+        targetType: code
+      id: iter_refs_start-source-wait_refs-target
       source: iter_refs_start
+      sourceHandle: source
+      target: wait_refs
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_refs
+        sourceType: code
+        targetType: http-request
+      id: wait_refs-source-http_ref_matches-target
+      source: wait_refs
       sourceHandle: source
       target: http_ref_matches
       targetHandle: target
@@ -702,10 +733,10 @@ workflow:
         iteration_id: iter_standings_sync
         sourceType: http-request
         targetType: http-request
-      id: http_standings_put-source-http_snapshot_put-target
+      id: http_standings_put-source-http_snapshot_list-target
       source: http_standings_put
       sourceHandle: source
-      target: http_snapshot_put
+      target: http_snapshot_list
       targetHandle: target
       type: custom
       zIndex: 1002
@@ -714,8 +745,68 @@ workflow:
         iteration_id: iter_standings_sync
         sourceType: http-request
         targetType: code
-      id: http_snapshot_put-source-code_standings_done-target
-      source: http_snapshot_put
+      id: http_snapshot_list-source-code_snapshot_sha-target
+      source: http_snapshot_list
+      sourceHandle: source
+      target: code_snapshot_sha
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: code
+        targetType: if-else
+      id: code_snapshot_sha-source-if_snapshot_sha-target
+      source: code_snapshot_sha
+      sourceHandle: source
+      target: if_snapshot_sha
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: if-else
+        targetType: http-request
+      id: if_snapshot_sha-true-source-http_snapshot_put_update-target
+      source: if_snapshot_sha
+      sourceHandle: 'true'
+      target: http_snapshot_put_update
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: if-else
+        targetType: http-request
+      id: if_snapshot_sha-false-source-http_snapshot_put_create-target
+      source: if_snapshot_sha
+      sourceHandle: 'false'
+      target: http_snapshot_put_create
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: http-request
+        targetType: code
+      id: http_snapshot_put_update-source-code_standings_done-target
+      source: http_snapshot_put_update
+      sourceHandle: source
+      target: code_standings_done
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        sourceType: http-request
+        targetType: code
+      id: http_snapshot_put_create-source-code_standings_done-target
+      source: http_snapshot_put_create
       sourceHandle: source
       target: code_standings_done
       targetHandle: target
@@ -865,23 +956,24 @@ workflow:
       type: custom
       zIndex: 0
     - data:
-        isInLoop: false
-        sourceType: code
-        targetType: end
-      id: code_results_summary-source-end-target
-      source: code_results_summary
-      sourceHandle: source
-      target: end
-      targetHandle: target
-      type: custom
-      zIndex: 0
-    - data:
         isInIteration: true
         iteration_id: iter_results_fetch
         sourceType: iteration-start
-        targetType: http-request
-      id: iter_results_fetch_start-source-http_results-target
+        targetType: code
+      id: iter_results_fetch_start-source-wait_results-target
       source: iter_results_fetch_start
+      sourceHandle: source
+      target: wait_results
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_results_fetch
+        sourceType: code
+        targetType: http-request
+      id: wait_results-source-http_results-target
+      source: wait_results
       sourceHandle: source
       target: http_results
       targetHandle: target
@@ -975,9 +1067,21 @@ workflow:
         isInIteration: true
         iteration_id: iter_leagues
         sourceType: iteration-start
-        targetType: http-request
-      id: iter_leagues_start-source-http_matches-target
+        targetType: code
+      id: iter_leagues_start-source-wait_leagues_fixtures-target
       source: iter_leagues_start
+      sourceHandle: source
+      target: wait_leagues_fixtures
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_leagues
+        sourceType: code
+        targetType: http-request
+      id: wait_leagues_fixtures-source-http_matches-target
+      source: wait_leagues_fixtures
       sourceHandle: source
       target: http_matches
       targetHandle: target
@@ -987,9 +1091,21 @@ workflow:
         isInIteration: true
         iteration_id: iter_leagues
         sourceType: http-request
-        targetType: http-request
-      id: http_matches-source-http_standings-target
+        targetType: code
+      id: http_matches-source-wait_leagues_standings-target
       source: http_matches
+      sourceHandle: source
+      target: wait_leagues_standings
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_leagues
+        sourceType: code
+        targetType: http-request
+      id: wait_leagues_standings-source-http_standings-target
+      source: wait_leagues_standings
       sourceHandle: source
       target: http_standings
       targetHandle: target
@@ -1165,10 +1281,10 @@ workflow:
       zIndex: 1002
     - data:
         isInLoop: false
-        sourceType: start
+        sourceType: code
         targetType: code
-      id: start-source-code_scorers_list-target
-      source: start
+      id: code_results_summary-source-code_scorers_list-target
+      source: code_results_summary
       sourceHandle: source
       target: code_scorers_list
       targetHandle: target
@@ -5071,19 +5187,140 @@ workflow:
           config: null
           type: no-auth
         body:
-          data:
-          - key: ''
-            type: text
-            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
-          type: json
+          data: []
+          type: none
         desc: ''
         error_handle_mode: continue-on-error
         headers: |-
           Authorization: Bearer {{#env.GH_TOKEN#}}
           Accept: application/vnd.github+json
           X-GitHub-Api-Version: 2022-11-28
-          Content-Type: application/json
           User-Agent: footballcoin-dify
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 读取快照目录
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history?ref={{#env.GH_BRANCH#}}'
+        variables: []
+      height: 113
+      id: http_snapshot_list
+      parentId: iter_standings_sync
+      position:
+        x: 432
+        y: 250
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import json
+
+
+          def main(body, date: str) -> dict:
+              if isinstance(body, list):
+                  data = body
+              else:
+                  try:
+                      data = json.loads(body or "[]")
+                  except (TypeError, ValueError):
+                      data = []
+              if not isinstance(data, list):
+                  data = []
+              name = f"{date}.json"
+              for item in data:
+                  if isinstance(item, dict) and item.get("name") == name:
+                      return {"sha": str(item.get("sha") or "")}
+              return {"sha": ""}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        outputs:
+          sha:
+            children: null
+            type: string
+        selected: false
+        title: 解析快照 sha
+        type: code
+        variables:
+        - value_selector:
+          - http_snapshot_list
+          - body
+          variable: body
+        - value_selector:
+          - code_standings_sha
+          - snapshotDate
+          variable: date
+      height: 90
+      id: code_snapshot_sha
+      parentId: iter_standings_sync
+      position:
+        x: 736
+        y: 250
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: not empty
+            id: 8f4b6c2a-1d3e-4a5b-9c7d-0e2f6a8b4c31
+            value: ''
+            varType: string
+            variable_selector:
+            - code_snapshot_sha
+            - sha
+          id: 'true'
+          logical_operator: and
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        selected: false
+        title: 快照是否已存在
+        type: if-else
+      height: 90
+      id: if_snapshot_sha
+      parentId: iter_standings_sync
+      position:
+        x: 1040
+        y: 250
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_snapshot_sha.sha#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+          Content-Type: application/json
         isInIteration: true
         iteration_id: iter_standings_sync
         method: put
@@ -5093,16 +5330,58 @@ workflow:
           connect: 10
           read: 30
           write: 30
-        title: 归档积分榜快照
+        title: 覆盖快照
         type: http-request
         url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
         variables: []
       height: 113
-      id: http_snapshot_put
+      id: http_snapshot_put_update
       parentId: iter_standings_sync
       position:
-        x: 736
-        y: 210
+        x: 1344
+        y: 200
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+          Content-Type: application/json
+        isInIteration: true
+        iteration_id: iter_standings_sync
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 新建快照
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
+        variables: []
+      height: 113
+      id: http_snapshot_put_create
+      parentId: iter_standings_sync
+      position:
+        x: 1344
+        y: 330
       selected: false
       sourcePosition: right
       targetPosition: left
@@ -7149,15 +7428,29 @@ workflow:
       width: 244
     - data:
         code: |
+          from datetime import datetime, timedelta, timezone
+
+          BJ = timezone(timedelta(hours=8))
+
+          # API-Football 联赛 ID：英超/西甲/意甲/德甲/法甲/欧冠
+          LEAGUE_IDS = ["39", "140", "135", "78", "61", "2"]
+
+
           def main(run_scorers: str) -> dict:
-              codes = ["PL", "PD", "SA", "BL1", "FL1", "CL"]
-              return {"codes": codes if (run_scorers or "").strip().lower() == "true" else []}
+              # 赛季按自然年：7 月之后算新赛季
+              today = datetime.now(BJ)
+              season = today.year if today.month >= 7 else today.year - 1
+              enabled = (run_scorers or "").strip().lower() == "true"
+              return {"codes": LEAGUE_IDS if enabled else [], "season": str(season)}
         code_language: python3
         desc: ''
         outputs:
           codes:
             children: null
             type: array[string]
+          season:
+            children: null
+            type: string
         selected: false
         title: 射手赛事列表
         type: code
@@ -7234,7 +7527,7 @@ workflow:
           type: none
         desc: ''
         headers: |-
-          X-Auth-Token: {{#env.FD_TOKEN#}}
+          x-apisports-key: {{#env.API_FOOTBALL_KEY#}}
           Accept: application/json
           User-Agent: footballcoin-dify
         isInIteration: true
@@ -7248,7 +7541,7 @@ workflow:
           write: 30
         title: 拉射手榜
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#iter_scorers.item#}}/scorers'
+        url: 'https://v3.football.api-sports.io/players/topscorers?league={{#iter_scorers.item#}}&season={{#code_scorers_list.season#}}'
         variables: []
       height: 113
       id: http_scorers
@@ -7306,81 +7599,76 @@ workflow:
 
           BJ = timezone(timedelta(hours=8))
 
-          LEAGUE_NAMES = {
-              "PL": "英超",
-              "PD": "西甲",
-              "SA": "意甲",
-              "BL1": "德甲",
-              "FL1": "法甲",
-              "CL": "欧冠",
+          # API-Football 联赛 ID -> 站点赛事代码
+          LEAGUE_BY_ID = {
+              "39": ("PL", "英超"),
+              "140": ("PD", "西甲"),
+              "135": ("SA", "意甲"),
+              "78": ("BL1", "德甲"),
+              "61": ("FL1", "法甲"),
+              "2": ("CL", "欧冠"),
           }
 
-          # 队名映射与 normalize_fixtures.py / team_names.json 保持一致；新增球队需同步三处。
-          TEAM_TLA = {
-              "ARS": "阿森纳", "AVL": "阿斯顿维拉", "BOU": "伯恩茅斯", "BRE": "布伦特福德",
-              "BHA": "布莱顿", "CHE": "切尔西", "CRY": "水晶宫", "EVE": "埃弗顿",
-              "FUL": "富勒姆", "LEE": "利兹联", "LIV": "利物浦", "MCI": "曼城",
-              "MUN": "曼联", "NEW": "纽卡斯尔联", "NFO": "诺丁汉森林", "SUN": "桑德兰",
-              "TOT": "热刺", "WHU": "西汉姆联", "WOL": "狼队", "BUR": "伯恩利",
-              "ALA": "阿拉维斯", "ATH": "毕尔巴鄂竞技", "ATM": "马德里竞技", "BAR": "巴塞罗那",
-              "BET": "皇家贝蒂斯", "CEL": "塞尔塔", "ESP": "西班牙人", "GET": "赫塔菲",
-              "GIR": "赫罗纳", "LEG": "莱加内斯", "MLL": "马略卡", "OSA": "奥萨苏纳",
-              "RAY": "巴列卡诺", "RMA": "皇家马德里", "RSO": "皇家社会", "SEV": "塞维利亚",
-              "VAL": "瓦伦西亚", "VIL": "比利亚雷亚尔", "VLL": "巴拉多利德", "LPA": "拉斯帕尔马斯",
-              "ATA": "亚特兰大", "BOL": "博洛尼亚", "CAG": "卡利亚里", "COM": "科莫",
-              "EMP": "恩波利", "FIO": "佛罗伦萨", "GEN": "热那亚", "VER": "维罗纳",
-              "INT": "国际米兰", "JUV": "尤文图斯", "LAZ": "拉齐奥", "LEC": "莱切",
-              "MIL": "AC米兰", "MON": "蒙扎", "NAP": "那不勒斯", "PAR": "帕尔马",
-              "ROM": "罗马", "TOR": "都灵", "UDI": "乌迪内斯", "VEN": "威尼斯",
-              "B04": "勒沃库森", "BAY": "拜仁慕尼黑", "BOC": "波鸿", "BMG": "门兴格拉德巴赫",
-              "BVB": "多特蒙德", "FCA": "奥格斯堡", "FCU": "柏林联合", "M05": "美因茨",
-              "HDH": "海登海姆", "KIE": "荷尔斯泰因基尔", "RBL": "莱比锡红牛", "SCF": "弗赖堡",
-              "SGE": "法兰克福", "STP": "圣保利", "SVW": "云达不莱梅", "TSG": "霍芬海姆",
-              "VFB": "斯图加特", "WOB": "沃尔夫斯堡",
-              "AJA": "欧塞尔", "SCO": "昂热", "ASM": "摩纳哥", "ASSE": "圣埃蒂安",
-              "FCN": "南特", "HAC": "勒阿弗尔", "LIL": "里尔", "MHSC": "蒙彼利埃",
-              "NIC": "尼斯", "OL": "里昂", "OM": "马赛", "PSG": "巴黎圣日耳曼",
-              "RCL": "朗斯", "RCSA": "斯特拉斯堡", "SDR": "兰斯", "SB29": "布雷斯特",
-              "SRFC": "雷恩", "TFC": "图卢兹",
+          # API-Football 英文队名 -> 中文；未命中时回退英文名，新增球队在这里补一行即可。
+          TEAM_NAME_ZH = {
+              # 英超
+              "arsenal": "阿森纳", "aston villa": "阿斯顿维拉", "bournemouth": "伯恩茅斯",
+              "brentford": "布伦特福德", "brighton": "布莱顿", "brighton & hove albion": "布莱顿",
+              "chelsea": "切尔西", "crystal palace": "水晶宫", "everton": "埃弗顿",
+              "fulham": "富勒姆", "leeds": "利兹联", "leeds united": "利兹联",
+              "liverpool": "利物浦", "manchester city": "曼城", "man city": "曼城",
+              "manchester united": "曼联", "man united": "曼联", "newcastle": "纽卡斯尔联",
+              "newcastle united": "纽卡斯尔联", "nottingham forest": "诺丁汉森林",
+              "nottm forest": "诺丁汉森林", "sunderland": "桑德兰", "tottenham": "热刺",
+              "tottenham hotspur": "热刺", "west ham": "西汉姆联", "wolves": "狼队",
+              "wolverhampton wanderers": "狼队", "burnley": "伯恩利",
+              # 西甲
+              "alaves": "阿拉维斯", "athletic club": "毕尔巴鄂竞技", "athletic bilbao": "毕尔巴鄂竞技",
+              "atletico madrid": "马德里竞技", "barcelona": "巴塞罗那", "celta vigo": "塞尔塔",
+              "elche": "埃尔切", "espanyol": "西班牙人", "getafe": "赫塔菲", "girona": "赫罗纳",
+              "levante": "莱万特", "mallorca": "马略卡", "osasuna": "奥萨苏纳",
+              "rayo vallecano": "巴列卡诺", "real betis": "皇家贝蒂斯", "real madrid": "皇家马德里",
+              "real sociedad": "皇家社会", "sevilla": "塞维利亚", "valencia": "瓦伦西亚",
+              "villarreal": "比利亚雷亚尔", "real oviedo": "皇家奥维耶多",
+              # 意甲
+              "atalanta": "亚特兰大", "bologna": "博洛尼亚", "cagliari": "卡利亚里", "como": "科莫",
+              "cremonese": "克雷莫纳", "fiorentina": "佛罗伦萨", "genoa": "热那亚",
+              "hellas verona": "维罗纳", "verona": "维罗纳", "inter": "国际米兰",
+              "juventus": "尤文图斯", "lazio": "拉齐奥", "lecce": "莱切", "milan": "AC米兰",
+              "napoli": "那不勒斯", "parma": "帕尔马", "pisa": "比萨", "roma": "罗马",
+              "sassuolo": "萨索洛", "torino": "都灵", "udinese": "乌迪内斯",
+              # 德甲
+              "augsburg": "奥格斯堡", "bayern munich": "拜仁慕尼黑", "bayern": "拜仁慕尼黑",
+              "bayer leverkusen": "勒沃库森", "leverkusen": "勒沃库森",
+              "eintracht frankfurt": "法兰克福", "frankfurt": "法兰克福",
+              "borussia dortmund": "多特蒙德", "dortmund": "多特蒙德",
+              "rb leipzig": "莱比锡红牛", "leipzig": "莱比锡红牛", "stuttgart": "斯图加特",
+              "freiburg": "弗赖堡", "mainz 05": "美因茨", "mainz": "美因茨",
+              "werder bremen": "云达不莱梅", "borussia monchengladbach": "门兴格拉德巴赫",
+              "borussia moenchengladbach": "门兴格拉德巴赫", "wolfsburg": "沃尔夫斯堡",
+              "union berlin": "柏林联合", "hoffenheim": "霍芬海姆", "st. pauli": "圣保利",
+              "heidenheim": "海登海姆", "hamburger sv": "汉堡", "hamburg": "汉堡",
+              "koln": "科隆", "fc koln": "科隆",
+              # 法甲
+              "paris saint germain": "巴黎圣日耳曼", "psg": "巴黎圣日耳曼", "marseille": "马赛",
+              "monaco": "摩纳哥", "lille": "里尔", "lyon": "里昂", "nice": "尼斯", "lens": "朗斯",
+              "strasbourg": "斯特拉斯堡", "rennes": "雷恩", "toulouse": "图卢兹", "brest": "布雷斯特",
+              "auxerre": "欧塞尔", "le havre": "勒阿弗尔", "nantes": "南特", "angers": "昂热",
+              "lorient": "洛里昂", "metz": "梅斯", "paris fc": "巴黎FC",
+              # 欧战常见球队
+              "benfica": "本菲卡", "porto": "波尔图", "sporting cp": "葡萄牙体育",
+              "sporting lisbon": "葡萄牙体育", "ajax": "阿贾克斯", "psv": "埃因霍温",
+              "psv eindhoven": "埃因霍温", "feyenoord": "费耶诺德", "club brugge": "布鲁日",
+              "celtic": "凯尔特人", "galatasaray": "加拉塔萨雷", "fenerbahce": "费内巴切",
+              "olympiacos": "奥林匹亚科斯", "copenhagen": "哥本哈根",
+              "slavia prague": "布拉格斯拉维亚", "sparta prague": "布拉格斯巴达",
+              "red star belgrade": "贝尔格莱德红星", "dinamo zagreb": "萨格勒布迪纳摩",
+              "shakhtar donetsk": "顿涅茨克矿工", "young boys": "伯尔尼年轻人",
+              "sturm graz": "格拉茨风暴", "salzburg": "萨尔茨堡红牛",
+              "bodo/glimt": "博多格林特", "malmo ff": "马尔默", "malmo": "马尔默",
+              "qarabag": "卡拉巴赫", "union saint-gilloise": "圣吉尔联",
+              "lask": "LASK林茨", "aek athens": "AEK雅典", "slovan bratislava": "布拉迪斯拉发",
           }
-
-          TEAM_TLA_BY_LEAGUE = {
-              "PL": {"HUL": "赫尔城", "COV": "考文垂", "IPS": "伊普斯维奇", "NOT": "诺丁汉森林"},
-              "PD": {
-                  "FCB": "巴塞罗那", "ATL": "马德里竞技", "SAN": "桑坦德竞技", "DEP": "拉科鲁尼亚",
-                  "LEV": "莱万特", "ELC": "埃尔切", "MAL": "马拉加",
-              },
-              "SA": {"FRO": "弗罗西诺内", "USL": "莱切", "SAS": "萨索洛"},
-              "BL1": {
-                  "FCB": "拜仁慕尼黑", "KOE": "科隆", "ELV": "埃尔弗斯贝格", "HSV": "汉堡",
-                  "SCP": "帕德博恩", "S04": "沙尔克04", "UNB": "柏林联合",
-              },
-              "FL1": {
-                  "PFC": "巴黎FC", "LYO": "里昂", "MAR": "马赛", "REN": "雷恩", "FCL": "洛里昂",
-                  "TOU": "图卢兹", "LMF": "勒芒", "ETR": "特鲁瓦", "RC": "斯特拉斯堡", "ANG": "昂热",
-                  "BRE": "布雷斯特",
-              },
-              "CL": {
-                  "BRU": "布鲁日", "SPO": "葡萄牙体育", "LIN": "LASK林茨", "GAL": "加拉塔萨雷",
-                  "FEN": "费内巴切", "SHD": "顿涅茨克矿工", "VIK": "维京", "ATL": "马德里竞技",
-                  "PSV": "埃因霍温", "FCP": "波尔图", "AEK": "AEK雅典", "SAB": "萨巴巴库",
-                  "FEY": "费耶诺德", "SLP": "布拉格斯拉维亚", "SBA": "布拉迪斯拉发", "FK": "博多格林特",
-              },
-          }
-
-          NAME_HINTS = (
-              ("bayern", "拜仁慕尼黑"),
-              ("barcelona", "巴塞罗那"),
-              ("barça", "巴塞罗那"),
-              ("atleti", "马德里竞技"),
-              ("bodø", "博多格林特"),
-              ("bodo", "博多格林特"),
-              ("slavia", "布拉格斯拉维亚"),
-              ("bratislava", "布拉迪斯拉发"),
-              ("shak", "顿涅茨克矿工"),
-              ("lask", "LASK林茨"),
-              ("aek", "AEK雅典"),
-          )
 
 
           def _parse(raw):
@@ -7394,19 +7682,23 @@ workflow:
                   return {}
 
 
-          def _team_name(team, league=None):
-              team = team or {}
-              tla = str(team.get("tla") or "").strip().upper()
-              names = TEAM_TLA_BY_LEAGUE.get(league or "", {})
-              if tla and tla in names:
-                  return names[tla]
-              if tla and tla in TEAM_TLA:
-                  return TEAM_TLA[tla]
-              hint_text = f"{team.get('shortName') or ''} {team.get('name') or ''}".lower()
-              for keyword, value in NAME_HINTS:
-                  if keyword in hint_text:
-                      return value
-              return team.get("shortName") or team.get("name") or "未知球队"
+          def _team_name(team):
+              name = str((team or {}).get("name") or "").strip()
+              key = name.lower().replace("'", "").replace(".", "").strip()
+              if key in TEAM_NAME_ZH:
+                  return TEAM_NAME_ZH[key]
+              return name or "未知球队"
+
+
+          def _first_stat(row):
+              stats = row.get("statistics") or []
+              if not stats:
+                  return {}
+              # 取出场最多的一条，兼容转会球员存在多条统计的情况
+              if len(stats) > 1 and all(isinstance(x, dict) for x in stats):
+                  return max(stats, key=lambda x: int(((x.get("games") or {}).get("appearences")
+                                                       or (x.get("games") or {}).get("appearances") or 0)))
+              return stats[0] if isinstance(stats[0], dict) else {}
 
 
           def main(league_scorers: list) -> dict:
@@ -7414,33 +7706,44 @@ workflow:
               for item in league_scorers or []:
                   if not isinstance(item, dict):
                       continue
-                  code = str(item.get("code") or "").strip().upper()
-                  raw = _parse(item.get("scorers"))
+                  raw_id = str(item.get("code") or "").strip()
+                  code, name = LEAGUE_BY_ID.get(raw_id, (raw_id, raw_id))
+                  body = _parse(item.get("scorers"))
+                  rows = body.get("response") if isinstance(body, dict) else None
                   scorers = []
-                  # 免费版固定返回 top 10；这里只取前 10 并同时保留助攻字段
-                  for index, row in enumerate((raw.get("scorers") or [])[:10], start=1):
+                  # API-Football 按进球降序返回，取前 10 并保留助攻与出场
+                  for index, row in enumerate((rows or [])[:10], start=1):
                       if not isinstance(row, dict):
                           continue
                       player = row.get("player") or {}
-                      team = row.get("team") or {}
+                      stat = _first_stat(row)
+                      team = stat.get("team") or {}
+                      goals = stat.get("goals") or {}
+                      games = stat.get("games") or {}
+                      played = games.get("appearences")
+                      if played is None:
+                          played = games.get("appearances")
                       scorers.append({
                           "rank": index,
                           "player": player.get("name") or "Unknown",
-                          "team": _team_name(team, code),
-                          "teamTla": str(team.get("tla") or "").upper() or None,
-                          "crest": team.get("crest") or "",
-                          "goals": int(row.get("goals") or 0),
-                          "assists": int(row.get("assists") or 0),
-                          "played": int(row.get("playedMatches") or 0),
+                          "team": _team_name(team),
+                          "teamTla": None,
+                          "crest": team.get("logo") or "",
+                          "goals": int(goals.get("total") or 0),
+                          "assists": int(goals.get("assists") or 0),
+                          "played": int(played or 0),
                       })
                   if scorers:
-                      leagues.append({"league": code, "name": LEAGUE_NAMES.get(code, code), "scorers": scorers})
+                      leagues.append({"league": code, "name": name, "scorers": scorers})
 
               payload = {
                   "schemaVersion": 1,
                   "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
                   "leagues": leagues,
               }
+              if not leagues:
+                  # 一个赛事都没拿到（限流、开关关闭或接口报错），不写文件，避免覆盖线上已有数据
+                  return {"scorers": payload, "syncTasks": []}
               text = json.dumps(payload, ensure_ascii=False, indent=2)
               return {
                   "scorers": payload,
@@ -7678,6 +7981,212 @@ workflow:
       type: custom
       width: 244
       zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # football-data 免费版每分钟 10 次，逐个请求前停顿，避免 429
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_leagues
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（赛程）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_leagues_fixtures
+      parentId: iter_leagues
+      position:
+        x: 128
+        y: 210
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # football-data 免费版每分钟 10 次，逐个请求前停顿，避免 429
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_leagues
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（积分榜）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_leagues_standings
+      parentId: iter_leagues
+      position:
+        x: 432
+        y: 210
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # football-data 免费版每分钟 10 次，逐个请求前停顿，避免 429
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_refs
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（参考）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_refs
+      parentId: iter_refs
+      position:
+        x: 128
+        y: 210
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # football-data 免费版每分钟 10 次，逐个请求前停顿，避免 429
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_results_fetch
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（赛果）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_results
+      parentId: iter_results_fetch
+      position:
+        x: 128
+        y: 210
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # 欧冠赛季接口同样受 10 次/分钟限制，请求前停顿
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（欧冠赛季）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_cl_season
+      position:
+        x: 2850
+        y: 860
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
     - data:
         desc: ''
         outputs:
