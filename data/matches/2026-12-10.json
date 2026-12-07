@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-07T09:49:35+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 1,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PD-2026-12-10-RAY-ATH",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2026-12-09T19:00:00Z",
+      "status": "scheduled",
+      "matchday": 8,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "巴列卡诺",
+        "nameEn": "Rayo Vallecano de Madrid",
+        "crest": "https://crests.football-data.org/87.png",
+        "rank": 13,
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "goalsFor": 18,
+        "goalsAgainst": 23
+      },
+      "away": {
+        "name": "毕尔巴鄂竞技",
+        "nameEn": "Athletic Club",
+        "crest": "https://crests.football-data.org/77.png",
+        "rank": 8,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "D",
+          "W"
+        ],
+        "goalsFor": 20,
+        "goalsAgainst": 16
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 1,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-02-28",
+            "home": "Rayo Vallecano",
+            "away": "Athletic",
+            "score": "1-1"
+          },
+          {
+            "date": "2025-08-25",
+            "home": "Athletic",
+            "away": "Rayo Vallecano",
+            "score": "1-0"
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 38,
+          "draw": 30,
+          "away": 32
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 52,
+        "pick": "home",
+        "reasons": [
+          "巴列卡诺主场场均进1.57失1.29，毕尔巴鄂客场场均失1.5，主队有进球基础。",
+          "毕尔巴鄂近5场2胜2平1负，但客场曾4-3险胜马拉加，防守不稳。",
+          "近2次交手毕尔巴鄂1胜1平，最近1-1，平局权重较高。",
+          "伤病名单未提供，三项调整均为0，最终概率与基线一致。"
+        ],
+        "factors": [
+          "主场进攻稳定",
+          "客队客场防守差",
+          "交手平局多",
+          "排名差距不大"
+        ],
+        "risk": "无伤停名单、无市场赔率，有效样本仅14场，预测置信度受限"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 5.3,
+        "precip": 0,
+        "wind": 1.8
+      },
+      "news": [
+        {
+          "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+          "summary": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's 1-1 draw at Athletic",
+          "link": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+          "published": "2026-12-06",
+          "source": "ESPN"
+        },
+        {
+          "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "published": "2026-12-06",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.29 / 失 1.64，合计进 18 / 失 23\n  主场 7 场：场均进 1.57 / 失 1.29\n  客场 7 场：场均进 1 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-05 主 2-1 vs 莱万特 W；2026-11-28 客 1-0 vs 皇家贝蒂斯 W；2026-11-21 主 0-1 vs 瓦伦西亚 L；2026-11-08 客 0-1 vs 皇家社会 L；2026-10-31 主 3-0 vs 塞尔塔 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.43 / 失 1.14，合计进 20 / 失 16\n  主场 8 场：场均进 1.5 / 失 0.88\n  客场 6 场：场均进 1.33 / 失 1.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-06 主 1-1 vs 皇家马德里 D；2026-11-28 客 4-3 vs 马拉加 W；2026-11-20 主 0-1 vs 西班牙人 L；2026-11-07 客 1-1 vs 奥萨苏纳 D；2026-11-01 主 2-1 vs 皇家社会 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
