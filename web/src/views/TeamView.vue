@@ -3,7 +3,7 @@ import { computed, onMounted, ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 import { loadIndex, loadMatchDayWithResults, loadStandings } from "../api/data";
 import type { IndexFile, LeagueCode, Match, StandingsRow } from "../types";
-import { LEAGUE_COLOR, formatKickoff, outcomeFromScore } from "../utils/format";
+import { LEAGUE_COLOR, LEAGUE_NAME, formatKickoff, outcomeFromScore } from "../utils/format";
 import FormDots from "../components/FormDots.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
@@ -118,7 +118,7 @@ watch(() => route.params.name, () => void init());
             <h1>{{ row.name }}</h1>
             <span v-if="league" class="league-chip">
               <i aria-hidden="true"></i>
-              {{ league }}
+              {{ LEAGUE_NAME[league] }}
             </span>
           </div>
           <p class="summary">
