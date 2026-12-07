@@ -160,18 +160,24 @@ function formatTooltip(params: unknown): string {
     .filter((item) => item && item.value !== null && item.value !== undefined)
     .sort((a, b) => Number(a.value) - Number(b.value));
   const title = list[0]?.axisValueLabel ?? "";
+  const columns = rows.length > 10 ? 2 : 1;
   const body = rows
     .map((item) => {
       const points = item.data?.points;
-      const suffix = points === null || points === undefined ? "" : ` <span style="color:#8b93a7">${points}分</span>`;
+      const suffix = points === null || points === undefined ? "" : `<b style="color:#8b93a7;font-weight:500;">${points}分</b>`;
       return (
-        `<div style="display:flex;justify-content:space-between;gap:14px;padding:1px 0;">` +
-        `<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${item.color};margin-right:6px;"></i>${item.seriesName}</span>` +
-        `<b style="font-variant-numeric:tabular-nums;">第${item.value}名</b>${suffix}</div>`
+        `<div style="display:flex;align-items:center;gap:8px;padding:1px 0;white-space:nowrap;">` +
+        `<i style="flex:none;display:inline-block;width:8px;height:8px;border-radius:50%;background:${item.color};"></i>` +
+        `<span style="flex:1;overflow:hidden;text-overflow:ellipsis;">${item.value}. ${item.seriesName}</span>${suffix}</div>`
       );
     })
     .join("");
-  return `<div style="min-width:170px"><div style="margin-bottom:6px;font-weight:600;">${title}</div>${body}</div>`;
+  return (
+    `<div style="min-width:${columns === 2 ? 280 : 160}px">` +
+    `<div style="margin-bottom:6px;font-weight:600;position:sticky;top:0;background:rgba(15,20,32,.96);padding-bottom:4px;">${title}</div>` +
+    `<div style="display:grid;grid-template-columns:repeat(${columns},minmax(0,1fr));column-gap:16px;">${body}</div>` +
+    `</div>`
+  );
 }
 
 const option = computed<EChartsCoreOption>(() => {
@@ -204,11 +210,14 @@ const option = computed<EChartsCoreOption>(() => {
     tooltip: {
       trigger: "axis",
       confine: true,
+      // 允许鼠标移入提示框，才能滚动查看全部球队
+      enterable: true,
       backgroundColor: "rgba(15, 20, 32, 0.94)",
       borderWidth: 0,
       padding: [10, 12],
       textStyle: { color: "#e5e7eb", fontSize: 12 },
-      extraCssText: "max-height:260px;overflow:auto;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35);",
+      extraCssText:
+        "max-height:300px;overflow-y:auto;overscroll-behavior:contain;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35);",
       formatter: formatTooltip,
       axisPointer: { type: "line", lineStyle: { color: "rgba(148,163,184,.45)", width: 1 } },
     },
