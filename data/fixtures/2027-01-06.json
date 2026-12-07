@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-06",
+  "generatedAt": "2026-12-07T09:50:29+08:00",
+  "matchCount": 8,
+  "matches": [
+    {
+      "id": "SA-2027-01-06-GEN-MON",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-05T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "热那亚",
+        "crest": "https://crests.football-data.org/107.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "蒙扎",
+        "crest": "https://crests.football-data.org/5911.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-06-VEN-ROM",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-05T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "威尼斯",
+        "crest": "https://crests.football-data.org/454.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "罗马",
+        "crest": "https://crests.football-data.org/100.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-06-ARS-BRE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "阿森纳",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布伦特福德",
+        "crest": "https://crests.football-data.org/402.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-06-BHA-BOU",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "布莱顿",
+        "crest": "https://crests.football-data.org/397.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "crest": "https://crests.football-data.org/bournemouth.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-06-NOT-HUL",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "诺丁汉森林",
+        "crest": "https://crests.football-data.org/351.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "赫尔城",
+        "crest": "https://crests.football-data.org/322.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-06-EVE-AVL",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "埃弗顿",
+        "crest": "https://crests.football-data.org/62.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-06-MIL-FIO",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-05T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "AC米兰",
+        "crest": "https://crests.football-data.org/98.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "佛罗伦萨",
+        "crest": "https://crests.football-data.org/99.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-06-SUN-LIV",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-05T20:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "桑德兰",
+        "crest": "https://crests.football-data.org/71.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "利物浦",
+        "crest": "https://crests.football-data.org/64.png",
+        "rank": 0
+      }
+    }
+  ]
+}
