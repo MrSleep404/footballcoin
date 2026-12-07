@@ -220,7 +220,9 @@ Content-Type: application/json
 - 欧冠一个联赛阶段比赛日约 18 场，会带来 18 次模型调用，注意成本。
 - 欧联（EL）当前 token 返回 403（套餐不含），欧协联 football-data 不提供（404）；如需接入要换数据源。
 
-### 4.15 射手榜 / 助攻榜（三期）
+### 4.15 射手榜 / 助攻榜（三期，入口暂时隐藏）
+
+> **当前状态**：前端入口已隐藏（`web/src/views/StandingsView.vue` 的 `SHOW_SCORERS = false`）。原因：football-data 免费版不含 scorers（403），API-Football 免费版又限制赛季（2022–2024），暂时拿不到当前赛季数据。接入可用数据源后，把 `SHOW_SCORERS` 改回 `true`，并在 Dify 里把 `RUN_SCORERS` 设为 `true` 即可恢复。
 
 - 数据源：`GET https://v3.football.api-sports.io/players/topscorers?league={id}&season={season}`，请求头 `x-apisports-key: {{env.API_FOOTBALL_KEY}}`。响应含 `player.name`、`statistics[0].team.name/logo`、`goals.total`、`goals.assists`、`games.appearences`（接口原拼写），取每个赛事前 10。
 - 为什么不用 football-data：免费套餐**不含 Goal scorers**（€29/月的 Deep Data 才有），调用 `/competitions/{code}/scorers` 会返回 403，迭代 `continue-on-error` 会静默跳过，最终写出空表。

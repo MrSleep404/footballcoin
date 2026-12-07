@@ -23,6 +23,10 @@ import TrendBoard from "../components/TrendBoard.vue";
 
 const route = useRoute();
 
+// 射手/助攻榜暂时关闭：暂无可用数据源（football-data 免费版无 scorers，API-Football 免费版限制赛季）。
+// 接入数据源后把这里改成 true 即可恢复入口。
+const SHOW_SCORERS = false;
+
 const CODES: LeagueCode[] = ["PL", "PD", "SA", "BL1", "FL1", "CL"];
 
 function queryCode(): LeagueCode | null {
@@ -147,7 +151,7 @@ async function ensureHistory() {
 function setView(next: "table" | "bracket" | "sim" | "scorers" | "trend") {
   view.value = next;
   if (next === "sim") void ensureFixtures();
-  if (next === "scorers") void ensureScorers();
+  if (next === "scorers" && SHOW_SCORERS) void ensureScorers();
   if (next === "trend") void ensureHistory();
 }
 
@@ -224,6 +228,7 @@ onMounted(() => {
           淘汰赛
         </button>
         <button
+          v-if="SHOW_SCORERS"
           type="button"
           role="tab"
           :class="{ active: view === 'scorers' }"
@@ -267,7 +272,7 @@ onMounted(() => {
         />
       </template>
 
-      <ScorersBoard v-else-if="view === 'scorers' && current" :scorers="activeScorers" :loading="scorersLoading" />
+      <ScorersBoard v-else-if="SHOW_SCORERS && view === 'scorers' && current" :scorers="activeScorers" :loading="scorersLoading" />
 
       <TrendBoard v-else-if="view === 'trend' && current" :league="current.code" :history="history" :loading="historyLoading" />
 

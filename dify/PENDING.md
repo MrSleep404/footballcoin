@@ -46,6 +46,8 @@
 
 ### 1.3 射手榜 / 助攻榜 + 排名走势（三期，2026-12-07）
 
+- **当前状态（2026-12-07）**：射手/助攻视图入口已隐藏（`StandingsView.vue` 的 `SHOW_SCORERS = false`），`data/scorers.json` 保留种子数据；工作流射手链保留但 `RUN_SCORERS` 默认 `false`。等有可用数据源再打开。
+
 - **数据源更正（2026-12-07）**：football-data 免费套餐**不含** Goal scorers（需 €29/月 Deep Data），`/v4/competitions/{code}/scorers` 返回 403，迭代 `continue-on-error` 静默跳过，导致 `data/scorers.json` 被写成空表。
 - 现已改用 **API-Football** `GET /players/topscorers?league={id}&season={year}`（英超 39、西甲 140、意甲 135、德甲 78、法甲 61、欧冠 2），复用 `API_FOOTBALL_KEY`，免费 100 次/天，每轮 6 次；返回 `goals.total`、`goals.assists`、`games.appearences`。
 - 新增代码节点 [normalize_scorers.py](./code/normalize_scorers.py)：汇总 6 个赛事的射手响应 → `data/scorers.json`；队名走内置 `TEAM_NAME_ZH`（英文 → 中文），未命中回退英文名。
