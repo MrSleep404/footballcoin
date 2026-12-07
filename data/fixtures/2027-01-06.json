@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-06",
-  "generatedAt": "2026-12-07T18:53:53+08:00",
-  "matchCount": 8,
+  "generatedAt": "2026-12-07T20:22:07+08:00",
+  "matchCount": 9,
   "matches": [
     {
       "id": "SA-2027-01-06-GEN-MON",
@@ -137,6 +137,23 @@
       "away": {
         "name": "利物浦",
         "crest": "https://crests.football-data.org/64.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-06-JUV-TOR",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-06T11:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "尤文图斯",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "都灵",
+        "crest": "https://crests.football-data.org/586.png",
         "rank": 0
       }
     }
