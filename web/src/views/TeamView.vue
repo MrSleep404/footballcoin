@@ -253,28 +253,53 @@ const spark = computed(() => {
   if (points.length < 2) return null;
 
   const width = 260;
-  const height = 76;
-  const padX = 10;
-  const padY = 10;
-  const maxRank = Math.max(...points.map((item) => item.rank), 2);
-  const x = (i: number) => padX + (i * (width - padX * 2)) / (points.length - 1);
-  const y = (rank: number) => padY + ((rank - 1) / (maxRank - 1)) * (height - padY * 2);
+  const height = 88;
+  const padTop = 8;
+  const padBottom = 16;
+  const padLeft = 2;
+  const labelWidth = 30;
+  const plotRight = width - labelWidth;
+  const plotBottom = height - padBottom;
+
+  const ranks = points.map((item) => item.rank);
+  const best = Math.min(...ranks);
+  const worst = Math.max(...ranks);
+  // 纵轴只框住该队自身的名次区间，中游球队的波动也能占满高度
+  const top = Math.max(1, best - 1);
+  const bottom = Math.max(top + 1, worst + 1);
+
+  const x = (i: number) => padLeft + (i * (plotRight - padLeft)) / (points.length - 1);
+  const y = (rank: number) => padTop + ((rank - top) / (bottom - top)) * (plotBottom - padTop);
   const coords = points.map((item, i) => ({ ...item, cx: x(i), cy: y(item.rank) }));
   const line = coords
     .map((item, i) => `${i === 0 ? "M" : "L"}${item.cx.toFixed(1)},${item.cy.toFixed(1)}`)
     .join(" ");
-  const bottom = height - padY;
   const area =
-    `${line} L${coords[coords.length - 1].cx.toFixed(1)},${bottom} ` +
-    `L${coords[0].cx.toFixed(1)},${bottom} Z`;
+    `${line} L${coords[coords.length - 1].cx.toFixed(1)},${plotBottom} ` +
+    `L${coords[0].cx.toFixed(1)},${plotBottom} Z`;
+
+  // 三条横向参考线：最佳、区间中点、最差
+  const tickRanks = [...new Set([top, Math.round((top + bottom) / 2), bottom])].sort((a, b) => a - b);
+  const ticks = tickRanks.map((rank) => ({ rank, y: Number(y(rank).toFixed(1)) }));
+
+  const first = coords[0];
+  const last = coords[coords.length - 1];
+  const diff = first.rank - last.rank;
   return {
     width,
     height,
     line,
     area,
-    last: coords[coords.length - 1],
-    best: Math.min(...coords.map((item) => item.rank)),
+    first,
+    last,
+    best,
+    ticks,
+    labelX: width - 2,
+    plotLeft: padLeft,
+    plotRight,
     rounds: coords.length,
+    deltaText: diff > 0 ? `较首轮 ↑${diff} 位` : diff < 0 ? `较首轮 ↓${-diff} 位` : "与首轮持平",
+    deltaClass: diff > 0 ? "up" : diff < 0 ? "down" : "flat",
   };
 });
 
@@ -438,13 +463,43 @@ watch(() => route.params.name, () => void init());
               class="spark"
               :viewBox="`0 0 ${spark.width} ${spark.height}`"
               role="img"
-              aria-label="赛季排名走势"
+              :aria-label="`赛季排名走势：近 ${spark.rounds} 轮，当前第 ${row.rank} 名，最佳第 ${spark.best} 名`"
             >
+              <line
+                v-for="tick in spark.ticks"
+                :key="`line-${tick.rank}`"
+                class="spark-grid-line"
+                :x1="spark.plotLeft"
+                :x2="spark.plotRight"
+                :y1="tick.y"
+                :y2="tick.y"
+              />
               <path :d="spark.area" class="spark-area" />
               <path :d="spark.line" class="spark-line" />
+              <circle :cx="spark.first.cx" :cy="spark.first.cy" r="2.5" class="spark-dot start" />
               <circle :cx="spark.last.cx" :cy="spark.last.cy" r="3" class="spark-dot" />
+              <text
+                v-for="tick in spark.ticks"
+                :key="`label-${tick.rank}`"
+                class="spark-label"
+                :x="spark.labelX"
+                :y="tick.y"
+                text-anchor="end"
+                dominant-baseline="middle"
+              >
+                {{ tick.rank }}
+              </text>
+              <text class="spark-axis" :x="spark.plotLeft" :y="spark.height - 3" text-anchor="start">
+                第{{ spark.first.round }}轮
+              </text>
+              <text class="spark-axis" :x="spark.plotRight" :y="spark.height - 3" text-anchor="end">
+                第{{ spark.last.round }}轮
+              </text>
             </svg>
-            <p class="note">近 {{ spark.rounds }} 轮 · 当前第 {{ row.rank }} 名 · 最佳第 {{ spark.best }} 名</p>
+            <p class="note">
+              近 {{ spark.rounds }} 轮 · 当前第 {{ row.rank }} 名 · 最佳第 {{ spark.best }} 名
+              <span class="spark-delta" :class="spark.deltaClass">{{ spark.deltaText }}</span>
+            </p>
           </section>
 
           <section class="card stat-card">
@@ -845,8 +900,20 @@ watch(() => route.params.name, () => void init());
 
 .spark {
   width: 100%;
-  height: 76px;
+  height: auto;
   margin-top: 6px;
+}
+
+.spark-grid-line {
+  stroke: rgba(148, 163, 184, 0.12);
+  stroke-width: 1;
+}
+
+.spark-label,
+.spark-axis {
+  fill: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 10px;
 }
 
 .spark-area {
@@ -863,6 +930,29 @@ watch(() => route.params.name, () => void init());
 
 .spark-dot {
   fill: var(--brand);
+}
+
+.spark-dot.start {
+  fill: var(--surface);
+  stroke: var(--brand);
+  stroke-width: 1.6;
+}
+
+.spark-delta {
+  margin-left: 6px;
+  font-weight: 700;
+}
+
+.spark-delta.up {
+  color: var(--home);
+}
+
+.spark-delta.down {
+  color: var(--danger);
+}
+
+.spark-delta.flat {
+  color: var(--text-dim);
 }
 
 .recent {
