@@ -144,7 +144,7 @@ const h2hCard = computed(() => {
     }
     return {
       key: `${item.date}-${i}`,
-      date: item.date.slice(5),
+      date: item.date.slice(0, 10),
       // 数据源用的是英文队名，能对应上时换成中文，避免同队重复展示两种名字
       opponent:
         asHome !== null && looseName(asHome ? item.away : item.home, opponentEn)
@@ -476,7 +476,7 @@ watch(() => route.params.name, () => void init());
               近 {{ h2hCard.played }} 次 · {{ h2hCard.wins }} 胜 {{ h2hCard.draws }} 平
               {{ h2hCard.losses }} 负
             </p>
-            <ul class="recent">
+            <ul class="recent recent-h2h">
               <li v-for="row in h2hCard.rows" :key="row.key">
                 <span class="recent-date numeric">{{ row.date }}</span>
                 <span v-if="row.venue" class="h2h-venue">{{ row.venue }}</span>
@@ -1031,6 +1031,10 @@ watch(() => route.params.name, () => void init());
   width: 40px;
   color: var(--text-dim);
   font-size: 11px;
+}
+
+.recent-h2h .recent-date {
+  width: 66px;
 }
 
 .recent-opp {
