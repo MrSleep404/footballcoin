@@ -2799,8 +2799,8 @@ workflow:
         - items
         output_selector:
         - code_prev_pack
-        - result
-        output_type: array[object]
+        - payload
+        output_type: array[string]
         parallel_nums: 1
         selected: false
         start_node_id: iter_prev_start
@@ -2978,6 +2978,8 @@ workflow:
               data = _as_dict(body)
               games = []
               for match in data.get("matches") or []:
+                  if not isinstance(match, dict):
+                      continue
                   if match.get("status") != "FINISHED":
                       continue
                   home = match.get("homeTeam") or {}
@@ -2996,15 +2998,17 @@ workflow:
                       away.get("shortName") or away.get("name") or "",
                       f"{hg}-{ag}",
                   ])
-              return {"result": {"code": code, "games": games}, "count": len(games)}
+              # 以字符串输出，避免迭代节点处理嵌套对象/数组
+              payload = json.dumps({"code": code, "games": games}, ensure_ascii=False, separators=(",", ":"))
+              return {"payload": payload, "count": len(games)}
         code_language: python3
         desc: ''
         isInIteration: true
         iteration_id: iter_prev
         outputs:
-          result:
+          payload:
             children: null
-            type: object
+            type: string
           count:
             children: null
             type: number
@@ -3064,6 +3068,20 @@ workflow:
                   return {}
 
 
+          def _as_list(payload):
+              if isinstance(payload, list):
+                  return payload
+              if isinstance(payload, dict):
+                  return list(payload.values())
+              if isinstance(payload, str):
+                  try:
+                      parsed = json.loads(payload)
+                      return parsed if isinstance(parsed, list) else []
+                  except ValueError:
+                      return []
+              return []
+
+
           def main(items: list, cache) -> dict:
               body = _as_dict(cache)
               sha = str(body.get("sha") or "")
@@ -3073,13 +3091,20 @@ workflow:
               data["leagues"] = leagues
               additions = {}
               updated = 0
-              for entry in items or []:
-                  item = entry if isinstance(entry, dict) else {}
+              for raw in _as_list(items):
+                  item = raw
+                  if isinstance(item, str):
+                      try:
+                          item = json.loads(item)
+                      except ValueError:
+                          continue
+                  if not isinstance(item, dict):
+                      continue
                   code = item.get("code")
                   if not code:
                       continue
                   target = leagues.setdefault(code, {})
-                  league_add = additions.setdefault(code, {})
+                  league_add = None
                   for row in item.get("games") or []:
                       if not isinstance(row, list) or len(row) < 6:
                           continue
@@ -3099,7 +3124,7 @@ workflow:
                       if not isinstance(pair, dict):
                           pair = {"played": 0, "homeWins": 0, "draws": 0, "awayWins": 0, "last": []}
                       last = list(pair.get("last") or [])
-                      known = {(it.get("date"), it.get("score")) for it in last}
+                      known = {(it.get("date"), it.get("score")) for it in last if isinstance(it, dict)}
                       if (game["date"], game["score"]) in known:
                           target[pair_key] = pair
                           continue
@@ -3108,6 +3133,9 @@ workflow:
                       except (TypeError, ValueError):
                           target[pair_key] = pair
                           continue
+                      # 只有真正新增赛果时才创建联赛条目，避免空对象被序列化成列表
+                      if league_add is None:
+                          league_add = additions.setdefault(code, {})
                       league_add.setdefault(pair_key, []).append(game)
                       # 统计口径以小编号球队为主视角
                       low_goals, high_goals = (hg, ag) if game["lowIsHome"] else (ag, hg)
@@ -3299,9 +3327,11 @@ workflow:
                   if not isinstance(source, dict):
                       continue
                   for code, pairs in source.items():
+                      if not isinstance(pairs, dict):
+                          continue
                       target = combined.setdefault(code, {})
-                      for key, games in (pairs or {}).items():
-                          target.setdefault(key, []).extend(games or [])
+                      for key, games in pairs.items():
+                          target.setdefault(key, []).extend(games if isinstance(games, list) else [])
               for code, pairs in combined.items():
                   target = leagues.setdefault(code, {})
                   for key, games in (pairs or {}).items():
@@ -3707,8 +3737,12 @@ workflow:
 
           def _merge_additions(cache, code, pairs):
               # 把本轮新增交锋并入内存缓存，保证当天生成的比赛也能用上
+              if not isinstance(pairs, dict):
+                  return
               target = cache.setdefault(code, {})
-              for key, games in (pairs or {}).items():
+              for key, games in pairs.items():
+                  if not isinstance(games, list):
+                      games = []
                   entry = target.get(key)
                   if not isinstance(entry, dict):
                       entry = {"played": 0, "homeWins": 0, "draws": 0, "awayWins": 0, "last": []}
