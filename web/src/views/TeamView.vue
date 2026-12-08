@@ -29,6 +29,7 @@ const backTo = computed(() =>
 async function init() {
   loading.value = true;
   error.value = "";
+  finishedLimit.value = FINISHED_PAGE;
   const name = teamName.value;
   if (!name) {
     loading.value = false;
@@ -171,9 +172,20 @@ const finished = computed(() =>
     .sort((a, b) => Date.parse(b.kickoff) - Date.parse(a.kickoff)),
 );
 
+/** 已结束比赛默认展示最近 5 场，每次展开再追加 5 场 */
+const FINISHED_PAGE = 5;
+const finishedLimit = ref(FINISHED_PAGE);
+const visibleFinished = computed(() => finished.value.slice(0, finishedLimit.value));
+const hasMoreFinished = computed(() => finished.value.length > finishedLimit.value);
+const remainingFinished = computed(() => Math.max(finished.value.length - finishedLimit.value, 0));
+
+function showMoreFinished() {
+  finishedLimit.value += FINISHED_PAGE;
+}
+
 const groups = computed(() => [
-  { key: "upcoming", title: "未赛", items: upcoming.value },
-  { key: "finished", title: "已结束", items: finished.value },
+  { key: "upcoming", title: "未赛", items: upcoming.value, total: upcoming.value.length },
+  { key: "finished", title: "已结束", items: visibleFinished.value, total: finished.value.length },
 ]);
 
 const seasonStats = computed(() => {
@@ -389,8 +401,8 @@ watch(() => route.params.name, () => void init());
           />
           <template v-else>
             <template v-for="group in groups" :key="group.key">
-              <p class="group-title">{{ group.title }} · {{ group.items.length }}</p>
-              <p v-if="group.items.length === 0" class="none">暂无{{ group.title }}比赛</p>
+              <p class="group-title">{{ group.title }} · {{ group.total }}</p>
+              <p v-if="group.total === 0" class="none">暂无{{ group.title }}比赛</p>
               <ul v-else class="list">
                 <li v-for="match in group.items" :key="match.id" class="item">
                   <div class="row">
@@ -431,6 +443,14 @@ watch(() => route.params.name, () => void init());
                   </div>
                 </li>
               </ul>
+              <button
+                v-if="group.key === 'finished' && hasMoreFinished"
+                type="button"
+                class="more"
+                @click="showMoreFinished"
+              >
+                展开更多（还有 {{ remainingFinished }} 场）
+              </button>
             </template>
           </template>
         </section>
@@ -725,6 +745,26 @@ watch(() => route.params.name, () => void init());
   margin: 2px 0 8px;
   color: var(--text-dim);
   font-size: 12px;
+}
+
+.more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 40px;
+  margin: 6px 0 4px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.more:hover {
+  border-color: var(--text-dim);
+  color: var(--text);
 }
 
 .item {
