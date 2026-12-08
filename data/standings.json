@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:40:42+08:00",
+  "updatedAt": "2026-12-08T10:04:49+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -523,20 +523,20 @@
           "name": "塞维利亚",
           "tla": "SEV",
           "crest": "https://crests.football-data.org/559.png",
-          "played": 14,
-          "won": 6,
+          "played": 15,
+          "won": 7,
           "draw": 4,
           "lost": 4,
-          "goalsFor": 22,
-          "goalsAgainst": 22,
-          "goalDiff": 0,
-          "points": 22,
+          "goalsFor": 28,
+          "goalsAgainst": 23,
+          "goalDiff": 5,
+          "points": 25,
           "form": [
+            "W",
             "W",
             "D",
             "D",
-            "L",
-            "W"
+            "L"
           ]
         },
         {
@@ -838,20 +838,20 @@
           "name": "马拉加",
           "tla": "MAL",
           "crest": "https://crests.football-data.org/84.png",
-          "played": 14,
+          "played": 15,
           "won": 0,
           "draw": 5,
-          "lost": 9,
-          "goalsFor": 12,
-          "goalsAgainst": 28,
-          "goalDiff": -16,
+          "lost": 10,
+          "goalsFor": 13,
+          "goalsAgainst": 34,
+          "goalDiff": -21,
           "points": 5,
           "form": [
             "L",
             "L",
             "L",
             "L",
-            "D"
+            "L"
           ]
         }
       ]
@@ -859,7 +859,7 @@
     {
       "code": "SA",
       "name": "意甲",
-      "matchday": 14,
+      "matchday": 15,
       "table": [
         {
           "rank": 1,
@@ -1097,19 +1097,19 @@
           "name": "卡利亚里",
           "tla": "CAG",
           "crest": "https://crests.football-data.org/104.png",
-          "played": 13,
+          "played": 14,
           "won": 5,
           "draw": 1,
-          "lost": 7,
-          "goalsFor": 10,
-          "goalsAgainst": 18,
-          "goalDiff": -8,
+          "lost": 8,
+          "goalsFor": 11,
+          "goalsAgainst": 21,
+          "goalDiff": -10,
           "points": 16,
           "form": [
             "L",
             "L",
-            "W",
             "L",
+            "W",
             "L"
           ]
         },
@@ -1181,45 +1181,66 @@
           "name": "佛罗伦萨",
           "tla": "FIO",
           "crest": "https://crests.football-data.org/99.png",
-          "played": 13,
-          "won": 2,
+          "played": 14,
+          "won": 3,
           "draw": 3,
           "lost": 8,
-          "goalsFor": 17,
-          "goalsAgainst": 29,
-          "goalDiff": -12,
-          "points": 9,
+          "goalsFor": 20,
+          "goalsAgainst": 30,
+          "goalDiff": -10,
+          "points": 12,
           "form": [
+            "W",
             "L",
             "L",
             "D",
-            "W",
-            "D"
+            "W"
           ]
         },
         {
           "rank": 17,
+          "name": "威尼斯",
+          "tla": "VEN",
+          "crest": "https://crests.football-data.org/454.png",
+          "played": 14,
+          "won": 3,
+          "draw": 1,
+          "lost": 10,
+          "goalsFor": 10,
+          "goalsAgainst": 26,
+          "goalDiff": -16,
+          "points": 10,
+          "form": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "rank": 18,
           "name": "萨索洛",
           "tla": "SAS",
           "crest": "https://crests.football-data.org/471.png",
-          "played": 13,
+          "played": 14,
           "won": 2,
           "draw": 3,
-          "lost": 8,
-          "goalsFor": 16,
-          "goalsAgainst": 31,
-          "goalDiff": -15,
+          "lost": 9,
+          "goalsFor": 17,
+          "goalsAgainst": 33,
+          "goalDiff": -16,
           "points": 9,
           "form": [
-            "D",
             "L",
+            "D",
             "L",
             "L",
             "L"
           ]
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "乌迪内斯",
           "tla": "UDI",
           "crest": "https://crests.football-data.org/115.png",
@@ -1240,7 +1261,7 @@
           ]
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "帕尔马",
           "tla": "PAR",
           "crest": "https://crests.football-data.org/112.png",
@@ -1258,27 +1279,6 @@
             "L",
             "L",
             "W"
-          ]
-        },
-        {
-          "rank": 20,
-          "name": "威尼斯",
-          "tla": "VEN",
-          "crest": "https://crests.football-data.org/454.png",
-          "played": 13,
-          "won": 2,
-          "draw": 1,
-          "lost": 10,
-          "goalsFor": 8,
-          "goalsAgainst": 25,
-          "goalDiff": -17,
-          "points": 7,
-          "form": [
-            "D",
-            "L",
-            "W",
-            "L",
-            "L"
           ]
         }
       ]
