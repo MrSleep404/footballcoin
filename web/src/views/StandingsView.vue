@@ -742,6 +742,14 @@ tbody td:last-child .form {
     display: none;
   }
 
+  .tab {
+    padding: 8px 13px;
+  }
+
+  .switch button {
+    padding: 8px 16px;
+  }
+
   .head h1 {
     font-size: 21px;
   }

@@ -11,6 +11,7 @@ import type {
   StandingsSnapshot,
   StandingsTrendFile,
   StatsFile,
+  TeamIndexFile,
   UefaCoefficientsFile,
 } from "../types";
 
@@ -41,6 +42,16 @@ const dayCache = new Map<string, MatchDayFile>();
 
 export function loadIndex(): Promise<IndexFile> {
   return fetchJson<IndexFile>("/index.json");
+}
+
+/** 球队 -> 参赛日期索引，缺失时返回 null，由调用方回退到全部日期 */
+export async function loadTeamIndex(): Promise<TeamIndexFile | null> {
+  try {
+    const file = await fetchJson<TeamIndexFile>("/team-index.json");
+    return file.teams ? file : null;
+  } catch {
+    return null;
+  }
 }
 
 export async function loadMatchDay(date: string): Promise<MatchDayFile> {

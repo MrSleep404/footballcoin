@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadIndex, loadMatchDayWithResults, loadStandings, loadStandingsTrend } from "../api/data";
+import { loadIndex, loadMatchDayWithResults, loadStandings, loadStandingsTrend, loadTeamIndex } from "../api/data";
 import type { IndexFile, LeagueCode, Match, StandingsRow, StandingsTrendFile } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatKickoff, outcomeFromScore } from "../utils/format";
+import { setPageMeta } from "../utils/seo";
 import FormDots from "../components/FormDots.vue";
 import StateEmpty from "../components/StateEmpty.vue";
 import StateError from "../components/StateError.vue";
@@ -34,10 +35,11 @@ async function init() {
     return;
   }
   try {
-    const [idx, standings, seasonTrend] = await Promise.all([
+    const [idx, standings, seasonTrend, teamIndex] = await Promise.all([
       loadIndex(),
       loadStandings(),
       loadStandingsTrend(),
+      loadTeamIndex(),
     ]);
     index.value = idx;
     trend.value = seasonTrend;
@@ -54,10 +56,18 @@ async function init() {
     row.value = found?.row ?? null;
     league.value = found?.code ?? null;
 
-    // 遍历所有预测日期，聚合该队参与的比赛
+    if (found && league.value && route.params.name === name) {
+      setPageMeta(
+        `${found.row.name} · ${LEAGUE_NAME[league.value]}赛程、排名与预测 | FootballCoin`,
+        `${found.row.name} 本赛季 ${found.row.played} 场 ${found.row.won} 胜 ${found.row.draw} 平 ${found.row.lost} 负，积 ${found.row.points} 分排名第 ${found.row.rank}。查看赛程、胜平负概率与历史交锋记录。`,
+      );
+    }
+
+    // 优先按球队索引只加载相关日期，索引缺失时回退到全部日期
     const resultDates = idx.resultDates ?? [];
+    const dates = teamIndex?.teams[name] ?? idx.dates;
     const days = await Promise.all(
-      idx.dates.map((date) => loadMatchDayWithResults(date, resultDates).catch(() => null)),
+      dates.map((date) => loadMatchDayWithResults(date, resultDates).catch(() => null)),
     );
     const list: Match[] = [];
     for (const day of days) {
@@ -87,6 +97,73 @@ function matchOutcomeHit(match: Match): boolean | null {
 }
 
 const upcoming = computed(() => matches.value.filter((match) => !match.result));
+
+const nextMatch = computed(() => upcoming.value[0] ?? null);
+
+/** 英文队名兼容性比较：数据源的队名可能是全称或简称 */
+function looseName(a: string, b: string): boolean {
+  const x = a.toLowerCase().replace(/[^a-z]/g, "");
+  const y = b.toLowerCase().replace(/[^a-z]/g, "");
+  return x.length > 2 && y.length > 2 && (x.includes(y) || y.includes(x));
+}
+
+interface H2HRow {
+  key: string;
+  date: string;
+  opponent: string;
+  venue: "主" | "客" | null;
+  score: string;
+  result: "W" | "D" | "L" | null;
+}
+
+/** 下一场对手的历史交锋，按本队视角整理 */
+const h2hCard = computed(() => {
+  const match = nextMatch.value;
+  const info = match?.h2h;
+  if (!match || !info || info.played <= 0) return null;
+
+  const isHome = match.home.name === teamName.value;
+  const teamEn = isHome ? match.home.nameEn : match.away.nameEn;
+  const opponentName = isHome ? match.away.name : match.home.name;
+  const opponentEn = isHome ? match.away.nameEn : match.home.nameEn;
+
+  const rows: H2HRow[] = info.last.slice(0, 5).map((item, i) => {
+    const [hg, ag] = item.score.split("-").map(Number);
+    const asHome = looseName(item.home, teamEn) ? true : looseName(item.away, teamEn) ? false : null;
+    const rawOpponent = asHome === null ? `${item.home} vs ${item.away}` : asHome ? item.away : item.home;
+    let score = item.score;
+    let result: "W" | "D" | "L" | null = null;
+    if (asHome !== null) {
+      const gf = asHome ? hg : ag;
+      const ga = asHome ? ag : hg;
+      if (Number.isFinite(gf) && Number.isFinite(ga)) {
+        score = `${gf}-${ga}`;
+        result = gf > ga ? "W" : gf === ga ? "D" : "L";
+      }
+    }
+    return {
+      key: `${item.date}-${i}`,
+      date: item.date.slice(5),
+      // 数据源用的是英文队名，能对应上时换成中文，避免同队重复展示两种名字
+      opponent:
+        asHome !== null && looseName(asHome ? item.away : item.home, opponentEn)
+          ? opponentName
+          : rawOpponent,
+      venue: asHome === null ? null : asHome ? "主" : "客",
+      score,
+      result,
+    };
+  });
+
+  return {
+    opponent: opponentName,
+    played: info.played,
+    wins: isHome ? info.homeWins : info.awayWins,
+    draws: info.draws,
+    losses: isHome ? info.awayWins : info.homeWins,
+    rows,
+  };
+});
 
 const finished = computed(() =>
   matches.value
@@ -332,6 +409,26 @@ watch(() => route.params.name, () => void init());
         </section>
 
         <aside class="side">
+          <section v-if="h2hCard" class="card stat-card">
+            <h2>与 {{ h2hCard.opponent }} 的交锋记录</h2>
+            <p class="h2h-summary numeric">
+              近 {{ h2hCard.played }} 次 · {{ h2hCard.wins }} 胜 {{ h2hCard.draws }} 平
+              {{ h2hCard.losses }} 负
+            </p>
+            <ul class="recent">
+              <li v-for="row in h2hCard.rows" :key="row.key">
+                <span class="recent-date numeric">{{ row.date }}</span>
+                <span v-if="row.venue" class="h2h-venue">{{ row.venue }}</span>
+                <span class="recent-opp">{{ row.opponent }}</span>
+                <span class="recent-score numeric">{{ row.score }}</span>
+                <span v-if="row.result" class="recent-result" :class="row.result.toLowerCase()">
+                  {{ row.result }}
+                </span>
+              </li>
+            </ul>
+            <p class="note">比分按本队进球-失球排列</p>
+          </section>
+
           <section v-if="spark" class="card stat-card">
             <div class="spark-head">
               <h2>赛季排名走势</h2>
@@ -710,6 +807,25 @@ watch(() => route.params.name, () => void init());
   color: var(--text-dim);
 }
 
+.h2h-summary {
+  margin: -4px 0 10px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.h2h-venue {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  color: var(--text-dim);
+  font-size: 10px;
+  font-weight: 700;
+}
+
 .spark-head {
   display: flex;
   align-items: center;
@@ -859,6 +975,16 @@ watch(() => route.params.name, () => void init());
 }
 
 @media (max-width: 640px) {
+  .back a {
+    padding: 6px 2px;
+    margin: -6px -2px;
+  }
+
+  .spark-link {
+    padding: 4px 6px;
+    margin: -4px -6px;
+  }
+
   .row {
     gap: 8px;
   }

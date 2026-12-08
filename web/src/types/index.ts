@@ -197,6 +197,13 @@ export interface IndexFile {
   leagues: LeagueOption[];
 }
 
+/** 球队 -> 参赛日期索引，用于球队详情页按需加载比赛数据 */
+export interface TeamIndexFile {
+  schemaVersion: number;
+  updatedAt: string;
+  teams: Record<string, string[]>;
+}
+
 export interface ResultItem {
   id: string;
   league: LeagueCode;

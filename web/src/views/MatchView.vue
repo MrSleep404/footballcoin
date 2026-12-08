@@ -10,6 +10,7 @@ import {
   outcomeFromScore,
   outcomeLabel,
 } from "../utils/format";
+import { setPageMeta } from "../utils/seo";
 import FormDots from "../components/FormDots.vue";
 import OddsRow from "../components/OddsRow.vue";
 import StateEmpty from "../components/StateEmpty.vue";
@@ -119,8 +120,15 @@ async function init() {
     const day = await loadMatchDayWithResults(date.value, index.resultDates);
     generatedAt.value = day.generatedAt;
     const found = day.matches.find((item) => item.id === id.value);
-    if (found) match.value = found;
-    else notFound.value = true;
+    if (found) {
+      match.value = found;
+      if (route.params.id === id.value) {
+        setPageMeta(
+          `${found.home.name} vs ${found.away.name} · ${found.leagueName}赛前预测 | FootballCoin`,
+          `${formatKickoffFull(found.kickoff)}，${found.home.name} 对阵 ${found.away.name}：主胜 ${found.prediction.prob.home}%、平局 ${found.prediction.prob.draw}%、客胜 ${found.prediction.prob.away}%，预测比分 ${found.prediction.score.home}-${found.prediction.score.away}。`,
+        );
+      }
+    } else notFound.value = true;
   } catch (cause) {
     if (cause instanceof DataNotFoundError) notFound.value = true;
     else error.value = cause instanceof Error ? cause.message : "加载失败";
@@ -970,6 +978,11 @@ tbody tr:last-child td {
 }
 
 @media (max-width: 640px) {
+  .back a {
+    padding: 6px 2px;
+    margin: -6px -2px;
+  }
+
   .scoreboard {
     padding: 16px 14px;
   }

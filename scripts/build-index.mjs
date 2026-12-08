@@ -1,5 +1,6 @@
-import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync, existsSync, statSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { argmax, brier, calibrate, computeLeagueAvg, predict } from "./formula.mjs";
 
@@ -131,13 +132,30 @@ function stripDate(id) {
 // 全局预测索引：跨日期文件收集，先按 id 精确匹配，失败再按「联赛+队名」兜底
 const matchById = new Map();
 const matchByTeam = new Map();
+// 球队 -> 参赛日期，球队详情页据此只拉取相关日期的文件
+const teamDates = new Map();
 for (const date of dates) {
   const day = readJson(join(MATCH_DIR, `${date}.json`));
   for (const match of day.matches) {
     matchById.set(match.id, match);
     matchByTeam.set(stripDate(match.id), match);
+    for (const name of [match.home.name, match.away.name]) {
+      if (!teamDates.has(name)) teamDates.set(name, []);
+      const list = teamDates.get(name);
+      if (list.at(-1) !== date) list.push(date);
+    }
   }
 }
+
+writeFileSync(
+  join(DATA, "team-index.json"),
+  `${JSON.stringify(
+    { schemaVersion: 1, updatedAt: index.updatedAt, teams: Object.fromEntries(teamDates) },
+    null,
+    2,
+  )}\n`,
+  "utf8",
+);
 
 for (const date of resultDates) {
   const resultFile = readJson(join(RESULT_DIR, `${date}.json`));
@@ -245,3 +263,79 @@ if (dates.length > SCALE_FILES || totalKb > SCALE_KB) {
     `⚠ 数据规模已达阈值（预测文件 > ${SCALE_FILES} 个或合计 > ${SCALE_KB} KB），按技术方案 12.4 评估是否启用按赛季分目录`,
   );
 }
+
+// ---- 站点 SEO：robots.txt 与 sitemap.xml ----
+// 站点地址优先取 SITE_URL，其次从 git remote 推导（GitHub Pages 约定）
+function resolveSiteUrl() {
+  const fromEnv = (process.env.SITE_URL ?? "").trim();
+  if (fromEnv) return fromEnv.replace(/\/?$/, "/");
+  try {
+    const remote = execFileSync("git", ["remote", "get-url", "origin"], {
+      cwd: ROOT,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    })
+      .trim()
+      .replace(/\.git$/, "");
+    const match = remote.match(/github\.com[:/]([^/]+)\/([^/]+)$/);
+    if (!match) return "";
+    const [, owner, repo] = match;
+    const host = owner.toLowerCase();
+    return repo === `${owner}.github.io`
+      ? `https://${host}.github.io/`
+      : `https://${host}.github.io/${repo}/`;
+  } catch {
+    return "";
+  }
+}
+
+const siteUrl = resolveSiteUrl();
+const PUBLIC_DIR = join(ROOT, "web", "public");
+mkdirSync(PUBLIC_DIR, { recursive: true });
+
+const sitemapRoutes = [
+  { path: "", changefreq: "daily", priority: "1.0" },
+  { path: "#/standings", changefreq: "daily", priority: "0.8" },
+  { path: "#/results", changefreq: "daily", priority: "0.7" },
+  { path: "#/stats", changefreq: "weekly", priority: "0.6" },
+  { path: "#/about", changefreq: "monthly", priority: "0.3" },
+];
+
+if (existsSync(standingsPath)) {
+  const standings = readJson(standingsPath);
+  for (const league of standings.leagues ?? []) {
+    for (const row of league.table ?? []) {
+      sitemapRoutes.push({
+        path: `#/team/${league.code}/${encodeURIComponent(row.name)}`,
+        changefreq: "weekly",
+        priority: "0.5",
+      });
+    }
+  }
+}
+
+if (siteUrl) {
+  const lastmod = index.updatedAt.slice(0, 10);
+  const urls = sitemapRoutes
+    .map(
+      (route) =>
+        `  <url>\n    <loc>${siteUrl}${route.path}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${route.changefreq}</changefreq>\n    <priority>${route.priority}</priority>\n  </url>`,
+    )
+    .join("\n");
+  writeFileSync(
+    join(PUBLIC_DIR, "sitemap.xml"),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
+    "utf8",
+  );
+}
+
+writeFileSync(
+  join(PUBLIC_DIR, "robots.txt"),
+  `User-agent: *\nAllow: /\n${siteUrl ? `\nSitemap: ${siteUrl}sitemap.xml\n` : ""}`,
+  "utf8",
+);
+console.log(
+  siteUrl
+    ? `✓ 生成 robots.txt 与 sitemap.xml：${sitemapRoutes.length} 条地址（${siteUrl}）`
+    : "✓ 生成 robots.txt（未识别站点地址，跳过 sitemap）",
+);
