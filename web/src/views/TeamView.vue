@@ -80,6 +80,61 @@ function matchOutcomeHit(match: Match): boolean | null {
   return actual === match.prediction.pick;
 }
 
+const upcoming = computed(() => matches.value.filter((match) => !match.result));
+
+const finished = computed(() =>
+  matches.value
+    .filter((match) => match.result)
+    .sort((a, b) => Date.parse(b.kickoff) - Date.parse(a.kickoff)),
+);
+
+const groups = computed(() => [
+  { key: "upcoming", title: "未赛", items: upcoming.value },
+  { key: "finished", title: "已结束", items: finished.value },
+]);
+
+const seasonStats = computed(() => {
+  const played = row.value?.played ?? 0;
+  return {
+    winRate: played ? Math.round((row.value!.won / played) * 100) : 0,
+    avgFor: played ? (row.value!.goalsFor / played).toFixed(2) : "0.00",
+    avgAgainst: played ? (row.value!.goalsAgainst / played).toFixed(2) : "0.00",
+  };
+});
+
+/** 主客场战绩，仅按本站已完赛场次统计 */
+const homeAway = computed(() => {
+  const tally = () => ({ w: 0, d: 0, l: 0 });
+  const home = tally();
+  const away = tally();
+  for (const match of finished.value) {
+    if (!match.result) continue;
+    const isHome = match.home.name === teamName.value;
+    const bucket = isHome ? home : away;
+    const gf = isHome ? match.result.homeGoals : match.result.awayGoals;
+    const ga = isHome ? match.result.awayGoals : match.result.homeGoals;
+    if (gf > ga) bucket.w += 1;
+    else if (gf === ga) bucket.d += 1;
+    else bucket.l += 1;
+  }
+  return { home, away, total: finished.value.length };
+});
+
+const predictionStats = computed(() => {
+  const total = finished.value.length;
+  const hits = finished.value.filter((match) => matchOutcomeHit(match)).length;
+  const exact = finished.value.filter(
+    (match) =>
+      match.result &&
+      match.prediction.score.home === match.result.homeGoals &&
+      match.prediction.score.away === match.result.awayGoals,
+  ).length;
+  const confidence = matches.value.length
+    ? Math.round(matches.value.reduce((sum, match) => sum + match.prediction.confidence, 0) / matches.value.length)
+    : 0;
+  return { total, hits, exact, confidence, rate: total ? Math.round((hits / total) * 100) : 0 };
+});
+
 onMounted(() => void init());
 watch(() => route.params.name, () => void init());
 </script>
@@ -130,42 +185,146 @@ watch(() => route.params.name, () => void init());
         </div>
       </header>
 
-      <section class="card">
-        <h2>赛程与预测</h2>
-        <StateEmpty
-          v-if="matches.length === 0"
-          title="暂无该队的预测比赛"
-          description="该队暂无已生成的预测数据。"
-        />
-        <ul v-else class="list">
-          <li v-for="match in matches" :key="match.id" class="item">
-            <span class="date numeric">{{ formatKickoff(match.kickoff) }}</span>
-            <span class="badge" :class="match.home.name === row!.name ? 'home' : 'away'">
-              {{ match.home.name === row!.name ? "主" : "客" }}
-            </span>
-            <span class="opponent">
-              <TeamCrest
-                :name="match.home.name === row!.name ? match.away.name : match.home.name"
-                :crest="match.home.name === row!.name ? match.away.crest : match.home.crest"
-                :size="20"
-              />
-              <span class="opp-name">{{ match.home.name === row!.name ? match.away.name : match.home.name }}</span>
-            </span>
-            <span class="score numeric">{{ matchScore(match) }}</span>
-            <span v-if="match.result" class="tag" :class="matchOutcomeHit(match) ? 'ok' : 'miss'">
-              预测{{ matchOutcomeHit(match) ? "✓" : "✗" }}
-            </span>
-          </li>
-        </ul>
-      </section>
+      <div class="body-grid">
+        <section class="card schedule">
+          <h2>赛程与预测</h2>
+          <StateEmpty
+            v-if="matches.length === 0"
+            title="暂无该队的预测比赛"
+            description="该队暂无已生成的预测数据。"
+          />
+          <template v-else>
+            <template v-for="group in groups" :key="group.key">
+              <p class="group-title">{{ group.title }} · {{ group.items.length }}</p>
+              <p v-if="group.items.length === 0" class="none">暂无{{ group.title }}比赛</p>
+              <ul v-else class="list">
+                <li v-for="match in group.items" :key="match.id" class="item">
+                  <div class="row">
+                    <span class="date numeric">{{ formatKickoff(match.kickoff) }}</span>
+                    <span class="badge" :class="match.home.name === row!.name ? 'home' : 'away'">
+                      {{ match.home.name === row!.name ? "主" : "客" }}
+                    </span>
+                    <span class="opponent">
+                      <TeamCrest
+                        :name="match.home.name === row!.name ? match.away.name : match.home.name"
+                        :crest="match.home.name === row!.name ? match.away.crest : match.home.crest"
+                        :size="20"
+                      />
+                      <span class="opp-name">{{ match.home.name === row!.name ? match.away.name : match.home.name }}</span>
+                    </span>
+                    <span class="score-label">{{ match.result ? "实际" : "预测" }}</span>
+                    <span class="score numeric">{{ matchScore(match) }}</span>
+                    <span v-if="match.result" class="tag" :class="matchOutcomeHit(match) ? 'ok' : 'miss'">
+                      {{ matchOutcomeHit(match) ? "命中" : "未中" }}
+                    </span>
+                  </div>
+                  <div class="sub-row">
+                    <span
+                      class="prob"
+                      :title="`主胜 ${match.prediction.prob.home}% · 平 ${match.prediction.prob.draw}% · 客胜 ${match.prediction.prob.away}%`"
+                    >
+                      <i class="h" :style="{ width: `${match.prediction.prob.home}%` }"></i>
+                      <i class="d" :style="{ width: `${match.prediction.prob.draw}%` }"></i>
+                      <i class="a" :style="{ width: `${match.prediction.prob.away}%` }"></i>
+                    </span>
+                    <span class="prob-text numeric">
+                      主 {{ match.prediction.prob.home }}% · 平 {{ match.prediction.prob.draw }}% · 客
+                      {{ match.prediction.prob.away }}%
+                    </span>
+                    <span v-if="match.result" class="pred-score numeric">
+                      赛前预测 {{ match.prediction.score.home }}:{{ match.prediction.score.away }}
+                    </span>
+                  </div>
+                </li>
+              </ul>
+            </template>
+          </template>
+        </section>
+
+        <aside class="side">
+          <section class="card stat-card">
+            <h2>赛季数据</h2>
+            <div class="stat-grid">
+              <div class="stat">
+                <b>{{ seasonStats.winRate }}%</b>
+                <span>胜率</span>
+              </div>
+              <div class="stat">
+                <b>{{ row.points }}</b>
+                <span>积分 · 净胜球 {{ row.goalDiff > 0 ? `+${row.goalDiff}` : row.goalDiff }}</span>
+              </div>
+              <div class="stat">
+                <b>{{ seasonStats.avgFor }}</b>
+                <span>场均进球</span>
+              </div>
+              <div class="stat">
+                <b>{{ seasonStats.avgAgainst }}</b>
+                <span>场均失球</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card stat-card">
+            <h2>主客场</h2>
+            <p v-if="homeAway.total === 0" class="none">暂无本站完赛样本</p>
+            <dl v-else class="split">
+              <div>
+                <dt>主场</dt>
+                <dd class="numeric">{{ homeAway.home.w }}-{{ homeAway.home.d }}-{{ homeAway.home.l }}</dd>
+              </div>
+              <div>
+                <dt>客场</dt>
+                <dd class="numeric">{{ homeAway.away.w }}-{{ homeAway.away.d }}-{{ homeAway.away.l }}</dd>
+              </div>
+            </dl>
+            <p class="note">按本站已完赛 {{ homeAway.total }} 场统计</p>
+          </section>
+
+          <section class="card stat-card">
+            <h2>预测表现</h2>
+            <p v-if="predictionStats.total === 0" class="none">暂无已完赛样本</p>
+            <div v-else class="stat-grid">
+              <div class="stat">
+                <b>{{ predictionStats.rate }}%</b>
+                <span>胜平负命中（{{ predictionStats.hits }}/{{ predictionStats.total }}）</span>
+              </div>
+              <div class="stat">
+                <b>{{ predictionStats.exact }}</b>
+                <span>比分命中</span>
+              </div>
+              <div class="stat">
+                <b>{{ predictionStats.confidence }}%</b>
+                <span>平均置信度</span>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
     </template>
   </div>
 </template>
 
 <style scoped>
 .team {
-  max-width: 720px;
+  max-width: 980px;
   margin: 0 auto;
+}
+
+.body-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.side {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 860px) {
+  .body-grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    align-items: start;
+  }
 }
 
 .back {
@@ -280,12 +439,81 @@ watch(() => route.params.name, () => void init());
   list-style: none;
 }
 
+.group-title {
+  margin: 4px 0 2px;
+  color: var(--text-dim);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.none {
+  margin: 2px 0 8px;
+  color: var(--text-dim);
+  font-size: 12px;
+}
+
 .item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.row {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid var(--border);
+}
+
+.sub-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.prob {
+  display: flex;
+  flex: none;
+  width: 120px;
+  height: 6px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.prob i {
+  display: block;
+  height: 100%;
+}
+
+.prob .h {
+  background: var(--home);
+}
+
+.prob .d {
+  background: var(--draw);
+}
+
+.prob .a {
+  background: var(--away);
+}
+
+.prob-text {
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+.pred-score {
+  margin-left: auto;
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+.score-label {
+  flex: none;
+  color: var(--text-dim);
+  font-size: 10px;
 }
 
 .item:last-child {
@@ -362,14 +590,72 @@ watch(() => route.params.name, () => void init());
   color: var(--text-dim);
 }
 
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+}
+
+.stat b {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.stat span {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-dim);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.split {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.split div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.split dt {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.split dd {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.note {
+  margin-top: 8px;
+  color: var(--text-dim);
+  font-size: 10px;
+}
+
 @media (max-width: 640px) {
-  .item {
+  .row {
     gap: 8px;
   }
 
   .date {
     width: 54px;
     font-size: 11px;
+  }
+
+  .score-label {
+    display: none;
+  }
+
+  .prob {
+    width: 90px;
   }
 }
 </style>
