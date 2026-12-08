@@ -284,7 +284,9 @@ const spark = computed(() => {
 
   const first = coords[0];
   const last = coords[coords.length - 1];
-  const diff = first.rank - last.rank;
+  // 与上一轮名次对比（名次数字变小代表上升）
+  const prev = coords[coords.length - 2];
+  const diff = prev.rank - last.rank;
   return {
     width,
     height,
@@ -298,7 +300,7 @@ const spark = computed(() => {
     plotLeft: padLeft,
     plotRight,
     rounds: coords.length,
-    deltaText: diff > 0 ? `较首轮 ↑${diff} 位` : diff < 0 ? `较首轮 ↓${-diff} 位` : "与首轮持平",
+    deltaText: diff > 0 ? `较上轮 ↑${diff} 位` : diff < 0 ? `较上轮 ↓${-diff} 位` : "与上轮持平",
     deltaClass: diff > 0 ? "up" : diff < 0 ? "down" : "flat",
   };
 });
