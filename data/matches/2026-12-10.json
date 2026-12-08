@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-08T19:55:25+08:00",
+  "generatedAt": "2026-12-08T21:35:20+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -325,50 +325,73 @@
         "goalsAgainst": 16
       },
       "h2h": {
-        "played": 2,
+        "played": 5,
         "homeWins": 0,
         "draws": 1,
-        "awayWins": 1,
+        "awayWins": 4,
         "last": [
           {
             "date": "2026-02-28",
             "home": "Rayo Vallecano",
             "away": "Athletic",
-            "score": "1-1"
+            "score": "1-1",
+            "lowIsHome": false
           },
           {
             "date": "2025-08-25",
             "home": "Athletic",
             "away": "Rayo Vallecano",
-            "score": "1-0"
+            "score": "1-0",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-04-13",
+            "home": "Athletic",
+            "away": "Rayo Vallecano",
+            "score": "3-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-12-01",
+            "home": "Rayo Vallecano",
+            "away": "Athletic",
+            "score": "1-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-05-25",
+            "home": "Rayo Vallecano",
+            "away": "Athletic",
+            "score": "0-1",
+            "lowIsHome": false
           }
         ]
       },
       "prediction": {
         "prob": {
-          "home": 38,
+          "home": 33,
           "draw": 30,
-          "away": 32
+          "away": 37
         },
         "score": {
-          "home": 2,
-          "away": 1
+          "home": 1,
+          "away": 2
         },
         "confidence": 52,
-        "pick": "home",
+        "pick": "away",
         "reasons": [
-          "巴列卡诺主场场均进1.57失1.29，主场进攻明显优于客场，近5场3胜2负状态不",
-          "毕尔巴鄂客场场均失1.5，近5场仅1胜但含4-3胜马拉加，客场防守不稳。",
-          "近2次交手毕尔巴鄂1胜1平，最近1-1，往绩略占优但差距不大。",
-          "该日无伤病名单，三项伤病调整均为0pp，天气干冷风速低影响有限。"
+          "巴列卡诺主场7场场均进1.57失1.29，主场进攻明显优于客场，具备拿分基础。",
+          "毕尔巴鄂客场6场场均失1.5，防守不如主场稳固，客战存在被主队破门风险。",
+          "近5次交手客队4胜1平，最近两次1-1与1-0，客队心理与对赛优势明显。",
+          "该日无伤病名单，三项伤病调整为0，不改变实力对比判断。"
         ],
         "factors": [
           "主场进攻效率",
-          "客队客场失球多",
-          "往绩客队略优",
+          "客队客场失球偏多",
+          "交手客队占优",
           "无伤停修正"
         ],
-        "risk": "无伤病名单、无市场赔率，有效样本仅14场，预测不确定性较高"
+        "risk": "无伤病名单、无市场赔率，排名与近3场数据有限，置信度受限"
       },
       "degraded": false,
       "result": null,
