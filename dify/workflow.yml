@@ -3151,8 +3151,26 @@ workflow:
                           "home": game["home"],
                           "away": game["away"],
                           "score": game["score"],
+                          "lowIsHome": bool(game.get("lowIsHome")),
                       })
                       pair["last"] = sorted(last, key=lambda it: it.get("date") or "", reverse=True)[:5]
+                      kept = pair.get("last") or []
+                      if kept and all(isinstance(it, dict) and "lowIsHome" in it for it in kept):
+                          played = len(kept)
+                          home_wins = draws = away_wins = 0
+                          for it in kept:
+                              try:
+                                  gh, ga = [int(part) for part in str(it.get("score") or "").split("-")]
+                              except (TypeError, ValueError):
+                                  continue
+                              low_goals, high_goals = (gh, ga) if it.get("lowIsHome") else (ga, gh)
+                              if low_goals == high_goals:
+                                  draws += 1
+                              elif low_goals > high_goals:
+                                  home_wins += 1
+                              else:
+                                  away_wins += 1
+                          pair.update({"played": played, "homeWins": home_wins, "draws": draws, "awayWins": away_wins})
                       target[pair_key] = pair
                       updated += 1
               raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -3350,6 +3368,7 @@ workflow:
                               "home": game.get("home"),
                               "away": game.get("away"),
                               "score": f"{scores[0]}-{scores[1]}",
+                              "lowIsHome": bool(game.get("lowIsHome")),
                           }
                           if (item["date"], item["score"]) in known:
                               continue
@@ -3370,6 +3389,23 @@ workflow:
                           updated += 1
                       if last:
                           entry["last"] = sorted(last, key=lambda item: item.get("date") or "", reverse=True)[:5]
+                      kept = entry.get("last") or []
+                      if kept and all(isinstance(it, dict) and "lowIsHome" in it for it in kept):
+                          played = len(kept)
+                          home_wins = draws = away_wins = 0
+                          for it in kept:
+                              try:
+                                  gh, ga = [int(part) for part in str(it.get("score") or "").split("-")]
+                              except (TypeError, ValueError):
+                                  continue
+                              low_goals, high_goals = (gh, ga) if it.get("lowIsHome") else (ga, gh)
+                              if low_goals == high_goals:
+                                  draws += 1
+                              elif low_goals > high_goals:
+                                  home_wins += 1
+                              else:
+                                  away_wins += 1
+                          entry.update({"played": played, "homeWins": home_wins, "draws": draws, "awayWins": away_wins})
                       target[key] = entry
               if not updated:
                   return {"changed": False, "contentBase64": "", "sha": sha, "updated": 0}
@@ -3760,6 +3796,7 @@ workflow:
                           "home": game.get("home"),
                           "away": game.get("away"),
                           "score": f"{home_goals}-{away_goals}",
+                          "lowIsHome": bool(game.get("lowIsHome")),
                       }
                       if (item["date"], item["score"]) in known:
                           continue
@@ -3778,6 +3815,23 @@ workflow:
                       known.add((item["date"], item["score"]))
                   if last:
                       entry["last"] = sorted(last, key=lambda item: item.get("date") or "", reverse=True)[:5]
+                  kept = entry.get("last") or []
+                  if kept and all(isinstance(it, dict) and "lowIsHome" in it for it in kept):
+                      played = len(kept)
+                      home_wins = draws = away_wins = 0
+                      for it in kept:
+                          try:
+                              gh, ga = [int(part) for part in str(it.get("score") or "").split("-")]
+                          except (TypeError, ValueError):
+                              continue
+                          low_goals, high_goals = (gh, ga) if it.get("lowIsHome") else (ga, gh)
+                          if low_goals == high_goals:
+                              draws += 1
+                          elif low_goals > high_goals:
+                              home_wins += 1
+                          else:
+                              away_wins += 1
+                      entry.update({"played": played, "homeWins": home_wins, "draws": draws, "awayWins": away_wins})
                   target[key] = entry
 
 
