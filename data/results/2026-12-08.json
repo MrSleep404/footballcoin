@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:06:43+08:00",
+  "source": "football-data.org",
+  "count": 3,
+  "results": [
+    {
+      "id": "PD-2026-12-08-SEV-MAL",
+      "league": "PD",
+      "homeGoals": 6,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-08T10:06:43+08:00"
+    },
+    {
+      "id": "SA-2026-12-08-FIO-CAG",
+      "league": "SA",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-08T10:06:43+08:00"
+    },
+    {
+      "id": "SA-2026-12-08-VEN-SAS",
+      "league": "SA",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-08T10:06:43+08:00"
+    }
+  ]
+}
