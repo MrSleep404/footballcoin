@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-07T22:42:20+08:00",
+  "generatedAt": "2026-12-08T10:05:36+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -277,9 +277,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 34,
+          "home": 33,
           "draw": 30,
-          "away": 36
+          "away": 37
         },
         "score": {
           "home": 1,
@@ -288,35 +288,26 @@
         "confidence": 52,
         "pick": "away",
         "reasons": [
-          "巴列卡诺主场场均进1.57失1.29，近5场3胜2负，主场3-0塞尔塔、2-1莱",
-          "毕尔巴鄂客场场均失1.5，近5场客场4-3胜马拉加、1-1平奥萨苏纳，客战防守不",
-          "交手近2次毕尔巴鄂1胜1平且仅净胜1球，最近1-1平局，双方差距有限，平局权重较",
-          "伤病名单该日无提供，三项调整均为0pp；天气低温无降水风速小，对比赛影响有限。"
+          "毕尔巴鄂赛季场均失1.14优于巴列卡诺1.64，防守端整体更稳。",
+          "巴列卡诺主场场均进1.57失1.29，主场进攻有保障但防守并不牢靠。",
+          "毕尔巴鄂客场场均失1.5，客场防守下滑，近5场客场4-3、1-1显示客战开放。",
+          "近2次交手毕尔巴鄂1胜1平不败，心理层面略占上风。"
         ],
         "factors": [
-          "主场进攻稳定",
-          "客战防守下滑",
-          "交手客队不败",
-          "天气影响小"
+          "客队防守更稳",
+          "主队主场进攻尚可",
+          "客队客场防守偏软",
+          "交手客队不败"
         ],
-        "risk": "无伤停名单，有效样本仅14场，置信度受限"
+        "risk": "无伤停名单，无法评估伤停影响；无市场赔率参照"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.8,
+        "temp": 6.9,
         "precip": 0,
         "wind": 2.5
       },
-      "news": [
-        {
-          "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
-          "summary": "José Mourinho said he \"can't give any guarantees\" that Kylian Mbappé will be available for Real Madrid's Champions League clash with Arsenal, after a muscular problem prevented the star forward from starting in Sunday's 1-1 draw at Athletic",
-          "link": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-          "published": "2026-12-07",
-          "source": "ESPN"
-        }
-      ],
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 14 场）：场均进 1.29 / 失 1.64，合计进 18 / 失 23\n  主场 7 场：场均进 1.57 / 失 1.29\n  客场 7 场：场均进 1 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-05 主 2-1 vs 莱万特 W；2026-11-28 客 1-0 vs 皇家贝蒂斯 W；2026-11-21 主 0-1 vs 瓦伦西亚 L；2026-11-08 客 0-1 vs 皇家社会 L；2026-10-31 主 3-0 vs 塞尔塔 W",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
