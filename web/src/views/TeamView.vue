@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 import { loadIndex, loadMatchDayWithResults, loadStandings, loadStandingsTrend, loadTeamIndex } from "../api/data";
 import type { IndexFile, LeagueCode, Match, StandingsRow, StandingsTrendFile } from "../types";
@@ -29,7 +29,7 @@ const backTo = computed(() =>
 async function init() {
   loading.value = true;
   error.value = "";
-  finishedLimit.value = FINISHED_PAGE;
+  finishedLimit.value = defaultPage();
   const name = teamName.value;
   if (!name) {
     loading.value = false;
@@ -172,15 +172,25 @@ const finished = computed(() =>
     .sort((a, b) => Date.parse(b.kickoff) - Date.parse(a.kickoff)),
 );
 
-/** 已结束比赛默认展示最近 5 场，每次展开再追加 5 场 */
-const FINISHED_PAGE = 5;
-const finishedLimit = ref(FINISHED_PAGE);
+/** 已结束比赛：PC 默认 10 场、移动端默认 5 场，每次展开追加 10 场 */
+const DESKTOP_PAGE = 10;
+const MOBILE_PAGE = 5;
+const PAGE_STEP = 10;
+const desktopQuery = typeof window === "undefined" ? null : window.matchMedia("(min-width: 860px)");
+const isDesktop = ref(desktopQuery?.matches ?? true);
+const defaultPage = () => (isDesktop.value ? DESKTOP_PAGE : MOBILE_PAGE);
+const finishedLimit = ref(defaultPage());
 const visibleFinished = computed(() => finished.value.slice(0, finishedLimit.value));
 const hasMoreFinished = computed(() => finished.value.length > finishedLimit.value);
 const remainingFinished = computed(() => Math.max(finished.value.length - finishedLimit.value, 0));
 
 function showMoreFinished() {
-  finishedLimit.value += FINISHED_PAGE;
+  finishedLimit.value += PAGE_STEP;
+}
+
+function syncPageSize() {
+  isDesktop.value = desktopQuery?.matches ?? true;
+  finishedLimit.value = defaultPage();
 }
 
 const groups = computed(() => [
@@ -341,7 +351,11 @@ function opponentOf(match: Match): { name: string; crest?: string } {
   return match.home.name === teamName.value ? match.away : match.home;
 }
 
-onMounted(() => void init());
+onMounted(() => {
+  desktopQuery?.addEventListener("change", syncPageSize);
+  void init();
+});
+onBeforeUnmount(() => desktopQuery?.removeEventListener("change", syncPageSize));
 watch(() => route.params.name, () => void init());
 </script>
 
