@@ -1666,6 +1666,61 @@ workflow:
       targetHandle: target
       type: custom
       zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: iteration
+        targetType: code
+      id: iter_leagues-source-code_season_build-target
+      source: iter_leagues
+      sourceHandle: source
+      target: code_season_build
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: http-request
+      id: code_season_build-source-http_season_get-target
+      source: code_season_build
+      sourceHandle: source
+      target: http_season_get
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: http-request
+        targetType: code
+      id: http_season_get-source-code_season_pack-target
+      source: http_season_get
+      sourceHandle: source
+      target: code_season_pack
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: if-else
+      id: code_season_pack-source-if_season_changed-target
+      source: code_season_pack
+      sourceHandle: source
+      target: if_season_changed
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: http-request
+      id: if_season_changed-true-source-http_season_put-target
+      source: if_season_changed
+      sourceHandle: 'true'
+      target: http_season_put
+      targetHandle: target
+      type: custom
+      zIndex: 0
     nodes:
     - data:
         cases:
@@ -9783,6 +9838,326 @@ workflow:
       position:
         x: 2300
         y: 1180
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          import base64
+          import hashlib
+          import json
+          from datetime import datetime, timedelta, timezone
+
+          BJ = timezone(timedelta(hours=8))
+
+
+          def _as_dict(payload):
+              if isinstance(payload, dict):
+                  return payload
+              if isinstance(payload, str):
+                  try:
+                      parsed = json.loads(payload)
+                      return parsed if isinstance(parsed, dict) else {}
+                  except ValueError:
+                      return {}
+              return {}
+
+
+          def _tla(team):
+              team = team if isinstance(team, dict) else {}
+              tla = str(team.get("tla") or "").strip().upper()
+              if tla:
+                  return tla
+              letters = "".join(ch for ch in str(team.get("name") or "") if ch.isalpha())
+              return letters[:3].upper()
+
+
+          def _score(score):
+              score = score if isinstance(score, dict) else {}
+              regular = score.get("regularTime") or {}
+              full = score.get("fullTime") or {}
+              if regular.get("home") is not None and regular.get("away") is not None:
+                  return f"{regular.get('home')}-{regular.get('away')}"
+              if full.get("home") is not None and full.get("away") is not None:
+                  return f"{full.get('home')}-{full.get('away')}"
+              return ""
+
+
+          def main(leagues: list) -> dict:
+              # 迭代结果里已包含整季赛程，只落盘已结束的比赛，供前端统计主客场
+              matches = []
+              starts = []
+              for item in leagues or []:
+                  if not isinstance(item, dict):
+                      continue
+                  code = item.get("code")
+                  if not code:
+                      continue
+                  fixtures = _as_dict(item.get("fixtures"))
+                  start = str((fixtures.get("season") or {}).get("startDate") or "")[:10]
+                  if start:
+                      starts.append(start)
+                  for match in fixtures.get("matches") or []:
+                      if not isinstance(match, dict) or match.get("status") != "FINISHED":
+                          continue
+                      try:
+                          kickoff = datetime.fromisoformat(str(match.get("utcDate")).replace("Z", "+00:00"))
+                      except ValueError:
+                          continue
+                      date = kickoff.astimezone(BJ).strftime("%Y-%m-%d")
+                      home = _tla(match.get("homeTeam"))
+                      away = _tla(match.get("awayTeam"))
+                      score = _score(match.get("score"))
+                      if not home or not away or not score:
+                          continue
+                      matches.append({
+                          "id": f"{code}-{date}-{home}-{away}",
+                          "date": date,
+                          "league": code,
+                          "home": home,
+                          "away": away,
+                          "score": score,
+                          "stage": "FINAL" if code == "CL" and match.get("stage") == "FINAL" else None,
+                      })
+              matches.sort(key=lambda row: (row["date"], row["id"]))
+              start_date = min(starts) if starts else ""
+              season = ""
+              if len(start_date) >= 4 and start_date[:4].isdigit():
+                  year = int(start_date[:4])
+                  season = f"{year}/{str(year + 1)[-2:]}"
+              content_hash = hashlib.md5(
+                  json.dumps(matches, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+              ).hexdigest()
+              payload = {
+                  "schemaVersion": 1,
+                  "season": season,
+                  "startDate": start_date,
+                  "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
+                  "contentHash": content_hash,
+                  "matches": matches,
+              }
+              raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+              return {
+                  "contentBase64": base64.b64encode(raw).decode("ascii"),
+                  "contentHash": content_hash,
+                  "season": season,
+                  "startDate": start_date,
+                  "count": len(matches),
+              }
+        code_language: python3
+        desc: ''
+        outputs:
+          contentBase64:
+            children: null
+            type: string
+          contentHash:
+            children: null
+            type: string
+          season:
+            children: null
+            type: string
+          startDate:
+            children: null
+            type: string
+          count:
+            children: null
+            type: number
+        selected: false
+        title: 整理本赛季赛果
+        type: code
+        variables:
+        - value_selector:
+          - iter_leagues
+          - output
+          variable: leagues
+      height: 90
+      id: code_season_build
+      position:
+        x: 2460
+        y: 900
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          User-Agent: footballcoin-dify
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 读取本赛季赛果
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/season-results.json?ref={{#env.GH_BRANCH#}}'
+        variables: []
+      height: 113
+      id: http_season_get
+      position:
+        x: 2740
+        y: 900
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        code: |
+          import base64
+          import gzip
+          import json
+
+
+          def _as_dict(payload):
+              if isinstance(payload, dict):
+                  return payload
+              if isinstance(payload, str):
+                  try:
+                      parsed = json.loads(payload)
+                      return parsed if isinstance(parsed, dict) else {}
+                  except ValueError:
+                      return {}
+              return {}
+
+
+          def _decode(body):
+              text = body.get("content") or ""
+              if not text:
+                  return {}
+              try:
+                  raw = base64.b64decode(str(text))
+                  if raw[:2] == b"\x1f\x8b":
+                      raw = gzip.decompress(raw)
+                  return json.loads(raw.decode("utf-8"))
+              except (TypeError, ValueError, OSError):
+                  return {}
+
+
+          def main(content, content_hash, cache, enabled) -> dict:
+              body = _as_dict(cache)
+              sha = str(body.get("sha") or "")
+              if str(enabled or "").strip().lower() != "true":
+                  return {"updated": 0, "contentBase64": "", "sha": sha}
+              if sha and _decode(body).get("contentHash") == content_hash:
+                  return {"updated": 0, "contentBase64": "", "sha": sha}
+              return {"updated": 1, "contentBase64": content, "sha": sha}
+        code_language: python3
+        desc: ''
+        outputs:
+          updated:
+            children: null
+            type: number
+          contentBase64:
+            children: null
+            type: string
+          sha:
+            children: null
+            type: string
+        selected: false
+        title: 比对本赛季赛果
+        type: code
+        variables:
+        - value_selector:
+          - code_season_build
+          - contentBase64
+          variable: content
+        - value_selector:
+          - code_season_build
+          - contentHash
+          variable: content_hash
+        - value_selector:
+          - http_season_get
+          - body
+          variable: cache
+        - value_selector:
+          - env
+          - SYNC_TO_GITHUB
+          variable: enabled
+      height: 90
+      id: code_season_pack
+      position:
+        x: 3020
+        y: 900
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: '>'
+            id: a7d3f1c2-8b54-4e96-9f0a-2c6d5e8b1f37
+            value: '0'
+            varType: number
+            variable_selector:
+            - code_season_pack
+            - updated
+          id: 'true'
+          logical_operator: and
+        desc: 赛果有变化才写回
+        selected: false
+        title: 本赛季赛果有变化
+        type: if-else
+      height: 90
+      id: if_season_changed
+      position:
+        x: 3300
+        y: 900
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - key: ''
+            type: text
+            value: '{"message": "data: 更新本赛季赛果", "content": "{{#code_season_pack.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_season_pack.sha#}}"}'
+          type: json
+        desc: ''
+        headers: |-
+          Authorization: Bearer {{#env.GH_TOKEN#}}
+          Accept: application/vnd.github+json
+          X-GitHub-Api-Version: 2022-11-28
+          Content-Type: application/json
+          User-Agent: footballcoin-dify
+        method: put
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 写回本赛季赛果
+        type: http-request
+        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/season-results.json'
+        variables: []
+      height: 113
+      id: http_season_put
+      position:
+        x: 3580
+        y: 900
       selected: false
       sourcePosition: right
       targetPosition: left

@@ -363,3 +363,27 @@ export interface UefaCoefficientsFile {
   seasons: string[];
   countries: UefaCoefficientCountry[];
 }
+
+/** 球队在某一赛事、某一主客场身份的胜平负与进失球 */
+export interface SeasonVenueRecord {
+  w: number;
+  d: number;
+  l: number;
+  gf: number;
+  ga: number;
+}
+
+export interface SeasonTeamSplit {
+  home: SeasonVenueRecord;
+  away: SeasonVenueRecord;
+}
+
+/** 本赛季全部已结束比赛按「联赛 × 球队」聚合的主客场战绩 */
+export interface SeasonSplitsFile {
+  schemaVersion: number;
+  season: string;
+  startDate: string;
+  updatedAt: string;
+  leagues: Partial<Record<LeagueCode, Record<string, SeasonTeamSplit>>>;
+}
+

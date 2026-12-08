@@ -7,6 +7,7 @@ import type {
   MatchDayFile,
   ResultFile,
   ScorersFile,
+  SeasonSplitsFile,
   StandingsFile,
   StandingsSnapshot,
   StandingsTrendFile,
@@ -52,6 +53,18 @@ export async function loadTeamIndex(): Promise<TeamIndexFile | null> {
   } catch {
     return null;
   }
+}
+
+/** 加载本赛季全部已结束比赛的主客场分项，文件缺失时返回 null，由调用方回退到本站统计 */
+let seasonSplitsPromise: Promise<SeasonSplitsFile | null> | null = null;
+
+export function loadSeasonSplits(): Promise<SeasonSplitsFile | null> {
+  if (!seasonSplitsPromise) {
+    seasonSplitsPromise = fetchJson<SeasonSplitsFile>("/season-splits.json")
+      .then((file) => (file.leagues ? file : null))
+      .catch(() => null);
+  }
+  return seasonSplitsPromise;
 }
 
 export async function loadMatchDay(date: string): Promise<MatchDayFile> {

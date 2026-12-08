@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadIndex, loadMatchDayWithResults, loadStandings, loadStandingsTrend, loadTeamIndex } from "../api/data";
-import type { IndexFile, LeagueCode, Match, StandingsRow, StandingsTrendFile } from "../types";
+import { loadIndex, loadMatchDayWithResults, loadSeasonSplits, loadStandings, loadStandingsTrend, loadTeamIndex } from "../api/data";
+import type { IndexFile, LeagueCode, Match, SeasonSplitsFile, SeasonVenueRecord, StandingsRow, StandingsTrendFile } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatKickoff, outcomeFromScore } from "../utils/format";
 import { setPageMeta } from "../utils/seo";
 import FormDots from "../components/FormDots.vue";
@@ -17,6 +17,7 @@ const row = ref<StandingsRow | null>(null);
 const league = ref<LeagueCode | null>(null);
 const matches = ref<Match[]>([]);
 const trend = ref<StandingsTrendFile | null>(null);
+const seasonSplits = ref<SeasonSplitsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
 
@@ -36,14 +37,16 @@ async function init() {
     return;
   }
   try {
-    const [idx, standings, seasonTrend, teamIndex] = await Promise.all([
+    const [idx, standings, seasonTrend, teamIndex, splits] = await Promise.all([
       loadIndex(),
       loadStandings(),
       loadStandingsTrend(),
       loadTeamIndex(),
+      loadSeasonSplits(),
     ]);
     index.value = idx;
     trend.value = seasonTrend;
+    seasonSplits.value = splits;
 
     // 定位球队所在的联赛与积分榜行
     let found: { row: StandingsRow; code: LeagueCode } | null = null;
@@ -224,6 +227,57 @@ const homeAway = computed(() => {
   }
   return { home, away, total: finished.value.length };
 });
+
+interface SplitRow {
+  key: string;
+  label: string;
+  home: SeasonVenueRecord;
+  away: SeasonVenueRecord;
+}
+
+function addRecords(items: SeasonVenueRecord[]): SeasonVenueRecord {
+  return items.reduce(
+    (sum, item) => ({
+      w: sum.w + item.w,
+      d: sum.d + item.d,
+      l: sum.l + item.l,
+      gf: sum.gf + item.gf,
+      ga: sum.ga + item.ga,
+    }),
+    { w: 0, d: 0, l: 0, gf: 0, ga: 0 },
+  );
+}
+
+/** 本赛季整季主客场：按所属联赛与欧冠分项，再给出合计 */
+const splitRows = computed<SplitRow[]>(() => {
+  const file = seasonSplits.value;
+  const code = league.value;
+  const tla = row.value?.tla;
+  if (!file || !code || !tla) return [];
+
+  const domestic = file.leagues[code]?.[tla];
+  const europe = code === "CL" ? null : file.leagues.CL?.[tla];
+  if (!domestic && !europe) return [];
+
+  const rows: SplitRow[] = [];
+  if (domestic) rows.push({ key: code, label: LEAGUE_NAME[code], ...domestic });
+  if (europe) rows.push({ key: "CL", label: LEAGUE_NAME.CL, ...europe });
+  if (rows.length > 1) {
+    rows.push({
+      key: "total",
+      label: "合计",
+      home: addRecords(rows.map((item) => item.home)),
+      away: addRecords(rows.map((item) => item.away)),
+    });
+  }
+  return rows;
+});
+
+const splitPlayed = computed(() =>
+  splitRows.value
+    .filter((item) => item.key !== "total")
+    .reduce((sum, item) => sum + item.home.w + item.home.d + item.home.l + item.away.w + item.away.d + item.away.l, 0),
+);
 
 const predictionStats = computed(() => {
   const total = finished.value.length;
@@ -562,18 +616,36 @@ watch(() => route.params.name, () => void init());
 
           <section class="card stat-card">
             <h2>主客场</h2>
-            <p v-if="homeAway.total === 0" class="none">暂无本站完赛样本</p>
-            <dl v-else class="split">
-              <div>
-                <dt>主场</dt>
-                <dd class="numeric">{{ homeAway.home.w }}-{{ homeAway.home.d }}-{{ homeAway.home.l }}</dd>
-              </div>
-              <div>
-                <dt>客场</dt>
-                <dd class="numeric">{{ homeAway.away.w }}-{{ homeAway.away.d }}-{{ homeAway.away.l }}</dd>
-              </div>
-            </dl>
-            <p class="note">按本站已完赛 {{ homeAway.total }} 场统计</p>
+            <template v-if="splitRows.length > 0">
+              <dl class="split">
+                <div
+                  v-for="item in splitRows"
+                  :key="item.key"
+                  :class="{ 'split-total': item.key === 'total' }"
+                >
+                  <dt>{{ item.label }}</dt>
+                  <dd class="numeric split-value">
+                    主 {{ item.home.w }}-{{ item.home.d }}-{{ item.home.l }} · 客
+                    {{ item.away.w }}-{{ item.away.d }}-{{ item.away.l }}
+                  </dd>
+                </div>
+              </dl>
+              <p class="note">本赛季已结束 {{ splitPlayed }} 场（不含中立场）</p>
+            </template>
+            <template v-else>
+              <p v-if="homeAway.total === 0" class="none">暂无本站完赛样本</p>
+              <dl v-else class="split">
+                <div>
+                  <dt>主场</dt>
+                  <dd class="numeric">{{ homeAway.home.w }}-{{ homeAway.home.d }}-{{ homeAway.home.l }}</dd>
+                </div>
+                <div>
+                  <dt>客场</dt>
+                  <dd class="numeric">{{ homeAway.away.w }}-{{ homeAway.away.d }}-{{ homeAway.away.l }}</dd>
+                </div>
+              </dl>
+              <p class="note">按本站已完赛 {{ homeAway.total }} 场统计</p>
+            </template>
           </section>
 
           <section class="card stat-card">
@@ -1116,6 +1188,22 @@ watch(() => route.params.name, () => void init());
   margin: 0;
   font-size: 16px;
   font-weight: 800;
+}
+
+.split-value {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.split-total {
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
+
+.split-total dt {
+  color: var(--text);
+  font-weight: 700;
 }
 
 .note {

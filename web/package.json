@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "predev": "node ../scripts/build-index.mjs && node ../scripts/sync-data.mjs",
+    "predev": "node ../scripts/build-index.mjs && node ../scripts/sync-data.mjs && node ../scripts/build-season.mjs",
     "build": "vue-tsc --noEmit && vite build",
-    "prebuild": "node ../scripts/build-index.mjs && node ../scripts/sync-data.mjs",
+    "prebuild": "node ../scripts/build-index.mjs && node ../scripts/sync-data.mjs && node ../scripts/build-season.mjs",
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit"
   },

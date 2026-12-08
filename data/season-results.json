@@ -1,0 +1,6723 @@
+{
+  "schemaVersion": 1,
+  "season": "2026/27",
+  "startDate": "2026-08-01",
+  "updatedAt": "2026-12-08T22:49:10.891+08:00",
+  "contentHash": "a04161041238dd620efee45520cd3c70",
+  "matches": [
+    {
+      "id": "PD-2026-08-16-ALA-GET",
+      "date": "2026-08-16",
+      "league": "PD",
+      "home": "ALA",
+      "away": "GET",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-16-SAN-VIL",
+      "date": "2026-08-16",
+      "league": "PD",
+      "home": "SAN",
+      "away": "VIL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-16-SEV-RAY",
+      "date": "2026-08-16",
+      "league": "PD",
+      "home": "SEV",
+      "away": "RAY",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-17-ESP-LEV",
+      "date": "2026-08-17",
+      "league": "PD",
+      "home": "ESP",
+      "away": "LEV",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-18-DEP-ELC",
+      "date": "2026-08-18",
+      "league": "PD",
+      "home": "DEP",
+      "away": "ELC",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-20-ATL-MAL",
+      "date": "2026-08-20",
+      "league": "PD",
+      "home": "ATL",
+      "away": "MAL",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-21-RAY-ALA",
+      "date": "2026-08-21",
+      "league": "PD",
+      "home": "RAY",
+      "away": "ALA",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-22-MAR-RC",
+      "date": "2026-08-22",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "RC",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-22-RCL-AJA",
+      "date": "2026-08-22",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "AJA",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-22-ATH-SEV",
+      "date": "2026-08-22",
+      "league": "PD",
+      "home": "ATH",
+      "away": "SEV",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-22-BET-RSO",
+      "date": "2026-08-22",
+      "league": "PD",
+      "home": "BET",
+      "away": "RSO",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-22-ARS-COV",
+      "date": "2026-08-22",
+      "league": "PL",
+      "home": "ARS",
+      "away": "COV",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-22-EVE-CRY",
+      "date": "2026-08-22",
+      "league": "PL",
+      "home": "EVE",
+      "away": "CRY",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-22-HUL-MUN",
+      "date": "2026-08-22",
+      "league": "PL",
+      "home": "HUL",
+      "away": "MUN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-22-IPS-SUN",
+      "date": "2026-08-22",
+      "league": "PL",
+      "home": "IPS",
+      "away": "SUN",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-22-NOT-LEE",
+      "date": "2026-08-22",
+      "league": "PL",
+      "home": "NOT",
+      "away": "LEE",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-ANG-LIL",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "LIL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-ETR-PFC",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "PFC",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-HAC-ASM",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "ASM",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-LMF-BRE",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "BRE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-NIC-FCL",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "FCL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-23-TOU-LYO",
+      "date": "2026-08-23",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "LYO",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-23-ATL-VIL",
+      "date": "2026-08-23",
+      "league": "PD",
+      "home": "ATL",
+      "away": "VIL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-23-ESP-RMA",
+      "date": "2026-08-23",
+      "league": "PD",
+      "home": "ESP",
+      "away": "RMA",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-23-VAL-CEL",
+      "date": "2026-08-23",
+      "league": "PD",
+      "home": "VAL",
+      "away": "CEL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-23-BHA-AVL",
+      "date": "2026-08-23",
+      "league": "PL",
+      "home": "BHA",
+      "away": "AVL",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-23-BRE-TOT",
+      "date": "2026-08-23",
+      "league": "PL",
+      "home": "BRE",
+      "away": "TOT",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-23-MCI-BOU",
+      "date": "2026-08-23",
+      "league": "PL",
+      "home": "MCI",
+      "away": "BOU",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-23-NEW-LIV",
+      "date": "2026-08-23",
+      "league": "PL",
+      "home": "NEW",
+      "away": "LIV",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-23-GEN-NAP",
+      "date": "2026-08-23",
+      "league": "SA",
+      "home": "GEN",
+      "away": "NAP",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-23-INT-MON",
+      "date": "2026-08-23",
+      "league": "SA",
+      "home": "INT",
+      "away": "MON",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-23-PAR-CAG",
+      "date": "2026-08-23",
+      "league": "SA",
+      "home": "PAR",
+      "away": "CAG",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-23-UDI-COM",
+      "date": "2026-08-23",
+      "league": "SA",
+      "home": "UDI",
+      "away": "COM",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-24-REN-PSG",
+      "date": "2026-08-24",
+      "league": "FL1",
+      "home": "REN",
+      "away": "PSG",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-24-ELC-FCB",
+      "date": "2026-08-24",
+      "league": "PD",
+      "home": "ELC",
+      "away": "FCB",
+      "score": "0-5",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-24-GET-SAN",
+      "date": "2026-08-24",
+      "league": "PD",
+      "home": "GET",
+      "away": "SAN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-24-ATA-SAS",
+      "date": "2026-08-24",
+      "league": "SA",
+      "home": "ATA",
+      "away": "SAS",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-24-FRO-JUV",
+      "date": "2026-08-24",
+      "league": "SA",
+      "home": "FRO",
+      "away": "JUV",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-24-TOR-MIL",
+      "date": "2026-08-24",
+      "league": "SA",
+      "home": "TOR",
+      "away": "MIL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-24-VEN-USL",
+      "date": "2026-08-24",
+      "league": "SA",
+      "home": "VEN",
+      "away": "USL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-25-MAL-DEP",
+      "date": "2026-08-25",
+      "league": "PD",
+      "home": "MAL",
+      "away": "DEP",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-25-OSA-LEV",
+      "date": "2026-08-25",
+      "league": "PD",
+      "home": "OSA",
+      "away": "LEV",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-25-FUL-CHE",
+      "date": "2026-08-25",
+      "league": "PL",
+      "home": "FUL",
+      "away": "CHE",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-25-BOL-LAZ",
+      "date": "2026-08-25",
+      "league": "SA",
+      "home": "BOL",
+      "away": "LAZ",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-25-ROM-FIO",
+      "date": "2026-08-25",
+      "league": "SA",
+      "home": "ROM",
+      "away": "FIO",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-26-VAL-BET",
+      "date": "2026-08-26",
+      "league": "PD",
+      "home": "VAL",
+      "away": "BET",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-27-RMA-RSO",
+      "date": "2026-08-27",
+      "league": "PD",
+      "home": "RMA",
+      "away": "RSO",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-28-CEL-OSA",
+      "date": "2026-08-28",
+      "league": "PD",
+      "home": "CEL",
+      "away": "OSA",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-28-FCB-ATH",
+      "date": "2026-08-28",
+      "league": "PD",
+      "home": "FCB",
+      "away": "ATH",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-ELV-B04",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "B04",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-FCB-VFB",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "VFB",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-KOE-TSG",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "TSG",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-M05-SCP",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "M05",
+      "away": "SCP",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-RBL-BMG",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "BMG",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-29-UNB-SGE",
+      "date": "2026-08-29",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "SGE",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-29-LIL-PSG",
+      "date": "2026-08-29",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "PSG",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-29-RC-RCL",
+      "date": "2026-08-29",
+      "league": "FL1",
+      "home": "RC",
+      "away": "RCL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-29-ALA-VIL",
+      "date": "2026-08-29",
+      "league": "PD",
+      "home": "ALA",
+      "away": "VIL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-29-LEV-BET",
+      "date": "2026-08-29",
+      "league": "PD",
+      "home": "LEV",
+      "away": "BET",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-29-SAN-ELC",
+      "date": "2026-08-29",
+      "league": "PD",
+      "home": "SAN",
+      "away": "ELC",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-29-BOU-EVE",
+      "date": "2026-08-29",
+      "league": "PL",
+      "home": "BOU",
+      "away": "EVE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-29-COV-HUL",
+      "date": "2026-08-29",
+      "league": "PL",
+      "home": "COV",
+      "away": "HUL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-29-CRY-MCI",
+      "date": "2026-08-29",
+      "league": "PL",
+      "home": "CRY",
+      "away": "MCI",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-29-LIV-NOT",
+      "date": "2026-08-29",
+      "league": "PL",
+      "home": "LIV",
+      "away": "NOT",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-29-MIL-VEN",
+      "date": "2026-08-29",
+      "league": "SA",
+      "home": "MIL",
+      "away": "VEN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-30-BVB-HSV",
+      "date": "2026-08-30",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "HSV",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-30-FCA-S04",
+      "date": "2026-08-30",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "S04",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-08-30-SCF-SVW",
+      "date": "2026-08-30",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "SVW",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-AJA-ANG",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "ANG",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-BRE-TOU",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "TOU",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-FCL-ETR",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "ETR",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-LYO-HAC",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "HAC",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-PFC-NIC",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "NIC",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-30-REN-LMF",
+      "date": "2026-08-30",
+      "league": "FL1",
+      "home": "REN",
+      "away": "LMF",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-30-RMA-MAL",
+      "date": "2026-08-30",
+      "league": "PD",
+      "home": "RMA",
+      "away": "MAL",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-30-RSO-ESP",
+      "date": "2026-08-30",
+      "league": "PD",
+      "home": "RSO",
+      "away": "ESP",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-30-SEV-ATL",
+      "date": "2026-08-30",
+      "league": "PD",
+      "home": "SEV",
+      "away": "ATL",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-30-CHE-BHA",
+      "date": "2026-08-30",
+      "league": "PL",
+      "home": "CHE",
+      "away": "BHA",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-30-LEE-BRE",
+      "date": "2026-08-30",
+      "league": "PL",
+      "home": "LEE",
+      "away": "BRE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-30-MUN-IPS",
+      "date": "2026-08-30",
+      "league": "PL",
+      "home": "MUN",
+      "away": "IPS",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-30-SUN-FUL",
+      "date": "2026-08-30",
+      "league": "PL",
+      "home": "SUN",
+      "away": "FUL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-08-30-TOT-NEW",
+      "date": "2026-08-30",
+      "league": "PL",
+      "home": "TOT",
+      "away": "NEW",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-30-FIO-FRO",
+      "date": "2026-08-30",
+      "league": "SA",
+      "home": "FIO",
+      "away": "FRO",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-30-JUV-PAR",
+      "date": "2026-08-30",
+      "league": "SA",
+      "home": "JUV",
+      "away": "PAR",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-30-MON-UDI",
+      "date": "2026-08-30",
+      "league": "SA",
+      "home": "MON",
+      "away": "UDI",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-30-SAS-TOR",
+      "date": "2026-08-30",
+      "league": "SA",
+      "home": "SAS",
+      "away": "TOR",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-08-31-ASM-MAR",
+      "date": "2026-08-31",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "MAR",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-31-CEL-ATH",
+      "date": "2026-08-31",
+      "league": "PD",
+      "home": "CEL",
+      "away": "ATH",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-08-31-DEP-VAL",
+      "date": "2026-08-31",
+      "league": "PD",
+      "home": "DEP",
+      "away": "VAL",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-31-CAG-INT",
+      "date": "2026-08-31",
+      "league": "SA",
+      "home": "CAG",
+      "away": "INT",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-31-LAZ-GEN",
+      "date": "2026-08-31",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "GEN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-08-31-NAP-COM",
+      "date": "2026-08-31",
+      "league": "SA",
+      "home": "NAP",
+      "away": "COM",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-01-FCB-RAY",
+      "date": "2026-09-01",
+      "league": "PD",
+      "home": "FCB",
+      "away": "RAY",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-01-OSA-GET",
+      "date": "2026-09-01",
+      "league": "PD",
+      "home": "OSA",
+      "away": "GET",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-01-AVL-ARS",
+      "date": "2026-09-01",
+      "league": "PL",
+      "home": "AVL",
+      "away": "ARS",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-01-ATA-BOL",
+      "date": "2026-09-01",
+      "league": "SA",
+      "home": "ATA",
+      "away": "BOL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-01-USL-ROM",
+      "date": "2026-09-01",
+      "league": "SA",
+      "home": "USL",
+      "away": "ROM",
+      "score": "0-4",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-04-TOU-LIL",
+      "date": "2026-09-04",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "LIL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-04-RSO-CEL",
+      "date": "2026-09-04",
+      "league": "PD",
+      "home": "RSO",
+      "away": "CEL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-B04-UNB",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "B04",
+      "away": "UNB",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-BMG-ELV",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "BMG",
+      "away": "ELV",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-SCP-SCF",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "SCF",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-SVW-RBL",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "RBL",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-TSG-BVB",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "BVB",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-05-VFB-KOE",
+      "date": "2026-09-05",
+      "league": "BL1",
+      "home": "VFB",
+      "away": "KOE",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-05-LYO-AJA",
+      "date": "2026-09-05",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "AJA",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-05-PSG-ASM",
+      "date": "2026-09-05",
+      "league": "FL1",
+      "home": "PSG",
+      "away": "ASM",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-05-RCL-FCL",
+      "date": "2026-09-05",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "FCL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-05-ATH-ATL",
+      "date": "2026-09-05",
+      "league": "PD",
+      "home": "ATH",
+      "away": "ATL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-05-BET-RMA",
+      "date": "2026-09-05",
+      "league": "PD",
+      "home": "BET",
+      "away": "RMA",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-BHA-LEE",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "BHA",
+      "away": "LEE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-BRE-SUN",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "BRE",
+      "away": "SUN",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-FUL-CRY",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "FUL",
+      "away": "CRY",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-IPS-LIV",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "IPS",
+      "away": "LIV",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-MCI-COV",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "MCI",
+      "away": "COV",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-NEW-BOU",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "NEW",
+      "away": "BOU",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-05-NOT-TOT",
+      "date": "2026-09-05",
+      "league": "PL",
+      "home": "NOT",
+      "away": "TOT",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-05-FIO-TOR",
+      "date": "2026-09-05",
+      "league": "SA",
+      "home": "FIO",
+      "away": "TOR",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-05-GEN-COM",
+      "date": "2026-09-05",
+      "league": "SA",
+      "home": "GEN",
+      "away": "COM",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-06-HSV-M05",
+      "date": "2026-09-06",
+      "league": "BL1",
+      "home": "HSV",
+      "away": "M05",
+      "score": "0-5",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-06-S04-FCB",
+      "date": "2026-09-06",
+      "league": "BL1",
+      "home": "S04",
+      "away": "FCB",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-06-SGE-FCA",
+      "date": "2026-09-06",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "FCA",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-06-ANG-REN",
+      "date": "2026-09-06",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "REN",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-06-ETR-RC",
+      "date": "2026-09-06",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "RC",
+      "score": "2-6",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-06-HAC-BRE",
+      "date": "2026-09-06",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "BRE",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-06-NIC-LMF",
+      "date": "2026-09-06",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "LMF",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-06-RAY-SAN",
+      "date": "2026-09-06",
+      "league": "PD",
+      "home": "RAY",
+      "away": "SAN",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-06-VAL-FCB",
+      "date": "2026-09-06",
+      "league": "PD",
+      "home": "VAL",
+      "away": "FCB",
+      "score": "0-5",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-06-VIL-DEP",
+      "date": "2026-09-06",
+      "league": "PD",
+      "home": "VIL",
+      "away": "DEP",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-06-ARS-CHE",
+      "date": "2026-09-06",
+      "league": "PL",
+      "home": "ARS",
+      "away": "CHE",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-06-EVE-MUN",
+      "date": "2026-09-06",
+      "league": "PL",
+      "home": "EVE",
+      "away": "MUN",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-06-HUL-AVL",
+      "date": "2026-09-06",
+      "league": "PL",
+      "home": "HUL",
+      "away": "AVL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-06-FRO-VEN",
+      "date": "2026-09-06",
+      "league": "SA",
+      "home": "FRO",
+      "away": "VEN",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-06-INT-NAP",
+      "date": "2026-09-06",
+      "league": "SA",
+      "home": "INT",
+      "away": "NAP",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-06-PAR-MON",
+      "date": "2026-09-06",
+      "league": "SA",
+      "home": "PAR",
+      "away": "MON",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-06-ROM-ATA",
+      "date": "2026-09-06",
+      "league": "SA",
+      "home": "ROM",
+      "away": "ATA",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-07-MAR-PFC",
+      "date": "2026-09-07",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "PFC",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-07-ALA-OSA",
+      "date": "2026-09-07",
+      "league": "PD",
+      "home": "ALA",
+      "away": "OSA",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-07-ESP-SEV",
+      "date": "2026-09-07",
+      "league": "PD",
+      "home": "ESP",
+      "away": "SEV",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-07-MAL-LEV",
+      "date": "2026-09-07",
+      "league": "PD",
+      "home": "MAL",
+      "away": "LEV",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-07-BOL-SAS",
+      "date": "2026-09-07",
+      "league": "SA",
+      "home": "BOL",
+      "away": "SAS",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-07-JUV-MIL",
+      "date": "2026-09-07",
+      "league": "SA",
+      "home": "JUV",
+      "away": "MIL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-08-ELC-RSO",
+      "date": "2026-09-08",
+      "league": "PD",
+      "home": "ELC",
+      "away": "RSO",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-08-GET-CEL",
+      "date": "2026-09-08",
+      "league": "PD",
+      "home": "GET",
+      "away": "CEL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-08-CAG-USL",
+      "date": "2026-09-08",
+      "league": "SA",
+      "home": "CAG",
+      "away": "USL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-08-UDI-LAZ",
+      "date": "2026-09-08",
+      "league": "SA",
+      "home": "UDI",
+      "away": "LAZ",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-AEK-LIN",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "AEK",
+      "away": "LIN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-BRU-AVL",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "BRU",
+      "away": "AVL",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-BVB-VIL",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "BVB",
+      "away": "VIL",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-FCP-MCI",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "FCP",
+      "away": "MCI",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-LIL-BET",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "LIL",
+      "away": "BET",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-09-RMA-INT",
+      "date": "2026-09-09",
+      "league": "CL",
+      "home": "RMA",
+      "away": "INT",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-FCB-FEY",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "FCB",
+      "away": "FEY",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-LIV-ATL",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "LIV",
+      "away": "ATL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-NAP-ARS",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "NAP",
+      "away": "ARS",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-PSG-SBA",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "PSG",
+      "away": "SBA",
+      "score": "6-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-SPO-GAL",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "SPO",
+      "away": "GAL",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-10-VFB-VIK",
+      "date": "2026-09-10",
+      "league": "CL",
+      "home": "VFB",
+      "away": "VIK",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-COM-RBL",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "COM",
+      "away": "RBL",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-FCB-FK",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "FCB",
+      "away": "FK",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-FEN-ROM",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "FEN",
+      "away": "ROM",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-MUN-SAB",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "MUN",
+      "away": "SAB",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-PSV-SHD",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "PSV",
+      "away": "SHD",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-09-11-SLP-RCL",
+      "date": "2026-09-11",
+      "league": "CL",
+      "home": "SLP",
+      "away": "RCL",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-BVB-SCP",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "SCP",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-FCA-B04",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "B04",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-M05-SGE",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "M05",
+      "away": "SGE",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-SCF-BMG",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "BMG",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-TSG-VFB",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "VFB",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-12-UNB-S04",
+      "date": "2026-09-12",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "S04",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-12-RC-ASM",
+      "date": "2026-09-12",
+      "league": "FL1",
+      "home": "RC",
+      "away": "ASM",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-12-REN-MAR",
+      "date": "2026-09-12",
+      "league": "FL1",
+      "home": "REN",
+      "away": "MAR",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-12-OSA-ESP",
+      "date": "2026-09-12",
+      "league": "PD",
+      "home": "OSA",
+      "away": "ESP",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-12-SAN-ALA",
+      "date": "2026-09-12",
+      "league": "PD",
+      "home": "SAN",
+      "away": "ALA",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-12-SEV-VAL",
+      "date": "2026-09-12",
+      "league": "PD",
+      "home": "SEV",
+      "away": "VAL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-12-AVL-NOT",
+      "date": "2026-09-12",
+      "league": "PL",
+      "home": "AVL",
+      "away": "NOT",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-12-BOU-BRE",
+      "date": "2026-09-12",
+      "league": "PL",
+      "home": "BOU",
+      "away": "BRE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-12-CHE-HUL",
+      "date": "2026-09-12",
+      "league": "PL",
+      "home": "CHE",
+      "away": "HUL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-12-CRY-IPS",
+      "date": "2026-09-12",
+      "league": "PL",
+      "home": "CRY",
+      "away": "IPS",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-12-LIV-FUL",
+      "date": "2026-09-12",
+      "league": "PL",
+      "home": "LIV",
+      "away": "FUL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-12-GEN-FRO",
+      "date": "2026-09-12",
+      "league": "SA",
+      "home": "GEN",
+      "away": "FRO",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-12-VEN-FIO",
+      "date": "2026-09-12",
+      "league": "SA",
+      "home": "VEN",
+      "away": "FIO",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-13-ELV-FCB",
+      "date": "2026-09-13",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "FCB",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-13-KOE-SVW",
+      "date": "2026-09-13",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "SVW",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-13-RBL-HSV",
+      "date": "2026-09-13",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "HSV",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-AJA-NIC",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "NIC",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-FCL-TOU",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "TOU",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-HAC-ANG",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "ANG",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-LIL-ETR",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "ETR",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-LMF-RCL",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "RCL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-13-PFC-LYO",
+      "date": "2026-09-13",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "LYO",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-13-ATH-ELC",
+      "date": "2026-09-13",
+      "league": "PD",
+      "home": "ATH",
+      "away": "ELC",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-13-CEL-MAL",
+      "date": "2026-09-13",
+      "league": "PD",
+      "home": "CEL",
+      "away": "MAL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-13-LEV-FCB",
+      "date": "2026-09-13",
+      "league": "PD",
+      "home": "LEV",
+      "away": "FCB",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-13-RMA-RAY",
+      "date": "2026-09-13",
+      "league": "PD",
+      "home": "RMA",
+      "away": "RAY",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-13-COV-BHA",
+      "date": "2026-09-13",
+      "league": "PL",
+      "home": "COV",
+      "away": "BHA",
+      "score": "0-5",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-13-MUN-MCI",
+      "date": "2026-09-13",
+      "league": "PL",
+      "home": "MUN",
+      "away": "MCI",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-13-SUN-ARS",
+      "date": "2026-09-13",
+      "league": "PL",
+      "home": "SUN",
+      "away": "ARS",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-13-TOT-EVE",
+      "date": "2026-09-13",
+      "league": "PL",
+      "home": "TOT",
+      "away": "EVE",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-13-ATA-CAG",
+      "date": "2026-09-13",
+      "league": "SA",
+      "home": "ATA",
+      "away": "CAG",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-13-LAZ-MIL",
+      "date": "2026-09-13",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "MIL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-13-USL-MON",
+      "date": "2026-09-13",
+      "league": "SA",
+      "home": "USL",
+      "away": "MON",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-14-BRE-PSG",
+      "date": "2026-09-14",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "PSG",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-14-GET-DEP",
+      "date": "2026-09-14",
+      "league": "PD",
+      "home": "GET",
+      "away": "DEP",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-14-RSO-ATL",
+      "date": "2026-09-14",
+      "league": "PD",
+      "home": "RSO",
+      "away": "ATL",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-14-NAP-BOL",
+      "date": "2026-09-14",
+      "league": "SA",
+      "home": "NAP",
+      "away": "BOL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-14-SAS-JUV",
+      "date": "2026-09-14",
+      "league": "SA",
+      "home": "SAS",
+      "away": "JUV",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-15-VIL-BET",
+      "date": "2026-09-15",
+      "league": "PD",
+      "home": "VIL",
+      "away": "BET",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-15-LEE-NEW",
+      "date": "2026-09-15",
+      "league": "PL",
+      "home": "LEE",
+      "away": "NEW",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-15-COM-PAR",
+      "date": "2026-09-15",
+      "league": "SA",
+      "home": "COM",
+      "away": "PAR",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-15-INT-UDI",
+      "date": "2026-09-15",
+      "league": "SA",
+      "home": "INT",
+      "away": "UDI",
+      "score": "5-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-15-TOR-ROM",
+      "date": "2026-09-15",
+      "league": "SA",
+      "home": "TOR",
+      "away": "ROM",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-16-ALA-VAL",
+      "date": "2026-09-16",
+      "league": "PD",
+      "home": "ALA",
+      "away": "VAL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-16-ELC-RMA",
+      "date": "2026-09-16",
+      "league": "PD",
+      "home": "ELC",
+      "away": "RMA",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-16-RAY-ESP",
+      "date": "2026-09-16",
+      "league": "PD",
+      "home": "RAY",
+      "away": "ESP",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-17-ATL-OSA",
+      "date": "2026-09-17",
+      "league": "PD",
+      "home": "ATL",
+      "away": "OSA",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-17-DEP-SEV",
+      "date": "2026-09-17",
+      "league": "PD",
+      "home": "DEP",
+      "away": "SEV",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-17-FCB-SAN",
+      "date": "2026-09-17",
+      "league": "PD",
+      "home": "FCB",
+      "away": "SAN",
+      "score": "7-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-18-BET-GET",
+      "date": "2026-09-18",
+      "league": "PD",
+      "home": "BET",
+      "away": "GET",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-18-MAL-VIL",
+      "date": "2026-09-18",
+      "league": "PD",
+      "home": "MAL",
+      "away": "VIL",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-19-BMG-M05",
+      "date": "2026-09-19",
+      "league": "BL1",
+      "home": "BMG",
+      "away": "M05",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-19-FCB-UNB",
+      "date": "2026-09-19",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "UNB",
+      "score": "7-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-19-HSV-KOE",
+      "date": "2026-09-19",
+      "league": "BL1",
+      "home": "HSV",
+      "away": "KOE",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-19-SGE-SCF",
+      "date": "2026-09-19",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "SCF",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-19-SVW-FCA",
+      "date": "2026-09-19",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "FCA",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-19-ASM-RCL",
+      "date": "2026-09-19",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "RCL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-19-PFC-RC",
+      "date": "2026-09-19",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "RC",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-19-ATH-ALA",
+      "date": "2026-09-19",
+      "league": "PD",
+      "home": "ATH",
+      "away": "ALA",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-19-ESP-ELC",
+      "date": "2026-09-19",
+      "league": "PD",
+      "home": "ESP",
+      "away": "ELC",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-19-OSA-RAY",
+      "date": "2026-09-19",
+      "league": "PD",
+      "home": "OSA",
+      "away": "RAY",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-19-BHA-ARS",
+      "date": "2026-09-19",
+      "league": "PL",
+      "home": "BHA",
+      "away": "ARS",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-19-BRE-CHE",
+      "date": "2026-09-19",
+      "league": "PL",
+      "home": "BRE",
+      "away": "CHE",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-19-EVE-IPS",
+      "date": "2026-09-19",
+      "league": "PL",
+      "home": "EVE",
+      "away": "IPS",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-19-NEW-HUL",
+      "date": "2026-09-19",
+      "league": "PL",
+      "home": "NEW",
+      "away": "HUL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-19-TOT-AVL",
+      "date": "2026-09-19",
+      "league": "PL",
+      "home": "TOT",
+      "away": "AVL",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-19-BOL-TOR",
+      "date": "2026-09-19",
+      "league": "SA",
+      "home": "BOL",
+      "away": "TOR",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-19-MON-SAS",
+      "date": "2026-09-19",
+      "league": "SA",
+      "home": "MON",
+      "away": "SAS",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-19-UDI-CAG",
+      "date": "2026-09-19",
+      "league": "SA",
+      "home": "UDI",
+      "away": "CAG",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-20-B04-RBL",
+      "date": "2026-09-20",
+      "league": "BL1",
+      "home": "B04",
+      "away": "RBL",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-20-S04-ELV",
+      "date": "2026-09-20",
+      "league": "BL1",
+      "home": "S04",
+      "away": "ELV",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-20-VFB-BVB",
+      "date": "2026-09-20",
+      "league": "BL1",
+      "home": "VFB",
+      "away": "BVB",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-AJA-BRE",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "BRE",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-ANG-ETR",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "ETR",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-LMF-FCL",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "FCL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-LYO-REN",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "REN",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-NIC-LIL",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "LIL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-20-TOU-HAC",
+      "date": "2026-09-20",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "HAC",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-20-ATL-RMA",
+      "date": "2026-09-20",
+      "league": "PD",
+      "home": "ATL",
+      "away": "RMA",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-20-CEL-SAN",
+      "date": "2026-09-20",
+      "league": "PD",
+      "home": "CEL",
+      "away": "SAN",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-20-GET-MAL",
+      "date": "2026-09-20",
+      "league": "PD",
+      "home": "GET",
+      "away": "MAL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-20-SEV-FCB",
+      "date": "2026-09-20",
+      "league": "PD",
+      "home": "SEV",
+      "away": "FCB",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-20-BOU-LIV",
+      "date": "2026-09-20",
+      "league": "PL",
+      "home": "BOU",
+      "away": "LIV",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-20-FUL-MUN",
+      "date": "2026-09-20",
+      "league": "PL",
+      "home": "FUL",
+      "away": "MUN",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-20-LEE-CRY",
+      "date": "2026-09-20",
+      "league": "PL",
+      "home": "LEE",
+      "away": "CRY",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-20-MCI-SUN",
+      "date": "2026-09-20",
+      "league": "PL",
+      "home": "MCI",
+      "away": "SUN",
+      "score": "5-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-09-20-NOT-COV",
+      "date": "2026-09-20",
+      "league": "PL",
+      "home": "NOT",
+      "away": "COV",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-20-FIO-NAP",
+      "date": "2026-09-20",
+      "league": "SA",
+      "home": "FIO",
+      "away": "NAP",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-20-FRO-COM",
+      "date": "2026-09-20",
+      "league": "SA",
+      "home": "FRO",
+      "away": "COM",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-20-PAR-GEN",
+      "date": "2026-09-20",
+      "league": "SA",
+      "home": "PAR",
+      "away": "GEN",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-20-ROM-INT",
+      "date": "2026-09-20",
+      "league": "SA",
+      "home": "ROM",
+      "away": "INT",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-20-VEN-LAZ",
+      "date": "2026-09-20",
+      "league": "SA",
+      "home": "VEN",
+      "away": "LAZ",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-09-21-SCP-TSG",
+      "date": "2026-09-21",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "TSG",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-09-21-MAR-PSG",
+      "date": "2026-09-21",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "PSG",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-21-DEP-BET",
+      "date": "2026-09-21",
+      "league": "PD",
+      "home": "DEP",
+      "away": "BET",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-21-VAL-RSO",
+      "date": "2026-09-21",
+      "league": "PD",
+      "home": "VAL",
+      "away": "RSO",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-09-21-VIL-LEV",
+      "date": "2026-09-21",
+      "league": "PD",
+      "home": "VIL",
+      "away": "LEV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-21-JUV-ATA",
+      "date": "2026-09-21",
+      "league": "SA",
+      "home": "JUV",
+      "away": "ATA",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-09-21-MIL-USL",
+      "date": "2026-09-21",
+      "league": "SA",
+      "home": "MIL",
+      "away": "USL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-BVB-SVW",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "SVW",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-FCA-FCB",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "FCB",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-M05-B04",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "M05",
+      "away": "B04",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-SCP-VFB",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "VFB",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-TSG-HSV",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "HSV",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-10-UNB-ELV",
+      "date": "2026-10-10",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "ELV",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-10-LIL-HAC",
+      "date": "2026-10-10",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "HAC",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-10-RCL-LYO",
+      "date": "2026-10-10",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "LYO",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-10-ALA-ATL",
+      "date": "2026-10-10",
+      "league": "PD",
+      "home": "ALA",
+      "away": "ATL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-10-MAL-ESP",
+      "date": "2026-10-10",
+      "league": "PD",
+      "home": "MAL",
+      "away": "ESP",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-10-ARS-LEE",
+      "date": "2026-10-10",
+      "league": "PL",
+      "home": "ARS",
+      "away": "LEE",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-10-AVL-BRE",
+      "date": "2026-10-10",
+      "league": "PL",
+      "home": "AVL",
+      "away": "BRE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-10-CHE-BOU",
+      "date": "2026-10-10",
+      "league": "PL",
+      "home": "CHE",
+      "away": "BOU",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-10-IPS-FUL",
+      "date": "2026-10-10",
+      "league": "PL",
+      "home": "IPS",
+      "away": "FUL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-10-SUN-BHA",
+      "date": "2026-10-10",
+      "league": "PL",
+      "home": "SUN",
+      "away": "BHA",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-10-GEN-FIO",
+      "date": "2026-10-10",
+      "league": "SA",
+      "home": "GEN",
+      "away": "FIO",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-11-KOE-BMG",
+      "date": "2026-10-11",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "BMG",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-11-RBL-SGE",
+      "date": "2026-10-11",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "SGE",
+      "score": "6-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-11-SCF-S04",
+      "date": "2026-10-11",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "S04",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-ASM-TOU",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "TOU",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-BRE-ANG",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "ANG",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-FCL-PFC",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "PFC",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-NIC-RC",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "RC",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-PSG-LMF",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "PSG",
+      "away": "LMF",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-11-REN-AJA",
+      "date": "2026-10-11",
+      "league": "FL1",
+      "home": "REN",
+      "away": "AJA",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-11-ELC-CEL",
+      "date": "2026-10-11",
+      "league": "PD",
+      "home": "ELC",
+      "away": "CEL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-11-FCB-GET",
+      "date": "2026-10-11",
+      "league": "PD",
+      "home": "FCB",
+      "away": "GET",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-11-RMA-VIL",
+      "date": "2026-10-11",
+      "league": "PD",
+      "home": "RMA",
+      "away": "VIL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-11-RSO-DEP",
+      "date": "2026-10-11",
+      "league": "PD",
+      "home": "RSO",
+      "away": "DEP",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-11-CRY-NOT",
+      "date": "2026-10-11",
+      "league": "PL",
+      "home": "CRY",
+      "away": "NOT",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-11-HUL-EVE",
+      "date": "2026-10-11",
+      "league": "PL",
+      "home": "HUL",
+      "away": "EVE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-11-LIV-MCI",
+      "date": "2026-10-11",
+      "league": "PL",
+      "home": "LIV",
+      "away": "MCI",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-11-MUN-TOT",
+      "date": "2026-10-11",
+      "league": "PL",
+      "home": "MUN",
+      "away": "TOT",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-11-COM-ROM",
+      "date": "2026-10-11",
+      "league": "SA",
+      "home": "COM",
+      "away": "ROM",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-11-INT-PAR",
+      "date": "2026-10-11",
+      "league": "SA",
+      "home": "INT",
+      "away": "PAR",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-11-LAZ-MON",
+      "date": "2026-10-11",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "MON",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-11-NAP-FRO",
+      "date": "2026-10-11",
+      "league": "SA",
+      "home": "NAP",
+      "away": "FRO",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-11-USL-BOL",
+      "date": "2026-10-11",
+      "league": "SA",
+      "home": "USL",
+      "away": "BOL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-12-ETR-MAR",
+      "date": "2026-10-12",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "MAR",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-12-BET-OSA",
+      "date": "2026-10-12",
+      "league": "PD",
+      "home": "BET",
+      "away": "OSA",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-12-SAN-VAL",
+      "date": "2026-10-12",
+      "league": "PD",
+      "home": "SAN",
+      "away": "VAL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-12-CAG-JUV",
+      "date": "2026-10-12",
+      "league": "SA",
+      "home": "CAG",
+      "away": "JUV",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-12-SAS-MIL",
+      "date": "2026-10-12",
+      "league": "SA",
+      "home": "SAS",
+      "away": "MIL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-13-LEV-SEV",
+      "date": "2026-10-13",
+      "league": "PD",
+      "home": "LEV",
+      "away": "SEV",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-13-COV-NEW",
+      "date": "2026-10-13",
+      "league": "PL",
+      "home": "COV",
+      "away": "NEW",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-13-ATA-VEN",
+      "date": "2026-10-13",
+      "league": "SA",
+      "home": "ATA",
+      "away": "VEN",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-13-TOR-UDI",
+      "date": "2026-10-13",
+      "league": "SA",
+      "home": "TOR",
+      "away": "UDI",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-ARS-LIL",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "ARS",
+      "away": "LIL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-ATL-MUN",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "ATL",
+      "away": "MUN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-GAL-FCB",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "GAL",
+      "away": "FCB",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-INT-BRU",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "INT",
+      "away": "BRU",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-RBL-PSV",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "RBL",
+      "away": "PSV",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-RCL-SPO",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "RCL",
+      "away": "SPO",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-SAB-SLP",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "SAB",
+      "away": "SLP",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-VIK-FCB",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "VIK",
+      "away": "FCB",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-14-VIL-NAP",
+      "date": "2026-10-14",
+      "league": "CL",
+      "home": "VIL",
+      "away": "NAP",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-AVL-FEN",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "AVL",
+      "away": "FEN",
+      "score": "6-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-BET-FCP",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "BET",
+      "away": "FCP",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-FEY-COM",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "FEY",
+      "away": "COM",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-FK-BVB",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "FK",
+      "away": "BVB",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-LIN-LIV",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "LIN",
+      "away": "LIV",
+      "score": "3-6",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-MCI-PSG",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "MCI",
+      "away": "PSG",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-ROM-RMA",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "ROM",
+      "away": "RMA",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-SBA-VFB",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "SBA",
+      "away": "VFB",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-15-SHD-AEK",
+      "date": "2026-10-15",
+      "league": "CL",
+      "home": "SHD",
+      "away": "AEK",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-ELV-FCA",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "FCA",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-HSV-VFB",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "HSV",
+      "away": "VFB",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-S04-M05",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "S04",
+      "away": "M05",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-SGE-KOE",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "KOE",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-SVW-SCP",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "SCP",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-17-UNB-BVB",
+      "date": "2026-10-17",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "BVB",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-17-LMF-TOU",
+      "date": "2026-10-17",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "TOU",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-17-RC-PSG",
+      "date": "2026-10-17",
+      "league": "FL1",
+      "home": "RC",
+      "away": "PSG",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-17-DEP-LEV",
+      "date": "2026-10-17",
+      "league": "PD",
+      "home": "DEP",
+      "away": "LEV",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-17-ESP-ATL",
+      "date": "2026-10-17",
+      "league": "PD",
+      "home": "ESP",
+      "away": "ATL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-17-VIL-ELC",
+      "date": "2026-10-17",
+      "league": "PD",
+      "home": "VIL",
+      "away": "ELC",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-17-BRE-LIV",
+      "date": "2026-10-17",
+      "league": "PL",
+      "home": "BRE",
+      "away": "LIV",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-17-EVE-CHE",
+      "date": "2026-10-17",
+      "league": "PL",
+      "home": "EVE",
+      "away": "CHE",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-17-FUL-HUL",
+      "date": "2026-10-17",
+      "league": "PL",
+      "home": "FUL",
+      "away": "HUL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-17-MCI-IPS",
+      "date": "2026-10-17",
+      "league": "PL",
+      "home": "MCI",
+      "away": "IPS",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-17-FRO-SAS",
+      "date": "2026-10-17",
+      "league": "SA",
+      "home": "FRO",
+      "away": "SAS",
+      "score": "4-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-17-VEN-NAP",
+      "date": "2026-10-17",
+      "league": "SA",
+      "home": "VEN",
+      "away": "NAP",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-18-B04-SCF",
+      "date": "2026-10-18",
+      "league": "BL1",
+      "home": "B04",
+      "away": "SCF",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-18-BMG-TSG",
+      "date": "2026-10-18",
+      "league": "BL1",
+      "home": "BMG",
+      "away": "TSG",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-18-FCB-RBL",
+      "date": "2026-10-18",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "RBL",
+      "score": "6-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-ANG-MAR",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "MAR",
+      "score": "2-5",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-ETR-RCL",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "RCL",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-FCL-ASM",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "ASM",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-HAC-AJA",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "AJA",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-LIL-BRE",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "BRE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-18-PFC-REN",
+      "date": "2026-10-18",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "REN",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-18-BET-FCB",
+      "date": "2026-10-18",
+      "league": "PD",
+      "home": "BET",
+      "away": "FCB",
+      "score": "2-5",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-18-CEL-ALA",
+      "date": "2026-10-18",
+      "league": "PD",
+      "home": "CEL",
+      "away": "ALA",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-18-OSA-SAN",
+      "date": "2026-10-18",
+      "league": "PD",
+      "home": "OSA",
+      "away": "SAN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-18-VAL-ATH",
+      "date": "2026-10-18",
+      "league": "PD",
+      "home": "VAL",
+      "away": "ATH",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-18-BHA-CRY",
+      "date": "2026-10-18",
+      "league": "PL",
+      "home": "BHA",
+      "away": "CRY",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-18-BOU-SUN",
+      "date": "2026-10-18",
+      "league": "PL",
+      "home": "BOU",
+      "away": "SUN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-18-LEE-MUN",
+      "date": "2026-10-18",
+      "league": "PL",
+      "home": "LEE",
+      "away": "MUN",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-18-NEW-AVL",
+      "date": "2026-10-18",
+      "league": "PL",
+      "home": "NEW",
+      "away": "AVL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-18-NOT-ARS",
+      "date": "2026-10-18",
+      "league": "PL",
+      "home": "NOT",
+      "away": "ARS",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-18-BOL-INT",
+      "date": "2026-10-18",
+      "league": "SA",
+      "home": "BOL",
+      "away": "INT",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-18-FIO-COM",
+      "date": "2026-10-18",
+      "league": "SA",
+      "home": "FIO",
+      "away": "COM",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-18-ROM-GEN",
+      "date": "2026-10-18",
+      "league": "SA",
+      "home": "ROM",
+      "away": "GEN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-18-UDI-USL",
+      "date": "2026-10-18",
+      "league": "SA",
+      "home": "UDI",
+      "away": "USL",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-19-LYO-NIC",
+      "date": "2026-10-19",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "NIC",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-19-MAL-RSO",
+      "date": "2026-10-19",
+      "league": "PD",
+      "home": "MAL",
+      "away": "RSO",
+      "score": "2-5",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-19-RMA-SEV",
+      "date": "2026-10-19",
+      "league": "PD",
+      "home": "RMA",
+      "away": "SEV",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-19-JUV-LAZ",
+      "date": "2026-10-19",
+      "league": "SA",
+      "home": "JUV",
+      "away": "LAZ",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-19-MIL-ATA",
+      "date": "2026-10-19",
+      "league": "SA",
+      "home": "MIL",
+      "away": "ATA",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-20-GET-RAY",
+      "date": "2026-10-20",
+      "league": "PD",
+      "home": "GET",
+      "away": "RAY",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-20-TOT-COV",
+      "date": "2026-10-20",
+      "league": "PL",
+      "home": "TOT",
+      "away": "COV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-20-MON-CAG",
+      "date": "2026-10-20",
+      "league": "SA",
+      "home": "MON",
+      "away": "CAG",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-20-PAR-TOR",
+      "date": "2026-10-20",
+      "league": "SA",
+      "home": "PAR",
+      "away": "TOR",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-FCP-PSV",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "FCP",
+      "away": "PSV",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-FEN-SLP",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "FEN",
+      "away": "SLP",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-LIV-VIL",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "LIV",
+      "away": "VIL",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-MCI-AEK",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "MCI",
+      "away": "AEK",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-NAP-FK",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "NAP",
+      "away": "FK",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-PSG-FCB",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "PSG",
+      "away": "FCB",
+      "score": "4-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-ROM-SBA",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "ROM",
+      "away": "SBA",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-SAB-BVB",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "SAB",
+      "away": "BVB",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-21-VFB-ATL",
+      "date": "2026-10-21",
+      "league": "CL",
+      "home": "VFB",
+      "away": "ATL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-AVL-VIK",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "AVL",
+      "away": "VIK",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-BET-FEY",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "BET",
+      "away": "FEY",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-BRU-RCL",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "BRU",
+      "away": "RCL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-COM-MUN",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "COM",
+      "away": "MUN",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-FCB-ARS",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "FCB",
+      "away": "ARS",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-INT-SHD",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "INT",
+      "away": "SHD",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-LIL-GAL",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "LIL",
+      "away": "GAL",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-RMA-RBL",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "RMA",
+      "away": "RBL",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-10-22-SPO-LIN",
+      "date": "2026-10-22",
+      "league": "CL",
+      "home": "SPO",
+      "away": "LIN",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-22-LEV-ATH",
+      "date": "2026-10-22",
+      "league": "PD",
+      "home": "LEV",
+      "away": "ATH",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-FCA-UNB",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "UNB",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-KOE-S04",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "S04",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-M05-SVW",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "M05",
+      "away": "SVW",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-RBL-ELV",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "ELV",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-SCP-HSV",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "HSV",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-24-VFB-BMG",
+      "date": "2026-10-24",
+      "league": "BL1",
+      "home": "VFB",
+      "away": "BMG",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-24-BRE-NIC",
+      "date": "2026-10-24",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "NIC",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-24-ALA-MAL",
+      "date": "2026-10-24",
+      "league": "PD",
+      "home": "ALA",
+      "away": "MAL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-24-RAY-ELC",
+      "date": "2026-10-24",
+      "league": "PD",
+      "home": "RAY",
+      "away": "ELC",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-24-SAN-ESP",
+      "date": "2026-10-24",
+      "league": "PD",
+      "home": "SAN",
+      "away": "ESP",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-24-ARS-EVE",
+      "date": "2026-10-24",
+      "league": "PL",
+      "home": "ARS",
+      "away": "EVE",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-24-AVL-MCI",
+      "date": "2026-10-24",
+      "league": "PL",
+      "home": "AVL",
+      "away": "MCI",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-24-COV-FUL",
+      "date": "2026-10-24",
+      "league": "PL",
+      "home": "COV",
+      "away": "FUL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-24-IPS-NOT",
+      "date": "2026-10-24",
+      "league": "PL",
+      "home": "IPS",
+      "away": "NOT",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-24-CAG-BOL",
+      "date": "2026-10-24",
+      "league": "SA",
+      "home": "CAG",
+      "away": "BOL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-24-COM-SAS",
+      "date": "2026-10-24",
+      "league": "SA",
+      "home": "COM",
+      "away": "SAS",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-24-TOR-MON",
+      "date": "2026-10-24",
+      "league": "SA",
+      "home": "TOR",
+      "away": "MON",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-25-BVB-SGE",
+      "date": "2026-10-25",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "SGE",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-25-TSG-B04",
+      "date": "2026-10-25",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "B04",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-25-ASM-LIL",
+      "date": "2026-10-25",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "LIL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-25-RCL-PFC",
+      "date": "2026-10-25",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "PFC",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-25-ATH-GET",
+      "date": "2026-10-25",
+      "league": "PD",
+      "home": "ATH",
+      "away": "GET",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-25-ATL-DEP",
+      "date": "2026-10-25",
+      "league": "PD",
+      "home": "ATL",
+      "away": "DEP",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-25-CEL-BET",
+      "date": "2026-10-25",
+      "league": "PD",
+      "home": "CEL",
+      "away": "BET",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-25-VAL-VIL",
+      "date": "2026-10-25",
+      "league": "PD",
+      "home": "VAL",
+      "away": "VIL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-25-CHE-TOT",
+      "date": "2026-10-25",
+      "league": "PL",
+      "home": "CHE",
+      "away": "TOT",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-25-CRY-NEW",
+      "date": "2026-10-25",
+      "league": "PL",
+      "home": "CRY",
+      "away": "NEW",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-25-HUL-BRE",
+      "date": "2026-10-25",
+      "league": "PL",
+      "home": "HUL",
+      "away": "BRE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-25-LIV-BHA",
+      "date": "2026-10-25",
+      "league": "PL",
+      "home": "LIV",
+      "away": "BHA",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-25-MUN-BOU",
+      "date": "2026-10-25",
+      "league": "PL",
+      "home": "MUN",
+      "away": "BOU",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-25-ATA-FRO",
+      "date": "2026-10-25",
+      "league": "SA",
+      "home": "ATA",
+      "away": "FRO",
+      "score": "4-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-25-GEN-VEN",
+      "date": "2026-10-25",
+      "league": "SA",
+      "home": "GEN",
+      "away": "VEN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-25-INT-FIO",
+      "date": "2026-10-25",
+      "league": "SA",
+      "home": "INT",
+      "away": "FIO",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-25-LAZ-PAR",
+      "date": "2026-10-25",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "PAR",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-25-NAP-ROM",
+      "date": "2026-10-25",
+      "league": "SA",
+      "home": "NAP",
+      "away": "ROM",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-26-SCF-FCB",
+      "date": "2026-10-26",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "FCB",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-26-AJA-LMF",
+      "date": "2026-10-26",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "LMF",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-26-ANG-FCL",
+      "date": "2026-10-26",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "FCL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-26-MAR-HAC",
+      "date": "2026-10-26",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "HAC",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-26-REN-RC",
+      "date": "2026-10-26",
+      "league": "FL1",
+      "home": "REN",
+      "away": "RC",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-26-TOU-ETR",
+      "date": "2026-10-26",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "ETR",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-26-FCB-RMA",
+      "date": "2026-10-26",
+      "league": "PD",
+      "home": "FCB",
+      "away": "RMA",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-26-RSO-LEV",
+      "date": "2026-10-26",
+      "league": "PD",
+      "home": "RSO",
+      "away": "LEV",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-26-SUN-LEE",
+      "date": "2026-10-26",
+      "league": "PL",
+      "home": "SUN",
+      "away": "LEE",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-26-UDI-MIL",
+      "date": "2026-10-26",
+      "league": "SA",
+      "home": "UDI",
+      "away": "MIL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-26-USL-JUV",
+      "date": "2026-10-26",
+      "league": "SA",
+      "home": "USL",
+      "away": "JUV",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-27-PSG-LYO",
+      "date": "2026-10-27",
+      "league": "FL1",
+      "home": "PSG",
+      "away": "LYO",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-27-SEV-OSA",
+      "date": "2026-10-27",
+      "league": "PD",
+      "home": "SEV",
+      "away": "OSA",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-28-ROM-CAG",
+      "date": "2026-10-28",
+      "league": "SA",
+      "home": "ROM",
+      "away": "CAG",
+      "score": "4-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-28-SAS-LAZ",
+      "date": "2026-10-28",
+      "league": "SA",
+      "home": "SAS",
+      "away": "LAZ",
+      "score": "2-6",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-28-TOR-COM",
+      "date": "2026-10-28",
+      "league": "SA",
+      "home": "TOR",
+      "away": "COM",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-29-GEN-JUV",
+      "date": "2026-10-29",
+      "league": "SA",
+      "home": "GEN",
+      "away": "JUV",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-29-MIL-BOL",
+      "date": "2026-10-29",
+      "league": "SA",
+      "home": "MIL",
+      "away": "BOL",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-29-MON-NAP",
+      "date": "2026-10-29",
+      "league": "SA",
+      "home": "MON",
+      "away": "NAP",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-29-PAR-UDI",
+      "date": "2026-10-29",
+      "league": "SA",
+      "home": "PAR",
+      "away": "UDI",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-29-VEN-INT",
+      "date": "2026-10-29",
+      "league": "SA",
+      "home": "VEN",
+      "away": "INT",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-30-FIO-ATA",
+      "date": "2026-10-30",
+      "league": "SA",
+      "home": "FIO",
+      "away": "ATA",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-30-FRO-USL",
+      "date": "2026-10-30",
+      "league": "SA",
+      "home": "FRO",
+      "away": "USL",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-B04-VFB",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "B04",
+      "away": "VFB",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-BMG-SCP",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "BMG",
+      "away": "SCP",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-ELV-M05",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "M05",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-FCA-SCF",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "SCF",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-S04-RBL",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "S04",
+      "away": "RBL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-10-31-SVW-TSG",
+      "date": "2026-10-31",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "TSG",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-31-HAC-PSG",
+      "date": "2026-10-31",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "PSG",
+      "score": "1-5",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-31-LIL-RCL",
+      "date": "2026-10-31",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "RCL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-10-31-NIC-REN",
+      "date": "2026-10-31",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "REN",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-31-LEV-ATL",
+      "date": "2026-10-31",
+      "league": "PD",
+      "home": "LEV",
+      "away": "ATL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-31-RAY-CEL",
+      "date": "2026-10-31",
+      "league": "PD",
+      "home": "RAY",
+      "away": "CEL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-10-31-VIL-ESP",
+      "date": "2026-10-31",
+      "league": "PD",
+      "home": "VIL",
+      "away": "ESP",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-BOU-LEE",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "BOU",
+      "away": "LEE",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-BRE-NOT",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "BRE",
+      "away": "NOT",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-CHE-MUN",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "CHE",
+      "away": "MUN",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-COV-SUN",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "COV",
+      "away": "SUN",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-HUL-IPS",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "HUL",
+      "away": "IPS",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-10-31-MCI-BHA",
+      "date": "2026-10-31",
+      "league": "PL",
+      "home": "MCI",
+      "away": "BHA",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-10-31-BOL-MON",
+      "date": "2026-10-31",
+      "league": "SA",
+      "home": "BOL",
+      "away": "MON",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-01-FCB-BVB",
+      "date": "2026-11-01",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "BVB",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-01-UNB-KOE",
+      "date": "2026-11-01",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "KOE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-01-ETR-LMF",
+      "date": "2026-11-01",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "LMF",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-01-RC-AJA",
+      "date": "2026-11-01",
+      "league": "FL1",
+      "home": "RC",
+      "away": "AJA",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-01-BET-MAL",
+      "date": "2026-11-01",
+      "league": "PD",
+      "home": "BET",
+      "away": "MAL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-01-FCB-ALA",
+      "date": "2026-11-01",
+      "league": "PD",
+      "home": "FCB",
+      "away": "ALA",
+      "score": "6-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-01-GET-SEV",
+      "date": "2026-11-01",
+      "league": "PD",
+      "home": "GET",
+      "away": "SEV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-01-SAN-RMA",
+      "date": "2026-11-01",
+      "league": "PD",
+      "home": "SAN",
+      "away": "RMA",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-01-AVL-FUL",
+      "date": "2026-11-01",
+      "league": "PL",
+      "home": "AVL",
+      "away": "FUL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-01-TOT-CRY",
+      "date": "2026-11-01",
+      "league": "PL",
+      "home": "TOT",
+      "away": "CRY",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-01-COM-VEN",
+      "date": "2026-11-01",
+      "league": "SA",
+      "home": "COM",
+      "away": "VEN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-01-FRO-TOR",
+      "date": "2026-11-01",
+      "league": "SA",
+      "home": "FRO",
+      "away": "TOR",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-01-LAZ-CAG",
+      "date": "2026-11-01",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "CAG",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-01-MIL-INT",
+      "date": "2026-11-01",
+      "league": "SA",
+      "home": "MIL",
+      "away": "INT",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-01-UDI-ROM",
+      "date": "2026-11-01",
+      "league": "SA",
+      "home": "UDI",
+      "away": "ROM",
+      "score": "2-5",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-02-SGE-HSV",
+      "date": "2026-11-02",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "HSV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-02-LYO-ANG",
+      "date": "2026-11-02",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "ANG",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-02-MAR-TOU",
+      "date": "2026-11-02",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "TOU",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-02-PFC-ASM",
+      "date": "2026-11-02",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "ASM",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-02-ATH-RSO",
+      "date": "2026-11-02",
+      "league": "PD",
+      "home": "ATH",
+      "away": "RSO",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-02-ELC-VAL",
+      "date": "2026-11-02",
+      "league": "PD",
+      "home": "ELC",
+      "away": "VAL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-02-LIV-ARS",
+      "date": "2026-11-02",
+      "league": "PL",
+      "home": "LIV",
+      "away": "ARS",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-02-JUV-NAP",
+      "date": "2026-11-02",
+      "league": "SA",
+      "home": "JUV",
+      "away": "NAP",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-02-USL-GEN",
+      "date": "2026-11-02",
+      "league": "SA",
+      "home": "USL",
+      "away": "GEN",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-03-FCL-BRE",
+      "date": "2026-11-03",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "BRE",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-03-DEP-OSA",
+      "date": "2026-11-03",
+      "league": "PD",
+      "home": "DEP",
+      "away": "OSA",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-03-NEW-EVE",
+      "date": "2026-11-03",
+      "league": "PL",
+      "home": "NEW",
+      "away": "EVE",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-03-ATA-PAR",
+      "date": "2026-11-03",
+      "league": "SA",
+      "home": "ATA",
+      "away": "PAR",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-03-SAS-FIO",
+      "date": "2026-11-03",
+      "league": "SA",
+      "home": "SAS",
+      "away": "FIO",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-ATL-FCB",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "ATL",
+      "away": "FCB",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-FCB-AVL",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "FCB",
+      "away": "AVL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-FEY-INT",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "FEY",
+      "away": "INT",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-FK-LIL",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "FK",
+      "away": "LIL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-GAL-VFB",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "GAL",
+      "away": "VFB",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-LIN-SBA",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "LIN",
+      "away": "SBA",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-MUN-ROM",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "MUN",
+      "away": "ROM",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-SHD-SPO",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "SHD",
+      "away": "SPO",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-04-VIL-PSG",
+      "date": "2026-11-04",
+      "league": "CL",
+      "home": "VIL",
+      "away": "PSG",
+      "score": "0-6",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-AEK-RMA",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "AEK",
+      "away": "RMA",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-BVB-BET",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "BVB",
+      "away": "BET",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-FCP-NAP",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "FCP",
+      "away": "NAP",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-FEN-LIV",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "FEN",
+      "away": "LIV",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-PSV-BRU",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "PSV",
+      "away": "BRU",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-RBL-MCI",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "RBL",
+      "away": "MCI",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-RCL-COM",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "RCL",
+      "away": "COM",
+      "score": "1-9",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-SLP-ARS",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "SLP",
+      "away": "ARS",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-05-VIK-SAB",
+      "date": "2026-11-05",
+      "league": "CL",
+      "home": "VIK",
+      "away": "SAB",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-07-BVB-ELV",
+      "date": "2026-11-07",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "ELV",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-07-HSV-BMG",
+      "date": "2026-11-07",
+      "league": "BL1",
+      "home": "HSV",
+      "away": "BMG",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-07-M05-FCB",
+      "date": "2026-11-07",
+      "league": "BL1",
+      "home": "M05",
+      "away": "FCB",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-07-RBL-FCA",
+      "date": "2026-11-07",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "FCA",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-07-SCP-SGE",
+      "date": "2026-11-07",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "SGE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-07-TOU-RC",
+      "date": "2026-11-07",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "RC",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-07-ESP-DEP",
+      "date": "2026-11-07",
+      "league": "PD",
+      "home": "ESP",
+      "away": "DEP",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-07-MAL-SAN",
+      "date": "2026-11-07",
+      "league": "PD",
+      "home": "MAL",
+      "away": "SAN",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-07-SEV-ALA",
+      "date": "2026-11-07",
+      "league": "PD",
+      "home": "SEV",
+      "away": "ALA",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-07-ARS-HUL",
+      "date": "2026-11-07",
+      "league": "PL",
+      "home": "ARS",
+      "away": "HUL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-07-EVE-COV",
+      "date": "2026-11-07",
+      "league": "PL",
+      "home": "EVE",
+      "away": "COV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-07-FUL-NEW",
+      "date": "2026-11-07",
+      "league": "PL",
+      "home": "FUL",
+      "away": "NEW",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-07-LEE-TOT",
+      "date": "2026-11-07",
+      "league": "PL",
+      "home": "LEE",
+      "away": "TOT",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-07-CAG-FRO",
+      "date": "2026-11-07",
+      "league": "SA",
+      "home": "CAG",
+      "away": "FRO",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-07-TOR-USL",
+      "date": "2026-11-07",
+      "league": "SA",
+      "home": "TOR",
+      "away": "USL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-07-VEN-UDI",
+      "date": "2026-11-07",
+      "league": "SA",
+      "home": "VEN",
+      "away": "UDI",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-08-KOE-B04",
+      "date": "2026-11-08",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "B04",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-08-VFB-SVW",
+      "date": "2026-11-08",
+      "league": "BL1",
+      "home": "VFB",
+      "away": "SVW",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-08-AJA-PFC",
+      "date": "2026-11-08",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "PFC",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-08-PSG-ETR",
+      "date": "2026-11-08",
+      "league": "FL1",
+      "home": "PSG",
+      "away": "ETR",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-08-REN-LIL",
+      "date": "2026-11-08",
+      "league": "FL1",
+      "home": "REN",
+      "away": "LIL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-08-ELC-BET",
+      "date": "2026-11-08",
+      "league": "PD",
+      "home": "ELC",
+      "away": "BET",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-08-OSA-ATH",
+      "date": "2026-11-08",
+      "league": "PD",
+      "home": "OSA",
+      "away": "ATH",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-08-RSO-RAY",
+      "date": "2026-11-08",
+      "league": "PD",
+      "home": "RSO",
+      "away": "RAY",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-08-VAL-RMA",
+      "date": "2026-11-08",
+      "league": "PD",
+      "home": "VAL",
+      "away": "RMA",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-08-BHA-BRE",
+      "date": "2026-11-08",
+      "league": "PL",
+      "home": "BHA",
+      "away": "BRE",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-08-CRY-LIV",
+      "date": "2026-11-08",
+      "league": "PL",
+      "home": "CRY",
+      "away": "LIV",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-08-IPS-BOU",
+      "date": "2026-11-08",
+      "league": "PL",
+      "home": "IPS",
+      "away": "BOU",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-08-NOT-MCI",
+      "date": "2026-11-08",
+      "league": "PL",
+      "home": "NOT",
+      "away": "MCI",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-08-SUN-CHE",
+      "date": "2026-11-08",
+      "league": "PL",
+      "home": "SUN",
+      "away": "CHE",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-08-GEN-MIL",
+      "date": "2026-11-08",
+      "league": "SA",
+      "home": "GEN",
+      "away": "MIL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-08-MON-ATA",
+      "date": "2026-11-08",
+      "league": "SA",
+      "home": "MON",
+      "away": "ATA",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-08-NAP-LAZ",
+      "date": "2026-11-08",
+      "league": "SA",
+      "home": "NAP",
+      "away": "LAZ",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-08-PAR-BOL",
+      "date": "2026-11-08",
+      "league": "SA",
+      "home": "PAR",
+      "away": "BOL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-08-ROM-SAS",
+      "date": "2026-11-08",
+      "league": "SA",
+      "home": "ROM",
+      "away": "SAS",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-09-SCF-UNB",
+      "date": "2026-11-09",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "UNB",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-09-TSG-S04",
+      "date": "2026-11-09",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "S04",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-09-ANG-NIC",
+      "date": "2026-11-09",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "NIC",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-09-BRE-LYO",
+      "date": "2026-11-09",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "LYO",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-09-HAC-FCL",
+      "date": "2026-11-09",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "FCL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-09-LMF-ASM",
+      "date": "2026-11-09",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "ASM",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-09-RCL-MAR",
+      "date": "2026-11-09",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "MAR",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-09-ATL-FCB",
+      "date": "2026-11-09",
+      "league": "PD",
+      "home": "ATL",
+      "away": "FCB",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-09-CEL-LEV",
+      "date": "2026-11-09",
+      "league": "PD",
+      "home": "CEL",
+      "away": "LEV",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-09-VIL-GET",
+      "date": "2026-11-09",
+      "league": "PD",
+      "home": "VIL",
+      "away": "GET",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-09-MUN-AVL",
+      "date": "2026-11-09",
+      "league": "PL",
+      "home": "MUN",
+      "away": "AVL",
+      "score": "4-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-09-FIO-JUV",
+      "date": "2026-11-09",
+      "league": "SA",
+      "home": "FIO",
+      "away": "JUV",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-09-INT-COM",
+      "date": "2026-11-09",
+      "league": "SA",
+      "home": "INT",
+      "away": "COM",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-B04-SCP",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "B04",
+      "away": "SCP",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-BMG-BVB",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "BMG",
+      "away": "BVB",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-ELV-SCF",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "SCF",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-FCB-KOE",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "KOE",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-SGE-TSG",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "TSG",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-21-UNB-RBL",
+      "date": "2026-11-21",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "RBL",
+      "score": "1-5",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-21-ETR-HAC",
+      "date": "2026-11-21",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "HAC",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-21-ALA-DEP",
+      "date": "2026-11-21",
+      "league": "PD",
+      "home": "ALA",
+      "away": "DEP",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-21-ATH-ESP",
+      "date": "2026-11-21",
+      "league": "PD",
+      "home": "ATH",
+      "away": "ESP",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-21-RAY-VAL",
+      "date": "2026-11-21",
+      "league": "PD",
+      "home": "RAY",
+      "away": "VAL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-AVL-SUN",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "AVL",
+      "away": "SUN",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-BOU-NOT",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "BOU",
+      "away": "NOT",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-CHE-LEE",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "CHE",
+      "away": "LEE",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-COV-CRY",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "COV",
+      "away": "CRY",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-MCI-FUL",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "MCI",
+      "away": "FUL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-21-TOT-IPS",
+      "date": "2026-11-21",
+      "league": "PL",
+      "home": "TOT",
+      "away": "IPS",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-21-COM-CAG",
+      "date": "2026-11-21",
+      "league": "SA",
+      "home": "COM",
+      "away": "CAG",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-21-LAZ-USL",
+      "date": "2026-11-21",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "USL",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-22-FCA-M05",
+      "date": "2026-11-22",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "M05",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-22-S04-VFB",
+      "date": "2026-11-22",
+      "league": "BL1",
+      "home": "S04",
+      "away": "VFB",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-ASM-AJA",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "AJA",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-LIL-LYO",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "LYO",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-NIC-PSG",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "PSG",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-PFC-ANG",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "ANG",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-RC-BRE",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "RC",
+      "away": "BRE",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-22-RCL-TOU",
+      "date": "2026-11-22",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "TOU",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-22-FCB-VIL",
+      "date": "2026-11-22",
+      "league": "PD",
+      "home": "FCB",
+      "away": "VIL",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-22-RMA-CEL",
+      "date": "2026-11-22",
+      "league": "PD",
+      "home": "RMA",
+      "away": "CEL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-22-SAN-RSO",
+      "date": "2026-11-22",
+      "league": "PD",
+      "home": "SAN",
+      "away": "RSO",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-22-SEV-BET",
+      "date": "2026-11-22",
+      "league": "PD",
+      "home": "SEV",
+      "away": "BET",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-22-HUL-BHA",
+      "date": "2026-11-22",
+      "league": "PL",
+      "home": "HUL",
+      "away": "BHA",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-22-NEW-ARS",
+      "date": "2026-11-22",
+      "league": "PL",
+      "home": "NEW",
+      "away": "ARS",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-22-BOL-UDI",
+      "date": "2026-11-22",
+      "league": "SA",
+      "home": "BOL",
+      "away": "UDI",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-22-JUV-VEN",
+      "date": "2026-11-22",
+      "league": "SA",
+      "home": "JUV",
+      "away": "VEN",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-22-NAP-TOR",
+      "date": "2026-11-22",
+      "league": "SA",
+      "home": "NAP",
+      "away": "TOR",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-22-PAR-ROM",
+      "date": "2026-11-22",
+      "league": "SA",
+      "home": "PAR",
+      "away": "ROM",
+      "score": "1-5",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-22-SAS-GEN",
+      "date": "2026-11-22",
+      "league": "SA",
+      "home": "SAS",
+      "away": "GEN",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-23-SVW-HSV",
+      "date": "2026-11-23",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "HSV",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-23-FCL-REN",
+      "date": "2026-11-23",
+      "league": "FL1",
+      "home": "FCL",
+      "away": "REN",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-23-MAR-LMF",
+      "date": "2026-11-23",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "LMF",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-23-GET-ATL",
+      "date": "2026-11-23",
+      "league": "PD",
+      "home": "GET",
+      "away": "ATL",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-23-OSA-MAL",
+      "date": "2026-11-23",
+      "league": "PD",
+      "home": "OSA",
+      "away": "MAL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-23-LIV-MUN",
+      "date": "2026-11-23",
+      "league": "PL",
+      "home": "LIV",
+      "away": "MUN",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-23-ATA-INT",
+      "date": "2026-11-23",
+      "league": "SA",
+      "home": "ATA",
+      "away": "INT",
+      "score": "4-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-23-MIL-FRO",
+      "date": "2026-11-23",
+      "league": "SA",
+      "home": "MIL",
+      "away": "FRO",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-24-LEV-ELC",
+      "date": "2026-11-24",
+      "league": "PD",
+      "home": "LEV",
+      "away": "ELC",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-24-BRE-EVE",
+      "date": "2026-11-24",
+      "league": "PL",
+      "home": "BRE",
+      "away": "EVE",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-24-MON-FIO",
+      "date": "2026-11-24",
+      "league": "SA",
+      "home": "MON",
+      "away": "FIO",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-ARS-BVB",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "ARS",
+      "away": "BVB",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-COM-AEK",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "COM",
+      "away": "AEK",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-FEY-FCP",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "FEY",
+      "away": "FCP",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-FK-LIN",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "FK",
+      "away": "LIN",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-GAL-AVL",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "GAL",
+      "away": "AVL",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-MCI-NAP",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "MCI",
+      "away": "NAP",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-RBL-RCL",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "RBL",
+      "away": "RCL",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-RMA-PSV",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "RMA",
+      "away": "PSV",
+      "score": "5-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-25-SBA-BET",
+      "date": "2026-11-25",
+      "league": "CL",
+      "home": "SBA",
+      "away": "BET",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-ATL-VIK",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "ATL",
+      "away": "VIK",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-BRU-LIV",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "BRU",
+      "away": "LIV",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-INT-VFB",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "INT",
+      "away": "VFB",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-LIL-FCB",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "LIL",
+      "away": "FCB",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-PSG-ROM",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "PSG",
+      "away": "ROM",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-SAB-FCB",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "SAB",
+      "away": "FCB",
+      "score": "1-4",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-SHD-FEN",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "SHD",
+      "away": "FEN",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-SLP-VIL",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "SLP",
+      "away": "VIL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "CL-2026-11-26-SPO-MUN",
+      "date": "2026-11-26",
+      "league": "CL",
+      "home": "SPO",
+      "away": "MUN",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-28-HSV-FCB",
+      "date": "2026-11-28",
+      "league": "BL1",
+      "home": "HSV",
+      "away": "FCB",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-28-KOE-ELV",
+      "date": "2026-11-28",
+      "league": "BL1",
+      "home": "KOE",
+      "away": "ELV",
+      "score": "5-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-28-M05-UNB",
+      "date": "2026-11-28",
+      "league": "BL1",
+      "home": "M05",
+      "away": "UNB",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-28-SCP-S04",
+      "date": "2026-11-28",
+      "league": "BL1",
+      "home": "SCP",
+      "away": "S04",
+      "score": "8-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-28-SVW-BMG",
+      "date": "2026-11-28",
+      "league": "BL1",
+      "home": "SVW",
+      "away": "BMG",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-28-BRE-PFC",
+      "date": "2026-11-28",
+      "league": "FL1",
+      "home": "BRE",
+      "away": "PFC",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-28-BET-RAY",
+      "date": "2026-11-28",
+      "league": "PD",
+      "home": "BET",
+      "away": "RAY",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-28-LEV-SAN",
+      "date": "2026-11-28",
+      "league": "PD",
+      "home": "LEV",
+      "away": "SAN",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-28-MAL-ATH",
+      "date": "2026-11-28",
+      "league": "PD",
+      "home": "MAL",
+      "away": "ATH",
+      "score": "3-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-28-LEE-COV",
+      "date": "2026-11-28",
+      "league": "PL",
+      "home": "LEE",
+      "away": "COV",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-28-MUN-BRE",
+      "date": "2026-11-28",
+      "league": "PL",
+      "home": "MUN",
+      "away": "BRE",
+      "score": "0-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-28-NOT-CHE",
+      "date": "2026-11-28",
+      "league": "PL",
+      "home": "NOT",
+      "away": "CHE",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-28-FRO-PAR",
+      "date": "2026-11-28",
+      "league": "SA",
+      "home": "FRO",
+      "away": "PAR",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-28-VEN-BOL",
+      "date": "2026-11-28",
+      "league": "SA",
+      "home": "VEN",
+      "away": "BOL",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-29-SCF-RBL",
+      "date": "2026-11-29",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "RBL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-29-VFB-SGE",
+      "date": "2026-11-29",
+      "league": "BL1",
+      "home": "VFB",
+      "away": "SGE",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-AJA-MAR",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "AJA",
+      "away": "MAR",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-ANG-RCL",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "ANG",
+      "away": "RCL",
+      "score": "2-5",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-HAC-RC",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "HAC",
+      "away": "RC",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-LMF-LIL",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "LMF",
+      "away": "LIL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-NIC-ETR",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "NIC",
+      "away": "ETR",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-29-PSG-FCL",
+      "date": "2026-11-29",
+      "league": "FL1",
+      "home": "PSG",
+      "away": "FCL",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-29-DEP-FCB",
+      "date": "2026-11-29",
+      "league": "PD",
+      "home": "DEP",
+      "away": "FCB",
+      "score": "1-5",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-29-ELC-ATL",
+      "date": "2026-11-29",
+      "league": "PD",
+      "home": "ELC",
+      "away": "ATL",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-29-RMA-ALA",
+      "date": "2026-11-29",
+      "league": "PD",
+      "home": "RMA",
+      "away": "ALA",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-29-VAL-OSA",
+      "date": "2026-11-29",
+      "league": "PD",
+      "home": "VAL",
+      "away": "OSA",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-BHA-NEW",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "BHA",
+      "away": "NEW",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-CRY-HUL",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "CRY",
+      "away": "HUL",
+      "score": "2-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-EVE-LIV",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "EVE",
+      "away": "LIV",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-FUL-BOU",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "FUL",
+      "away": "BOU",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-IPS-AVL",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "IPS",
+      "away": "AVL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-29-SUN-TOT",
+      "date": "2026-11-29",
+      "league": "PL",
+      "home": "SUN",
+      "away": "TOT",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-29-INT-GEN",
+      "date": "2026-11-29",
+      "league": "SA",
+      "home": "INT",
+      "away": "GEN",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-29-SAS-NAP",
+      "date": "2026-11-29",
+      "league": "SA",
+      "home": "SAS",
+      "away": "NAP",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-29-TOR-LAZ",
+      "date": "2026-11-29",
+      "league": "SA",
+      "home": "TOR",
+      "away": "LAZ",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-29-UDI-FIO",
+      "date": "2026-11-29",
+      "league": "SA",
+      "home": "UDI",
+      "away": "FIO",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-30-BVB-B04",
+      "date": "2026-11-30",
+      "league": "BL1",
+      "home": "BVB",
+      "away": "B04",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-11-30-TSG-FCA",
+      "date": "2026-11-30",
+      "league": "BL1",
+      "home": "TSG",
+      "away": "FCA",
+      "score": "0-4",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-30-LYO-ASM",
+      "date": "2026-11-30",
+      "league": "FL1",
+      "home": "LYO",
+      "away": "ASM",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-11-30-TOU-REN",
+      "date": "2026-11-30",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "REN",
+      "score": "3-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-30-CEL-VIL",
+      "date": "2026-11-30",
+      "league": "PD",
+      "home": "CEL",
+      "away": "VIL",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-11-30-RSO-SEV",
+      "date": "2026-11-30",
+      "league": "PD",
+      "home": "RSO",
+      "away": "SEV",
+      "score": "2-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-11-30-ARS-MCI",
+      "date": "2026-11-30",
+      "league": "PL",
+      "home": "ARS",
+      "away": "MCI",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-30-COM-JUV",
+      "date": "2026-11-30",
+      "league": "SA",
+      "home": "COM",
+      "away": "JUV",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-11-30-ROM-MON",
+      "date": "2026-11-30",
+      "league": "SA",
+      "home": "ROM",
+      "away": "MON",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-01-ESP-GET",
+      "date": "2026-12-01",
+      "league": "PD",
+      "home": "ESP",
+      "away": "GET",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-01-CAG-MIL",
+      "date": "2026-12-01",
+      "league": "SA",
+      "home": "CAG",
+      "away": "MIL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-01-USL-ATA",
+      "date": "2026-12-01",
+      "league": "SA",
+      "home": "USL",
+      "away": "ATA",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-02-COV-IPS",
+      "date": "2026-12-02",
+      "league": "PL",
+      "home": "COV",
+      "away": "IPS",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-03-FCB-ATL",
+      "date": "2026-12-03",
+      "league": "PD",
+      "home": "FCB",
+      "away": "ATL",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-03-RSO-RMA",
+      "date": "2026-12-03",
+      "league": "PD",
+      "home": "RSO",
+      "away": "RMA",
+      "score": "0-4",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-AVL-EVE",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "AVL",
+      "away": "EVE",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-BOU-BHA",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "BOU",
+      "away": "BHA",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-BRE-ARS",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "BRE",
+      "away": "ARS",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-CHE-CRY",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "CHE",
+      "away": "CRY",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-HUL-NOT",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "HUL",
+      "away": "NOT",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-LIV-SUN",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "LIV",
+      "away": "SUN",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-MCI-LEE",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "MCI",
+      "away": "LEE",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-03-NEW-MUN",
+      "date": "2026-12-03",
+      "league": "PL",
+      "home": "NEW",
+      "away": "MUN",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-04-TOT-FUL",
+      "date": "2026-12-04",
+      "league": "PL",
+      "home": "TOT",
+      "away": "FUL",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-B04-BMG",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "B04",
+      "away": "BMG",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-FCA-KOE",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "FCA",
+      "away": "KOE",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-FCB-SCP",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "FCB",
+      "away": "SCP",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-RBL-M05",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "RBL",
+      "away": "M05",
+      "score": "1-3",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-SCF-TSG",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "SCF",
+      "away": "TSG",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-05-UNB-HSV",
+      "date": "2026-12-05",
+      "league": "BL1",
+      "home": "UNB",
+      "away": "HSV",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-05-TOU-PSG",
+      "date": "2026-12-05",
+      "league": "FL1",
+      "home": "TOU",
+      "away": "PSG",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-05-ALA-ESP",
+      "date": "2026-12-05",
+      "league": "PD",
+      "home": "ALA",
+      "away": "ESP",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-05-RAY-LEV",
+      "date": "2026-12-05",
+      "league": "PD",
+      "home": "RAY",
+      "away": "LEV",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-05-SAN-DEP",
+      "date": "2026-12-05",
+      "league": "PD",
+      "home": "SAN",
+      "away": "DEP",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-05-AVL-CRY",
+      "date": "2026-12-05",
+      "league": "PL",
+      "home": "AVL",
+      "away": "CRY",
+      "score": "3-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-05-BOU-HUL",
+      "date": "2026-12-05",
+      "league": "PL",
+      "home": "BOU",
+      "away": "HUL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-05-CHE-LIV",
+      "date": "2026-12-05",
+      "league": "PL",
+      "home": "CHE",
+      "away": "LIV",
+      "score": "3-0",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-05-LEE-IPS",
+      "date": "2026-12-05",
+      "league": "PL",
+      "home": "LEE",
+      "away": "IPS",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-05-BOL-ROM",
+      "date": "2026-12-05",
+      "league": "SA",
+      "home": "BOL",
+      "away": "ROM",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-05-MON-COM",
+      "date": "2026-12-05",
+      "league": "SA",
+      "home": "MON",
+      "away": "COM",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-06-S04-BVB",
+      "date": "2026-12-06",
+      "league": "BL1",
+      "home": "S04",
+      "away": "BVB",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-06-SGE-SVW",
+      "date": "2026-12-06",
+      "league": "BL1",
+      "home": "SGE",
+      "away": "SVW",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-ASM-ANG",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "ASM",
+      "away": "ANG",
+      "score": "2-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-ETR-LYO",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "ETR",
+      "away": "LYO",
+      "score": "1-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-LIL-AJA",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "LIL",
+      "away": "AJA",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-PFC-LMF",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "PFC",
+      "away": "LMF",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-RC-FCL",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "RC",
+      "away": "FCL",
+      "score": "0-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-06-RCL-HAC",
+      "date": "2026-12-06",
+      "league": "FL1",
+      "home": "RCL",
+      "away": "HAC",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-06-ATH-RMA",
+      "date": "2026-12-06",
+      "league": "PD",
+      "home": "ATH",
+      "away": "RMA",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-06-FCB-CEL",
+      "date": "2026-12-06",
+      "league": "PD",
+      "home": "FCB",
+      "away": "CEL",
+      "score": "4-1",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-06-OSA-ELC",
+      "date": "2026-12-06",
+      "league": "PD",
+      "home": "OSA",
+      "away": "ELC",
+      "score": "2-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-06-VIL-RSO",
+      "date": "2026-12-06",
+      "league": "PD",
+      "home": "VIL",
+      "away": "RSO",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-06-BRE-MCI",
+      "date": "2026-12-06",
+      "league": "PL",
+      "home": "BRE",
+      "away": "MCI",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-06-EVE-FUL",
+      "date": "2026-12-06",
+      "league": "PL",
+      "home": "EVE",
+      "away": "FUL",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-06-MUN-COV",
+      "date": "2026-12-06",
+      "league": "PL",
+      "home": "MUN",
+      "away": "COV",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-06-NEW-SUN",
+      "date": "2026-12-06",
+      "league": "PL",
+      "home": "NEW",
+      "away": "SUN",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-06-NOT-BHA",
+      "date": "2026-12-06",
+      "league": "PL",
+      "home": "NOT",
+      "away": "BHA",
+      "score": "0-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-06-FRO-INT",
+      "date": "2026-12-06",
+      "league": "SA",
+      "home": "FRO",
+      "away": "INT",
+      "score": "4-4",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-06-GEN-TOR",
+      "date": "2026-12-06",
+      "league": "SA",
+      "home": "GEN",
+      "away": "TOR",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-06-LAZ-ATA",
+      "date": "2026-12-06",
+      "league": "SA",
+      "home": "LAZ",
+      "away": "ATA",
+      "score": "2-2",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-06-NAP-USL",
+      "date": "2026-12-06",
+      "league": "SA",
+      "home": "NAP",
+      "away": "USL",
+      "score": "0-1",
+      "stage": null
+    },
+    {
+      "id": "BL1-2026-12-07-ELV-VFB",
+      "date": "2026-12-07",
+      "league": "BL1",
+      "home": "ELV",
+      "away": "VFB",
+      "score": "5-2",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-07-MAR-NIC",
+      "date": "2026-12-07",
+      "league": "FL1",
+      "home": "MAR",
+      "away": "NIC",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "FL1-2026-12-07-REN-BRE",
+      "date": "2026-12-07",
+      "league": "FL1",
+      "home": "REN",
+      "away": "BRE",
+      "score": "4-3",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-07-ATL-BET",
+      "date": "2026-12-07",
+      "league": "PD",
+      "home": "ATL",
+      "away": "BET",
+      "score": "5-6",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-07-GET-VAL",
+      "date": "2026-12-07",
+      "league": "PD",
+      "home": "GET",
+      "away": "VAL",
+      "score": "0-3",
+      "stage": null
+    },
+    {
+      "id": "PL-2026-12-07-TOT-ARS",
+      "date": "2026-12-07",
+      "league": "PL",
+      "home": "TOT",
+      "away": "ARS",
+      "score": "1-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-07-JUV-UDI",
+      "date": "2026-12-07",
+      "league": "SA",
+      "home": "JUV",
+      "away": "UDI",
+      "score": "4-0",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-07-MIL-PAR",
+      "date": "2026-12-07",
+      "league": "SA",
+      "home": "MIL",
+      "away": "PAR",
+      "score": "1-0",
+      "stage": null
+    },
+    {
+      "id": "PD-2026-12-08-SEV-MAL",
+      "date": "2026-12-08",
+      "league": "PD",
+      "home": "SEV",
+      "away": "MAL",
+      "score": "6-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-08-FIO-CAG",
+      "date": "2026-12-08",
+      "league": "SA",
+      "home": "FIO",
+      "away": "CAG",
+      "score": "3-1",
+      "stage": null
+    },
+    {
+      "id": "SA-2026-12-08-VEN-SAS",
+      "date": "2026-12-08",
+      "league": "SA",
+      "home": "VEN",
+      "away": "SAS",
+      "score": "2-1",
+      "stage": null
+    }
+  ]
+}
