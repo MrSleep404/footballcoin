@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadIndex, loadMatchDayWithResults, loadStandings } from "../api/data";
-import type { IndexFile, LeagueCode, Match, StandingsRow } from "../types";
+import { loadIndex, loadMatchDayWithResults, loadStandings, loadStandingsTrend } from "../api/data";
+import type { IndexFile, LeagueCode, Match, StandingsRow, StandingsTrendFile } from "../types";
 import { LEAGUE_COLOR, LEAGUE_NAME, formatKickoff, outcomeFromScore } from "../utils/format";
 import FormDots from "../components/FormDots.vue";
 import StateEmpty from "../components/StateEmpty.vue";
@@ -15,6 +15,7 @@ const index = ref<IndexFile | null>(null);
 const row = ref<StandingsRow | null>(null);
 const league = ref<LeagueCode | null>(null);
 const matches = ref<Match[]>([]);
+const trend = ref<StandingsTrendFile | null>(null);
 const loading = ref(true);
 const error = ref("");
 
@@ -33,8 +34,13 @@ async function init() {
     return;
   }
   try {
-    const [idx, standings] = await Promise.all([loadIndex(), loadStandings()]);
+    const [idx, standings, seasonTrend] = await Promise.all([
+      loadIndex(),
+      loadStandings(),
+      loadStandingsTrend(),
+    ]);
     index.value = idx;
+    trend.value = seasonTrend;
 
     // 定位球队所在的联赛与积分榜行
     let found: { row: StandingsRow; code: LeagueCode } | null = null;
@@ -134,6 +140,90 @@ const predictionStats = computed(() => {
     : 0;
   return { total, hits, exact, confidence, rate: total ? Math.round((hits / total) * 100) : 0 };
 });
+
+interface RankPoint {
+  round: number;
+  rank: number | null;
+}
+
+/** 该队逐轮名次，末轮用实时积分榜名次校准 */
+const rankHistory = computed<RankPoint[]>(() => {
+  const code = league.value;
+  if (!trend.value || !code) return [];
+  const leagueTrend = trend.value.leagues.find((item) => item.code === code);
+  if (!leagueTrend) return [];
+  const index = leagueTrend.teams.indexOf(teamName.value);
+  if (index < 0) return [];
+
+  const rounds: RankPoint[] = leagueTrend.rounds.map((round) => {
+    const entries = leagueTrend.teams
+      .map((_, i) => ({ i, points: round.points[i] }))
+      .filter((item) => item.points !== null);
+    entries.sort((a, b) => (b.points as number) - (a.points as number) || a.i - b.i);
+    const rank = entries.findIndex((item) => item.i === index) + 1;
+    return { round: round.round, rank: rank > 0 ? rank : null };
+  });
+
+  const last = rounds.length - 1;
+  if (last >= 0 && row.value) rounds[last] = { ...rounds[last], rank: row.value.rank };
+  return rounds;
+});
+
+const spark = computed(() => {
+  const points = rankHistory.value.filter(
+    (item): item is { round: number; rank: number } => item.rank !== null,
+  );
+  if (points.length < 2) return null;
+
+  const width = 260;
+  const height = 76;
+  const padX = 10;
+  const padY = 10;
+  const maxRank = Math.max(...points.map((item) => item.rank), 2);
+  const x = (i: number) => padX + (i * (width - padX * 2)) / (points.length - 1);
+  const y = (rank: number) => padY + ((rank - 1) / (maxRank - 1)) * (height - padY * 2);
+  const coords = points.map((item, i) => ({ ...item, cx: x(i), cy: y(item.rank) }));
+  const line = coords
+    .map((item, i) => `${i === 0 ? "M" : "L"}${item.cx.toFixed(1)},${item.cy.toFixed(1)}`)
+    .join(" ");
+  const bottom = height - padY;
+  const area =
+    `${line} L${coords[coords.length - 1].cx.toFixed(1)},${bottom} ` +
+    `L${coords[0].cx.toFixed(1)},${bottom} Z`;
+  return {
+    width,
+    height,
+    line,
+    area,
+    last: coords[coords.length - 1],
+    best: Math.min(...coords.map((item) => item.rank)),
+    rounds: coords.length,
+  };
+});
+
+const trendLink = computed(() =>
+  league.value
+    ? { name: "standings", query: { league: league.value, view: "trend" } }
+    : { name: "standings" },
+);
+
+const recent = computed(() => finished.value.slice(0, 5));
+
+function resultOf(match: Match): "W" | "D" | "L" | null {
+  if (!match.result) return null;
+  const isHome = match.home.name === teamName.value;
+  const gf = isHome ? match.result.homeGoals : match.result.awayGoals;
+  const ga = isHome ? match.result.awayGoals : match.result.homeGoals;
+  return gf > ga ? "W" : gf === ga ? "D" : "L";
+}
+
+function resultClass(match: Match): string {
+  return resultOf(match)?.toLowerCase() ?? "";
+}
+
+function opponentOf(match: Match): { name: string; crest?: string } {
+  return match.home.name === teamName.value ? match.away : match.home;
+}
 
 onMounted(() => void init());
 watch(() => route.params.name, () => void init());
@@ -242,6 +332,24 @@ watch(() => route.params.name, () => void init());
         </section>
 
         <aside class="side">
+          <section v-if="spark" class="card stat-card">
+            <div class="spark-head">
+              <h2>赛季排名走势</h2>
+              <RouterLink class="spark-link" :to="trendLink">查看走势 →</RouterLink>
+            </div>
+            <svg
+              class="spark"
+              :viewBox="`0 0 ${spark.width} ${spark.height}`"
+              role="img"
+              aria-label="赛季排名走势"
+            >
+              <path :d="spark.area" class="spark-area" />
+              <path :d="spark.line" class="spark-line" />
+              <circle :cx="spark.last.cx" :cy="spark.last.cy" r="3" class="spark-dot" />
+            </svg>
+            <p class="note">近 {{ spark.rounds }} 轮 · 当前第 {{ row.rank }} 名 · 最佳第 {{ spark.best }} 名</p>
+          </section>
+
           <section class="card stat-card">
             <h2>赛季数据</h2>
             <div class="stat-grid">
@@ -297,6 +405,18 @@ watch(() => route.params.name, () => void init());
                 <span>平均置信度</span>
               </div>
             </div>
+          </section>
+
+          <section v-if="recent.length" class="card stat-card">
+            <h2>近期战绩</h2>
+            <ul class="recent">
+              <li v-for="match in recent" :key="match.id">
+                <span class="recent-date numeric">{{ formatKickoff(match.kickoff).slice(0, 5) }}</span>
+                <span class="recent-opp">{{ opponentOf(match).name }}</span>
+                <span class="recent-score numeric">{{ matchScore(match) }}</span>
+                <span class="recent-result" :class="resultClass(match)">{{ resultOf(match) }}</span>
+              </li>
+            </ul>
           </section>
         </aside>
       </div>
@@ -586,6 +706,104 @@ watch(() => route.params.name, () => void init());
 }
 
 .tag.miss {
+  background: var(--surface-2);
+  color: var(--text-dim);
+}
+
+.spark-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.spark-head h2 {
+  margin: 0;
+}
+
+.spark-link {
+  flex: none;
+  color: var(--brand);
+  font-size: 11px;
+}
+
+.spark {
+  width: 100%;
+  height: 76px;
+  margin-top: 6px;
+}
+
+.spark-area {
+  fill: rgba(199, 249, 75, 0.1);
+}
+
+.spark-line {
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.spark-dot {
+  fill: var(--brand);
+}
+
+.recent {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recent li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.recent-date {
+  flex: none;
+  width: 40px;
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+.recent-opp {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.recent-score {
+  font-weight: 700;
+}
+
+.recent-result {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.recent-result.w {
+  background: rgba(53, 224, 140, 0.14);
+  color: var(--home);
+}
+
+.recent-result.d {
+  background: rgba(244, 183, 64, 0.14);
+  color: var(--draw);
+}
+
+.recent-result.l {
   background: var(--surface-2);
   color: var(--text-dim);
 }

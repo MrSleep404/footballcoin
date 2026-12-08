@@ -45,8 +45,9 @@ const data = ref<StandingsFile | null>(null);
 const loading = ref(true);
 const error = ref("");
 const active = ref<TabCode>(queryCode() ?? "PL");
+const requestedView = String(route.query.view ?? "");
 const view = ref<"table" | "bracket" | "sim" | "scorers" | "trend">(
-  route.query.view === "knockout" ? "bracket" : "table",
+  requestedView === "knockout" ? "bracket" : requestedView === "trend" ? "trend" : "table",
 );
 const fixtures = ref<FixtureMatch[]>([]);
 const fixturesLoading = ref(false);
@@ -195,8 +196,12 @@ function setView(next: "table" | "bracket" | "sim" | "scorers" | "trend") {
   if (next === "trend") void ensureHistory();
 }
 
-onMounted(() => {
-  void init();
+onMounted(async () => {
+  await init();
+  // 直接带 view 参数进入时，补齐对应视图的数据
+  if (view.value === "trend") void ensureHistory();
+  if (view.value === "sim") void ensureFixtures();
+  if (view.value === "scorers" && SHOW_SCORERS) void ensureScorers();
 });
 </script>
 
