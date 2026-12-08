@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:04:27+08:00",
+  "updatedAt": "2026-12-08T23:09:42+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -2732,7 +2732,7 @@
         },
         {
           "rank": 33,
-          "name": "Sabah FK",
+          "name": "萨巴巴库",
           "tla": "SAB",
           "crest": "https://crests.football-data.org/10233.png",
           "played": 5,
