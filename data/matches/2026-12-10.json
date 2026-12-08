@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-10",
-  "generatedAt": "2026-12-08T23:05:16+08:00",
+  "generatedAt": "2026-12-08T23:11:39+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -57,9 +57,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 31,
-          "draw": 28,
-          "away": 41
+          "home": 25,
+          "draw": 29,
+          "away": 46
         },
         "score": {
           "home": 1,
@@ -68,19 +68,19 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "科莫本赛事场均进4球、失1.2球，近5场4胜1负，包括客场9-1大胜朗斯，进攻火",
-          "贝蒂斯本赛事场均进2球、失1.2球，主场2场场均进2球失1球，防守稳健但进攻输出",
-          "贝蒂斯核心中场G. Lo Celso因膝伤缺阵，主胜概率下调3pp，平局与客胜各",
-          "科莫无官方伤停记录，阵容完整；贝蒂斯3.1天后有联赛，科莫仅3.1天后联赛，赛程"
+          "科莫本赛事5场进20球，场均4球，客场2场场均5.5球，进攻火力明显占优。",
+          "贝蒂斯本赛事场均进2失1.2，近5场4胜1负，主场2场进2失1，状态不差但火力逊",
+          "贝蒂斯贝莱林、洛塞尔索两名主力伤缺，影响边路与组织，主胜概率下调5pp，平局与客",
+          "科莫无伤停，跨赛事近5场3胜2负，赛程密度低于贝蒂斯，体能略占优。"
         ],
         "factors": [
-          "科莫场均4球火力",
-          "贝蒂斯主场防守稳",
-          "洛塞尔索伤缺",
-          "科莫阵容完整",
-          "市场略倾向客胜"
+          "科莫场均4球火力强",
+          "贝蒂斯两主力伤缺",
+          "科莫客场场均5.5球",
+          "贝蒂斯赛程更密",
+          "市场略偏科莫"
         ],
-        "risk": "双方无历史交手记录，且科莫客场样本仅2场，参考有限"
+        "risk": "无历史交锋记录；科莫本赛事客场仅2场，样本偏少"
       },
       "degraded": false,
       "result": null,
@@ -91,7 +91,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 37,
           "draw": 25,
@@ -101,6 +101,11 @@
       "injuries": {
         "date": "2026-12-09",
         "home": [
+          {
+            "player": "H. Bellerin",
+            "type": "Missing Fixture",
+            "reason": "Groin Injury"
+          },
           {
             "player": "G. Lo Celso",
             "type": "Missing Fixture",
@@ -172,9 +177,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 9,
-          "draw": 24,
-          "away": 67
+          "home": 11,
+          "draw": 25,
+          "away": 64
         },
         "score": {
           "home": 0,
@@ -183,30 +188,30 @@
         "confidence": 72,
         "pick": "away",
         "reasons": [
-          "布拉迪斯拉发本赛事5场全败，场均进0.2失3.8，主场2场0进球失5球，攻防全面",
-          "矿工本赛事场均进0.8失1，近5场1胜1平3负，防守韧性明显强于主队。",
-          "布拉迪斯拉发4人伤停含Kianga等3名 roster 外球员及Mustafic",
-          "市场客胜58%，但矿工防守稳固且主队进攻乏力，客胜概率高于市场，基于进失球与伤停"
+          "布拉迪斯拉发本赛事5场全败，场均进0.2失3.8，近5场比分0-2、0-4、0-",
+          "矿工本赛事场均进0.8失1，防守比主队少失2.8球，客场2场场均仅失1球，客战韧",
+          "布拉迪斯拉发5人伤停，Kianga、Kukharevych等4人缺阵，主胜概率因",
+          "市场客胜58%，但矿工进攻效率有限且主队主场2场0进球，故客胜64%略高于市场，"
         ],
         "factors": [
-          "主队5场全败",
+          "主队欧冠5场全败",
           "主队场均失3.8球",
-          "矿工防守稳健",
-          "主队4人伤停",
-          "矿工实力占优"
+          "矿工场均仅失1球",
+          "主队5人伤停",
+          "矿工防守更稳"
         ],
-        "risk": "无历史交锋记录；调整幅度有限"
+        "risk": "无历史交锋记录，且主队跨赛事无有效样本，状态判断仅依赖本赛事5场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 1.9,
+        "temp": 2.0,
         "precip": 90,
         "wind": 10.7
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 19,
           "draw": 23,
@@ -235,6 +240,11 @@
             "player": "A. Mustafic",
             "type": "Missing Fixture",
             "reason": "Knee Injury"
+          },
+          {
+            "player": "K. Wimmer",
+            "type": "Questionable",
+            "reason": "Injury"
           }
         ],
         "away": [
@@ -272,6 +282,11 @@
             "player": "D. Tvardovskyi",
             "type": "Missing Fixture",
             "reason": "Off the Roster"
+          },
+          {
+            "player": "G. Mendoza",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
           }
         ]
       },
@@ -473,40 +488,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 40,
-          "draw": 27,
-          "away": 33
+          "home": 34,
+          "draw": 29,
+          "away": 37
         },
         "score": {
-          "home": 2,
-          "away": 1
+          "home": 1,
+          "away": 2
         },
-        "confidence": 72,
-        "pick": "home",
+        "confidence": 62,
+        "pick": "away",
         "reasons": [
-          "阿森纳欧冠主场2场场均进2失0.5，近5场3胜2平不败，主场防守稳固。",
-          "皇马欧冠5战全胜但客场场均失2.5球，近5场共失8球，防守漏洞明显。",
-          "阿森纳Saka和Zubimendi缺阵，影响进攻组织，主胜概率下调5pp。",
-          "皇马Rodrygo等4人伤停，进攻深度受损，客胜概率上调3pp。"
+          "皇马欧冠5战全胜、场均进3.6球，进攻火力明显占优，近5场比分全胜且共入18球。",
+          "阿森纳欧冠主场2场场均仅失0.5球，防守稳固，近2次交手主客双杀皇马且零封一次。",
+          "阿森纳萨卡、苏比门迪缺阵，进攻组织受损，主胜概率下调4pp、平局与客胜各上调2p",
+          "皇马防线5人伤缺（含吕迪格、科纳特），防守隐患大，但整体实力与状态仍略占上风。"
         ],
         "factors": [
-          "主场防守稳固",
-          "皇马客场失球多",
-          "交手两连胜",
-          "双方均有伤停"
+          "皇马欧冠5战全胜",
+          "皇马场均进3.6球",
+          "阿森纳主场场均失0.5球",
+          "阿森纳近2次交手全胜",
+          "阿森纳两主力伤缺"
         ],
-        "risk": "无市场赔率；调整幅度基于人数与类型估算"
+        "risk": "无历史同主客交手数据，样本有限；调整幅度受限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 12.0,
-        "precip": 5,
+        "precip": 7,
         "wind": 15.8
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 44,
           "draw": 24,
@@ -570,6 +586,11 @@
             "player": "Rodrygo",
             "type": "Missing Fixture",
             "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "A. Rudiger",
+            "type": "Questionable",
+            "reason": "Injury"
           }
         ]
       },
@@ -639,9 +660,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 29,
+          "home": 28,
           "draw": 29,
-          "away": 42
+          "away": 43
         },
         "score": {
           "home": 1,
@@ -650,29 +671,29 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "多特本赛事主场场均进2.5失1.5，但近5场仅2胜且客场0-1负博多格林特，状态",
-          "国米本赛事场均进2.0失1.2，近5场3胜2负，客场曾3-0胜费耶诺德，进攻效率",
-          "多特5人伤停，含E. Can、S. Inacio等中场主力，受影响一侧下调5pp",
-          "市场主胜38%平25%客37%，与预测客胜42%相差5pp，未超8pp，调整基于"
+          "国米欧冠5场进10失6，场均进2球，客场2场全胜且场均进2球，进攻稳定性优于多特",
+          "多特本赛事主场2场场均进2.5失1.5，但近5场仅2胜1平2负，主场对贝蒂斯、比",
+          "多特5人伤停：Anton、Can、Inacio、Karetsas、Konstan",
+          "交手记录多特0胜0平1负，最近0-2负于国米，心理与对位均处下风。"
         ],
         "factors": [
-          "国米场均进球更高",
+          "国米欧冠场均进2球",
           "多特5人伤停",
-          "多特主场失球多",
-          "国米欧冠状态佳"
+          "多特主场失1.5球",
+          "交手多特0-2告负"
         ],
-        "risk": "无历史交手细节与市场赔率以外的盘口数据，样本有限"
+        "risk": "无市场赔率参照；调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.6,
+        "temp": 8.0,
         "precip": 41,
-        "wind": 14.8
+        "wind": 18.4
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 38,
           "draw": 25,
@@ -680,6 +701,13 @@
         }
       },
       "news": [
+        {
+          "title": "Kovac: ‘Inter one of the best teams in Europe, Esposito a top-level striker’",
+          "summary": "Borussia Dortmund head coach Niko Kova says that he is preparing to face ‘one of...",
+          "link": "https://football-italia.net/kovac-inter-one-of-the-best-teams-in-europe/",
+          "published": "2026-12-08",
+          "source": "Football Italia"
+        },
         {
           "title": "Eintracht Frankfurt raise asking price for Younes Ebnoutalib €45m amid Borussia Dortmund interest",
           "summary": "Eintracht Frankfurt have reportedly raised their asking price for Younes Ebnoutalib to at least €45m as Borussia Dortmund monitor the in-form Germany international ahead of a possible summer move.",
@@ -693,18 +721,16 @@
           "link": "https://www.getfootballnewsgermany.com/2026/borussia-dortmunds-luca-reggiani-to-be-sidelined-for-up-to-three-months-with-injury/",
           "published": "2026-12-07",
           "source": "Get German Football News"
-        },
-        {
-          "title": "FEATURE | Five things we learnt from Bundesliga Matchday 12",
-          "summary": "The Bundesliga returned with matchday 12 after a hectic DFB Pokal round in midweek, which saw Borussia Dortmund and Bayer Leverkusen knocked out in high-scoring affairs. Get German Football News…",
-          "link": "https://www.getfootballnewsgermany.com/2026/5-things-bundesliga-md-12/",
-          "published": "2026-12-07",
-          "source": "Get German Football News"
         }
       ],
       "injuries": {
         "date": "2026-12-09",
         "home": [
+          {
+            "player": "W. Anton",
+            "type": "Missing Fixture",
+            "reason": "Illness"
+          },
           {
             "player": "E. Can",
             "type": "Missing Fixture",
@@ -739,16 +765,6 @@
             "player": "D. Svensson",
             "type": "Missing Fixture",
             "reason": "Hip Injury"
-          },
-          {
-            "player": "W. Anton",
-            "type": "Questionable",
-            "reason": "Illness"
-          },
-          {
-            "player": "J. Ryerson",
-            "type": "Questionable",
-            "reason": "Illness"
           }
         ],
         "away": []
@@ -819,9 +835,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 29,
-          "draw": 25,
-          "away": 46
+          "home": 25,
+          "draw": 27,
+          "away": 48
         },
         "score": {
           "home": 1,
@@ -831,28 +847,29 @@
         "pick": "away",
         "reasons": [
           "埃因霍温本赛事场均失1.8球，近5场1胜1平3负，防守漏洞明显。",
-          "马竞欧冠场均进1.2失1，近5场2胜1平2负，整体表现更稳定。",
-          "马竞缺阵Lookman、Sorloth、Simeone三名攻击手，客胜概率下调2",
-          "马竞3天前刚踢联赛且3.7天后有联赛，赛程密集可能影响体能。"
+          "马竞本赛事场均进1.2失1.0，近5场3胜1平1负，整体表现更稳。",
+          "马竞伤停三人：卢克曼、索尔洛特、罗梅罗，进攻端减损，客胜调低2pp、平局调高2p",
+          "市场客胜49%，与最终概率48%接近，主胜25%低于市场3pp，基于主队防守差。"
         ],
         "factors": [
-          "埃因霍温防守差",
-          "马竞欧冠更稳",
-          "马竞三攻击手伤停",
+          "埃因霍温场均失1.8球",
+          "马竞场均仅失1球",
+          "马竞三攻击手伤缺",
+          "埃因霍温近5场仅1胜",
           "马竞赛程密集"
         ],
-        "risk": "无历史交手完整数据，跨赛事样本参考有限"
+        "risk": "埃因霍温无伤停名单；交手仅1场样本不足"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.8,
+        "temp": 7.3,
         "precip": 0,
-        "wind": 10.8
+        "wind": 10.4
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 28,
           "draw": 23,
@@ -869,14 +886,14 @@
             "reason": "Knee Injury"
           },
           {
+            "player": "C. Romero",
+            "type": "Missing Fixture",
+            "reason": "Personal Reasons"
+          },
+          {
             "player": "A. Sorloth",
             "type": "Missing Fixture",
             "reason": "Calf Injury"
-          },
-          {
-            "player": "G. Simeone",
-            "type": "Questionable",
-            "reason": "Injury"
           }
         ]
       },
@@ -943,36 +960,36 @@
           "away": 18
         },
         "score": {
-          "home": 2,
+          "home": 3,
           "away": 1
         },
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "利物浦本赛事场均进3.4球，近5场4胜1负，进攻火力明显强于波尔图场均1.4球。",
-          "利物浦5人伤停但多为轮换，影响有限，主胜概率仅下调3pp；波尔图斯莫林等4人缺阵",
-          "波尔图近5场2胜3负且两连败，客场场均失1.5球，面对利物浦主场场均进3球难保球",
-          "利物浦2.8天后有联赛，可能轮换，但市场主胜64%与模型59%接近，平局概率上调"
+          "利物浦本赛事场均进3.4失2，主场2场场均进3失2，进攻火力远超波尔图场均1.4",
+          "波尔图近5场2胜3负，近3场连败且两场被零封，客场2场场均失1.5球防守不稳。",
+          "利物浦5人伤停但多为轮换，调整主胜-3pp；波尔图5人伤停含S. Gimenez",
+          "利物浦2.8天后有联赛，可能轮换；波尔图4天内无其他赛事，体能占优，故主胜概率略"
         ],
         "factors": [
-          "利物浦场均进3.4球",
-          "波尔图近5场2胜3负",
-          "利物浦5人伤停多为轮换",
-          "波尔图斯莫林缺阵防线受损",
-          "利物浦赛程密集或轮换"
+          "利物浦进攻火力强",
+          "波尔图近3场连败",
+          "波尔图防守不稳",
+          "利物浦赛程密集",
+          "伤停调整偏向客队"
         ],
-        "risk": "无历史交锋记录；波尔图跨赛事无数据，样本有限"
+        "risk": "无历史交锋记录，波尔图跨赛事数据缺失，有效样本有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 10.5,
-        "precip": 26,
+        "precip": 33,
         "wind": 17.3
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 64,
           "draw": 20,
@@ -995,10 +1012,10 @@
           "source": "ESPN"
         },
         {
-          "title": "Liverpool's Bezos deal: All the key questions answered",
-          "summary": "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway Sports Group [FSG] - Sky Sports News chief correspondent Kaveh S",
-          "link": "https://www.skysports.com/football/news/11095/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
-          "published": "2026-12-07",
+          "title": "Liverpool latest: Alisson reiterates desire to extend contract",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-08",
           "source": "Sky Sports"
         }
       ],
@@ -1071,6 +1088,11 @@
             "player": "V. Sousa",
             "type": "Missing Fixture",
             "reason": "Leg Injury"
+          },
+          {
+            "player": "S. Gimenez",
+            "type": "Questionable",
+            "reason": "Ankle Injury"
           }
         ]
       },
@@ -1132,41 +1154,40 @@
       },
       "prediction": {
         "prob": {
-          "home": 41,
-          "draw": 26,
-          "away": 33
+          "home": 38,
+          "draw": 28,
+          "away": 34
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 52,
         "pick": "home",
         "reasons": [
-          "朗斯本赛事场均失3.8球，主场2场场均失5.5球，防守漏洞明显但客队同样客场场均",
-          "博多格林特Evjen、Mikkelsen、Kitolano三名中场伤停，中场控制",
-          "朗斯近5场1胜4负状态低迷，但博多格林特客场曾0-5负拜仁、3-4负那不勒斯，客",
-          "市场主胜42%与最终prob41%接近，平局26%略高于市场24%，基于双方防守"
+          "朗斯本赛事场均失3.8球，主场2场场均失5.5球，防守极差但主场进攻仍有0.5球",
+          "博多格林特客场2场场均失4.5球，且近5场客场对那不勒斯、拜仁共失9球，客战防守",
+          "博多格林特Evjen、Mikkelsen、Kitolano三名球员伤缺，受影响一",
+          "朗斯3天后有联赛任务，博多格林特赛程宽松，体能因素略利客队，但未改变主场微弱优势"
         ],
         "factors": [
-          "朗斯主场场均失5.5球",
-          "博多格林特客场场均失4.",
-          "博多格林特3名中场伤停",
-          "朗斯赛程密度更高",
-          "市场主胜42%参照"
+          "朗斯主场防守崩盘",
+          "博多格林特客场失球多",
+          "客队三人伤缺",
+          "朗斯赛程更密"
         ],
-        "risk": "无历史交手记录，博多格林特跨赛事样本缺失，朗斯欧冠样本仅5场"
+        "risk": "无历史交锋记录，且博多格林特跨赛事样本缺失，有效样本不足"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.4,
-        "precip": 22,
-        "wind": 15.1
+        "temp": 10.0,
+        "precip": 32,
+        "wind": 12.2
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 42,
           "draw": 24,
@@ -1252,9 +1273,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 35,
-          "draw": 28,
-          "away": 37
+          "home": 32,
+          "draw": 30,
+          "away": 38
         },
         "score": {
           "home": 2,
@@ -1263,25 +1284,24 @@
         "confidence": 55,
         "pick": "away",
         "reasons": [
-          "LASK本赛事主场2场场均进3.5失3，进攻火力强但防守漏洞明显，主场优势被防守",
-          "费内巴切本赛事客场2场场均仅进0.5失3，客场攻防两端表现糟糕，但近5场2胜2平",
-          "LASK四名球员伤停（Andrade、Cheikne、Harakate、Smak",
-          "市场主胜33%低于基线40%，但LASK主场进攻数据支撑其不败概率，最终概率向市"
+          "LASK本赛事主场2场场均进3.5失3，进攻强但防守差；费内巴切客场2场场均进0",
+          "LASK近5场2胜3负，费内巴切近5场2胜2平1负，状态略优但客场曾0-6惨败维",
+          "LASK五名伤停（Andrade、Cheikne、Harakate、Smakaj",
+          "市场主胜33%平26%客胜41%，与预测偏差在8pp内，但费内巴切客场数据差，故"
         ],
         "factors": [
-          "LASK主场场均进3.5",
-          "费内巴切客场场均失3",
-          "LASK四名伤停",
-          "费内巴切近5场仅1负",
-          "市场客胜41%略高"
+          "主场进攻强",
+          "客队客场疲软",
+          "主队伤停多",
+          "市场略倾向客胜"
         ],
-        "risk": "无历史交手记录与天气数据，有效样本仅5场"
+        "risk": "无历史交锋记录，天气未提供，有效样本仅5场"
       },
       "degraded": false,
       "result": null,
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 33,
           "draw": 26,
@@ -1310,6 +1330,11 @@
             "player": "A. Smakaj",
             "type": "Missing Fixture",
             "reason": "Off the Roster"
+          },
+          {
+            "player": "L. Jungwirth",
+            "type": "Questionable",
+            "reason": "Rib Injury"
           }
         ],
         "away": []
@@ -1372,29 +1397,29 @@
       },
       "prediction": {
         "prob": {
-          "home": 43,
-          "draw": 28,
-          "away": 29
+          "home": 45,
+          "draw": 27,
+          "away": 28
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "斯图加特本赛事主场2场场均进2球失1球，里尔客场2场场均进0球失1.5球，主队主",
-          "斯图加特近5场2胜1平2负，里尔近5场1胜1平3负，且里尔本赛事场均失2.2球防",
-          "斯图加特5人伤停（Chabot、Jeltsch、Mittelstadt等），影响",
-          "市场主胜50%高于预测43%，但斯图加特主场进失球与里尔客场0进球等非市场事实支"
+          "斯图加特本赛事主场场均进2失1，里尔客场场均进0失1.5，主队主场攻防明显占优。",
+          "里尔本赛事场均失2.2球，近5场2胜3负且客场0-3负阿森纳、0-0平博多格林特",
+          "斯图加特5人伤停，Chabot等缺阵使主胜概率下调3pp，但多为替补或非核心。",
+          "市场主胜50%，模型45%略低，但基于里尔客场零进球与斯图加特主场效率，仍倾向主"
         ],
         "factors": [
-          "主场场均进2球",
+          "主场进2失1",
           "里尔客场0进球",
-          "里尔场均失2.2球",
+          "里尔场均失2.2",
           "斯图加特5人伤停"
         ],
-        "risk": "无历史交锋记录，样本仅5场"
+        "risk": "无历史交锋记录；调整幅度有限"
       },
       "degraded": false,
       "result": null,
@@ -1405,7 +1430,7 @@
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-08T13:39:16Z",
+        "capturedAt": "2026-12-08T15:09:46Z",
         "prob": {
           "home": 50,
           "draw": 24,
@@ -1477,6 +1502,11 @@
             "player": "D. Zagadou",
             "type": "Missing Fixture",
             "reason": "Off the Roster"
+          },
+          {
+            "player": "R. Hendriks",
+            "type": "Questionable",
+            "reason": "Foot Injury"
           }
         ],
         "away": []
