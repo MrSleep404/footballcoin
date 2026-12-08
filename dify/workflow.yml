@@ -170,10 +170,10 @@ workflow:
         isInLoop: false
         sourceType: http-request
         targetType: code
-      id: http_h2h_cache-source-code_normalize-target
+      id: http_h2h_cache-source-code_prev_merge-target
       source: http_h2h_cache
       sourceHandle: source
-      target: code_normalize
+      target: code_prev_merge
       targetHandle: target
       type: custom
       zIndex: 0
@@ -216,8 +216,89 @@ workflow:
         isInLoop: false
         sourceType: iteration
         targetType: code
-      id: iter_leagues-source-code_normalize-target
+      id: iter_leagues-source-code_prev_plan-target
       source: iter_leagues
+      sourceHandle: source
+      target: code_prev_plan
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: iteration
+      id: code_prev_plan-source-iter_prev-target
+      source: code_prev_plan
+      sourceHandle: source
+      target: iter_prev
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: true
+        iteration_id: iter_prev
+        sourceType: iteration-start
+        targetType: code
+      id: iter_prev_start-source-code_prev_item-target
+      source: iter_prev_start
+      sourceHandle: source
+      target: code_prev_item
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_prev
+        sourceType: code
+        targetType: code
+      id: code_prev_item-source-wait_prev-target
+      source: code_prev_item
+      sourceHandle: source
+      target: wait_prev
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_prev
+        sourceType: code
+        targetType: http-request
+      id: wait_prev-source-http_prev_matches-target
+      source: wait_prev
+      sourceHandle: source
+      target: http_prev_matches
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInIteration: true
+        iteration_id: iter_prev
+        sourceType: http-request
+        targetType: code
+      id: http_prev_matches-source-code_prev_pack-target
+      source: http_prev_matches
+      sourceHandle: source
+      target: code_prev_pack
+      targetHandle: target
+      type: custom
+      zIndex: 1002
+    - data:
+        isInLoop: false
+        sourceType: iteration
+        targetType: code
+      id: iter_prev-source-code_prev_merge-target
+      source: iter_prev
+      sourceHandle: source
+      target: code_prev_merge
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: code_prev_merge-source-code_normalize-target
+      source: code_prev_merge
       sourceHandle: source
       target: code_normalize
       targetHandle: target
@@ -2160,6 +2241,8 @@ workflow:
               return {
                   "result": codes if value != "results" else [],
                   "season": season,
+                  # 上一赛季起始年，用于补全历史交锋
+                  "prevSeason": season - 1,
                   "bracket": bracket,
               }
         code_language: python3
@@ -2169,6 +2252,9 @@ workflow:
             children: null
             type: array[string]
           season:
+            children: null
+            type: number
+          prevSeason:
             children: null
             type: number
           bracket:
@@ -2636,6 +2722,457 @@ workflow:
       width: 244
       zIndex: 1002
     - data:
+        code: |
+          import json
+
+
+          def _parse(raw):
+              if isinstance(raw, str):
+                  try:
+                      return json.loads(raw)
+                  except ValueError:
+                      return {}
+              return raw if isinstance(raw, dict) else {}
+
+
+          def main(league_results: list, fallback) -> dict:
+              # 根据当前赛季起始年推算上一赛季，最多补 6 个联赛
+              items = []
+              for item in league_results or []:
+                  if not isinstance(item, dict):
+                      continue
+                  code = item.get("code")
+                  if not code:
+                      continue
+                  try:
+                      season = int(fallback)
+                  except (TypeError, ValueError):
+                      season = 0
+                  fixtures = _parse(item.get("fixtures"))
+                  start = str((fixtures.get("season") or {}).get("startDate") or "")[:4]
+                  try:
+                      season = int(start) - 1
+                  except (TypeError, ValueError):
+                      pass
+                  if season:
+                      items.append(f"{code}:{season}")
+              return {"items": items[:6], "count": len(items[:6])}
+        code_language: python3
+        desc: ''
+        outputs:
+          items:
+            children: null
+            type: array[string]
+          count:
+            children: null
+            type: number
+        selected: false
+        title: 上赛季计划
+        type: code
+        variables:
+        - value_selector:
+          - iter_leagues
+          - output
+          variable: league_results
+        - value_selector:
+          - code_leagues
+          - prevSeason
+          variable: fallback
+      height: 90
+      id: code_prev_plan
+      position:
+        x: 2460
+        y: 620
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        error_handle_mode: continue-on-error
+        height: 201
+        is_parallel: false
+        iterator_input_type: array[string]
+        iterator_selector:
+        - code_prev_plan
+        - items
+        output_selector:
+        - code_prev_pack
+        - result
+        output_type: array[object]
+        parallel_nums: 1
+        selected: false
+        start_node_id: iter_prev_start
+        title: 上赛季迭代
+        type: iteration
+        width: 996
+      height: 201
+      id: iter_prev
+      position:
+        x: 2760
+        y: 620
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 996
+      zIndex: 1
+    - data:
+        desc: ''
+        isInIteration: true
+        selected: false
+        title: ''
+        type: iteration-start
+      draggable: false
+      height: 48
+      id: iter_prev_start
+      parentId: iter_prev
+      position:
+        x: 24
+        y: 68
+      selectable: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom-iteration-start
+      width: 44
+      zIndex: 1002
+    - data:
+        code: |
+          def main(item: str) -> dict:
+              # 迭代项格式：联赛代码:赛季起始年
+              code, _, season = str(item or "").partition(":")
+              try:
+                  year = int(season)
+              except (TypeError, ValueError):
+                  year = 0
+              return {"code": code, "season": year}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_prev
+        outputs:
+          code:
+            children: null
+            type: string
+          season:
+            children: null
+            type: number
+        selected: false
+        title: 拆分上赛季计划
+        type: code
+        variables:
+        - value_selector:
+          - iter_prev
+          - item
+          variable: item
+      height: 90
+      id: code_prev_item
+      parentId: iter_prev
+      position:
+        x: 128
+        y: 210
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import time
+
+
+          def main(pace: str) -> dict:
+              # football-data 免费版每分钟 10 次，逐个请求前停顿，避免 429
+              try:
+                  seconds = float(pace or 7)
+              except (TypeError, ValueError):
+                  seconds = 7.0
+              seconds = max(0.0, min(seconds, 9.0))
+              time.sleep(seconds)
+              return {"slept": seconds}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_prev
+        outputs:
+          slept:
+            children: null
+            type: number
+        selected: false
+        title: 等待配额（上赛季）
+        type: code
+        variables:
+        - value_selector:
+          - env
+          - FD_PACE_SECONDS
+          variable: pace
+      height: 90
+      id: wait_prev
+      parentId: iter_prev
+      position:
+        x: 128
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data: []
+          type: none
+        desc: ''
+        headers: |-
+          X-Auth-Token: {{#env.FD_TOKEN#}}
+          Accept: application/json
+        isInIteration: true
+        iteration_id: iter_prev
+        method: get
+        params: ''
+        selected: false
+        timeout:
+          connect: 10
+          read: 30
+          write: 30
+        title: 拉上赛季赛果
+        type: http-request
+        url: 'https://api.football-data.org/v4/competitions/{{#code_prev_item.code#}}/matches?season={{#code_prev_item.season#}}'
+        variables: []
+      height: 113
+      id: http_prev_matches
+      parentId: iter_prev
+      position:
+        x: 432
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import json
+
+
+          def _as_dict(payload):
+              if isinstance(payload, dict):
+                  return payload
+              if isinstance(payload, str):
+                  try:
+                      parsed = json.loads(payload)
+                      return parsed if isinstance(parsed, dict) else {}
+                  except ValueError:
+                      return {}
+              return {}
+
+
+          def main(code: str, body) -> dict:
+              # 上一赛季只保留交锋统计需要的字段，避免迭代输出超长
+              data = _as_dict(body)
+              games = []
+              for match in data.get("matches") or []:
+                  if match.get("status") != "FINISHED":
+                      continue
+                  home = match.get("homeTeam") or {}
+                  away = match.get("awayTeam") or {}
+                  full = (match.get("score") or {}).get("fullTime") or {}
+                  if not home.get("id") or not away.get("id"):
+                      continue
+                  hg, ag = full.get("home"), full.get("away")
+                  if hg is None or ag is None:
+                      continue
+                  games.append([
+                      str(match.get("utcDate") or "")[:10],
+                      home.get("id"),
+                      away.get("id"),
+                      home.get("shortName") or home.get("name") or "",
+                      away.get("shortName") or away.get("name") or "",
+                      f"{hg}-{ag}",
+                  ])
+              return {"result": {"code": code, "games": games}, "count": len(games)}
+        code_language: python3
+        desc: ''
+        isInIteration: true
+        iteration_id: iter_prev
+        outputs:
+          result:
+            children: null
+            type: object
+          count:
+            children: null
+            type: number
+        selected: false
+        title: 整理上赛季赛果
+        type: code
+        variables:
+        - value_selector:
+          - code_prev_item
+          - code
+          variable: code
+        - value_selector:
+          - http_prev_matches
+          - body
+          variable: body
+      height: 90
+      id: code_prev_pack
+      parentId: iter_prev
+      position:
+        x: 736
+        y: 68
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+      zIndex: 1002
+    - data:
+        code: |
+          import base64
+          import gzip
+          import json
+
+
+          def _as_dict(payload):
+              if isinstance(payload, dict):
+                  return payload
+              if isinstance(payload, str):
+                  try:
+                      parsed = json.loads(payload)
+                      return parsed if isinstance(parsed, dict) else {}
+                  except ValueError:
+                      return {}
+              return {}
+
+
+          def _decode(body):
+              text = body.get("content") or ""
+              if not text:
+                  return {}
+              try:
+                  raw = base64.b64decode(str(text))
+                  if raw[:2] == b"\x1f\x8b":
+                      raw = gzip.decompress(raw)
+                  return json.loads(raw.decode("utf-8"))
+              except (TypeError, ValueError, OSError):
+                  return {}
+
+
+          def main(items: list, cache) -> dict:
+              body = _as_dict(cache)
+              sha = str(body.get("sha") or "")
+              data = _decode(body)
+              leagues = data.get("leagues") or {}
+              # 确保缓存缺失时也能把合并结果写回
+              data["leagues"] = leagues
+              additions = {}
+              updated = 0
+              for entry in items or []:
+                  item = entry if isinstance(entry, dict) else {}
+                  code = item.get("code")
+                  if not code:
+                      continue
+                  target = leagues.setdefault(code, {})
+                  league_add = additions.setdefault(code, {})
+                  for row in item.get("games") or []:
+                      if not isinstance(row, list) or len(row) < 6:
+                          continue
+                      date, home_id, away_id, home_name, away_name, score = row[:6]
+                      if home_id is None or away_id is None:
+                          continue
+                      low, high = sorted([home_id, away_id])
+                      pair_key = f"{low}-{high}"
+                      game = {
+                          "date": str(date or "")[:10],
+                          "home": home_name or "",
+                          "away": away_name or "",
+                          "score": str(score or ""),
+                          "lowIsHome": home_id == low,
+                      }
+                      pair = target.get(pair_key)
+                      if not isinstance(pair, dict):
+                          pair = {"played": 0, "homeWins": 0, "draws": 0, "awayWins": 0, "last": []}
+                      last = list(pair.get("last") or [])
+                      known = {(it.get("date"), it.get("score")) for it in last}
+                      if (game["date"], game["score"]) in known:
+                          target[pair_key] = pair
+                          continue
+                      try:
+                          hg, ag = [int(part) for part in game["score"].split("-")]
+                      except (TypeError, ValueError):
+                          target[pair_key] = pair
+                          continue
+                      league_add.setdefault(pair_key, []).append(game)
+                      # 统计口径以小编号球队为主视角
+                      low_goals, high_goals = (hg, ag) if game["lowIsHome"] else (ag, hg)
+                      pair["played"] = int(pair.get("played") or 0) + 1
+                      if low_goals == high_goals:
+                          pair["draws"] = int(pair.get("draws") or 0) + 1
+                      elif low_goals > high_goals:
+                          pair["homeWins"] = int(pair.get("homeWins") or 0) + 1
+                      else:
+                          pair["awayWins"] = int(pair.get("awayWins") or 0) + 1
+                      last.append({
+                          "date": game["date"],
+                          "home": game["home"],
+                          "away": game["away"],
+                          "score": game["score"],
+                      })
+                      pair["last"] = sorted(last, key=lambda it: it.get("date") or "", reverse=True)[:5]
+                      target[pair_key] = pair
+                      updated += 1
+              raw = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+              payload = base64.b64encode(gzip.compress(raw, 6, mtime=0)).decode("ascii")
+              return {
+                  "body": {"content": payload, "sha": sha},
+                  "additions": additions,
+                  "updated": updated,
+                  "changed": updated > 0,
+              }
+        code_language: python3
+        desc: ''
+        outputs:
+          body:
+            children: null
+            type: object
+          additions:
+            children: null
+            type: object
+          updated:
+            children: null
+            type: number
+          changed:
+            children: null
+            type: boolean
+        selected: false
+        title: 合并上赛季交锋
+        type: code
+        variables:
+        - value_selector:
+          - iter_prev
+          - output
+          variable: items
+        - value_selector:
+          - http_h2h_cache
+          - body
+          variable: cache
+      height: 90
+      id: code_prev_merge
+      position:
+        x: 3060
+        y: 620
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
         authorization:
           config: null
           type: no-auth
@@ -2747,15 +3284,25 @@ workflow:
                   return None
 
 
-          def main(additions, cache, enabled) -> dict:
+          def main(additions, previous, cache, enabled) -> dict:
               body = _as_dict(cache)
               sha = str(body.get("sha") or "")
               if str(enabled or "").strip().lower() != "true" or not sha:
                   return {"changed": False, "contentBase64": "", "sha": sha, "updated": 0}
               data = _decode(body)
               leagues = data.get("leagues") or {}
+              data["leagues"] = leagues
               updated = 0
-              for code, pairs in (additions or {}).items():
+              # 本季新增与上赛季补全合并后统一写入
+              combined = {}
+              for source in (additions, previous):
+                  if not isinstance(source, dict):
+                      continue
+                  for code, pairs in source.items():
+                      target = combined.setdefault(code, {})
+                      for key, games in (pairs or {}).items():
+                          target.setdefault(key, []).extend(games or [])
+              for code, pairs in combined.items():
                   target = leagues.setdefault(code, {})
                   for key, games in (pairs or {}).items():
                       entry = target.get(key)
@@ -2829,6 +3376,10 @@ workflow:
           - code_normalize
           - h2hAdditions
           variable: additions
+        - value_selector:
+          - code_prev_merge
+          - additions
+          variable: previous
         - value_selector:
           - http_h2h_latest
           - body
@@ -3154,6 +3705,48 @@ workflow:
               }
 
 
+          def _merge_additions(cache, code, pairs):
+              # 把本轮新增交锋并入内存缓存，保证当天生成的比赛也能用上
+              target = cache.setdefault(code, {})
+              for key, games in (pairs or {}).items():
+                  entry = target.get(key)
+                  if not isinstance(entry, dict):
+                      entry = {"played": 0, "homeWins": 0, "draws": 0, "awayWins": 0, "last": []}
+                  last = list(entry.get("last") or [])
+                  known = {(item.get("date"), item.get("score")) for item in last}
+                  for game in games or []:
+                      try:
+                          home_goals, away_goals = [
+                              int(part) for part in str(game.get("score") or "").split("-")
+                          ]
+                      except (TypeError, ValueError):
+                          continue
+                      item = {
+                          "date": game.get("date"),
+                          "home": game.get("home"),
+                          "away": game.get("away"),
+                          "score": f"{home_goals}-{away_goals}",
+                      }
+                      if (item["date"], item["score"]) in known:
+                          continue
+                      # 统计口径与缓存一致：以小编号球队为主视角
+                      low_goals, high_goals = (
+                          (home_goals, away_goals) if game.get("lowIsHome") else (away_goals, home_goals)
+                      )
+                      entry["played"] = int(entry.get("played") or 0) + 1
+                      if low_goals == high_goals:
+                          entry["draws"] = int(entry.get("draws") or 0) + 1
+                      elif low_goals > high_goals:
+                          entry["homeWins"] = int(entry.get("homeWins") or 0) + 1
+                      else:
+                          entry["awayWins"] = int(entry.get("awayWins") or 0) + 1
+                      last.append(item)
+                      known.add((item["date"], item["score"]))
+                  if last:
+                      entry["last"] = sorted(last, key=lambda item: item.get("date") or "", reverse=True)[:5]
+                  target[key] = entry
+
+
           def _team_entry(team, row, form, league):
               return {
                   "id": team.get("id"),
@@ -3289,6 +3882,9 @@ workflow:
                   if league_add:
                       additions[code] = league_add
 
+              for code, pairs in additions.items():
+                  _merge_additions(cache, code, pairs)
+
               flat = []
               # 赛程按日期分组：Dify 代码节点单个数组输出不能超过 100 个元素，
               # 30 天 5 个联赛平铺会超限，这里顶层只保留日期（最多 31 个）
@@ -3418,7 +4014,7 @@ workflow:
           - RUN_MODE
           variable: mode
         - value_selector:
-          - http_h2h_cache
+          - code_prev_merge
           - body
           variable: h2h_cache
       height: 90
