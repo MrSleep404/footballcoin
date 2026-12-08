@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, ref, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import * as echarts from "echarts/core";
 import { LineChart } from "echarts/charts";
 import { DataZoomComponent, GridComponent, LegendComponent, TooltipComponent } from "echarts/components";
@@ -288,8 +288,28 @@ const option = computed<EChartsCoreOption>(() => {
 });
 
 const el = ref<HTMLDivElement | null>(null);
+const expanded = ref(false);
 let chart: ReturnType<typeof echarts.init> | null = null;
 let observer: ResizeObserver | null = null;
+
+/** 切换全屏放大；等布局生效后重算图表尺寸 */
+async function setExpanded(value: boolean) {
+  expanded.value = value;
+  await nextTick();
+  chart?.resize();
+}
+
+function onKeydown(event: KeyboardEvent) {
+  if (event.key === "Escape" && expanded.value) void setExpanded(false);
+}
+
+watch(expanded, (value) => {
+  document.body.style.overflow = value ? "hidden" : "";
+});
+
+onMounted(() => {
+  window.addEventListener("keydown", onKeydown);
+});
 
 function render() {
   if (!el.value) return;
@@ -310,6 +330,8 @@ watch(
 );
 
 onBeforeUnmount(() => {
+  window.removeEventListener("keydown", onKeydown);
+  document.body.style.overflow = "";
   observer?.disconnect();
   chart?.dispose();
   chart = null;
@@ -323,14 +345,23 @@ onBeforeUnmount(() => {
       排名走势需要至少 2 轮已完赛数据；工作流回填赛季走势后即可查看整季逐轮变化。
     </p>
 
-    <section v-else class="card chart-card">
-      <h2>排名走势</h2>
-      <p class="sub">
-        纵轴为联赛名次（越靠上名次越高），按轮次排序；个别联赛存在提前进行的场次（如西甲第 23 轮提前到 12 月），轮次可能跳号。
-      </p>
+    <section v-else class="card chart-card" :class="{ expanded }">
+      <div class="head">
+        <div>
+          <h2>排名走势</h2>
+          <p class="sub">
+            纵轴为联赛名次（越靠上名次越高），按轮次排序；个别联赛存在提前进行的场次（如西甲第 23 轮提前到 12 月），轮次可能跳号。
+          </p>
+        </div>
+        <button class="zoom-btn" type="button" @click="setExpanded(!expanded)">
+          {{ expanded ? "退出放大" : "放大" }}
+        </button>
+      </div>
       <div ref="el" class="chart" />
       <p class="hint">上方图例可切换球队显示，悬停线条会高亮该队；滚轮或双指缩放、拖动平移，悬停查看该轮全部球队的名次与积分。</p>
     </section>
+
+    <div v-if="expanded" class="backdrop" @click="setExpanded(false)" />
   </div>
 </template>
 
@@ -348,6 +379,60 @@ onBeforeUnmount(() => {
 
 .chart-card {
   padding: 16px 18px 12px;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.zoom-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.zoom-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.chart-card.expanded {
+  position: fixed;
+  inset: 12px;
+  z-index: 901;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  box-shadow: var(--shadow-md);
+}
+
+.chart-card.expanded .head,
+.chart-card.expanded .hint {
+  flex: none;
+}
+
+.chart-card.expanded .chart {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background: rgba(4, 8, 6, 0.72);
 }
 
 .chart-card h2 {
@@ -384,6 +469,10 @@ onBeforeUnmount(() => {
 
   .chart {
     height: 320px;
+  }
+
+  .zoom-btn {
+    display: none;
   }
 }
 </style>
