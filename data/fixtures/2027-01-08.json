@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-08",
+  "generatedAt": "2026-12-09T10:05:19+08:00",
+  "matchCount": 3,
+  "matches": [
+    {
+      "id": "SA-2027-01-08-SAS-UDI",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-07T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "萨索洛",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "乌迪内斯",
+        "crest": "https://crests.football-data.org/115.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-08-NAP-CAG",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-07T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "那不勒斯",
+        "crest": "https://crests.football-data.org/113.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "卡利亚里",
+        "crest": "https://crests.football-data.org/104.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-08-MUN-NEW",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-07T20:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "曼联",
+        "crest": "https://crests.football-data.org/66.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "纽卡斯尔联",
+        "crest": "https://crests.football-data.org/67.png",
+        "rank": 0
+      }
+    }
+  ]
+}
