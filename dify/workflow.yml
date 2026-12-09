@@ -1669,20 +1669,9 @@ workflow:
     - data:
         isInLoop: false
         sourceType: iteration
-        targetType: code
-      id: iter_leagues-source-code_season_build-target
-      source: iter_leagues
-      sourceHandle: source
-      target: code_season_build
-      targetHandle: target
-      type: custom
-      zIndex: 0
-    - data:
-        isInLoop: false
-        sourceType: code
         targetType: http-request
-      id: code_season_build-source-http_season_get-target
-      source: code_season_build
+      id: iter_leagues-source-http_season_get-target
+      source: iter_leagues
       sourceHandle: source
       target: http_season_get
       targetHandle: target
@@ -1692,10 +1681,10 @@ workflow:
         isInLoop: false
         sourceType: http-request
         targetType: code
-      id: http_season_get-source-code_season_pack-target
+      id: http_season_get-source-code_season_build-target
       source: http_season_get
       sourceHandle: source
-      target: code_season_pack
+      target: code_season_build
       targetHandle: target
       type: custom
       zIndex: 0
@@ -1703,8 +1692,8 @@ workflow:
         isInLoop: false
         sourceType: code
         targetType: if-else
-      id: code_season_pack-source-if_season_changed-target
-      source: code_season_pack
+      id: code_season_build-source-if_season_changed-target
+      source: code_season_build
       sourceHandle: source
       target: if_season_changed
       targetHandle: target
@@ -9846,6 +9835,7 @@ workflow:
     - data:
         code: |
           import base64
+          import gzip
           import hashlib
           import json
           from datetime import datetime, timedelta, timezone
@@ -9863,6 +9853,19 @@ workflow:
                   except ValueError:
                       return {}
               return {}
+
+
+          def _decode(body):
+              text = body.get("content") or ""
+              if not text:
+                  return {}
+              try:
+                  raw = base64.b64decode(str(text))
+                  if raw[:2] == b"\x1f\x8b":
+                      raw = gzip.decompress(raw)
+                  return json.loads(raw.decode("utf-8"))
+              except (TypeError, ValueError, OSError):
+                  return {}
 
 
           def _tla(team):
@@ -9885,9 +9888,14 @@ workflow:
               return ""
 
 
-          def main(leagues: list) -> dict:
-              # 迭代结果里已包含整季赛程，只落盘已结束的比赛，供前端统计主客场
-              matches = []
+          def main(leagues: list, cache, enabled) -> dict:
+              # 工作流按 COMPETITION_SET 分「国内 / 欧冠 / 全部」运行：
+              # 只替换本次拉取的联赛，其余联赛沿用已有文件，避免互相覆盖
+              body = _as_dict(cache)
+              sha = str(body.get("sha") or "")
+              existing = _decode(body)
+              current_rows = []
+              current_leagues = set()
               starts = []
               for item in leagues or []:
                   if not isinstance(item, dict):
@@ -9896,9 +9904,6 @@ workflow:
                   if not code:
                       continue
                   fixtures = _as_dict(item.get("fixtures"))
-                  start = str((fixtures.get("season") or {}).get("startDate") or "")[:10]
-                  if start:
-                      starts.append(start)
                   for match in fixtures.get("matches") or []:
                       if not isinstance(match, dict) or match.get("status") != "FINISHED":
                           continue
@@ -9912,7 +9917,12 @@ workflow:
                       score = _score(match.get("score"))
                       if not home or not away or not score:
                           continue
-                      matches.append({
+                      season_info = match.get("season") or {}
+                      start = str(season_info.get("startDate") or "")[:10]
+                      if start:
+                          starts.append(start)
+                      current_leagues.add(code)
+                      current_rows.append({
                           "id": f"{code}-{date}-{home}-{away}",
                           "date": date,
                           "league": code,
@@ -9921,27 +9931,47 @@ workflow:
                           "score": score,
                           "stage": "FINAL" if code == "CL" and match.get("stage") == "FINAL" else None,
                       })
-              matches.sort(key=lambda row: (row["date"], row["id"]))
+              merged = {}
+              for match in existing.get("matches") or []:
+                  if not isinstance(match, dict) or not match.get("id"):
+                      continue
+                  # 本次重新拉取的联赛整批以新结果为准，其余联赛保留旧数据
+                  if current_leagues and match.get("league") in current_leagues:
+                      continue
+                  merged[match["id"]] = match
+              for match in current_rows:
+                  merged[match["id"]] = match
+              matches = sorted(merged.values(), key=lambda row: (row.get("date") or "", row.get("id") or ""))
+              starts = [value for value in ([str(existing.get("startDate") or "")] + starts) if value]
               start_date = min(starts) if starts else ""
-              season = ""
+              if not start_date and matches:
+                  start_date = str(matches[0].get("date") or "")
+              season = str(existing.get("season") or "")
               if len(start_date) >= 4 and start_date[:4].isdigit():
                   year = int(start_date[:4])
                   season = f"{year}/{str(year + 1)[-2:]}"
               content_hash = hashlib.md5(
                   json.dumps(matches, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
               ).hexdigest()
-              payload = {
-                  "schemaVersion": 1,
-                  "season": season,
-                  "startDate": start_date,
-                  "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
-                  "contentHash": content_hash,
-                  "matches": matches,
-              }
-              raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+              updated = 0 if sha and existing.get("contentHash") == content_hash else 1
+              if str(enabled or "").strip().lower() != "true":
+                  updated = 0
+              content_base64 = ""
+              if updated:
+                  payload = {
+                      "schemaVersion": 1,
+                      "season": season,
+                      "startDate": start_date,
+                      "updatedAt": datetime.now(BJ).isoformat(timespec="seconds"),
+                      "contentHash": content_hash,
+                      "matches": matches,
+                  }
+                  raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+                  content_base64 = base64.b64encode(raw).decode("ascii")
               return {
-                  "contentBase64": base64.b64encode(raw).decode("ascii"),
-                  "contentHash": content_hash,
+                  "contentBase64": content_base64,
+                  "sha": sha,
+                  "updated": updated,
                   "season": season,
                   "startDate": start_date,
                   "count": len(matches),
@@ -9952,9 +9982,12 @@ workflow:
           contentBase64:
             children: null
             type: string
-          contentHash:
+          sha:
             children: null
             type: string
+          updated:
+            children: null
+            type: number
           season:
             children: null
             type: string
@@ -9965,13 +9998,21 @@ workflow:
             children: null
             type: number
         selected: false
-        title: 整理本赛季赛果
+        title: 合并本赛季赛果
         type: code
         variables:
         - value_selector:
           - iter_leagues
           - output
           variable: leagues
+        - value_selector:
+          - http_season_get
+          - body
+          variable: cache
+        - value_selector:
+          - env
+          - SYNC_TO_GITHUB
+          variable: enabled
       height: 90
       id: code_season_build
       position:
@@ -10017,88 +10058,6 @@ workflow:
       type: custom
       width: 244
     - data:
-        code: |
-          import base64
-          import gzip
-          import json
-
-
-          def _as_dict(payload):
-              if isinstance(payload, dict):
-                  return payload
-              if isinstance(payload, str):
-                  try:
-                      parsed = json.loads(payload)
-                      return parsed if isinstance(parsed, dict) else {}
-                  except ValueError:
-                      return {}
-              return {}
-
-
-          def _decode(body):
-              text = body.get("content") or ""
-              if not text:
-                  return {}
-              try:
-                  raw = base64.b64decode(str(text))
-                  if raw[:2] == b"\x1f\x8b":
-                      raw = gzip.decompress(raw)
-                  return json.loads(raw.decode("utf-8"))
-              except (TypeError, ValueError, OSError):
-                  return {}
-
-
-          def main(content, content_hash, cache, enabled) -> dict:
-              body = _as_dict(cache)
-              sha = str(body.get("sha") or "")
-              if str(enabled or "").strip().lower() != "true":
-                  return {"updated": 0, "contentBase64": "", "sha": sha}
-              if sha and _decode(body).get("contentHash") == content_hash:
-                  return {"updated": 0, "contentBase64": "", "sha": sha}
-              return {"updated": 1, "contentBase64": content, "sha": sha}
-        code_language: python3
-        desc: ''
-        outputs:
-          updated:
-            children: null
-            type: number
-          contentBase64:
-            children: null
-            type: string
-          sha:
-            children: null
-            type: string
-        selected: false
-        title: 比对本赛季赛果
-        type: code
-        variables:
-        - value_selector:
-          - code_season_build
-          - contentBase64
-          variable: content
-        - value_selector:
-          - code_season_build
-          - contentHash
-          variable: content_hash
-        - value_selector:
-          - http_season_get
-          - body
-          variable: cache
-        - value_selector:
-          - env
-          - SYNC_TO_GITHUB
-          variable: enabled
-      height: 90
-      id: code_season_pack
-      position:
-        x: 3020
-        y: 900
-      selected: false
-      sourcePosition: right
-      targetPosition: left
-      type: custom
-      width: 244
-    - data:
         cases:
         - case_id: 'true'
           conditions:
@@ -10107,7 +10066,7 @@ workflow:
             value: '0'
             varType: number
             variable_selector:
-            - code_season_pack
+            - code_season_build
             - updated
           id: 'true'
           logical_operator: and
@@ -10133,7 +10092,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "data: 更新本赛季赛果", "content": "{{#code_season_pack.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_season_pack.sha#}}"}'
+            value: '{"message": "data: 更新本赛季赛果", "content": "{{#code_season_build.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_season_build.sha#}}"}'
           type: json
         desc: ''
         headers: |-
