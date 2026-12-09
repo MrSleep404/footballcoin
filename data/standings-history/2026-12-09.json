@@ -512,22 +512,22 @@
       "table": [
         {
           "rank": 1,
-          "name": "皇家马德里",
+          "name": "巴塞罗那",
           "points": 15
         },
         {
           "rank": 2,
-          "name": "巴黎圣日耳曼",
-          "points": 13
+          "name": "皇家马德里",
+          "points": 15
         },
         {
           "rank": 3,
-          "name": "科莫",
-          "points": 12
+          "name": "巴黎圣日耳曼",
+          "points": 14
         },
         {
           "rank": 4,
-          "name": "巴塞罗那",
+          "name": "科莫",
           "points": 12
         },
         {
@@ -547,143 +547,143 @@
         },
         {
           "rank": 8,
-          "name": "曼城",
-          "points": 10
+          "name": "葡萄牙体育",
+          "points": 11
         },
         {
           "rank": 9,
-          "name": "葡萄牙体育",
+          "name": "阿斯顿维拉",
           "points": 10
         },
         {
           "rank": 10,
-          "name": "多特蒙德",
+          "name": "曼城",
           "points": 10
         },
         {
           "rank": 11,
-          "name": "阿斯顿维拉",
-          "points": 9
+          "name": "多特蒙德",
+          "points": 10
         },
         {
           "rank": 12,
+          "name": "加拉塔萨雷",
+          "points": 10
+        },
+        {
+          "rank": 13,
           "name": "国际米兰",
           "points": 9
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "布鲁日",
           "points": 9
         },
         {
-          "rank": 14,
-          "name": "加拉塔萨雷",
+          "rank": 15,
+          "name": "比利亚雷亚尔",
           "points": 9
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "拜仁慕尼黑",
           "points": 8
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "name": "曼联",
+          "points": 8
+        },
+        {
+          "rank": 18,
           "name": "费内巴切",
           "points": 8
         },
         {
-          "rank": 17,
+          "rank": 19,
           "name": "斯图加特",
           "points": 7
         },
         {
-          "rank": 18,
+          "rank": 20,
           "name": "马德里竞技",
           "points": 7
         },
         {
-          "rank": 19,
-          "name": "曼联",
-          "points": 7
-        },
-        {
-          "rank": 20,
-          "name": "博多格林特",
-          "points": 7
-        },
-        {
           "rank": 21,
-          "name": "LASK林茨",
-          "points": 6
+          "name": "维京",
+          "points": 7
         },
         {
           "rank": 22,
-          "name": "波尔图",
-          "points": 6
+          "name": "那不勒斯",
+          "points": 7
         },
         {
           "rank": 23,
           "name": "莱比锡红牛",
-          "points": 6
+          "points": 7
         },
         {
           "rank": 24,
-          "name": "比利亚雷亚尔",
-          "points": 6
+          "name": "博多格林特",
+          "points": 7
         },
         {
           "rank": 25,
           "name": "罗马",
-          "points": 5
+          "points": 6
         },
         {
           "rank": 26,
+          "name": "LASK林茨",
+          "points": 6
+        },
+        {
+          "rank": 27,
+          "name": "波尔图",
+          "points": 6
+        },
+        {
+          "rank": 28,
           "name": "顿涅茨克矿工",
           "points": 4
         },
         {
-          "rank": 27,
-          "name": "维京",
-          "points": 4
-        },
-        {
-          "rank": 28,
-          "name": "那不勒斯",
-          "points": 4
-        },
-        {
           "rank": 29,
-          "name": "里尔",
+          "name": "布拉格斯拉维亚",
           "points": 4
         },
         {
           "rank": 30,
-          "name": "埃因霍温",
+          "name": "里尔",
           "points": 4
         },
         {
           "rank": 31,
-          "name": "AEK雅典",
-          "points": 3
+          "name": "埃因霍温",
+          "points": 4
         },
         {
           "rank": 32,
+          "name": "AEK雅典",
+          "points": 4
+        },
+        {
+          "rank": 33,
           "name": "费耶诺德",
           "points": 3
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "萨巴巴库",
           "points": 3
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "朗斯",
           "points": 3
-        },
-        {
-          "rank": 35,
-          "name": "布拉格斯拉维亚",
-          "points": 1
         },
         {
           "rank": 36,
