@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T10:07:40+08:00",
+  "updatedAt": "2026-12-10T09:04:08+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -2056,10 +2056,31 @@
     {
       "code": "CL",
       "name": "欧冠",
-      "matchday": 6,
+      "matchday": 7,
       "table": [
         {
           "rank": 1,
+          "name": "皇家马德里",
+          "tla": "RMA",
+          "crest": "https://crests.football-data.org/86.png",
+          "played": 6,
+          "won": 6,
+          "draw": 0,
+          "lost": 0,
+          "goalsFor": 22,
+          "goalsAgainst": 10,
+          "goalDiff": 12,
+          "points": 18,
+          "form": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "rank": 2,
           "name": "巴塞罗那",
           "tla": "FCB",
           "crest": "https://crests.football-data.org/81.png",
@@ -2076,27 +2097,6 @@
             "W",
             "W",
             "L",
-            "W"
-          ]
-        },
-        {
-          "rank": 2,
-          "name": "皇家马德里",
-          "tla": "RMA",
-          "crest": "https://crests.football-data.org/86.png",
-          "played": 5,
-          "won": 5,
-          "draw": 0,
-          "lost": 0,
-          "goalsFor": 18,
-          "goalsAgainst": 8,
-          "goalDiff": 10,
-          "points": 15,
-          "form": [
-            "W",
-            "W",
-            "W",
-            "W",
             "W"
           ]
         },
@@ -2126,81 +2126,81 @@
           "name": "科莫",
           "tla": "COM",
           "crest": "https://crests.football-data.org/7397.png",
-          "played": 5,
+          "played": 6,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
           "goalsFor": 20,
           "goalsAgainst": 6,
           "goalDiff": 14,
-          "points": 12,
+          "points": 13,
           "form": [
+            "D",
             "W",
             "W",
             "W",
-            "L",
-            "W"
+            "L"
           ]
         },
         {
           "rank": 5,
-          "name": "利物浦",
-          "tla": "LIV",
-          "crest": "https://crests.football-data.org/64.png",
-          "played": 5,
+          "name": "皇家贝蒂斯",
+          "tla": "BET",
+          "crest": "https://crests.football-data.org/90.png",
+          "played": 6,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "goalsFor": 17,
-          "goalsAgainst": 10,
-          "goalDiff": 7,
-          "points": 12,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "goalDiff": 4,
+          "points": 13,
           "form": [
+            "D",
             "W",
             "L",
-            "W",
             "W",
             "W"
           ]
         },
         {
           "rank": 6,
-          "name": "皇家贝蒂斯",
-          "tla": "BET",
-          "crest": "https://crests.football-data.org/90.png",
-          "played": 5,
+          "name": "多特蒙德",
+          "tla": "BVB",
+          "crest": "https://crests.football-data.org/4.png",
+          "played": 6,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
           "goalsFor": 10,
-          "goalsAgainst": 6,
-          "goalDiff": 4,
-          "points": 12,
+          "goalsAgainst": 7,
+          "goalDiff": 3,
+          "points": 13,
           "form": [
             "W",
-            "L",
+            "D",
             "W",
             "W",
-            "W"
+            "L"
           ]
         },
         {
           "rank": 7,
-          "name": "阿森纳",
-          "tla": "ARS",
-          "crest": "https://crests.football-data.org/57.png",
-          "played": 5,
-          "won": 3,
-          "draw": 2,
-          "lost": 0,
-          "goalsFor": 9,
-          "goalsAgainst": 4,
-          "goalDiff": 5,
-          "points": 11,
+          "name": "利物浦",
+          "tla": "LIV",
+          "crest": "https://crests.football-data.org/64.png",
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 12,
+          "goalDiff": 6,
+          "points": 12,
           "form": [
-            "D",
+            "L",
             "W",
-            "D",
+            "L",
             "W",
             "W"
           ]
@@ -2228,6 +2228,27 @@
         },
         {
           "rank": 9,
+          "name": "阿森纳",
+          "tla": "ARS",
+          "crest": "https://crests.football-data.org/57.png",
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "goalDiff": 3,
+          "points": 11,
+          "form": [
+            "L",
+            "D",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "rank": 10,
           "name": "阿斯顿维拉",
           "tla": "AVL",
           "crest": "https://crests.football-data.org/58.png",
@@ -2248,7 +2269,7 @@
           ]
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "曼城",
           "tla": "MCI",
           "crest": "https://crests.football-data.org/65.png",
@@ -2266,27 +2287,6 @@
             "W",
             "W",
             "L"
-          ]
-        },
-        {
-          "rank": 11,
-          "name": "多特蒙德",
-          "tla": "BVB",
-          "crest": "https://crests.football-data.org/4.png",
-          "played": 5,
-          "won": 3,
-          "draw": 1,
-          "lost": 1,
-          "goalsFor": 8,
-          "goalsAgainst": 6,
-          "goalDiff": 2,
-          "points": 10,
-          "form": [
-            "D",
-            "W",
-            "W",
-            "L",
-            "W"
           ]
         },
         {
@@ -2315,13 +2315,34 @@
           "name": "国际米兰",
           "tla": "INT",
           "crest": "https://crests.football-data.org/108.png",
-          "played": 5,
+          "played": 6,
           "won": 3,
           "draw": 0,
-          "lost": 2,
-          "goalsFor": 10,
-          "goalsAgainst": 6,
-          "goalDiff": 4,
+          "lost": 3,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "goalDiff": 3,
+          "points": 9,
+          "form": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "rank": 14,
+          "name": "波尔图",
+          "tla": "FCP",
+          "crest": "https://crests.football-data.org/503.png",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "goalDiff": 1,
           "points": 9,
           "form": [
             "W",
@@ -2332,7 +2353,7 @@
           ]
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "布鲁日",
           "tla": "BRU",
           "crest": "https://crests.football-data.org/851.png",
@@ -2353,7 +2374,7 @@
           ]
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "比利亚雷亚尔",
           "tla": "VIL",
           "crest": "https://crests.football-data.org/94.png",
@@ -2374,7 +2395,28 @@
           ]
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "name": "费内巴切",
+          "tla": "FEN",
+          "crest": "https://crests.football-data.org/613.png",
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "goalsFor": 9,
+          "goalsAgainst": 13,
+          "goalDiff": -4,
+          "points": 9,
+          "form": [
+            "D",
+            "W",
+            "W",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "rank": 18,
           "name": "拜仁慕尼黑",
           "tla": "FCB",
           "crest": "https://crests.football-data.org/5.png",
@@ -2395,7 +2437,28 @@
           ]
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "name": "马德里竞技",
+          "tla": "ATL",
+          "crest": "https://crests.football-data.org/78.png",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "goalDiff": 1,
+          "points": 8,
+          "form": [
+            "D",
+            "W",
+            "L",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "rank": 20,
           "name": "曼联",
           "tla": "MUN",
           "crest": "https://crests.football-data.org/66.png",
@@ -2416,70 +2479,70 @@
           ]
         },
         {
-          "rank": 18,
-          "name": "费内巴切",
-          "tla": "FEN",
-          "crest": "https://crests.football-data.org/613.png",
-          "played": 5,
-          "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "goalsFor": 7,
-          "goalsAgainst": 11,
-          "goalDiff": -4,
-          "points": 8,
-          "form": [
-            "W",
-            "W",
-            "D",
-            "L",
-            "D"
-          ]
-        },
-        {
-          "rank": 19,
-          "name": "斯图加特",
-          "tla": "VFB",
-          "crest": "https://crests.football-data.org/10.png",
-          "played": 5,
+          "rank": 21,
+          "name": "顿涅茨克矿工",
+          "tla": "SHD",
+          "crest": "https://crests.football-data.org/1887.png",
+          "played": 6,
           "won": 2,
           "draw": 1,
-          "lost": 2,
+          "lost": 3,
           "goalsFor": 7,
-          "goalsAgainst": 6,
-          "goalDiff": 1,
+          "goalsAgainst": 5,
+          "goalDiff": 2,
           "points": 7,
           "form": [
-            "L",
-            "L",
-            "D",
             "W",
+            "L",
+            "L",
+            "L",
             "W"
           ]
         },
         {
-          "rank": 20,
-          "name": "马德里竞技",
-          "tla": "ATL",
-          "crest": "https://crests.football-data.org/78.png",
-          "played": 5,
+          "rank": 22,
+          "name": "LASK林茨",
+          "tla": "LIN",
+          "crest": "https://crests.football-data.org/2016.png",
+          "played": 6,
           "won": 2,
           "draw": 1,
-          "lost": 2,
-          "goalsFor": 6,
-          "goalsAgainst": 5,
-          "goalDiff": 1,
+          "lost": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 12,
+          "goalDiff": 0,
           "points": 7,
           "form": [
-            "W",
-            "L",
             "D",
+            "L",
+            "W",
             "W",
             "L"
           ]
         },
         {
-          "rank": 21,
+          "rank": 23,
+          "name": "斯图加特",
+          "tla": "VFB",
+          "crest": "https://crests.football-data.org/10.png",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "goalDiff": 0,
+          "points": 7,
+          "form": [
+            "L",
+            "L",
+            "L",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "rank": 24,
           "name": "维京",
           "tla": "VIK",
           "crest": "https://crests.football-data.org/5720.png",
@@ -2500,7 +2563,7 @@
           ]
         },
         {
-          "rank": 22,
+          "rank": 25,
           "name": "那不勒斯",
           "tla": "NAP",
           "crest": "https://crests.football-data.org/113.png",
@@ -2521,7 +2584,7 @@
           ]
         },
         {
-          "rank": 23,
+          "rank": 26,
           "name": "莱比锡红牛",
           "tla": "RBL",
           "crest": "https://crests.football-data.org/721.png",
@@ -2542,28 +2605,49 @@
           ]
         },
         {
-          "rank": 24,
-          "name": "博多格林特",
-          "tla": "FK",
-          "crest": "https://crests.football-data.org/5721.png",
-          "played": 5,
+          "rank": 27,
+          "name": "里尔",
+          "tla": "LIL",
+          "crest": "https://crests.football-data.org/521.png",
+          "played": 6,
           "won": 2,
           "draw": 1,
-          "lost": 2,
-          "goalsFor": 5,
-          "goalsAgainst": 9,
+          "lost": 3,
+          "goalsFor": 7,
+          "goalsAgainst": 11,
           "goalDiff": -4,
           "points": 7,
           "form": [
             "W",
+            "W",
             "D",
             "L",
-            "W",
             "L"
           ]
         },
         {
-          "rank": 25,
+          "rank": 28,
+          "name": "博多格林特",
+          "tla": "FK",
+          "crest": "https://crests.football-data.org/5721.png",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "goalsFor": 5,
+          "goalsAgainst": 13,
+          "goalDiff": -8,
+          "points": 7,
+          "form": [
+            "L",
+            "W",
+            "D",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "rank": 29,
           "name": "罗马",
           "tla": "ROM",
           "crest": "https://crests.football-data.org/100.png",
@@ -2584,70 +2668,49 @@
           ]
         },
         {
-          "rank": 26,
-          "name": "LASK林茨",
-          "tla": "LIN",
-          "crest": "https://crests.football-data.org/2016.png",
-          "played": 5,
+          "rank": 30,
+          "name": "朗斯",
+          "tla": "RCL",
+          "crest": "https://crests.football-data.org/546.png",
+          "played": 6,
           "won": 2,
           "draw": 0,
-          "lost": 3,
-          "goalsFor": 10,
-          "goalsAgainst": 10,
-          "goalDiff": 0,
-          "points": 6,
-          "form": [
-            "L",
-            "W",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "rank": 27,
-          "name": "波尔图",
-          "tla": "FCP",
-          "crest": "https://crests.football-data.org/503.png",
-          "played": 5,
-          "won": 2,
-          "draw": 0,
-          "lost": 3,
-          "goalsFor": 7,
-          "goalsAgainst": 7,
-          "goalDiff": 0,
+          "lost": 4,
+          "goalsFor": 9,
+          "goalsAgainst": 19,
+          "goalDiff": -10,
           "points": 6,
           "form": [
             "W",
-            "W",
+            "L",
             "L",
             "L",
             "L"
           ]
         },
         {
-          "rank": 28,
-          "name": "顿涅茨克矿工",
-          "tla": "SHD",
-          "crest": "https://crests.football-data.org/1887.png",
-          "played": 5,
+          "rank": 31,
+          "name": "埃因霍温",
+          "tla": "PSV",
+          "crest": "https://crests.football-data.org/674.png",
+          "played": 6,
           "won": 1,
-          "draw": 1,
+          "draw": 2,
           "lost": 3,
-          "goalsFor": 4,
-          "goalsAgainst": 5,
-          "goalDiff": -1,
-          "points": 4,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "goalDiff": -5,
+          "points": 5,
           "form": [
-            "L",
+            "D",
             "L",
             "L",
             "W",
-            "D"
+            "L"
           ]
         },
         {
-          "rank": 29,
+          "rank": 32,
           "name": "布拉格斯拉维亚",
           "tla": "SLP",
           "crest": "https://crests.football-data.org/930.png",
@@ -2668,49 +2731,7 @@
           ]
         },
         {
-          "rank": 30,
-          "name": "里尔",
-          "tla": "LIL",
-          "crest": "https://crests.football-data.org/521.png",
-          "played": 5,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "goalsFor": 6,
-          "goalsAgainst": 11,
-          "goalDiff": -5,
-          "points": 4,
-          "form": [
-            "W",
-            "D",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        {
-          "rank": 31,
-          "name": "埃因霍温",
-          "tla": "PSV",
-          "crest": "https://crests.football-data.org/674.png",
-          "played": 5,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "goalsFor": 4,
-          "goalsAgainst": 9,
-          "goalDiff": -5,
-          "points": 4,
-          "form": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "D"
-          ]
-        },
-        {
-          "rank": 32,
+          "rank": 33,
           "name": "AEK雅典",
           "tla": "AEK",
           "crest": "https://crests.football-data.org/1899.png",
@@ -2731,7 +2752,7 @@
           ]
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "费耶诺德",
           "tla": "FEY",
           "crest": "https://crests.football-data.org/675.png",
@@ -2752,7 +2773,7 @@
           ]
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "萨巴巴库",
           "tla": "SAB",
           "crest": "https://crests.football-data.org/10233.png",
@@ -2773,38 +2794,17 @@
           ]
         },
         {
-          "rank": 35,
-          "name": "朗斯",
-          "tla": "RCL",
-          "crest": "https://crests.football-data.org/546.png",
-          "played": 5,
-          "won": 1,
-          "draw": 0,
-          "lost": 4,
-          "goalsFor": 5,
-          "goalsAgainst": 19,
-          "goalDiff": -14,
-          "points": 3,
-          "form": [
-            "L",
-            "L",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        {
           "rank": 36,
           "name": "布拉迪斯拉发",
           "tla": "SBA",
           "crest": "https://crests.football-data.org/7509.png",
-          "played": 5,
+          "played": 6,
           "won": 0,
           "draw": 0,
-          "lost": 5,
+          "lost": 6,
           "goalsFor": 1,
-          "goalsAgainst": 19,
-          "goalDiff": -18,
+          "goalsAgainst": 22,
+          "goalDiff": -21,
           "points": 0,
           "form": [
             "L",
