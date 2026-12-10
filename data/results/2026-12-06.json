@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-06",
-  "generatedAt": "2026-12-10T09:05:28+08:00",
+  "generatedAt": "2026-12-10T09:28:42+08:00",
   "source": "football-data.org",
   "count": 21,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 1,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "BL1-2026-12-06-SGE-SVW",
@@ -21,7 +21,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-ASM-ANG",
@@ -30,7 +30,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-ETR-LYO",
@@ -39,7 +39,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-LIL-AJA",
@@ -48,7 +48,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-PFC-LMF",
@@ -57,7 +57,7 @@
       "awayGoals": 0,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-RC-FCL",
@@ -66,7 +66,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "FL1-2026-12-06-RCL-HAC",
@@ -75,7 +75,7 @@
       "awayGoals": 1,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PD-2026-12-06-ATH-RMA",
@@ -84,7 +84,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PD-2026-12-06-FCB-CEL",
@@ -93,7 +93,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PD-2026-12-06-OSA-ELC",
@@ -102,7 +102,7 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PD-2026-12-06-VIL-RSO",
@@ -111,7 +111,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PL-2026-12-06-BRE-MCI",
@@ -120,7 +120,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PL-2026-12-06-EVE-FUL",
@@ -129,7 +129,7 @@
       "awayGoals": 2,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PL-2026-12-06-MUN-COV",
@@ -138,7 +138,7 @@
       "awayGoals": 1,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PL-2026-12-06-NEW-SUN",
@@ -147,7 +147,7 @@
       "awayGoals": 1,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "PL-2026-12-06-NOT-BHA",
@@ -156,7 +156,7 @@
       "awayGoals": 0,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "SA-2026-12-06-FRO-INT",
@@ -165,7 +165,7 @@
       "awayGoals": 4,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "SA-2026-12-06-GEN-TOR",
@@ -174,7 +174,7 @@
       "awayGoals": 2,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "SA-2026-12-06-LAZ-ATA",
@@ -183,7 +183,7 @@
       "awayGoals": 2,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     },
     {
       "id": "SA-2026-12-06-NAP-USL",
@@ -192,7 +192,7 @@
       "awayGoals": 1,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-10T09:05:28+08:00"
+      "updatedAt": "2026-12-10T09:28:42+08:00"
     }
   ]
 }
