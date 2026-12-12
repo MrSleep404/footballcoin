@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "leagues": [
+    {
+      "code": "PL",
+      "table": [
+        {
+          "rank": 1,
+          "name": "阿森纳",
+          "points": 31
+        },
+        {
+          "rank": 2,
+          "name": "曼城",
+          "points": 27
+        },
+        {
+          "rank": 3,
+          "name": "利物浦",
+          "points": 25
+        },
+        {
+          "rank": 4,
+          "name": "布莱顿",
+          "points": 24
+        },
+        {
+          "rank": 5,
+          "name": "利兹联",
+          "points": 23
+        },
+        {
+          "rank": 6,
+          "name": "布伦特福德",
+          "points": 22
+        },
+        {
+          "rank": 7,
+          "name": "切尔西",
+          "points": 22
+        },
+        {
+          "rank": 8,
+          "name": "伯恩茅斯",
+          "points": 22
+        },
+        {
+          "rank": 9,
+          "name": "赫尔城",
+          "points": 21
+        },
+        {
+          "rank": 10,
+          "name": "热刺",
+          "points": 20
+        },
+        {
+          "rank": 11,
+          "name": "阿斯顿维拉",
+          "points": 19
+        },
+        {
+          "rank": 12,
+          "name": "纽卡斯尔联",
+          "points": 19
+        },
+        {
+          "rank": 13,
+          "name": "埃弗顿",
+          "points": 18
+        },
+        {
+          "rank": 14,
+          "name": "考文垂",
+          "points": 15
+        },
+        {
+          "rank": 15,
+          "name": "诺丁汉森林",
+          "points": 14
+        },
+        {
+          "rank": 16,
+          "name": "富勒姆",
+          "points": 13
+        },
+        {
+          "rank": 17,
+          "name": "伊普斯维奇",
+          "points": 12
+        },
+        {
+          "rank": 18,
+          "name": "桑德兰",
+          "points": 12
+        },
+        {
+          "rank": 19,
+          "name": "曼联",
+          "points": 11
+        },
+        {
+          "rank": 20,
+          "name": "水晶宫",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "code": "PD",
+      "table": [
+        {
+          "rank": 1,
+          "name": "巴塞罗那",
+          "points": 45
+        },
+        {
+          "rank": 2,
+          "name": "皇家马德里",
+          "points": 37
+        },
+        {
+          "rank": 3,
+          "name": "马德里竞技",
+          "points": 34
+        },
+        {
+          "rank": 4,
+          "name": "皇家贝蒂斯",
+          "points": 30
+        },
+        {
+          "rank": 5,
+          "name": "塞维利亚",
+          "points": 26
+        },
+        {
+          "rank": 6,
+          "name": "毕尔巴鄂竞技",
+          "points": 23
+        },
+        {
+          "rank": 7,
+          "name": "皇家社会",
+          "points": 22
+        },
+        {
+          "rank": 8,
+          "name": "比利亚雷亚尔",
+          "points": 21
+        },
+        {
+          "rank": 9,
+          "name": "阿拉维斯",
+          "points": 20
+        },
+        {
+          "rank": 10,
+          "name": "桑坦德竞技",
+          "points": 20
+        },
+        {
+          "rank": 11,
+          "name": "奥萨苏纳",
+          "points": 19
+        },
+        {
+          "rank": 12,
+          "name": "拉科鲁尼亚",
+          "points": 18
+        },
+        {
+          "rank": 13,
+          "name": "巴列卡诺",
+          "points": 18
+        },
+        {
+          "rank": 14,
+          "name": "西班牙人",
+          "points": 17
+        },
+        {
+          "rank": 15,
+          "name": "瓦伦西亚",
+          "points": 16
+        },
+        {
+          "rank": 16,
+          "name": "塞尔塔",
+          "points": 13
+        },
+        {
+          "rank": 17,
+          "name": "赫塔菲",
+          "points": 13
+        },
+        {
+          "rank": 18,
+          "name": "莱万特",
+          "points": 12
+        },
+        {
+          "rank": 19,
+          "name": "埃尔切",
+          "points": 12
+        },
+        {
+          "rank": 20,
+          "name": "马拉加",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "table": [
+        {
+          "rank": 1,
+          "name": "拉齐奥",
+          "points": 36
+        },
+        {
+          "rank": 2,
+          "name": "罗马",
+          "points": 33
+        },
+        {
+          "rank": 3,
+          "name": "国际米兰",
+          "points": 33
+        },
+        {
+          "rank": 4,
+          "name": "AC米兰",
+          "points": 33
+        },
+        {
+          "rank": 5,
+          "name": "科莫",
+          "points": 29
+        },
+        {
+          "rank": 6,
+          "name": "弗罗西诺内",
+          "points": 27
+        },
+        {
+          "rank": 7,
+          "name": "尤文图斯",
+          "points": 24
+        },
+        {
+          "rank": 8,
+          "name": "博洛尼亚",
+          "points": 22
+        },
+        {
+          "rank": 9,
+          "name": "那不勒斯",
+          "points": 19
+        },
+        {
+          "rank": 10,
+          "name": "亚特兰大",
+          "points": 19
+        },
+        {
+          "rank": 11,
+          "name": "热那亚",
+          "points": 17
+        },
+        {
+          "rank": 12,
+          "name": "卡利亚里",
+          "points": 16
+        },
+        {
+          "rank": 13,
+          "name": "都灵",
+          "points": 15
+        },
+        {
+          "rank": 14,
+          "name": "蒙扎",
+          "points": 13
+        },
+        {
+          "rank": 15,
+          "name": "莱切",
+          "points": 13
+        },
+        {
+          "rank": 16,
+          "name": "佛罗伦萨",
+          "points": 12
+        },
+        {
+          "rank": 17,
+          "name": "威尼斯",
+          "points": 10
+        },
+        {
+          "rank": 18,
+          "name": "萨索洛",
+          "points": 9
+        },
+        {
+          "rank": 19,
+          "name": "乌迪内斯",
+          "points": 9
+        },
+        {
+          "rank": 20,
+          "name": "帕尔马",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "code": "BL1",
+      "table": [
+        {
+          "rank": 1,
+          "name": "多特蒙德",
+          "points": 27
+        },
+        {
+          "rank": 2,
+          "name": "拜仁慕尼黑",
+          "points": 26
+        },
+        {
+          "rank": 3,
+          "name": "勒沃库森",
+          "points": 25
+        },
+        {
+          "rank": 4,
+          "name": "弗赖堡",
+          "points": 24
+        },
+        {
+          "rank": 5,
+          "name": "莱比锡红牛",
+          "points": 22
+        },
+        {
+          "rank": 6,
+          "name": "云达不莱梅",
+          "points": 19
+        },
+        {
+          "rank": 7,
+          "name": "法兰克福",
+          "points": 19
+        },
+        {
+          "rank": 8,
+          "name": "奥格斯堡",
+          "points": 18
+        },
+        {
+          "rank": 9,
+          "name": "美因茨",
+          "points": 16
+        },
+        {
+          "rank": 10,
+          "name": "埃尔弗斯贝格",
+          "points": 16
+        },
+        {
+          "rank": 11,
+          "name": "汉堡",
+          "points": 16
+        },
+        {
+          "rank": 12,
+          "name": "斯图加特",
+          "points": 14
+        },
+        {
+          "rank": 13,
+          "name": "科隆",
+          "points": 13
+        },
+        {
+          "rank": 13,
+          "name": "帕德博恩",
+          "points": 13
+        },
+        {
+          "rank": 15,
+          "name": "霍芬海姆",
+          "points": 13
+        },
+        {
+          "rank": 16,
+          "name": "沙尔克04",
+          "points": 10
+        },
+        {
+          "rank": 17,
+          "name": "柏林联合",
+          "points": 7
+        },
+        {
+          "rank": 18,
+          "name": "门兴格拉德巴赫",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "code": "FL1",
+      "table": [
+        {
+          "rank": 1,
+          "name": "巴黎圣日耳曼",
+          "points": 32
+        },
+        {
+          "rank": 2,
+          "name": "马赛",
+          "points": 24
+        },
+        {
+          "rank": 3,
+          "name": "巴黎FC",
+          "points": 24
+        },
+        {
+          "rank": 4,
+          "name": "里昂",
+          "points": 23
+        },
+        {
+          "rank": 5,
+          "name": "摩纳哥",
+          "points": 23
+        },
+        {
+          "rank": 6,
+          "name": "里尔",
+          "points": 22
+        },
+        {
+          "rank": 7,
+          "name": "布雷斯特",
+          "points": 21
+        },
+        {
+          "rank": 8,
+          "name": "尼斯",
+          "points": 20
+        },
+        {
+          "rank": 9,
+          "name": "雷恩",
+          "points": 20
+        },
+        {
+          "rank": 10,
+          "name": "洛里昂",
+          "points": 19
+        },
+        {
+          "rank": 11,
+          "name": "图卢兹",
+          "points": 18
+        },
+        {
+          "rank": 12,
+          "name": "朗斯",
+          "points": 17
+        },
+        {
+          "rank": 13,
+          "name": "勒芒",
+          "points": 15
+        },
+        {
+          "rank": 14,
+          "name": "斯特拉斯堡",
+          "points": 13
+        },
+        {
+          "rank": 15,
+          "name": "欧塞尔",
+          "points": 13
+        },
+        {
+          "rank": 16,
+          "name": "特鲁瓦",
+          "points": 11
+        },
+        {
+          "rank": 17,
+          "name": "昂热",
+          "points": 8
+        },
+        {
+          "rank": 18,
+          "name": "勒阿弗尔",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "code": "CL",
+      "table": [
+        {
+          "rank": 1,
+          "name": "皇家马德里",
+          "points": 18
+        },
+        {
+          "rank": 2,
+          "name": "巴塞罗那",
+          "points": 15
+        },
+        {
+          "rank": 3,
+          "name": "巴黎圣日耳曼",
+          "points": 14
+        },
+        {
+          "rank": 4,
+          "name": "科莫",
+          "points": 13
+        },
+        {
+          "rank": 5,
+          "name": "皇家贝蒂斯",
+          "points": 13
+        },
+        {
+          "rank": 6,
+          "name": "多特蒙德",
+          "points": 13
+        },
+        {
+          "rank": 7,
+          "name": "利物浦",
+          "points": 12
+        },
+        {
+          "rank": 8,
+          "name": "葡萄牙体育",
+          "points": 11
+        },
+        {
+          "rank": 9,
+          "name": "阿森纳",
+          "points": 11
+        },
+        {
+          "rank": 10,
+          "name": "阿斯顿维拉",
+          "points": 10
+        },
+        {
+          "rank": 11,
+          "name": "曼城",
+          "points": 10
+        },
+        {
+          "rank": 12,
+          "name": "加拉塔萨雷",
+          "points": 10
+        },
+        {
+          "rank": 13,
+          "name": "国际米兰",
+          "points": 9
+        },
+        {
+          "rank": 14,
+          "name": "波尔图",
+          "points": 9
+        },
+        {
+          "rank": 15,
+          "name": "布鲁日",
+          "points": 9
+        },
+        {
+          "rank": 16,
+          "name": "比利亚雷亚尔",
+          "points": 9
+        },
+        {
+          "rank": 17,
+          "name": "费内巴切",
+          "points": 9
+        },
+        {
+          "rank": 18,
+          "name": "拜仁慕尼黑",
+          "points": 8
+        },
+        {
+          "rank": 19,
+          "name": "马德里竞技",
+          "points": 8
+        },
+        {
+          "rank": 20,
+          "name": "曼联",
+          "points": 8
+        },
+        {
+          "rank": 21,
+          "name": "顿涅茨克矿工",
+          "points": 7
+        },
+        {
+          "rank": 22,
+          "name": "LASK林茨",
+          "points": 7
+        },
+        {
+          "rank": 23,
+          "name": "斯图加特",
+          "points": 7
+        },
+        {
+          "rank": 24,
+          "name": "维京",
+          "points": 7
+        },
+        {
+          "rank": 25,
+          "name": "那不勒斯",
+          "points": 7
+        },
+        {
+          "rank": 26,
+          "name": "莱比锡红牛",
+          "points": 7
+        },
+        {
+          "rank": 27,
+          "name": "里尔",
+          "points": 7
+        },
+        {
+          "rank": 28,
+          "name": "博多格林特",
+          "points": 7
+        },
+        {
+          "rank": 29,
+          "name": "罗马",
+          "points": 6
+        },
+        {
+          "rank": 30,
+          "name": "朗斯",
+          "points": 6
+        },
+        {
+          "rank": 31,
+          "name": "埃因霍温",
+          "points": 5
+        },
+        {
+          "rank": 32,
+          "name": "布拉格斯拉维亚",
+          "points": 4
+        },
+        {
+          "rank": 33,
+          "name": "AEK雅典",
+          "points": 4
+        },
+        {
+          "rank": 34,
+          "name": "费耶诺德",
+          "points": 3
+        },
+        {
+          "rank": 35,
+          "name": "萨巴巴库",
+          "points": 3
+        },
+        {
+          "rank": 36,
+          "name": "布拉迪斯拉发",
+          "points": 0
+        }
+      ]
+    }
+  ]
+}
