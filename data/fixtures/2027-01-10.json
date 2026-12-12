@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-10",
+  "generatedAt": "2026-12-12T11:10:24+08:00",
+  "matchCount": 17,
+  "matches": [
+    {
+      "id": "SA-2027-01-10-ROM-MIL",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-09T17:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "罗马",
+        "crest": "https://crests.football-data.org/100.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "AC米兰",
+        "crest": "https://crests.football-data.org/98.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-10-BMG-FCB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-09T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "门兴格拉德巴赫",
+        "crest": "https://crests.football-data.org/18.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "拜仁慕尼黑",
+        "crest": "https://crests.football-data.org/5.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-10-BOL-GEN",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-09T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "博洛尼亚",
+        "crest": "https://crests.football-data.org/103.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "热那亚",
+        "crest": "https://crests.football-data.org/107.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-ATH-VIL",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "毕尔巴鄂竞技",
+        "crest": "https://crests.football-data.org/77.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "比利亚雷亚尔",
+        "crest": "https://crests.football-data.org/94.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-ELC-GET",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "埃尔切",
+        "crest": "https://crests.football-data.org/285.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "赫塔菲",
+        "crest": "https://crests.football-data.org/82.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-RMA-LEV",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "皇家马德里",
+        "crest": "https://crests.football-data.org/86.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "莱万特",
+        "crest": "https://crests.football-data.org/88.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-OSA-FCB",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "奥萨苏纳",
+        "crest": "https://crests.football-data.org/79.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "巴塞罗那",
+        "crest": "https://crests.football-data.org/81.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-DEP-RAY",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "拉科鲁尼亚",
+        "crest": "https://crests.football-data.org/560.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "巴列卡诺",
+        "crest": "https://crests.football-data.org/87.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-ATL-SAN",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "马德里竞技",
+        "crest": "https://crests.football-data.org/78.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "桑坦德竞技",
+        "crest": "https://crests.football-data.org/5335.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-ALA-RSO",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "阿拉维斯",
+        "crest": "https://crests.football-data.org/263.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "皇家社会",
+        "crest": "https://crests.football-data.org/92.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-SEV-CEL",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "塞维利亚",
+        "crest": "https://crests.football-data.org/559.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "塞尔塔",
+        "crest": "https://crests.football-data.org/558.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-ESP-BET",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "西班牙人",
+        "crest": "https://crests.football-data.org/80.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PD-2027-01-10-VAL-MAL",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-10T00:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "瓦伦西亚",
+        "crest": "https://crests.football-data.org/95.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "马拉加",
+        "crest": "https://crests.football-data.org/84.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-10-COM-LAZ",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-10T11:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "科莫",
+        "crest": "https://crests.football-data.org/7397.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "拉齐奥",
+        "crest": "https://crests.football-data.org/110.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-10-FIO-USL",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-10T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "佛罗伦萨",
+        "crest": "https://crests.football-data.org/99.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "莱切",
+        "crest": "https://crests.football-data.org/5890.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-10-PAR-VEN",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-10T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "帕尔马",
+        "crest": "https://crests.football-data.org/112.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "威尼斯",
+        "crest": "https://crests.football-data.org/454.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-10-SVW-UNB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-10T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "云达不莱梅",
+        "crest": "https://crests.football-data.org/12.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "柏林联合",
+        "crest": "https://crests.football-data.org/28.png",
+        "rank": 0
+      }
+    }
+  ]
+}
