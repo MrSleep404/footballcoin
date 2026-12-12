@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-11",
+  "generatedAt": "2026-12-12T11:10:27+08:00",
+  "matchCount": 3,
+  "matches": [
+    {
+      "id": "BL1-2027-01-11-HSV-B04",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-10T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "汉堡",
+        "crest": "https://crests.football-data.org/7.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "勒沃库森",
+        "crest": "https://crests.football-data.org/3.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-11-TOR-ATA",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-10T17:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "都灵",
+        "crest": "https://crests.football-data.org/586.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "亚特兰大",
+        "crest": "https://crests.football-data.org/102.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-11-INT-JUV",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-10T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "国际米兰",
+        "crest": "https://crests.football-data.org/108.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "尤文图斯",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 0
+      }
+    }
+  ]
+}
