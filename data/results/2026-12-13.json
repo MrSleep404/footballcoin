@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:26:01+08:00",
+  "source": "football-data.org",
+  "count": 11,
+  "results": [
+    {
+      "id": "BL1-2026-12-13-BMG-SGE",
+      "league": "BL1",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-13-ANG-RC",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-13-BRE-ETR",
+      "league": "FL1",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-13-HAC-LMF",
+      "league": "FL1",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-13-NIC-RCL",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-13-PSG-PFC",
+      "league": "FL1",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PD-2026-12-13-BET-SAN",
+      "league": "PD",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PD-2026-12-13-MAL-FCB",
+      "league": "PD",
+      "homeGoals": 0,
+      "awayGoals": 6,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PL-2026-12-13-MCI-CHE",
+      "league": "PL",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "SA-2026-12-13-COM-BOL",
+      "league": "SA",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "SA-2026-12-13-USL-SAS",
+      "league": "SA",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    }
+  ]
+}
