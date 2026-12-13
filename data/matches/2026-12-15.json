@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "generatedAt": "2026-12-12T11:29:42+08:00",
+  "generatedAt": "2026-12-13T09:24:45+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -94,39 +94,39 @@
       "prediction": {
         "prob": {
           "home": 50,
-          "draw": 26,
-          "away": 24
+          "draw": 27,
+          "away": 23
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "亚特兰大主场场均进2.14球，热那亚客场场均仅0.83球，主队进攻端优势明显。",
-          "近5次交手亚特兰大4胜1平不败，最近两次交手1胜1平且零封一次，心理占优。",
-          "热那亚近5场2胜3负，客场曾0-4惨败国际米兰，客场稳定性不足。",
-          "无伤病名单，三项调整均为0，最终概率与基线一致。"
+          "亚特兰大本赛事场均进1.79球，主场场均进2.14球，火力明显强于热那亚客场场均",
+          "近5次交手亚特兰大4胜1平不败，最近两次交手1胜1平且仅失0球，心理优势明确。",
+          "热那亚近5场2胜3负，客场曾0-4负国际米兰，客场防守场均失1.67球，稳定性不",
+          "该日无伤停名单，三项伤病调整均为0pp，最终概率与基线一致。"
         ],
         "factors": [
-          "主场进攻强",
-          "交手不败",
+          "主场火力占优",
+          "往绩压制明显",
           "客队客场疲软",
-          "无伤病影响"
+          "无伤停修正"
         ],
-        "risk": "无伤病名单、无市场赔率，有效样本仅14场"
+        "risk": "无伤停名单，无法评估具体缺阵影响；无市场赔率参照"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 4.1,
+        "temp": 5.5,
         "precip": 0,
-        "wind": 2.6
+        "wind": 0.8
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-12T03:27:59Z",
+        "capturedAt": "2026-12-13T01:23:42Z",
         "prob": {
           "home": 52,
           "draw": 25,
@@ -220,70 +220,118 @@
       },
       "prediction": {
         "prob": {
-          "home": 68,
+          "home": 66,
           "draw": 20,
-          "away": 12
+          "away": 14
         },
         "score": {
           "home": 2,
           "away": 0
         },
-        "confidence": 82,
+        "confidence": 78,
         "pick": "home",
         "reasons": [
-          "尤文主场场均进2.14失0.57，近5场主场3胜且场均净胜3球，主场统治力强。",
-          "蒙扎客场场均失2.86，近5场客场1胜3负且两场丢4球，客场防守漏洞大。",
-          "近4次交手尤文全胜且3场零封，心理优势明显，蒙扎难破密集防守。",
-          "伤病名单未提供，按无影响处理，三项调整均为0pp。"
+          "尤文本赛季主场7场场均进2.14失0.57，蒙扎客场7场场均失2.86，主场攻防",
+          "尤文近5场3胜1平1负，蒙扎近5场2胜3负且客场0-4惨败罗马，状态差距明显。",
+          "尤文缺阵洛卡特利、科洛穆阿尼等5人，影响中场与锋线，主胜概率下调4pp。",
+          "近4次交手尤文全胜且3场零封，心理优势显著。"
         ],
         "factors": [
-          "尤文主场攻防碾压",
-          "蒙扎客场防守差",
-          "交手尤文全胜零封",
-          "无伤病影响",
-          "天气晴朗低温"
+          "尤文主场攻防强势",
+          "蒙扎客场防守漏洞大",
+          "尤文交手四连胜",
+          "尤文伤停削弱中场"
         ],
-        "risk": "无伤停名单，无法评估具体缺阵影响；无市场赔率参照"
+        "risk": "调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 3.8,
         "precip": 0,
-        "wind": 4.7
+        "wind": 3.7
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-12T03:27:59Z",
+        "capturedAt": "2026-12-13T01:23:42Z",
         "prob": {
           "home": 67,
           "draw": 20,
           "away": 13
         }
       },
-      "news": [
-        {
-          "title": "Juric confirms Varela doubt for Monza game against Juventus",
-          "summary": "Ivan Juric says Gustavo Varela is a doubt for Monday’s Serie A game against Juventus:...",
-          "link": "https://football-italia.net/juric-confirm-varela-doubt-monza-juventus/",
-          "published": "2026-12-11",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Atlético rival Juventus for Inzaghi as Simeone emerges as Inter option",
-          "summary": "Simone Inzaghi is emerging as a key figure in a possible coaching shake-up across Europe...",
-          "link": "https://football-italia.net/atletico-rival-juventus-for-inzaghi-simeone/",
-          "published": "2026-12-11",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Report: Inter, Juventus, Como and Fiorentina eye Shakhtar’s Brazilian duo",
-          "summary": "Inter, Juventus, Como and Fiorentina are all monitoring Shakhtar Donetsk’s Brazilian pair Alisson Santana and...",
-          "link": "https://football-italia.net/report-inter-juventus-como-fiorentina-shakhtar/",
-          "published": "2026-12-11",
-          "source": "Football Italia"
-        }
-      ],
+      "injuries": {
+        "date": "2026-12-14",
+        "home": [
+          {
+            "player": "J. Cabal",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "K. Grabara",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "R. Kolo Muani",
+            "type": "Missing Fixture",
+            "reason": "Red Card"
+          },
+          {
+            "player": "M. Locatelli",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "A. Milik",
+            "type": "Missing Fixture",
+            "reason": "Inactive"
+          },
+          {
+            "player": "K. Thuram",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "K. Yildiz",
+            "type": "Missing Fixture",
+            "reason": "Foot Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "E. Akinsanmiro",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          },
+          {
+            "player": "S. Birindelli",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "P. Ciurria",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          },
+          {
+            "player": "C. Ngonge",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          },
+          {
+            "player": "L. Lucchesi",
+            "type": "Questionable",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "G. Varela",
+            "type": "Questionable",
+            "reason": "Thigh Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 14 场）：场均进 1.64 / 失 1.07，合计进 23 / 失 15\n  主场 7 场：场均进 2.14 / 失 0.57\n  客场 7 场：场均进 1.14 / 失 1.57\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-06 主 4-0 vs 乌迪内斯 W；2026-11-29 客 0-3 vs 科莫 L；2026-11-22 主 4-0 vs 威尼斯 W；2026-11-08 客 2-2 vs 佛罗伦萨 D；2026-11-01 主 2-0 vs 那不勒斯 W",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -307,7 +355,7 @@
         "name": "赫尔城",
         "nameEn": "Hull City AFC",
         "crest": "https://crests.football-data.org/322.png",
-        "rank": 9,
+        "rank": 10,
         "form": [
           "W",
           "D",
@@ -322,7 +370,7 @@
         "name": "热刺",
         "nameEn": "Tottenham Hotspur FC",
         "crest": "https://crests.football-data.org/73.png",
-        "rank": 10,
+        "rank": 11,
         "form": [
           "D",
           "D",
@@ -342,9 +390,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 32,
-          "draw": 30,
-          "away": 38
+          "home": 25,
+          "draw": 33,
+          "away": 42
         },
         "score": {
           "home": 1,
@@ -353,29 +401,30 @@
         "confidence": 55,
         "pick": "away",
         "reasons": [
-          "赫尔城主场场均失0.86球，近5场3胜1平1负，状态稳健。",
-          "热刺客场场均进0.83球，近5场2胜2平1负，客场进攻效率偏低。",
-          "双方排名接近（第9 vs 第10），实力差距不大，平局概率较高。",
-          "无伤停名单，伤病调整三项均为0，不影响概率分布。"
+          "赫尔城近5场3胜1平1负，主场场均仅失0.86球，防守稳固；热刺客场场均进0.8",
+          "赫尔城5人伤停（Gelhardt、Iroegbunam、Matazo、Morit",
+          "热刺无伤停且近期5场2胜2平1负，状态平稳，但客场胜率不高，市场客胜53%略高于",
+          "双方排名接近（第10 vs 第11），进球数相近，预计比赛胶着，平局概率较高。"
         ],
         "factors": [
           "赫尔城主场防守稳固",
           "热刺客场进攻乏力",
-          "双方排名接近",
-          "近期状态相当"
+          "赫尔城5人伤停",
+          "热刺阵容齐整",
+          "市场倾向客胜"
         ],
-        "risk": "无历史交锋记录，无伤停名单，市场赔率已提供但仅作参照"
+        "risk": "无历史交锋记录；影响评估受限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.6,
-        "precip": 20,
-        "wind": 17.6
+        "temp": 11.3,
+        "precip": 23,
+        "wind": 17.3
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-12T03:27:42Z",
+        "capturedAt": "2026-12-13T01:23:36Z",
         "prob": {
           "home": 21,
           "draw": 26,
@@ -384,13 +433,61 @@
       },
       "news": [
         {
-          "title": "WSL latest: Spurs beat Charlton to remain five clear of Arsenal",
+          "title": "Report De Winter targeted by Liverpool and Tottenham Hotspur with €40m price tag",
+          "summary": "Belgian reports claim Milan defender Koni De Winter is being targeted by Liverpool and Tottenham...",
+          "link": "https://football-italia.net/report-de-winter-targeted-liverpool-tottenham/",
+          "published": "2026-12-12",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Spurs latest: De Zerbi accepts blame for Tottenham forwards' struggles",
           "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-          "published": "2026-12-11",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-12",
           "source": "Sky Sports"
         }
       ],
+      "injuries": {
+        "date": "2026-12-14",
+        "home": [
+          {
+            "player": "J. Gelhardt",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "T. Iroegbunam",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "E. Matazo",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "H. Morita",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "E. Stroud",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "M. Targett",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "R. Vaz",
+            "type": "Missing Fixture",
+            "reason": "Inactive"
+          }
+        ],
+        "away": []
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 14 场）：场均进 1.36 / 失 1，合计进 19 / 失 14\n  主场 7 场：场均进 1.43 / 失 0.86\n  客场 7 场：场均进 1.29 / 失 1.14\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-05 客 2-0 vs 伯恩茅斯 W；2026-12-02 主 1-1 vs 诺丁汉森林 D；2026-11-29 客 3-2 vs 水晶宫 W；2026-11-22 主 2-0 vs 布莱顿 W；2026-11-07 客 0-1 vs 阿森纳 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -479,8 +576,8 @@
       "prediction": {
         "prob": {
           "home": 45,
-          "draw": 31,
-          "away": 24
+          "draw": 32,
+          "away": 23
         },
         "score": {
           "home": 1,
@@ -489,35 +586,78 @@
         "confidence": 62,
         "pick": "home",
         "reasons": [
-          "西班牙人近5场2胜3平保持不败，塞尔塔近5场1平4负，状态差距明显。",
-          "塞尔塔客场7场场均仅进0.43球、失1.43球，客战进攻乏力且防守漏洞较大。",
-          "近4次交手西班牙人3胜1平，最近一次2-2，心理与对赛优势在主队。",
-          "伤病名单未提供，三项伤病调整均为0；市场主胜37%低于我的45%，差异源于塞尔塔"
+          "西班牙人近5场2胜3平不败，本赛事场均进失1.07/1.07，防守稳定。",
+          "塞尔塔近5场1平4负，客场场均仅进0.43球、失1.43球，进攻乏力。",
+          "塞尔塔缺阿斯帕斯、卡塞雷斯、努涅斯三名主力，客胜概率下调2pp、平局上调2pp。",
+          "近4次交手西班牙人3胜1平，心理优势明显，市场主胜37%低于模型45%。"
         ],
         "factors": [
-          "塞尔塔近5场1平4负",
-          "塞尔塔客场场均进0.43",
-          "西班牙人近5场不败",
-          "交手西班牙人3胜1平",
-          "西班牙人主场防守尚可"
+          "主队近5场不败",
+          "客队近5场1平4负",
+          "客队三主力伤缺",
+          "交手主队3胜1平"
         ],
-        "risk": "无伤停名单、无市场赔率以外的缺失；塞尔塔客场样本7场，有效样本基本充足"
+        "risk": "无市场赔率以外的缺失数据；但按人数与类型已做调整"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.7,
+        "temp": 9.3,
         "precip": 0,
-        "wind": 7.0
+        "wind": 6.4
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-12T03:27:58Z",
+        "capturedAt": "2026-12-13T01:23:29Z",
         "prob": {
           "home": 37,
           "draw": 30,
           "away": 33
         }
+      },
+      "news": [
+        {
+          "title": "Flick reveals 'love' at first sight with Raphinha after Barça star's latest goal",
+          "summary": "Barcelona coach Hansi Flick said it was love at first sight with Raphinha after the Brazilian netted his 27th goal of the season in Saturday's 6-0 win against Málaga in LaLiga.",
+          "link": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona",
+          "published": "2026-12-12",
+          "source": "ESPN"
+        },
+        {
+          "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+          "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+          "published": "2026-12-12",
+          "source": "ESPN"
+        },
+        {
+          "title": "Jesus scores twice as Barcelona thrash Malaga",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+          "published": "2026-12-12",
+          "source": "Sky Sports"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-14",
+        "home": [],
+        "away": [
+          {
+            "player": "I. Aspas",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "S. Caceres",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "A. Nunez",
+            "type": "Missing Fixture",
+            "reason": "Surgery"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 15 场）：场均进 1.07 / 失 1.07，合计进 16 / 失 16\n  主场 7 场：场均进 0.86 / 失 1\n  客场 8 场：场均进 1.25 / 失 1.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-04 客 2-2 vs 阿拉维斯 D；2026-11-30 主 0-0 vs 赫塔菲 D；2026-11-20 客 1-0 vs 毕尔巴鄂竞技 W；2026-11-07 主 0-0 vs 拉科鲁尼亚 D；2026-10-30 客 1-0 vs 比利亚雷亚尔 W",
