@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-12",
+  "generatedAt": "2026-12-13T09:25:48+08:00",
+  "matchCount": 2,
+  "matches": [
+    {
+      "id": "SA-2027-01-12-CAG-SAS",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-11T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "卡利亚里",
+        "crest": "https://crests.football-data.org/104.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "萨索洛",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-12-UDI-NAP",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-11T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "乌迪内斯",
+        "crest": "https://crests.football-data.org/115.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "那不勒斯",
+        "crest": "https://crests.football-data.org/113.png",
+        "rank": 0
+      }
+    }
+  ]
+}
