@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T09:26:01+08:00",
+  "source": "football-data.org",
+  "count": 14,
+  "results": [
+    {
+      "id": "BL1-2026-12-12-BVB-FCA",
+      "league": "BL1",
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "BL1-2026-12-12-HSV-S04",
+      "league": "BL1",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "BL1-2026-12-12-KOE-RBL",
+      "league": "BL1",
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "BL1-2026-12-12-SCP-ELV",
+      "league": "BL1",
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "BL1-2026-12-12-VFB-UNB",
+      "league": "BL1",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "FL1-2026-12-12-AJA-TOU",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PD-2026-12-12-ELC-SEV",
+      "league": "PD",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PD-2026-12-12-LEV-ALA",
+      "league": "PD",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PD-2026-12-12-VIL-RAY",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PL-2026-12-12-FUL-BRE",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PL-2026-12-12-IPS-NEW",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "PL-2026-12-12-LIV-LEE",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "SA-2026-12-12-CAG-VEN",
+      "league": "SA",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    },
+    {
+      "id": "SA-2026-12-12-UDI-FRO",
+      "league": "SA",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-13T09:26:01+08:00"
+    }
+  ]
+}
