@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "generatedAt": "2026-12-13T09:24:45+08:00",
+  "generatedAt": "2026-12-14T09:05:04+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -101,32 +101,32 @@
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 58,
         "pick": "home",
         "reasons": [
-          "亚特兰大本赛事场均进1.79球，主场场均进2.14球，火力明显强于热那亚客场场均",
-          "近5次交手亚特兰大4胜1平不败，最近两次交手1胜1平且仅失0球，心理优势明确。",
-          "热那亚近5场2胜3负，客场曾0-4负国际米兰，客场防守场均失1.67球，稳定性不",
-          "该日无伤停名单，三项伤病调整均为0pp，最终概率与基线一致。"
+          "亚特兰大本赛事场均进1.79失1.93，主场场均进2.14失2.14，进攻火力明",
+          "近5场亚特兰大2胜2平1负，热那亚2胜1平2负，但热那亚客场曾0-4惨败国际米兰",
+          "近5次交手亚特兰大4胜1平保持不败，最近一次0-0，心理优势明显。",
+          "伤病名单未提供，三项调整均为0，最终概率与市场共识接近，主胜倾向不变。"
         ],
         "factors": [
-          "主场火力占优",
-          "往绩压制明显",
-          "客队客场疲软",
-          "无伤停修正"
+          "主场进攻强",
+          "客队客战乏力",
+          "交锋碾压",
+          "无伤停影响"
         ],
-        "risk": "无伤停名单，无法评估具体缺阵影响；无市场赔率参照"
+        "risk": "无伤停名单，无法评估关键球员缺阵影响；无市场赔率以外的缺失数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.5,
+        "temp": 6.5,
         "precip": 0,
-        "wind": 0.8
+        "wind": 1.8
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-13T01:23:42Z",
+        "capturedAt": "2026-12-14T01:04:23Z",
         "prob": {
           "home": 52,
           "draw": 25,
@@ -220,9 +220,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 66,
-          "draw": 20,
-          "away": 14
+          "home": 65,
+          "draw": 22,
+          "away": 13
         },
         "score": {
           "home": 2,
@@ -231,33 +231,33 @@
         "confidence": 78,
         "pick": "home",
         "reasons": [
-          "尤文本赛季主场7场场均进2.14失0.57，蒙扎客场7场场均失2.86，主场攻防",
-          "尤文近5场3胜1平1负，蒙扎近5场2胜3负且客场0-4惨败罗马，状态差距明显。",
-          "尤文缺阵洛卡特利、科洛穆阿尼等5人，影响中场与锋线，主胜概率下调4pp。",
-          "近4次交手尤文全胜且3场零封，心理优势显著。"
+          "尤文主场7场场均进2.14失0.57，蒙扎客场7场场均失2.86，主场攻防碾压。",
+          "近5场尤文3胜1平1负，蒙扎2胜3负且客场0-4、1-2连败，状态差距明显。",
+          "尤文缺阵洛卡特利、米利克等5人，但蒙扎也缺5人，主队阵容深度更优，故主胜仅下调3",
+          "近4次交手尤文全胜且3场零封，心理优势显著，支持主胜。"
         ],
         "factors": [
-          "尤文主场攻防强势",
-          "蒙扎客场防守漏洞大",
+          "主场攻防碾压",
+          "蒙扎客场防守差",
           "尤文交手四连胜",
-          "尤文伤停削弱中场"
+          "双方伤停各5人"
         ],
-        "risk": "调整幅度有限"
+        "risk": "无市场赔率；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.8,
+        "temp": 3.4,
         "precip": 0,
-        "wind": 3.7
+        "wind": 3.9
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-13T01:23:42Z",
+        "capturedAt": "2026-12-14T01:04:23Z",
         "prob": {
-          "home": 67,
-          "draw": 20,
-          "away": 13
+          "home": 69,
+          "draw": 19,
+          "away": 12
         }
       },
       "injuries": {
@@ -308,12 +308,7 @@
           {
             "player": "S. Birindelli",
             "type": "Missing Fixture",
-            "reason": "Ankle Injury"
-          },
-          {
-            "player": "P. Ciurria",
-            "type": "Missing Fixture",
-            "reason": "Injury"
+            "reason": "Broken Ankle"
           },
           {
             "player": "C. Ngonge",
@@ -321,14 +316,14 @@
             "reason": "Injury"
           },
           {
+            "player": "P. Ciurria",
+            "type": "Questionable",
+            "reason": "Injury"
+          },
+          {
             "player": "L. Lucchesi",
             "type": "Questionable",
             "reason": "Knee Injury"
-          },
-          {
-            "player": "G. Varela",
-            "type": "Questionable",
-            "reason": "Thigh Injury"
           }
         ]
       },
@@ -355,7 +350,7 @@
         "name": "赫尔城",
         "nameEn": "Hull City AFC",
         "crest": "https://crests.football-data.org/322.png",
-        "rank": 10,
+        "rank": 11,
         "form": [
           "W",
           "D",
@@ -370,7 +365,7 @@
         "name": "热刺",
         "nameEn": "Tottenham Hotspur FC",
         "crest": "https://crests.football-data.org/73.png",
-        "rank": 11,
+        "rank": 12,
         "form": [
           "D",
           "D",
@@ -391,8 +386,8 @@
       "prediction": {
         "prob": {
           "home": 25,
-          "draw": 33,
-          "away": 42
+          "draw": 32,
+          "away": 43
         },
         "score": {
           "home": 1,
@@ -403,28 +398,28 @@
         "reasons": [
           "赫尔城近5场3胜1平1负，主场场均仅失0.86球，防守稳固；热刺客场场均进0.8",
           "赫尔城5人伤停（Gelhardt、Iroegbunam、Matazo、Morit",
-          "热刺无伤停且近期5场2胜2平1负，状态平稳，但客场胜率不高，市场客胜53%略高于",
-          "双方排名接近（第10 vs 第11），进球数相近，预计比赛胶着，平局概率较高。"
+          "热刺无伤停且近5场2胜2平1负，但客场进攻效率一般，客胜概率上调3pp。",
+          "市场主胜21%低于模型25%，但赫尔城主场防守数据支持其拿分，平局概率上调至32"
         ],
         "factors": [
           "赫尔城主场防守稳固",
           "热刺客场进攻乏力",
-          "赫尔城5人伤停",
-          "热刺阵容齐整",
-          "市场倾向客胜"
+          "赫尔城伤停影响深度",
+          "热刺阵容完整",
+          "市场略倾向客胜"
         ],
-        "risk": "无历史交锋记录；影响评估受限"
+        "risk": "无历史交锋数据，样本有限；调整幅度受限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.3,
-        "precip": 23,
-        "wind": 17.3
+        "temp": 11.5,
+        "precip": 41,
+        "wind": 15.8
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2026-12-13T01:23:36Z",
+        "capturedAt": "2026-12-14T01:04:31Z",
         "prob": {
           "home": 21,
           "draw": 26,
@@ -433,18 +428,25 @@
       },
       "news": [
         {
-          "title": "Report De Winter targeted by Liverpool and Tottenham Hotspur with €40m price tag",
-          "summary": "Belgian reports claim Milan defender Koni De Winter is being targeted by Liverpool and Tottenham...",
-          "link": "https://football-italia.net/report-de-winter-targeted-liverpool-tottenham/",
-          "published": "2026-12-12",
-          "source": "Football Italia"
+          "title": "Sources: Man City appeal against landmark guilty verdict to start on Monday",
+          "summary": "Manchester City's appeal against a verdict of serious financial misconduct is set to begin on Monday, sources have told ESPN.",
+          "link": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict",
+          "published": "2026-12-14",
+          "source": "ESPN"
         },
         {
-          "title": "Spurs latest: De Zerbi accepts blame for Tottenham forwards' struggles",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-12",
-          "source": "Sky Sports"
+          "title": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
+          "summary": "St. Louis City goalkeeper Roman Bürki said the artificial turf at BC Place isn't worth playing on following a 2-0 loss to the Vancouver Whitecaps in the Western Conference final on Saturday night.",
+          "link": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis",
+          "published": "2026-12-14",
+          "source": "ESPN"
+        },
+        {
+          "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+          "summary": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
+          "link": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+          "published": "2026-12-13",
+          "source": "ESPN"
         }
       ],
       "injuries": {
@@ -575,9 +577,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 45,
-          "draw": 32,
-          "away": 23
+          "home": 44,
+          "draw": 34,
+          "away": 22
         },
         "score": {
           "home": 1,
@@ -586,58 +588,35 @@
         "confidence": 62,
         "pick": "home",
         "reasons": [
-          "西班牙人近5场2胜3平不败，本赛事场均进失1.07/1.07，防守稳定。",
-          "塞尔塔近5场1平4负，客场场均仅进0.43球、失1.43球，进攻乏力。",
-          "塞尔塔缺阿斯帕斯、卡塞雷斯、努涅斯三名主力，客胜概率下调2pp、平局上调2pp。",
-          "近4次交手西班牙人3胜1平，心理优势明显，市场主胜37%低于模型45%。"
+          "西班牙人近5场2胜3平不败，塞尔塔近5场1平4负，状态差距明显。",
+          "塞尔塔客场场均仅进0.43球、失1.43球，攻防两端均处劣势。",
+          "塞尔塔缺阿斯帕斯、卡塞雷斯、努内斯3人，客胜概率下调2pp、平局上调2pp。",
+          "近4次交手西班牙人3胜1平，心理优势明显。"
         ],
         "factors": [
-          "主队近5场不败",
-          "客队近5场1平4负",
-          "客队三主力伤缺",
-          "交手主队3胜1平"
+          "近5场状态",
+          "塞尔塔客场疲软",
+          "交手优势",
+          "塞尔塔3人伤停"
         ],
-        "risk": "无市场赔率以外的缺失数据；但按人数与类型已做调整"
+        "risk": "无市场赔率；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.3,
+        "temp": 8.9,
         "precip": 0,
         "wind": 6.4
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-13T01:23:29Z",
+        "capturedAt": "2026-12-14T01:04:23Z",
         "prob": {
           "home": 37,
           "draw": 30,
           "away": 33
         }
       },
-      "news": [
-        {
-          "title": "Flick reveals 'love' at first sight with Raphinha after Barça star's latest goal",
-          "summary": "Barcelona coach Hansi Flick said it was love at first sight with Raphinha after the Brazilian netted his 27th goal of the season in Saturday's 6-0 win against Málaga in LaLiga.",
-          "link": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona",
-          "published": "2026-12-12",
-          "source": "ESPN"
-        },
-        {
-          "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
-          "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
-          "link": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-          "published": "2026-12-12",
-          "source": "ESPN"
-        },
-        {
-          "title": "Jesus scores twice as Barcelona thrash Malaga",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-          "published": "2026-12-12",
-          "source": "Sky Sports"
-        }
-      ],
       "injuries": {
         "date": "2026-12-14",
         "home": [],
