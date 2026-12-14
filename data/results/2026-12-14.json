@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:06:15+08:00",
+  "source": "football-data.org",
+  "count": 10,
+  "results": [
+    {
+      "id": "BL1-2026-12-14-SVW-B04",
+      "league": "BL1",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "BL1-2026-12-14-TSG-FCB",
+      "league": "BL1",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "FL1-2026-12-14-LYO-MAR",
+      "league": "FL1",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "FL1-2026-12-14-REN-ASM",
+      "league": "FL1",
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "PD-2026-12-14-RMA-OSA",
+      "league": "PD",
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "PD-2026-12-14-RSO-GET",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "PL-2026-12-14-COV-AVL",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 6,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "PL-2026-12-14-CRY-MUN",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "SA-2026-12-14-NAP-MIL",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    },
+    {
+      "id": "SA-2026-12-14-PAR-FIO",
+      "league": "SA",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-14T09:06:15+08:00"
+    }
+  ]
+}
