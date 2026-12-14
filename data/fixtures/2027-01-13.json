@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-13",
+  "generatedAt": "2026-12-14T09:06:02+08:00",
+  "matchCount": 4,
+  "matches": [
+    {
+      "id": "BL1-2027-01-13-RBL-VFB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-12T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "莱比锡红牛",
+        "crest": "https://crests.football-data.org/721.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "斯图加特",
+        "crest": "https://crests.football-data.org/10.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-13-M05-TSG",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "美因茨",
+        "crest": "https://crests.football-data.org/15.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "霍芬海姆",
+        "crest": "https://crests.football-data.org/2.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-13-FCA-BMG",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "奥格斯堡",
+        "crest": "https://crests.football-data.org/16.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "门兴格拉德巴赫",
+        "crest": "https://crests.football-data.org/18.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-13-KOE-BVB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-12T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "科隆",
+        "crest": "https://crests.football-data.org/1.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "多特蒙德",
+        "crest": "https://crests.football-data.org/4.png",
+        "rank": 0
+      }
+    }
+  ]
+}
