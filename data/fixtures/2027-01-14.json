@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-14",
+  "generatedAt": "2026-12-15T09:06:01+08:00",
+  "matchCount": 4,
+  "matches": [
+    {
+      "id": "BL1-2027-01-14-ELV-SGE",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-13T17:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "埃尔弗斯贝格",
+        "crest": "https://crests.football-data.org/719.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "法兰克福",
+        "crest": "https://crests.football-data.org/19.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-14-SCF-HSV",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "弗赖堡",
+        "crest": "https://crests.football-data.org/17.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "汉堡",
+        "crest": "https://crests.football-data.org/7.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-14-UNB-SCP",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "柏林联合",
+        "crest": "https://crests.football-data.org/28.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "帕德博恩",
+        "crest": "https://crests.football-data.org/29.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-14-FCB-B04",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-13T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "拜仁慕尼黑",
+        "crest": "https://crests.football-data.org/5.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "勒沃库森",
+        "crest": "https://crests.football-data.org/3.png",
+        "rank": 0
+      }
+    }
+  ]
+}
