@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T09:04:24+08:00",
+  "updatedAt": "2026-12-15T09:04:08+08:00",
   "leagues": [
     {
       "code": "PL",
       "name": "英超",
-      "matchday": 15,
+      "matchday": 16,
       "table": [
         {
           "rank": 1,
@@ -114,6 +114,27 @@
         },
         {
           "rank": 6,
+          "name": "赫尔城",
+          "tla": "HUL",
+          "crest": "https://crests.football-data.org/322.png",
+          "played": 15,
+          "won": 6,
+          "draw": 6,
+          "lost": 3,
+          "goalsFor": 21,
+          "goalsAgainst": 14,
+          "goalDiff": 7,
+          "points": 24,
+          "form": [
+            "W",
+            "W",
+            "D",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "rank": 7,
           "name": "利兹联",
           "tla": "LEE",
           "crest": "https://crests.football-data.org/341.png",
@@ -134,7 +155,7 @@
           ]
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "切尔西",
           "tla": "CHE",
           "crest": "https://crests.football-data.org/61.png",
@@ -155,7 +176,7 @@
           ]
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "阿斯顿维拉",
           "tla": "AVL",
           "crest": "https://crests.football-data.org/58.png",
@@ -176,7 +197,7 @@
           ]
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "纽卡斯尔联",
           "tla": "NEW",
           "crest": "https://crests.football-data.org/67.png",
@@ -197,7 +218,7 @@
           ]
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "伯恩茅斯",
           "tla": "BOU",
           "crest": "https://crests.football-data.org/bournemouth.png",
@@ -218,45 +239,24 @@
           ]
         },
         {
-          "rank": 11,
-          "name": "赫尔城",
-          "tla": "HUL",
-          "crest": "https://crests.football-data.org/322.png",
-          "played": 14,
-          "won": 5,
-          "draw": 6,
-          "lost": 3,
-          "goalsFor": 19,
-          "goalsAgainst": 14,
-          "goalDiff": 5,
-          "points": 21,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "W",
-            "L"
-          ]
-        },
-        {
           "rank": 12,
           "name": "热刺",
           "tla": "TOT",
           "crest": "https://crests.football-data.org/73.png",
-          "played": 14,
+          "played": 15,
           "won": 5,
           "draw": 5,
-          "lost": 4,
+          "lost": 5,
           "goalsFor": 16,
-          "goalsAgainst": 13,
-          "goalDiff": 3,
+          "goalsAgainst": 15,
+          "goalDiff": 1,
           "points": 20,
           "form": [
+            "L",
             "D",
             "D",
             "W",
-            "W",
-            "L"
+            "W"
           ]
         },
         {
@@ -432,7 +432,7 @@
     {
       "code": "PD",
       "name": "西甲",
-      "matchday": 16,
+      "matchday": 17,
       "table": [
         {
           "rank": 1,
@@ -511,10 +511,10 @@
           "goalDiff": 5,
           "points": 31,
           "form": [
+            "D",
             "W",
             "L",
             "D",
-            "W",
             "W"
           ]
         },
@@ -532,11 +532,11 @@
           "goalDiff": 5,
           "points": 26,
           "form": [
+            "D",
             "W",
             "W",
             "D",
-            "D",
-            "L"
+            "D"
           ]
         },
         {
@@ -597,9 +597,9 @@
           "form": [
             "W",
             "W",
-            "L",
             "W",
-            "L"
+            "L",
+            "W"
           ]
         },
         {
@@ -617,10 +617,10 @@
           "points": 21,
           "form": [
             "D",
-            "W",
-            "W",
             "D",
-            "L"
+            "W",
+            "W",
+            "D"
           ]
         },
         {
@@ -637,11 +637,11 @@
           "goalDiff": -11,
           "points": 21,
           "form": [
+            "D",
             "L",
             "W",
             "W",
-            "W",
-            "L"
+            "W"
           ]
         },
         {
@@ -688,6 +688,27 @@
         },
         {
           "rank": 13,
+          "name": "西班牙人",
+          "tla": "ESP",
+          "crest": "https://crests.football-data.org/80.png",
+          "played": 16,
+          "won": 4,
+          "draw": 6,
+          "lost": 6,
+          "goalsFor": 17,
+          "goalsAgainst": 17,
+          "goalDiff": 0,
+          "points": 18,
+          "form": [
+            "D",
+            "D",
+            "D",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "rank": 14,
           "name": "巴列卡诺",
           "tla": "RAY",
           "crest": "https://crests.football-data.org/87.png",
@@ -701,31 +722,10 @@
           "points": 18,
           "form": [
             "L",
-            "W",
-            "W",
             "L",
-            "L"
-          ]
-        },
-        {
-          "rank": 14,
-          "name": "西班牙人",
-          "tla": "ESP",
-          "crest": "https://crests.football-data.org/80.png",
-          "played": 15,
-          "won": 4,
-          "draw": 5,
-          "lost": 6,
-          "goalsFor": 16,
-          "goalsAgainst": 16,
-          "goalDiff": 0,
-          "points": 17,
-          "form": [
-            "D",
-            "D",
             "W",
-            "D",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
@@ -754,20 +754,20 @@
           "name": "塞尔塔",
           "tla": "CEL",
           "crest": "https://crests.football-data.org/558.png",
-          "played": 15,
+          "played": 16,
           "won": 2,
-          "draw": 7,
+          "draw": 8,
           "lost": 6,
-          "goalsFor": 13,
-          "goalsAgainst": 18,
+          "goalsFor": 14,
+          "goalsAgainst": 19,
           "goalDiff": -5,
-          "points": 13,
+          "points": 14,
           "form": [
-            "L",
-            "L",
-            "L",
             "D",
-            "L"
+            "L",
+            "L",
+            "L",
+            "D"
           ]
         },
         {
@@ -784,11 +784,11 @@
           "goalDiff": -8,
           "points": 13,
           "form": [
+            "D",
             "L",
             "L",
             "D",
-            "D",
-            "L"
+            "D"
           ]
         },
         {
@@ -826,10 +826,10 @@
           "goalDiff": -9,
           "points": 12,
           "form": [
+            "D",
             "L",
             "L",
             "D",
-            "L",
             "L"
           ]
         },
@@ -992,13 +992,13 @@
           "name": "尤文图斯",
           "tla": "JUV",
           "crest": "https://crests.football-data.org/109.png",
-          "played": 14,
+          "played": 15,
           "won": 7,
           "draw": 3,
-          "lost": 4,
-          "goalsFor": 23,
-          "goalsAgainst": 15,
-          "goalDiff": 8,
+          "lost": 5,
+          "goalsFor": 24,
+          "goalsAgainst": 17,
+          "goalDiff": 7,
           "points": 24,
           "form": [
             "W",
@@ -1031,6 +1031,27 @@
         },
         {
           "rank": 9,
+          "name": "亚特兰大",
+          "tla": "ATA",
+          "crest": "https://crests.football-data.org/102.png",
+          "played": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
+          "goalsFor": 28,
+          "goalsAgainst": 27,
+          "goalDiff": 1,
+          "points": 22,
+          "form": [
+            "D",
+            "W",
+            "D",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "rank": 10,
           "name": "那不勒斯",
           "tla": "NAP",
           "crest": "https://crests.football-data.org/113.png",
@@ -1051,38 +1072,17 @@
           ]
         },
         {
-          "rank": 10,
-          "name": "亚特兰大",
-          "tla": "ATA",
-          "crest": "https://crests.football-data.org/102.png",
-          "played": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "goalsFor": 25,
-          "goalsAgainst": 27,
-          "goalDiff": -2,
-          "points": 19,
-          "form": [
-            "D",
-            "W",
-            "D",
-            "W",
-            "L"
-          ]
-        },
-        {
           "rank": 11,
           "name": "热那亚",
           "tla": "GEN",
           "crest": "https://crests.football-data.org/107.png",
-          "played": 14,
+          "played": 15,
           "won": 5,
           "draw": 2,
-          "lost": 7,
+          "lost": 8,
           "goalsFor": 15,
-          "goalsAgainst": 22,
-          "goalDiff": -7,
+          "goalsAgainst": 25,
+          "goalDiff": -10,
           "points": 17,
           "form": [
             "D",
@@ -1139,14 +1139,14 @@
           "name": "蒙扎",
           "tla": "MON",
           "crest": "https://crests.football-data.org/5911.png",
-          "played": 14,
-          "won": 4,
+          "played": 15,
+          "won": 5,
           "draw": 1,
           "lost": 9,
-          "goalsFor": 22,
-          "goalsAgainst": 29,
-          "goalDiff": -7,
-          "points": 13,
+          "goalsFor": 24,
+          "goalsAgainst": 30,
+          "goalDiff": -6,
+          "points": 16,
           "form": [
             "W",
             "L",
