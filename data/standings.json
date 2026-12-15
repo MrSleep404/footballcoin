@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T10:54:54+08:00",
+  "updatedAt": "2026-12-15T17:55:04+08:00",
   "leagues": [
     {
       "code": "PL",
       "name": "英超",
-      "matchday": 16,
+      "matchday": 15,
       "table": [
         {
           "rank": 1,
@@ -127,10 +127,10 @@
           "points": 24,
           "form": [
             "W",
-            "W",
             "D",
             "W",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
@@ -252,11 +252,11 @@
           "goalDiff": 1,
           "points": 20,
           "form": [
-            "L",
             "D",
             "D",
             "W",
-            "W"
+            "W",
+            "L"
           ]
         },
         {
@@ -1929,7 +1929,7 @@
           "rank": 13,
           "name": "勒芒",
           "tla": "LMF",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "played": 14,
           "won": 3,
           "draw": 6,
