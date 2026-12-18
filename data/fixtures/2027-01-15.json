@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-15",
+  "generatedAt": "2026-12-18T19:03:11+08:00",
+  "matchCount": 1,
+  "matches": [
+    {
+      "id": "BL1-2027-01-15-S04-SVW",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-14T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "沙尔克04",
+        "crest": "https://crests.football-data.org/6.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "云达不莱梅",
+        "crest": "https://crests.football-data.org/12.png",
+        "rank": 0
+      }
+    }
+  ]
+}
