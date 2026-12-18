@@ -148,19 +148,8 @@ workflow:
         isInLoop: false
         sourceType: start
         targetType: code
-      id: start-source-code_stamp-target
+      id: start-source-code_leagues-target
       source: start
-      sourceHandle: source
-      target: code_stamp
-      targetHandle: target
-      type: custom
-      zIndex: 0
-    - data:
-        isInLoop: false
-        sourceType: code
-        targetType: code
-      id: code_stamp-source-code_leagues-target
-      source: code_stamp
       sourceHandle: source
       target: code_leagues
       targetHandle: target
@@ -168,10 +157,10 @@ workflow:
       zIndex: 0
     - data:
         isInLoop: false
-        sourceType: code
+        sourceType: start
         targetType: http-request
-      id: code_stamp-source-http_h2h_cache-target
-      source: code_stamp
+      id: start-source-http_h2h_cache-target
+      source: start
       sourceHandle: source
       target: http_h2h_cache
       targetHandle: target
@@ -1770,7 +1759,7 @@ workflow:
           write: 30
         title: 拉取欧冠赛季
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/CL/matches?season={{#code_leagues.season#}}&_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/CL/matches?season={{#code_leagues.season#}}&_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_cl_season
@@ -2281,34 +2270,6 @@ workflow:
           from datetime import datetime, timezone
 
 
-          def main() -> dict:
-              # 每次运行生成唯一时间戳，追加到数据源 URL，绕过 CDN 缓存
-              return {"ts": str(int(datetime.now(timezone.utc).timestamp() * 1000))}
-        code_language: python3
-        desc: ''
-        outputs:
-          ts:
-            children: null
-            type: string
-        selected: false
-        title: 生成请求时间戳
-        type: code
-        variables: []
-      height: 90
-      id: code_stamp
-      position:
-        x: 40
-        y: 940
-      selected: false
-      sourcePosition: right
-      targetPosition: left
-      type: custom
-      width: 244
-    - data:
-        code: |
-          from datetime import datetime, timezone
-
-
           def main(mode: str, competition_set: str) -> dict:
               value = (mode or "both").strip().lower()
               group = (competition_set or "domestic").strip().lower()
@@ -2699,7 +2660,7 @@ workflow:
           write: 30
         title: 拉赛程
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#iter_leagues.item#}}/matches?_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/{{#iter_leagues.item#}}/matches?_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_matches
@@ -2735,7 +2696,7 @@ workflow:
           write: 30
         title: 拉积分榜
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#iter_leagues.item#}}/standings?_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/{{#iter_leagues.item#}}/standings?_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_standings
@@ -3025,7 +2986,7 @@ workflow:
           write: 30
         title: 拉上赛季赛果
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#code_prev_item.code#}}/matches?season={{#code_prev_item.season#}}&_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/{{#code_prev_item.code#}}/matches?season={{#code_prev_item.season#}}&_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_prev_matches
@@ -5574,7 +5535,7 @@ workflow:
           write: 30
         title: 拉取参考赛程
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#iter_refs.item#}}/matches?_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/{{#iter_refs.item#}}/matches?_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_ref_matches
@@ -9325,7 +9286,7 @@ workflow:
           write: 30
         title: 拉整季赛程
         type: http-request
-        url: 'https://api.football-data.org/v4/competitions/{{#iter_trend.item#}}/matches?season={{#code_trend_list.season#}}&_t={{#code_stamp.ts#}}'
+        url: 'https://api.football-data.org/v4/competitions/{{#iter_trend.item#}}/matches?season={{#code_trend_list.season#}}&_t={{#sys.workflow_run_id#}}'
         variables: []
       height: 113
       id: http_trend_matches
