@@ -1407,9 +1407,20 @@ workflow:
     - data:
         isInLoop: false
         sourceType: iteration
-        targetType: code
-      id: iter_scorers_sync-source-code_trend_list-target
+        targetType: end
+      id: iter_scorers_sync-source-end-target
       source: iter_scorers_sync
+      sourceHandle: source
+      target: end
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: code_results_build-source-code_trend_list-target
+      source: code_results_build
       sourceHandle: source
       target: code_trend_list
       targetHandle: target
@@ -1567,31 +1578,20 @@ workflow:
     - data:
         isInLoop: false
         sourceType: http-request
-        targetType: code
-      id: http_trend_put-source-code_trend_done-target
+        targetType: end
+      id: http_trend_put-source-end-target
       source: http_trend_put
       sourceHandle: source
-      target: code_trend_done
+      target: end
       targetHandle: target
       type: custom
       zIndex: 0
     - data:
         isInLoop: false
         sourceType: http-request
-        targetType: code
-      id: http_trend_put_new-source-code_trend_done-target
-      source: http_trend_put_new
-      sourceHandle: source
-      target: code_trend_done
-      targetHandle: target
-      type: custom
-      zIndex: 0
-    - data:
-        isInLoop: false
-        sourceType: code
         targetType: end
-      id: code_trend_done-source-end-target
-      source: code_trend_done
+      id: http_trend_put_new-source-end-target
+      source: http_trend_put_new
       sourceHandle: source
       target: end
       targetHandle: target
@@ -9786,34 +9786,6 @@ workflow:
       position:
         x: 3200
         y: 1000
-      selected: false
-      sourcePosition: right
-      targetPosition: left
-      type: custom
-      width: 244
-    - data:
-        code: |
-          def main(count: int) -> dict:
-              return {"result": f"赛季走势已写入 {count} 个赛事"}
-        code_language: python3
-        desc: ''
-        outputs:
-          result:
-            children: null
-            type: string
-        selected: false
-        title: 走势写入完成
-        type: code
-        variables:
-        - value_selector:
-          - code_trend_build
-          - leagueCount
-          variable: count
-      height: 90
-      id: code_trend_done
-      position:
-        x: 3500
-        y: 920
       selected: false
       sourcePosition: right
       targetPosition: left
