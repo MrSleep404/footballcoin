@@ -2041,7 +2041,7 @@ workflow:
           write: 30
         title: 读取对阵图目录
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/bracket?ref=main'
         variables: []
       height: 113
       id: http_bracket_list
@@ -2131,7 +2131,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_bracket_sha.sha#}}"}'
+            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "main", "sha": "{{#code_bracket_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -2150,7 +2150,7 @@ workflow:
           write: 30
         title: 覆盖写入对阵图
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket/cl.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/bracket/cl.json'
         variables: []
       height: 113
       id: http_bracket_put_update
@@ -2170,7 +2170,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+            value: '{"message": "{{#code_bracket.commitMessage#}}", "content": "{{#code_bracket.contentBase64#}}", "branch": "main"}'
           type: json
         desc: ''
         headers: |-
@@ -2189,7 +2189,7 @@ workflow:
           write: 30
         title: 新建对阵图
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/bracket/cl.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/bracket/cl.json'
         variables: []
       height: 113
       id: http_bracket_put_create
@@ -3284,7 +3284,7 @@ workflow:
           write: 30
         title: 读取交锋缓存
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/h2h.json?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/h2h.json?ref=main'
         variables: []
       height: 113
       id: http_h2h_cache
@@ -3318,7 +3318,7 @@ workflow:
           write: 30
         title: 读取最新交锋缓存
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/h2h.json?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/h2h.json?ref=main'
         variables: []
       height: 113
       id: http_h2h_latest
@@ -3543,7 +3543,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "chore: 更新交锋缓存", "content": "{{#code_h2h_changed.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_h2h_changed.sha#}}"}'
+            value: '{"message": "chore: 更新交锋缓存", "content": "{{#code_h2h_changed.contentBase64#}}", "branch": "main", "sha": "{{#code_h2h_changed.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -3561,7 +3561,7 @@ workflow:
           write: 30
         title: 写回交锋缓存
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/h2h.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/h2h.json'
         variables: []
       height: 113
       id: http_h2h_put
@@ -5913,7 +5913,7 @@ workflow:
           write: 30
         title: 读取积分榜文件
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings.json?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings.json?ref=main'
         variables: []
       height: 113
       id: http_standings_get
@@ -6055,7 +6055,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#iter_standings_sync.item.commitMessage#}}", "content": "{{#code_standings_sha.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_standings_sha.sha#}}"}'
+            value: '{"message": "{{#iter_standings_sync.item.commitMessage#}}", "content": "{{#code_standings_sha.contentBase64#}}", "branch": "main", "sha": "{{#code_standings_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -6075,7 +6075,7 @@ workflow:
           write: 30
         title: 写入积分榜
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings.json'
         variables: []
       height: 113
       id: http_standings_put
@@ -6114,7 +6114,7 @@ workflow:
           write: 30
         title: 读取快照目录
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings-history?ref=main'
         variables: []
       height: 113
       id: http_snapshot_list
@@ -6219,7 +6219,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_snapshot_sha.sha#}}"}'
+            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "main", "sha": "{{#code_snapshot_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -6239,7 +6239,7 @@ workflow:
           write: 30
         title: 覆盖快照
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
         variables: []
       height: 113
       id: http_snapshot_put_update
@@ -6261,7 +6261,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+            value: '{"message": "data: 积分榜历史快照 {{#code_standings_sha.snapshotDate#}}", "content": "{{#code_standings_sha.snapshotBase64#}}", "branch": "main"}'
           type: json
         desc: ''
         headers: |-
@@ -6281,7 +6281,7 @@ workflow:
           write: 30
         title: 新建快照
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings-history/{{#code_standings_sha.snapshotDate#}}.json'
         variables: []
       height: 113
       id: http_snapshot_put_create
@@ -7223,7 +7223,7 @@ workflow:
           write: 30
         title: 读取目录列表
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/{{#code_build.dir#}}?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/{{#code_build.dir#}}?ref=main'
         variables: []
       height: 113
       id: http_list
@@ -7344,7 +7344,7 @@ workflow:
           write: 30
         title: 读取当天文件
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/{{#code_build.path#}}?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/{{#code_build.path#}}?ref=main'
         variables: []
       height: 113
       id: http_get_day
@@ -7541,7 +7541,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_build.commitMessage#}}", "content": "{{#code_merge_day.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_merge_day.sha#}}"}'
+            value: '{"message": "{{#code_build.commitMessage#}}", "content": "{{#code_merge_day.contentBase64#}}", "branch": "main", "sha": "{{#code_merge_day.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -7561,7 +7561,7 @@ workflow:
           write: 30
         title: 覆盖写入
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/{{#code_build.path#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/{{#code_build.path#}}'
         variables: []
       height: 113
       id: http_put_update
@@ -7583,7 +7583,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_build.commitMessage#}}", "content": "{{#code_build.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+            value: '{"message": "{{#code_build.commitMessage#}}", "content": "{{#code_build.contentBase64#}}", "branch": "main"}'
           type: json
         desc: ''
         headers: |-
@@ -7603,7 +7603,7 @@ workflow:
           write: 30
         title: 新建写入
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/{{#code_build.path#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/{{#code_build.path#}}'
         variables: []
       height: 113
       id: http_put_create
@@ -8109,7 +8109,7 @@ workflow:
           write: 30
         title: 读取赛果目录
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/results?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/results?ref=main'
         variables: []
       height: 113
       id: http_results_list
@@ -8214,7 +8214,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_results_item.commitMessage#}}", "content": "{{#code_results_item.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_results_sha.sha#}}"}'
+            value: '{"message": "{{#code_results_item.commitMessage#}}", "content": "{{#code_results_item.contentBase64#}}", "branch": "main", "sha": "{{#code_results_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -8234,7 +8234,7 @@ workflow:
           write: 30
         title: 覆盖写入赛果
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/results/{{#code_results_item.date#}}.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/results/{{#code_results_item.date#}}.json'
         variables: []
       height: 113
       id: http_results_put_update
@@ -8256,7 +8256,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_results_item.commitMessage#}}", "content": "{{#code_results_item.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+            value: '{"message": "{{#code_results_item.commitMessage#}}", "content": "{{#code_results_item.contentBase64#}}", "branch": "main"}'
           type: json
         desc: ''
         headers: |-
@@ -8276,7 +8276,7 @@ workflow:
           write: 30
         title: 新建写入赛果
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/results/{{#code_results_item.date#}}.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/results/{{#code_results_item.date#}}.json'
         variables: []
       height: 113
       id: http_results_put_create
@@ -8770,7 +8770,7 @@ workflow:
           write: 30
         title: 读取射手榜文件
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/scorers.json?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/scorers.json?ref=main'
         variables: []
       height: 113
       id: http_scorers_get
@@ -8837,7 +8837,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#iter_scorers_sync.item.commitMessage#}}", "content": "{{#iter_scorers_sync.item.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_scorers_sha.sha#}}"}'
+            value: '{"message": "{{#iter_scorers_sync.item.commitMessage#}}", "content": "{{#iter_scorers_sync.item.contentBase64#}}", "branch": "main", "sha": "{{#code_scorers_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -8857,7 +8857,7 @@ workflow:
           write: 30
         title: 写入射手榜
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/scorers.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/scorers.json'
         variables: []
       height: 113
       id: http_scorers_put
@@ -9633,7 +9633,7 @@ workflow:
           write: 30
         title: 读取数据目录
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data?ref=main'
         variables: []
       height: 113
       id: http_trend_get
@@ -9723,7 +9723,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_trend_build.commitMessage#}}", "content": "{{#code_trend_build.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_trend_sha.sha#}}"}'
+            value: '{"message": "{{#code_trend_build.commitMessage#}}", "content": "{{#code_trend_build.contentBase64#}}", "branch": "main", "sha": "{{#code_trend_sha.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -9741,7 +9741,7 @@ workflow:
           write: 30
         title: 覆盖走势文件
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-season.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings-season.json'
         variables: []
       height: 113
       id: http_trend_put
@@ -9761,7 +9761,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "{{#code_trend_build.commitMessage#}}", "content": "{{#code_trend_build.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}"}'
+            value: '{"message": "{{#code_trend_build.commitMessage#}}", "content": "{{#code_trend_build.contentBase64#}}", "branch": "main"}'
           type: json
         desc: ''
         headers: |-
@@ -9779,7 +9779,7 @@ workflow:
           write: 30
         title: 新建走势文件
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/standings-season.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/standings-season.json'
         variables: []
       height: 113
       id: http_trend_put_new
@@ -10028,7 +10028,7 @@ workflow:
           write: 30
         title: 读取本赛季赛果
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/season-results.json?ref={{#env.GH_BRANCH#}}'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/season-results.json?ref=main'
         variables: []
       height: 113
       id: http_season_get
@@ -10075,7 +10075,7 @@ workflow:
           data:
           - key: ''
             type: text
-            value: '{"message": "data: 更新本赛季赛果", "content": "{{#code_season_build.contentBase64#}}", "branch": "{{#env.GH_BRANCH#}}", "sha": "{{#code_season_build.sha#}}"}'
+            value: '{"message": "data: 更新本赛季赛果", "content": "{{#code_season_build.contentBase64#}}", "branch": "main", "sha": "{{#code_season_build.sha#}}"}'
           type: json
         desc: ''
         headers: |-
@@ -10093,7 +10093,7 @@ workflow:
           write: 30
         title: 写回本赛季赛果
         type: http-request
-        url: 'https://api.github.com/repos/{{#env.GH_OWNER#}}/{{#env.GH_REPO#}}/contents/data/season-results.json'
+        url: 'https://api.github.com/repos/MrSleep404/footballcoin/contents/data/season-results.json'
         variables: []
       height: 113
       id: http_season_put
