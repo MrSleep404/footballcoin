@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-19T09:54:33+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 2,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PL-2026-12-22-CHE-AVL",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 16,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "切尔西",
+        "nameEn": "Chelsea FC",
+        "crest": "https://crests.football-data.org/61.png",
+        "rank": 8,
+        "form": [
+          "D",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "goalsFor": 30,
+        "goalsAgainst": 27
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "nameEn": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 9,
+        "form": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "goalsFor": 27,
+        "goalsAgainst": 23
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 2,
+        "draws": 1,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2026-03-04",
+            "home": "Aston Villa",
+            "away": "Chelsea",
+            "score": "1-4",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-12-27",
+            "home": "Chelsea",
+            "away": "Aston Villa",
+            "score": "1-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-02-22",
+            "home": "Aston Villa",
+            "away": "Chelsea",
+            "score": "2-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-12-01",
+            "home": "Chelsea",
+            "away": "Aston Villa",
+            "score": "3-0",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-04-27",
+            "home": "Aston Villa",
+            "away": "Chelsea",
+            "score": "2-2",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 46,
+          "draw": 26,
+          "away": 28
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 52,
+        "pick": "home",
+        "reasons": [
+          "切尔西主场8场场均进2.38球，维拉客场7场场均进2.29球，双方进攻火力均强，",
+          "切尔西近5场2胜1平2负，维拉近5场2胜3平保持不败，客队近期状态更稳，但维拉客",
+          "近5次交手各2胜1平，最近一次切尔西客场4-1大胜，交手记录均衡，无明显一方压制",
+          "伤病名单未提供，injuryAdjust三项均为0，未对概率做伤停修正；市场主胜"
+        ],
+        "factors": [
+          "切尔西主场场均进2.38",
+          "维拉客场场均进2.29球",
+          "近5次交手各2胜1平",
+          "维拉近5场2胜3平不败",
+          "双方赛程密度相同"
+        ],
+        "risk": "无伤停名单，无法评估关键球员缺阵影响；无市场赔率以外的其他缺失数据"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.9,
+        "precip": 70,
+        "wind": 11.2
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-19T01:53:07Z",
+        "prob": {
+          "home": 47,
+          "draw": 25,
+          "away": 28
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 15 场）：场均进 2 / 失 1.8，合计进 30 / 失 27\n  主场 8 场：场均进 2.38 / 失 1.62\n  客场 7 场：场均进 1.57 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-12 客 3-3 vs 曼城 D；2026-12-05 主 3-0 vs 利物浦 W；2026-12-02 主 2-1 vs 水晶宫 W；2026-11-27 客 2-3 vs 诺丁汉森林 L；2026-11-21 主 1-4 vs 利兹联 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 15 场）：场均进 1.8 / 失 1.53，合计进 27 / 失 23\n  主场 8 场：场均进 1.38 / 失 1.38\n  客场 7 场：场均进 2.29 / 失 1.71\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-13 客 6-0 vs 考文垂 W；2026-12-05 主 3-3 vs 水晶宫 D；2026-12-02 主 2-1 vs 埃弗顿 W；2026-11-28 客 2-2 vs 伊普斯维奇 D；2026-11-21 主 0-0 vs 桑德兰 D",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 2.17 / 失 1.33，合计进 13 / 失 8\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-08 主 1-1 vs PSG D；2026-11-24 客 0-1 vs Galatasaray L；2026-11-03 客 0-3 vs Barça L；2026-10-21 主 3-1 vs Viking W；2026-10-14 主 6-0 vs Fenerbahçe W",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PD-2026-12-22-ATH-BET",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "毕尔巴鄂竞技",
+        "nameEn": "Athletic Club",
+        "crest": "https://crests.football-data.org/77.png",
+        "rank": 7,
+        "form": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "goalsFor": 26,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "name": "皇家贝蒂斯",
+        "nameEn": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 4,
+        "form": [
+          "D",
+          "W",
+          "L",
+          "D",
+          "W"
+        ],
+        "goalsFor": 28,
+        "goalsAgainst": 23
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 2,
+        "draws": 2,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-03-22",
+            "home": "Athletic",
+            "away": "Real Betis",
+            "score": "2-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-08-31",
+            "home": "Real Betis",
+            "away": "Athletic",
+            "score": "1-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-02-02",
+            "home": "Real Betis",
+            "away": "Athletic",
+            "score": "2-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-11-03",
+            "home": "Athletic",
+            "away": "Real Betis",
+            "score": "1-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-02-25",
+            "home": "Real Betis",
+            "away": "Athletic",
+            "score": "3-1",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 47,
+          "draw": 27,
+          "away": 26
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 52,
+        "pick": "home",
+        "reasons": [
+          "毕尔巴鄂本赛事场均失1.06球，主场8场场均仅失0.88球，防守端明显优于贝蒂斯",
+          "近5场毕尔巴鄂2胜2平1负，贝蒂斯同为2胜2平1负，但贝蒂斯客场曾6-5险胜马竞",
+          "交手近5次毕尔巴鄂2胜2平1负，最近两次均取胜（2-1、2-1），心理层面占优。",
+          "伤病名单未提供，injuryAdjust三项均为0，未对概率做伤停修正。"
+        ],
+        "factors": [
+          "主场防守更稳",
+          "交手毕尔巴鄂占优",
+          "贝蒂斯客场失球多",
+          "双方状态接近"
+        ],
+        "risk": "无伤停名单，无法评估关键球员缺阵影响"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 13.1,
+        "precip": 93,
+        "wind": 22.7
+      },
+      "market": {
+        "bookmaker": "市场均值（21 家）",
+        "capturedAt": "2026-12-19T01:53:09Z",
+        "prob": {
+          "home": 49,
+          "draw": 25,
+          "away": 26
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 16 场）：场均进 1.62 / 失 1.06，合计进 26 / 失 17\n  主场 8 场：场均进 1.5 / 失 0.88\n  客场 8 场：场均进 1.75 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-13 客 1-1 vs 拉科鲁尼亚 D；2026-12-09 客 5-0 vs 巴列卡诺 W；2026-12-06 主 1-1 vs 皇家马德里 D；2026-11-28 客 4-3 vs 马拉加 W；2026-11-20 主 0-1 vs 西班牙人 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 16 场）：场均进 1.75 / 失 1.44，合计进 28 / 失 23\n  主场 8 场：场均进 1.62 / 失 1.25\n  客场 8 场：场均进 1.88 / 失 1.62\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-12 主 1-1 vs 桑坦德竞技 D；2026-12-06 客 6-5 vs 马德里竞技 W；2026-11-28 主 0-1 vs 巴列卡诺 L；2026-11-21 客 1-1 vs 塞维利亚 D；2026-11-08 客 2-0 vs 埃尔切 W",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 1.67 / 失 1，合计进 10 / 失 6\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 主 0-0 vs Como 1907 D；2026-11-24 客 2-0 vs Sl. Bratislava W；2026-11-04 客 1-2 vs Dortmund L；2026-10-21 主 1-0 vs Feyenoord W；2026-10-14 主 3-2 vs Porto W",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
