@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:00:30+08:00",
+  "updatedAt": "2026-12-19T09:52:57+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -866,20 +866,20 @@
           "name": "拉齐奥",
           "tla": "LAZ",
           "crest": "https://crests.football-data.org/110.png",
-          "played": 15,
-          "won": 12,
+          "played": 16,
+          "won": 13,
           "draw": 3,
           "lost": 0,
-          "goalsFor": 34,
-          "goalsAgainst": 13,
-          "goalDiff": 21,
-          "points": 39,
+          "goalsFor": 40,
+          "goalsAgainst": 15,
+          "goalDiff": 25,
+          "points": 42,
           "form": [
+            "W",
             "W",
             "D",
             "W",
-            "W",
-            "D"
+            "W"
           ]
         },
         {
@@ -887,20 +887,20 @@
           "name": "国际米兰",
           "tla": "INT",
           "crest": "https://crests.football-data.org/108.png",
-          "played": 15,
-          "won": 10,
+          "played": 16,
+          "won": 11,
           "draw": 4,
           "lost": 1,
-          "goalsFor": 43,
-          "goalsAgainst": 24,
-          "goalDiff": 19,
-          "points": 34,
+          "goalsFor": 48,
+          "goalsAgainst": 25,
+          "goalDiff": 23,
+          "points": 37,
           "form": [
+            "W",
             "D",
             "D",
             "W",
-            "D",
-            "W"
+            "D"
           ]
         },
         {
@@ -971,19 +971,19 @@
           "name": "弗罗西诺内",
           "tla": "FRO",
           "crest": "https://crests.football-data.org/470.png",
-          "played": 15,
+          "played": 16,
           "won": 8,
           "draw": 3,
-          "lost": 4,
-          "goalsFor": 35,
-          "goalsAgainst": 26,
-          "goalDiff": 9,
+          "lost": 5,
+          "goalsFor": 37,
+          "goalsAgainst": 32,
+          "goalDiff": 5,
           "points": 27,
           "form": [
+            "L",
             "W",
             "D",
             "W",
-            "L",
             "L"
           ]
         },
@@ -1160,20 +1160,20 @@
           "name": "莱切",
           "tla": "USL",
           "crest": "https://crests.football-data.org/5890.png",
-          "played": 15,
+          "played": 16,
           "won": 4,
           "draw": 1,
-          "lost": 10,
-          "goalsFor": 14,
-          "goalsAgainst": 28,
-          "goalDiff": -14,
+          "lost": 11,
+          "goalsFor": 15,
+          "goalsAgainst": 33,
+          "goalDiff": -18,
           "points": 13,
           "form": [
             "L",
+            "L",
             "W",
             "L",
-            "L",
-            "D"
+            "L"
           ]
         },
         {
@@ -1311,6 +1311,27 @@
         },
         {
           "rank": 2,
+          "name": "拜仁慕尼黑",
+          "tla": "FCB",
+          "crest": "https://crests.football-data.org/5.png",
+          "played": 14,
+          "won": 8,
+          "draw": 5,
+          "lost": 1,
+          "goalsFor": 34,
+          "goalsAgainst": 13,
+          "goalDiff": 21,
+          "points": 29,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "rank": 3,
           "name": "勒沃库森",
           "tla": "B04",
           "crest": "https://crests.football-data.org/3.png",
@@ -1331,7 +1352,7 @@
           ]
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "弗赖堡",
           "tla": "SCF",
           "crest": "https://crests.football-data.org/17.png",
@@ -1348,27 +1369,6 @@
             "D",
             "D",
             "W",
-            "W"
-          ]
-        },
-        {
-          "rank": 4,
-          "name": "拜仁慕尼黑",
-          "tla": "FCB",
-          "crest": "https://crests.football-data.org/5.png",
-          "played": 13,
-          "won": 7,
-          "draw": 5,
-          "lost": 1,
-          "goalsFor": 32,
-          "goalsAgainst": 13,
-          "goalDiff": 19,
-          "points": 26,
-          "form": [
-            "L",
-            "W",
-            "D",
-            "D",
             "W"
           ]
         },
@@ -1419,20 +1419,20 @@
           "name": "云达不莱梅",
           "tla": "SVW",
           "crest": "https://crests.football-data.org/12.png",
-          "played": 13,
+          "played": 14,
           "won": 5,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "goalsFor": 25,
-          "goalsAgainst": 23,
-          "goalDiff": 2,
+          "goalsAgainst": 25,
+          "goalDiff": 0,
           "points": 19,
           "form": [
             "L",
             "L",
+            "L",
             "D",
-            "W",
-            "L"
+            "W"
           ]
         },
         {
@@ -1929,7 +1929,7 @@
           "rank": 13,
           "name": "勒芒",
           "tla": "LMF",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "played": 14,
           "won": 3,
           "draw": 6,
