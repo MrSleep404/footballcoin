@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-18",
+  "generatedAt": "2026-12-19T09:55:33+08:00",
+  "matchCount": 6,
+  "matches": [
+    {
+      "id": "FL1-2027-01-18-ASM-BRE",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-17T16:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "摩纳哥",
+        "crest": "https://crests.football-data.org/548.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布雷斯特",
+        "crest": "https://crests.football-data.org/512.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-18-TOT-LEE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-17T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "热刺",
+        "crest": "https://crests.football-data.org/73.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "利兹联",
+        "crest": "https://crests.football-data.org/341.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-18-B04-S04",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-17T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "勒沃库森",
+        "crest": "https://crests.football-data.org/3.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "沙尔克04",
+        "crest": "https://crests.football-data.org/6.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-18-MIL-TOR",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-17T17:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "AC米兰",
+        "crest": "https://crests.football-data.org/98.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "都灵",
+        "crest": "https://crests.football-data.org/586.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-18-JUV-GEN",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-17T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "尤文图斯",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "热那亚",
+        "crest": "https://crests.football-data.org/107.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-18-LYO-FCL",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-17T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "里昂",
+        "crest": "https://crests.football-data.org/523.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "洛里昂",
+        "crest": "https://crests.football-data.org/525.png",
+        "rank": 0
+      }
+    }
+  ]
+}
