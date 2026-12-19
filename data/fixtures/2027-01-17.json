@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-17",
-  "generatedAt": "2026-12-18T19:03:16+08:00",
-  "matchCount": 19,
+  "generatedAt": "2026-12-19T09:55:30+08:00",
+  "matchCount": 24,
   "matches": [
     {
       "id": "FL1-2027-01-17-ANG-PSG",
@@ -324,6 +324,91 @@
       "away": {
         "name": "皇家社会",
         "crest": "https://crests.football-data.org/92.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-17-USL-UDI",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-17T11:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "莱切",
+        "crest": "https://crests.football-data.org/5890.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "乌迪内斯",
+        "crest": "https://crests.football-data.org/115.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-17-BOU-IPS",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-17T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "伯恩茅斯",
+        "crest": "https://crests.football-data.org/bournemouth.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "伊普斯维奇",
+        "crest": "https://crests.football-data.org/349.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-17-SAS-MON",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-17T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "萨索洛",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "蒙扎",
+        "crest": "https://crests.football-data.org/5911.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-17-PFC-TOU",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-17T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "巴黎FC",
+        "crest": "https://crests.football-data.org/1045.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "图卢兹",
+        "crest": "https://crests.football-data.org/511.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-17-SVW-ELV",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-17T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "云达不莱梅",
+        "crest": "https://crests.football-data.org/12.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "埃尔弗斯贝格",
+        "crest": "https://crests.football-data.org/719.png",
         "rank": 0
       }
     }
