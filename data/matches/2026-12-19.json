@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T19:02:05+08:00",
+  "generatedAt": "2026-12-19T09:54:22+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -699,33 +699,33 @@
           "home": 2,
           "away": 1
         },
-        "confidence": 68,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
           "布伦特福德本赛事场均进1.87失0.87，主场8场场均进2失0.62，攻防效率明",
-          "主队近5场3胜2平含4-0胜曼联、4-0胜埃弗顿，纽卡近5场2胜1平2负，状态主",
-          "布伦特福德伤停5人（Collins膝伤、Henry髋伤、Hickey腿筋伤等），",
-          "近5次交手主队3胜2负且最近两次均胜，市场主胜49%与模型47%接近，方向一致。"
+          "近5场主队W D D W W含4-0胜曼联、4-0胜埃弗顿，客队W L W W ",
+          "主队伤停5人（Collins膝伤、Henry髋伤、Hickey腿筋等），按多人缺",
+          "交手近5次主队3胜2负，最近两次3-2、3-1均取胜；天气9.7℃、降水27%、"
         ],
         "factors": [
           "主场场均进2失0.62",
-          "近5场3胜2平",
-          "主队伤停5人",
-          "交手近两次主胜",
-          "市场主胜49%"
+          "近5场3胜2平不败",
+          "客队客场场均失1.29",
+          "主队5人伤停修正",
+          "近两次交手主队全胜"
         ],
-        "risk": "调整幅度存在不确定性"
+        "risk": "无法精确评估缺阵影响；无市场赔率以外的补充数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.2,
-        "precip": 22,
-        "wind": 14.0
+        "temp": 9.7,
+        "precip": 27,
+        "wind": 16.2
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-18T11:00:43Z",
+        "capturedAt": "2026-12-19T01:53:07Z",
         "prob": {
           "home": 49,
           "draw": 25,
@@ -741,6 +741,11 @@
             "reason": "Knee Injury"
           },
           {
+            "player": "K. Furo",
+            "type": "Missing Fixture",
+            "reason": "Surgery"
+          },
+          {
             "player": "R. Henry",
             "type": "Missing Fixture",
             "reason": "Hip Injury"
@@ -753,22 +758,12 @@
           {
             "player": "J. Schuster",
             "type": "Missing Fixture",
-            "reason": "Knock"
+            "reason": "Foot Injury"
           },
           {
             "player": "C. Wilson",
             "type": "Missing Fixture",
             "reason": "Foot Injury"
-          },
-          {
-            "player": "K. Furo",
-            "type": "Questionable",
-            "reason": "Surgery"
-          },
-          {
-            "player": "Y. Yarmolyuk",
-            "type": "Questionable",
-            "reason": "Concussion"
           }
         ],
         "away": []
@@ -831,9 +826,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 57,
-          "draw": 25,
-          "away": 18
+          "home": 53,
+          "draw": 26,
+          "away": 21
         },
         "score": {
           "home": 2,
@@ -842,34 +837,34 @@
         "confidence": 68,
         "pick": "home",
         "reasons": [
-          "塞维利亚本赛事场均进1.75失1.44，近5场含6-1胜马拉加、4-2胜皇家社会",
-          "桑坦德客场8场场均失2.62，防守端漏洞明显，客场作战压力较大。",
-          "塞维利亚5人伤停含2名ACL膝伤，按多名主力缺阵下调主胜5pp、上调平局2pp与",
-          "市场主胜61%与模型57%接近，主队排名与进失球优势支撑主胜倾向。"
+          "塞维利亚本赛事场均进1.75失1.44，主场8场场均仅失1.12，防守端明显优于",
+          "塞维利亚近5场2胜3平保持不败，其中主场6-1大胜马拉加；桑坦德近5场3胜1平1",
+          "塞维利亚伤停5人含Carmona骨折及两名ACL伤号，按同队多名主力缺阵下调主胜",
+          "市场共识主胜63%，本预测主胜53%低于市场10pp，主要依据桑坦德客场场均失2"
         ],
         "factors": [
-          "主队场均进球1.75",
-          "客队客场场均失2.62",
-          "主队排名第5高于客队",
-          "主队5人伤停",
-          "客队5人伤停"
+          "主队主场防守稳固",
+          "客队客场失球偏多",
+          "主队近5场不败",
+          "主队伤停5人",
+          "客队伤停5人"
         ],
-        "risk": "无双方历史交锋记录，调整幅度存在不确定性"
+        "risk": "无双方历史交锋记录"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 19.1,
-        "precip": 5,
-        "wind": 16.2
+        "temp": 18.9,
+        "precip": 0,
+        "wind": 15.7
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-18T11:00:44Z",
+        "capturedAt": "2026-12-19T01:53:09Z",
         "prob": {
-          "home": 61,
-          "draw": 21,
-          "away": 18
+          "home": 63,
+          "draw": 20,
+          "away": 17
         }
       },
       "injuries": {
@@ -891,14 +886,14 @@
             "reason": "Knee Injury - ACL"
           },
           {
+            "player": "Marcao",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
             "player": "M. Sierra",
             "type": "Missing Fixture",
             "reason": "Shoulder Injury"
-          },
-          {
-            "player": "A. Sangante",
-            "type": "Questionable",
-            "reason": "Leg Injury"
           }
         ],
         "away": [
@@ -1002,45 +997,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 36,
-          "draw": 32,
-          "away": 32
+          "home": 40,
+          "draw": 31,
+          "away": 29
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 48,
+        "confidence": 52,
         "pick": "home",
         "reasons": [
-          "萨索洛本赛事场均进1.2失2.2，主场场均失2.29，防守漏洞明显，近5场仅1胜",
-          "帕尔马场均进0.73失1.73，客场场均进0.71，进攻乏力但防守略优于主队。",
-          "萨索洛5人伤停含门将Turati与中场Boloca等，主胜下调6pp、平客各上调",
-          "近2次交手帕尔马1胜1平占优，天气温和无干扰，市场主胜51%但主队伤停与防守数据"
+          "萨索洛本赛事场均进1.2失2.2，主场场均进1.43失2.29，进攻略优于帕尔马",
+          "萨索洛近5场1胜1平3负，帕尔马近5场1胜4负，双方状态均低迷，平局概率相应上调",
+          "萨索洛4人伤停（Adzic膝伤、Boloca肌肉伤、Kone骨折、Leysen膝",
+          "交手近2次萨索洛0胜1平1负，帕尔马略占优；天气9.2℃无降水风速0.5km/h"
         ],
         "factors": [
-          "主队场均失2.2球",
-          "客队场均仅进0.73球",
-          "主队5人伤停",
-          "交手帕尔马占优",
+          "主队场均进1.2失2.2",
+          "客队客场场均进0.71",
+          "主队4人伤停",
+          "交手帕尔马1胜1平",
           "双方近5场各1胜"
         ],
-        "risk": "无市场赔率以外的缺失数据块；调整幅度存在不确定性"
+        "risk": "无法精确评估主力缺阵影响；跨赛事样本为空"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.9,
-        "precip": 3,
-        "wind": 1.5
+        "temp": 9.2,
+        "precip": 0,
+        "wind": 0.5
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-18T11:00:40Z",
+        "capturedAt": "2026-12-19T01:53:11Z",
         "prob": {
-          "home": 51,
+          "home": 52,
           "draw": 26,
-          "away": 23
+          "away": 22
         }
       },
       "injuries": {
@@ -1065,11 +1060,6 @@
             "player": "F. Leysen",
             "type": "Missing Fixture",
             "reason": "Knee Injury - ACL"
-          },
-          {
-            "player": "S. Turati",
-            "type": "Missing Fixture",
-            "reason": "Head Injury"
           }
         ],
         "away": []
@@ -1132,45 +1122,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 57,
+          "home": 58,
           "draw": 26,
-          "away": 17
+          "away": 16
         },
         "score": {
           "home": 3,
           "away": 1
         },
-        "confidence": 74,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "主队主场6场场均进2.83球，近5场两胜均来自主场（5-2、4-1），主场火力突",
-          "汉堡客场7场场均失2.57球，近5场客战0-4负不莱梅、2-1胜柏林联合，客场防",
-          "汉堡4人伤停（Muheim小腿、Nadir肌肉、Omari脚踝、Remberg膝",
-          "主队赛季场均进2球失2.08球，客队场均进1球失2.15球，主队攻防两端均占优。"
+          "埃尔弗斯贝格本赛事主场6场场均进2.83球，近5场含主5-2胜斯图加特，进攻火力",
+          "汉堡本赛事客场7场场均失2.57球，近5场含客0-4负不莱梅，客场防守漏洞明显。",
+          "汉堡四名球员伤停（Muheim、Nadir、Omari、Remberg），阵容深",
+          "主队第8、客队第14，主队赛季进26球远超客队13球，实力与排名均占优。"
         ],
         "factors": [
           "主队主场场均进2.83球",
           "客队客场场均失2.57球",
-          "汉堡4人伤停",
-          "主队赛季场均进2球",
-          "客队赛季场均失2.15球"
+          "汉堡四名球员伤停",
+          "主队排名与进球占优",
+          "双方近5场状态接近"
         ],
-        "risk": "无双方历史交锋记录，无市场赔率参照，样本仅13场"
+        "risk": "无双方历史交锋数据，无法评估交手心理因素"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.3,
-        "precip": 15,
-        "wind": 18.7
+        "temp": 9.5,
+        "precip": 10,
+        "wind": 15.9
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-18T11:00:45Z",
+        "capturedAt": "2026-12-19T01:53:11Z",
         "prob": {
-          "home": 54,
+          "home": 55,
           "draw": 23,
-          "away": 23
+          "away": 22
         }
       },
       "injuries": {
@@ -1222,7 +1212,7 @@
         "name": "勒沃库森",
         "nameEn": "Bayer 04 Leverkusen",
         "crest": "https://crests.football-data.org/3.png",
-        "rank": 2,
+        "rank": 3,
         "form": [
           "W",
           "W",
@@ -1293,9 +1283,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 65,
-          "draw": 19,
-          "away": 16
+          "home": 67,
+          "draw": 18,
+          "away": 15
         },
         "score": {
           "home": 3,
@@ -1304,36 +1294,45 @@
         "confidence": 82,
         "pick": "home",
         "reasons": [
-          "勒沃库森近5场全胜，本赛事场均进2.46失1.46，主场场均进2.83失1，进攻",
-          "法兰克福客场7场场均失2.43，近5场3平，客战防守不稳，难以限制主队高效进攻。",
-          "勒沃库森近5次交手全胜，最近两次分别以3-1和4-1取胜，心理与战术层面均占上风",
-          "勒沃库森Andrich、Terrier等3人伤停，主胜概率下调3pp；法兰克福K"
+          "勒沃库森近5场全胜，本赛事场均进2.46失1.46，主场6场场均进2.83仅失1",
+          "法兰克福近5场3平2胜，客场7场场均失2.43，防守漏洞明显，难以限制主队多点进",
+          "近5次交手勒沃库森全胜，最近三次比分3-1、3-1、4-1，心理与对位优势显著。",
+          "勒沃库森Andrich（小腿伤）与Eichhorn（疾病）缺阵，主胜下调3pp、"
         ],
         "factors": [
           "主队近5场全胜",
-          "主场场均进2.83",
+          "主队主场场均进2.83",
           "客队客场场均失2.43",
           "近5次交手主队全胜",
-          "主队3人伤停"
+          "主队伤停影响有限"
         ],
-        "risk": "无其他缺失数据块，样本与伤停名单完整"
+        "risk": "无市场赔率以外的缺失数据块；仅按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.5,
-        "precip": 71,
-        "wind": 20.2
+        "temp": 8.4,
+        "precip": 60,
+        "wind": 17.6
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-18T11:00:45Z",
+        "capturedAt": "2026-12-19T01:53:11Z",
         "prob": {
-          "home": 65,
-          "draw": 18,
-          "away": 17
+          "home": 67,
+          "draw": 17,
+          "away": 16
         }
       },
+      "news": [
+        {
+          "title": "Bayer Leverkusen reject Everton offer for Christian Kofane",
+          "summary": "Everton have apparently stepped up their pursuit of Bayer Leverkusen striker Christian Kofane ahead of the January transfer window. Both Bild and Kicker now report that the Bundesliga’s second-placed club…",
+          "link": "https://www.getfootballnewsgermany.com/2026/christian-kofane-everton-reject/",
+          "published": "2026-12-18",
+          "source": "Get German Football News"
+        }
+      ],
       "injuries": {
         "date": "2026-12-19",
         "home": [
@@ -1346,11 +1345,6 @@
             "player": "K. Eichhorn",
             "type": "Missing Fixture",
             "reason": "Illness"
-          },
-          {
-            "player": "M. Terrier",
-            "type": "Missing Fixture",
-            "reason": "Muscle Injury"
           }
         ],
         "away": [
@@ -1448,63 +1442,72 @@
       },
       "prediction": {
         "prob": {
-          "home": 46,
-          "draw": 27,
-          "away": 27
+          "home": 37,
+          "draw": 29,
+          "away": 34
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 58,
+        "confidence": 52,
         "pick": "home",
         "reasons": [
-          "美因茨本赛事场均进1.92失2.15，主场7场场均失2.43，防守漏洞明显但进攻",
-          "科隆客场6场场均仅进0.67球，客战火力薄弱，与美因茨主场进攻形成对比。",
-          "科隆5人伤停（Castro-Montes、Dallinga等），客胜下调2pp；",
-          "近4次交手美因茨0胜2平2负，科隆心理占优，平局概率维持27%。"
+          "美因茨本赛事场均进1.92失2.15，主场7场场均失2.43，防守漏洞明显。",
+          "科隆客场6场场均仅进0.67，进攻乏力，但客场场均失1.83也不算稳。",
+          "美因茨伤停3人（Kohr、Potulski、Sano），科隆伤停5人（含Dall",
+          "近4次交手美因茨0胜2平2负，科隆占优，但科隆客场进攻低迷，平局概率较高。"
         ],
         "factors": [
-          "美因茨场均进1.92",
+          "美因茨主场场均失2.43",
           "科隆客场场均进0.67",
-          "科隆5人伤停",
-          "交手科隆2胜2平",
-          "美因茨主场失2.43"
+          "科隆伤停5人影响更大",
+          "交手科隆2胜2平占优",
+          "双方近期状态均不稳定"
         ],
-        "risk": "无市场赔率以外的缺失数据块；美因茨主场防守数据波动大，样本有限"
+        "risk": "无市场赔率；跨赛事样本缺失，主客场拆分仅限本赛事13场"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.9,
+        "temp": 7.4,
         "precip": 35,
-        "wind": 12.6
+        "wind": 11.0
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-18T11:00:45Z",
+        "capturedAt": "2026-12-19T01:53:11Z",
         "prob": {
-          "home": 48,
+          "home": 47,
           "draw": 25,
-          "away": 27
+          "away": 28
         }
       },
+      "news": [
+        {
+          "title": "Premier League and Poland court in-form Mainz 05 striker Phillip Tietz",
+          "summary": "With twelve goals in 15 competitive appearances this season, Mainz striker Phillip Tietz finds himself attracting interest at both club and international level.",
+          "link": "https://www.getfootballnewsgermany.com/2026/phillip-tietz-premier-league-poland/",
+          "published": "2026-12-18",
+          "source": "Get German Football News"
+        }
+      ],
       "injuries": {
         "date": "2026-12-19",
         "home": [
+          {
+            "player": "D. Kohr",
+            "type": "Missing Fixture",
+            "reason": "Illness"
+          },
           {
             "player": "K. Potulski",
             "type": "Missing Fixture",
             "reason": "Hamstring Injury"
           },
           {
-            "player": "Silas",
-            "type": "Missing Fixture",
-            "reason": "Broken Shinbone"
-          },
-          {
             "player": "K. Sano",
-            "type": "Questionable",
+            "type": "Missing Fixture",
             "reason": "Eye Injury"
           }
         ],
@@ -1609,8 +1612,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 59,
-          "draw": 23,
+          "home": 60,
+          "draw": 22,
           "away": 18
         },
         "score": {
@@ -1620,37 +1623,44 @@
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "奥格斯堡本赛事场均进2.38失1.92，近5场3胜，主场7场场均进2失1.14，",
-          "帕德博恩客场6场场均仅进0.33失1.67，近5场客场0-1、0-4均负，客战火",
-          "奥格斯堡Matsima、Mounie两人伤停，主胜下调3pp；帕德博恩Curda",
-          "市场主胜58%，与模型59%基本一致，主队主场攻防与客队客场低迷共同支撑主胜倾向"
+          "奥格斯堡本赛事场均进2.38失1.92，近5场3胜2负，主场场均进2失1.14，",
+          "帕德博恩本赛事场均进1.31失1.62，客场6场场均仅进0.33失1.67，近5",
+          "奥格斯堡Matsima、Mounie缺阵，帕德博恩Curda、Hansen缺阵，",
+          "市场主胜59%，与模型60%接近；帕德博恩客场进球能力不足，主胜方向与市场基本一"
         ],
         "factors": [
-          "主队场均进2.38球",
-          "客队客场场均0.33球",
-          "主队主场失1.14球",
-          "客队近5场3负",
+          "主队场均进2.38失1.",
+          "主队主场场均进2失1.1",
+          "客队客场场均进0.33",
+          "客队近5场1胜1平3负",
           "双方各2人伤停"
         ],
-        "risk": "无双方历史交锋记录，交手维度无法评估"
+        "risk": "无双方历史交锋记录，交手层面无法验证"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.2,
-        "precip": 0,
-        "wind": 3.7
+        "temp": 2.3,
+        "precip": 3,
+        "wind": 3.0
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-18T11:00:45Z",
+        "capturedAt": "2026-12-19T01:53:11Z",
         "prob": {
-          "home": 58,
+          "home": 59,
           "draw": 21,
-          "away": 21
+          "away": 20
         }
       },
       "news": [
+        {
+          "title": "Augsburg’s Michael Gregoritsch cracks another Bundesliga record and approaches 300-match milestone",
+          "summary": "After eclipsing David Alaba's Bundesliga appearance record last weekend, Augsburg striker Michael Gregoritsch is poised to become the first Austrian footballer to reach the 300-match milestone.",
+          "link": "https://www.getfootballnewsgermany.com/2026/michael-gregoritsch-austria-record-300-bundesliga/",
+          "published": "2026-12-18",
+          "source": "Get German Football News"
+        },
         {
           "title": "Augsburg prepare to bid club legend Jeffrey Gouweleeuw farewell after 11 years of service",
           "summary": "With Augsburg captain, legend, and record holder Jeffrey Gouweleeuw preparing to play his final match for the club after 11 years, GGFN takes a look back at the Dutchman's remarkable late-career renaissance for his Bundesliga outfit.",
@@ -1759,41 +1769,40 @@
       },
       "prediction": {
         "prob": {
-          "home": 56,
-          "draw": 28,
-          "away": 16
+          "home": 60,
+          "draw": 25,
+          "away": 15
         },
         "score": {
           "home": 2,
-          "away": 1
+          "away": 0
         },
-        "confidence": 72,
+        "confidence": 78,
         "pick": "home",
         "reasons": [
-          "利兹联本赛事主场7场场均进1.71失0.57，近5场3胜1平1负，主场攻防效率明",
-          "富勒姆客场8场场均进0.88失1，近5场仅3平2负未尝胜绩，客场拿分能力有限。",
-          "富勒姆5人伤停（腹股沟、脚踝、肌肉、跟腱、腿筋），轮换深度受损，客胜下调2pp、",
-          "近2次交手各胜1场且均为1-0，天气8.1℃、降水2%、风速6.8km/h，对比"
+          "利兹联主场7场场均进1.71失0.57，近5场3胜1平1负，含主场3-0考文垂、",
+          "富勒姆客场8场场均进0.88失1，近5场0胜3平2负，进攻端持续低效。",
+          "富勒姆5人伤停（Bobb腹股沟、King脚踝等），客胜概率下调5pp至15%，主",
+          "近2次交手各胜1场且均为1-0，交手无倾向；天气温和无降水，对比赛影响有限。"
         ],
         "factors": [
-          "主队主场场均失0.57",
-          "客队近5场3平2负",
+          "利兹联主场攻防占优",
+          "富勒姆客场进攻低效",
           "富勒姆5人伤停",
-          "客队客场场均进0.88",
-          "交手各胜1场"
+          "近5场状态差距明显"
         ],
-        "risk": "伤停修正幅度存在不确定性"
+        "risk": "无法精确评估主力缺阵影响"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.1,
-        "precip": 2,
-        "wind": 6.8
+        "temp": 8.2,
+        "precip": 4,
+        "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-18T11:00:43Z",
+        "capturedAt": "2026-12-19T01:53:07Z",
         "prob": {
           "home": 53,
           "draw": 26,
@@ -1894,41 +1903,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 61,
-          "draw": 23,
-          "away": 16
+          "home": 64,
+          "draw": 21,
+          "away": 15
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "曼城本赛事主场场均进2.12失1.38，近5场3-3切尔西、2-0利兹联，进攻端",
-          "赫尔城近5场4胜1平，客场2-0伯恩茅斯、3-2水晶宫，状态优于曼城近5场仅1胜",
-          "赫尔城5人伤停（Giles、Iroegbunam、Matazo、McBurnie",
-          "曼城仅Kovacic缺阵影响有限，主场优势叠加客队多人伤停，主胜概率高于市场共识"
+          "曼城本赛事场均进2球失1.33球，主场8场场均进2.12球，进攻端稳定。",
+          "赫尔城近5场4胜1平，但客场7场场均失1.14球，防守端存在隐患。",
+          "赫尔城5人伤停（含R. Giles小腿伤等），曼城仅Kovacic缺阵，主队阵容",
+          "市场主胜77%高于模型64%，但曼城近5场仅1胜，平局概率不宜过低。"
         ],
         "factors": [
-          "曼城主场场均进2.12",
-          "赫尔城近5场4胜1平",
+          "曼城主场场均进2.12球",
+          "赫尔城客场场均失1.14",
           "赫尔城5人伤停",
           "曼城近5场仅1胜",
-          "双方赛程密度相同"
+          "赫尔城近5场4胜1平"
         ],
-        "risk": "无双方历史交锋数据，且曼城近5场仅1胜状态存疑，样本波动较大"
+        "risk": "无双方历史交锋数据，交手记录缺失影响判断"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.0,
-        "precip": 6,
-        "wind": 9.4
+        "temp": 8.1,
+        "precip": 4,
+        "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-18T11:00:43Z",
+        "capturedAt": "2026-12-19T01:53:07Z",
         "prob": {
           "home": 77,
           "draw": 14,
@@ -1944,18 +1953,18 @@
           "source": "Football Italia"
         },
         {
-          "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-          "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
-          "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-          "published": "2026-12-17",
+          "title": "Hull City under investigation by Independent Football Regulator",
+          "summary": "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+          "link": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+          "published": "2026-12-18",
           "source": "Sky Sports"
         },
         {
-          "title": "Liverpool draw Palace, Man City to face Everton in Carabao Cup semis",
-          "summary": "Record 10-time winners Liverpool will take on Crystal Palace in the semifinals of the Carabao Cup, while holders Man City will face Everton.",
-          "link": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+          "title": "Maresca: Appeal process will not impact players wanting to join in January",
+          "summary": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
+          "link": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
           "published": "2026-12-18",
-          "source": "ESPN"
+          "source": "Sky Sports"
         }
       ],
       "injuries": {
@@ -2068,41 +2077,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 66,
-          "draw": 21,
-          "away": 13
+          "home": 59,
+          "draw": 25,
+          "away": 16
         },
         "score": {
           "home": 2,
           "away": 0
         },
-        "confidence": 74,
+        "confidence": 72,
         "pick": "home",
         "reasons": [
-          "伯恩茅斯主场8场场均失0.75，近5场3场零封，防守端明显优于考文垂客场场均失2",
-          "考文垂客场7场场均仅进0.57球，近5场客战1-3负曼联、0-3负利兹联，客场进",
-          "伯恩茅斯J. Araujo、J. Sanchez、A. Toth三人伤停，按轮换",
-          "市场主胜69%与模型66%接近，主队主场进失与客队客场进失差距支撑主胜方向。"
+          "伯恩茅斯主场8场场均失0.75，考文垂客场7场场均进0.57，主队防守端优势明显",
+          "考文垂赛季场均失2.2，近5场含0-6负维拉、1-3负曼联、0-3负利兹，客场防",
+          "伯恩茅斯J. Araujo、J. Sanchez、A. Toth三人伤停，主胜下",
+          "主胜59%低于市场69%约10pp，依据是主队近5场仅2胜且主场场均进1.12偏"
         ],
         "factors": [
           "主队主场场均失0.75",
-          "客队客场场均进0.57失",
-          "客队近5场两场大比分失利",
-          "主队三人伤停小幅下调",
-          "市场主胜69%作参照"
+          "客队客场场均进0.57",
+          "客队赛季场均失2.2",
+          "主队三人伤停",
+          "客队近5场三败"
         ],
-        "risk": "无双方历史交锋记录"
+        "risk": "无双方历史交锋记录，无市场赔率以外参考；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.7,
+        "temp": 9.9,
         "precip": 98,
-        "wind": 27.7
+        "wind": 22.7
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-18T11:00:43Z",
+        "capturedAt": "2026-12-19T01:53:07Z",
         "prob": {
           "home": 69,
           "draw": 19,
@@ -2217,45 +2226,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 25,
-          "draw": 35,
-          "away": 40
+          "home": 24,
+          "draw": 37,
+          "away": 39
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 52,
+        "confidence": 58,
         "pick": "away",
         "reasons": [
-          "瓦伦西亚主场8场场均仅进0.5球、失1.88球，主场攻防明显弱于其客场表现。",
-          "西班牙人客场8场场均进1.25球，近5场2-2、1-0等保持不败，客战拿分能力稳",
-          "瓦伦西亚Canos、Dieng、Duro、Lopez四人伤停，主力缺阵使主胜下调",
-          "近4次交手瓦伦西亚1胜3平，最近3-2、2-2、1-1，平局倾向明显，与市场主胜"
+          "瓦伦西亚本赛事主场8场场均仅进0.5球、失1.88球，主场攻防明显弱于客场（场均",
+          "西班牙人近5场D D D W D保持不败，客场8场场均进1.25球、失1.12球",
+          "瓦伦西亚Canos、Dieng、Duro、Lopez共4人伤停，属多名主力缺阵，",
+          "近4次交手瓦伦西亚1胜3平，平局倾向明显；市场主胜44%高于本模型24%，但主队"
         ],
         "factors": [
-          "主队主场场均进0.5失1",
-          "客队客场场均进1.25",
-          "主队4人伤停含主力",
-          "近4次交手1胜3平",
-          "客队近5场4平不败"
+          "主队主场场均进0.5球",
+          "主队主场场均失1.88球",
+          "客队近5场4平1胜",
+          "主队4人伤停",
+          "近4次交手3平"
         ],
-        "risk": "无法精确评估缺阵权重；无市场赔率以外的赔率细节"
+        "risk": "无市场赔率以外缺失；按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 21.5,
+        "temp": 21.4,
         "precip": 0,
         "wind": 20.8
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-18T11:00:44Z",
+        "capturedAt": "2026-12-19T01:53:09Z",
         "prob": {
-          "home": 43,
+          "home": 44,
           "draw": 29,
-          "away": 28
+          "away": 27
         }
       },
       "news": [
