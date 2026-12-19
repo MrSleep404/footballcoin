@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-15",
-  "generatedAt": "2026-12-18T19:03:58+08:00",
+  "generatedAt": "2026-12-19T09:56:14+08:00",
   "source": "football-data.org",
   "count": 4,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-18T19:03:58+08:00"
+      "updatedAt": "2026-12-19T09:56:14+08:00"
     },
     {
       "id": "PL-2026-12-15-HUL-TOT",
@@ -21,7 +21,7 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-18T19:03:58+08:00"
+      "updatedAt": "2026-12-19T09:56:14+08:00"
     },
     {
       "id": "SA-2026-12-15-ATA-GEN",
@@ -30,7 +30,7 @@
       "awayGoals": 0,
       "outcome": "home",
       "status": "FT",
-      "updatedAt": "2026-12-18T19:03:58+08:00"
+      "updatedAt": "2026-12-19T09:56:14+08:00"
     },
     {
       "id": "SA-2026-12-15-JUV-MON",
@@ -39,7 +39,7 @@
       "awayGoals": 2,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-18T19:03:58+08:00"
+      "updatedAt": "2026-12-19T09:56:14+08:00"
     }
   ]
 }
