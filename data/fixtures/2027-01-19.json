@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-19",
+  "generatedAt": "2026-12-20T12:07:26+08:00",
+  "matchCount": 2,
+  "matches": [
+    {
+      "id": "SA-2027-01-19-VEN-FRO",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-18T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "威尼斯",
+        "crest": "https://crests.football-data.org/454.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "弗罗西诺内",
+        "crest": "https://crests.football-data.org/470.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-19-BRE-BHA",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-18T20:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "布伦特福德",
+        "crest": "https://crests.football-data.org/402.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "布莱顿",
+        "crest": "https://crests.football-data.org/397.png",
+        "rank": 0
+      }
+    }
+  ]
+}
