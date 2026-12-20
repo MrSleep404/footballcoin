@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-19T09:54:30+08:00",
+  "generatedAt": "2026-12-20T12:06:06+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -93,8 +93,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 63,
-          "draw": 22,
+          "home": 61,
+          "draw": 24,
           "away": 15
         },
         "score": {
@@ -104,30 +104,30 @@
         "confidence": 78,
         "pick": "home",
         "reasons": [
-          "阿森纳本赛事主场7场场均进2.29失0.71，曼联客场8场场均进0.75失2，主",
-          "阿森纳近5场1胜4平保持不败，曼联近5场1胜4负且两场0-4惨败，客队状态低迷。",
-          "阿森纳缺Saka与Zubimendi两名主力，主胜下调5pp、平局与客胜各上调2",
-          "曼联5人伤停含Ugarte ACL与Yoro腿筋，客队阵容受损更重，故最终主胜6"
+          "阿森纳本赛事场均进1.67失0.8，主场7场场均进2.29失0.71，近5场4-1胜伯恩茅斯、2-2平曼城，主场火力与稳定性明显占优。",
+          "曼联本赛事场均失2.13，客场8场场均进0.75失2，近5场1-2负水晶宫、0-4负布伦特福德、0-4负利物浦，客场攻防两端均处劣势。",
+          "阿森纳缺阵Saka（大腿伤）与Zubimendi（肌肉伤），两名主力级球员缺阵使主胜下调5pp、平局与客胜各上调3pp和2pp；曼联缺阵Baleba、L.Martinez、Sesko、Ugarte（ACL）、Yoro共5人，伤停面更广，但阿森纳自身减员已部分抵消这一优势。",
+          "近5次交手阿森纳3胜1平1负，最近一次2026-01-25主场2-3负于曼联，交手略占优但非压倒性；天气7.9℃、降水概率31%、风速17.6km/h，对比赛影响有限。"
         ],
         "factors": [
-          "主场场均进2.29",
-          "曼联客场场均失2",
-          "曼联5人伤停",
-          "阿森纳近5场不败",
-          "交手近5次3胜1平"
+          "主队主场场均进2.29失",
+          "客队客场场均进0.75失",
+          "曼联5人伤停面更广",
+          "阿森纳缺Saka与Zub",
+          "近5次交手主队3胜1平1"
         ],
-        "risk": "无市场赔率以外的缺失数据块；阿森纳两名主力缺阵使主胜概率存在下调风险"
+        "risk": "无市场赔率以外的缺失数据；伤停影响按人数与类型估算"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.7,
-        "precip": 3,
-        "wind": 15.8
+        "temp": 7.9,
+        "precip": 31,
+        "wind": 17.6
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-19T01:53:07Z",
+        "capturedAt": "2026-12-20T04:04:44Z",
         "prob": {
           "home": 69,
           "draw": 18,
@@ -136,24 +136,24 @@
       },
       "news": [
         {
-          "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
-          "summary": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't is to get a result away from home against the champions.",
-          "link": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
-          "published": "2026-12-18",
-          "source": "Sky Sports"
+          "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
+          "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
+          "published": "2026-12-19",
+          "source": "ESPN"
         },
         {
-          "title": "Arsenal latest: Man Utd too good to go down, says Arteta",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-18",
-          "source": "Sky Sports"
+          "title": "Arteta opens up on 'father figure' Pochettino, how he's lasted 7 years as Arsenal boss",
+          "summary": "Mikel Arteta, the Premier League's longest-serving boss, began life at Arsenal in a similar situation as Mauricio Pochettino now faces at Man United.",
+          "link": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
+          "published": "2026-12-20",
+          "source": "ESPN"
         },
         {
-          "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
-          "summary": "",
-          "link": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-          "published": "2026-12-17",
+          "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+          "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+          "link": "https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+          "published": "2026-12-19",
           "source": "Sky Sports"
         }
       ],
@@ -247,7 +247,7 @@
         "name": "霍芬海姆",
         "nameEn": "TSG 1899 Hoffenheim",
         "crest": "https://crests.football-data.org/2.png",
-        "rank": 13,
+        "rank": 14,
         "form": [
           "W",
           "D",
@@ -303,9 +303,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 17,
-          "draw": 26,
-          "away": 57
+          "home": 15,
+          "draw": 23,
+          "away": 62
         },
         "score": {
           "home": 1,
@@ -314,34 +314,34 @@
         "confidence": 72,
         "pick": "away",
         "reasons": [
-          "柏林联合近5场全败且场均失2.46球，主场场均也失2球，防守端持续崩盘。",
-          "霍芬海姆场均进1.54球、近5场2胜1平，客队进攻效率明显优于主队。",
-          "柏林联合5人伤停含Khedira、Juranovic等主力，主胜概率下调5pp，",
-          "交手近5次主队3胜2负，但最近两次均告负且失球多，历史优势已减弱。"
+          "柏林联合本赛事场均进0.85、失2.46，近5场全败且每场至少失2球（1-2、1-2、1-2、1-5、0-2），攻防两端均处明显劣势。",
+          "霍芬海姆本赛事场均进1.54、失1.85，近5场2胜1平2负，包括主场3-1胜拜仁慕尼黑，状态显著好于主队。",
+          "柏林联合伤停5人（Juranovic、Khedira、Kohn、Markgraf、Nsoki），多名主力缺阵，主胜下调5pp、平局上调1pp、客胜上调4pp。",
+          "霍芬海姆同样伤停5人（Bernardo、Burger、De Cat、Gendrey、Hajdari），但客队整体实力与近期状态仍占优；交手近5次主队3胜2负，最近两次均为霍芬海姆取胜（3-1、4-2）。"
         ],
         "factors": [
-          "主队五连败失球多",
-          "客队进攻效率更高",
-          "主队5人伤停",
-          "交手近期客队占优",
-          "市场倾向客胜"
+          "主队近5场全败",
+          "主队场均失2.46球",
+          "客队场均进1.54球",
+          "主队伤停5人",
+          "客队近5场2胜1平2负"
         ],
-        "risk": "无市场赔率以外的缺失数据块，影响评估精度"
+        "risk": "无法精确评估缺阵影响权重"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 4.9,
-        "precip": 23,
-        "wind": 4.9
+        "temp": 5.1,
+        "precip": 20,
+        "wind": 3.3
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-19T01:53:11Z",
+        "capturedAt": "2026-12-20T04:04:50Z",
         "prob": {
-          "home": 25,
+          "home": 24,
           "draw": 22,
-          "away": 53
+          "away": 54
         }
       },
       "news": [
@@ -519,8 +519,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 49,
-          "draw": 27,
+          "home": 46,
+          "draw": 30,
           "away": 24
         },
         "score": {
@@ -530,45 +530,36 @@
         "confidence": 62,
         "pick": "home",
         "reasons": [
-          "热那亚本赛事主场8场场均进1.25失1.5，优于乌迪内斯客场场均失2.29，主队",
-          "乌迪内斯赛季场均失2.2球、近5场有0-4负尤文和2-3负弗罗西诺内，防线漏洞明",
-          "乌迪内斯K. Davis（腿筋伤）与A. Zanoli（大腿伤）缺阵，客队概率下",
-          "近5次交手热那亚4胜1负占优，但最近一次主场0-2落败，需防客队反击。"
+          "热那亚本赛事场均进1失1.67，主场8场场均进1.25失1.5；乌迪内斯场均失2.2，客场7场场均失2.29，防守更差。",
+          "乌迪内斯近5场2-3负弗罗西诺内、0-4负尤文图斯，客场防守漏洞明显；热那亚近5场虽1胜1平3负，但主场2-2平都灵、1-2负AC米兰，主场进攻尚可。",
+          "乌迪内斯K. Davis（Hamstring Injury）与A. Zanoli（Thigh Injury）两名球员缺阵，按同队2名以上缺阵下调客胜4pp（injuryAdjust客胜-4），热那亚无官方伤停记录。",
+          "近5次交手热那亚4胜1负，最近2026-03-20主场0-2负乌迪内斯，但2025-12-08客场2-1、2025-04-04主场1-0均取胜，交手整体占优。"
         ],
         "factors": [
-          "主队主场进失球更优",
-          "客队场均失2.2球",
-          "客队2人伤停",
-          "交手主队4胜1负",
+          "乌迪内斯客场场均失2.2",
+          "热那亚主场场均进1.25",
+          "乌迪内斯两将伤停",
+          "交手热那亚4胜1负",
           "双方近5场状态均低迷"
         ],
-        "risk": "无市场赔率参照，且双方近5场状态均低迷，样本波动较大"
+        "risk": "无市场赔率以外的缺失数据块；仅按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.1,
-        "precip": 38,
-        "wind": 9.5
+        "temp": 13.3,
+        "precip": 63,
+        "wind": 11.2
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-19T01:53:11Z",
+        "capturedAt": "2026-12-20T04:04:49Z",
         "prob": {
-          "home": 41,
+          "home": 42,
           "draw": 31,
-          "away": 28
+          "away": 27
         }
       },
-      "news": [
-        {
-          "title": "Zanetti hails ‘world-class’ Zaniolo and reveals Alaba’s help amid Udinese crisis",
-          "summary": "Udinese coach Paolo Zanetti says Nicolò Zaniolo is ‘probably the best player’ he has ever...",
-          "link": "https://football-italia.net/zanetti-zaniolo-world-class-alaba-help/",
-          "published": "2026-12-18",
-          "source": "Football Italia"
-        }
-      ],
       "injuries": {
         "date": "2026-12-20",
         "home": [],
@@ -658,45 +649,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 26,
-          "draw": 34,
-          "away": 40
+          "home": 28,
+          "draw": 35,
+          "away": 37
         },
         "score": {
           "home": 0,
           "away": 1
         },
-        "confidence": 58,
+        "confidence": 52,
         "pick": "away",
         "reasons": [
-          "赫塔菲本赛事场均进0.5失1.62，近5场仅1平4负且3场0进球，进攻端持续低迷",
-          "莱万特客场场均进0.5失1.38，近5场2平2负1胜，客场防守优于赫塔菲主场失1",
-          "赫塔菲5人伤停含Dakonam、Mangala等主力，主胜下调8pp、平局上调3",
-          "近2次交手赫塔菲0胜1平1负，最近0-1负于莱万特；天气9.7℃无降水，影响有限"
+          "赫塔菲本赛事场均仅进0.5球、失1.62球，近5场0进球（0-2、0-3、0-0、0-3、0-2），进攻端持续哑火，主场8场场均进1球但近两个主场均0-3告负。",
+          "莱万特客场8场场均进0.5球、失1.38球，客场进攻同样有限，但赛季总进球22球远高于赫塔菲的8球，且近5场有3场不败（3-3、1-1、0-0）。",
+          "赫塔菲伤停5人（Carvajal、Dakonam、Mangala肌肉伤，Juanmi膝伤，Davinchi红牌停赛），多名主力缺阵，故主胜下调8pp、平局上调3pp、客胜上调5pp。",
+          "交手近2次赫塔菲0胜1平1负，最近一次客场0-1负于莱万特，心理层面不占优；天气9.4℃、无降水、风速11.6km/h，对比赛影响有限。"
         ],
         "factors": [
-          "赫塔菲场均进0.5球",
-          "赫塔菲近5场4负",
-          "莱万特客场失1.38",
+          "赫塔菲近5场0进球",
+          "赫塔菲场均失1.62球",
           "赫塔菲5人伤停",
-          "交手莱万特占优"
+          "莱万特赛季22球",
+          "交手客队1胜1平"
         ],
-        "risk": "无市场赔率；无法精确评估影响"
+        "risk": "无市场赔率以外的缺失；但人数与原因完整"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.7,
+        "temp": 9.4,
         "precip": 0,
-        "wind": 12.3
+        "wind": 11.6
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-19T01:53:09Z",
+        "capturedAt": "2026-12-20T04:04:46Z",
         "prob": {
-          "home": 39,
+          "home": 40,
           "draw": 30,
-          "away": 31
+          "away": 30
         }
       },
       "injuries": {
@@ -763,7 +754,7 @@
         "name": "阿拉维斯",
         "nameEn": "Deportivo Alavés",
         "crest": "https://crests.football-data.org/263.png",
-        "rank": 9,
+        "rank": 10,
         "form": [
           "D",
           "D",
@@ -813,9 +804,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 58,
-          "draw": 27,
-          "away": 15
+          "home": 56,
+          "draw": 28,
+          "away": 16
         },
         "score": {
           "home": 2,
@@ -824,30 +815,30 @@
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "阿拉维斯主场8场场均进2球失1.12，近5场2胜3平保持不败，主场火力稳定。",
-          "埃尔切近5场1平4负，客场0-2负奥萨苏纳、1-1平莱万特，状态与客战表现均偏弱",
-          "埃尔切5人伤停含Buonanotte停赛、Lemar肌肉伤，客胜概率下调2pp，",
-          "近2次交手阿拉维斯1胜1平，最近3-1胜埃尔切，心理占优；市场主胜53%与预测5"
+          "阿拉维斯本赛事主场8场场均进2球、失1.12球，主场进攻效率明显高于赛季均值；埃尔切客场场均进1.38球但整体赛季场均仅进1.06球，进攻端稳定性不足。",
+          "阿拉维斯近5场2胜3平保持不败，包括客场2-1胜皇家马德里、主场3-1胜拉科鲁尼亚；埃尔切近5场1平4负，且近5场仅打入3球，状态差距显著。",
+          "埃尔切伤停4人：Buonanotte停赛、Lemar肌肉伤、Redondo Solari黄牌停赛、Santiago膝伤，涉及组织与进攻端多名球员，故将客胜下调2pp、平局上调2pp，主胜维持不变。",
+          "交手近2次阿拉维斯1胜1平不败，最近一次客场1-1战平埃尔切、此前主场3-1取胜；开赛时降水概率85%、风速16.5km/h，湿滑场地可能增加失误，略微利好平局。"
         ],
         "factors": [
           "主队主场场均进2球",
-          "客队近5场仅1平4负",
-          "客队5人伤停",
+          "客队近5场1平4负",
+          "客队4人伤停",
           "交手主队1胜1平",
-          "主队近5场不败"
+          "降水概率85%"
         ],
-        "risk": "无市场赔率以外的缺失数据块，调整幅度有限"
+        "risk": "无市场赔率以外的缺失数据块；有效样本为16场，置信度中等"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.2,
-        "precip": 73,
-        "wind": 22.1
+        "temp": 7.7,
+        "precip": 85,
+        "wind": 16.5
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-19T01:53:09Z",
+        "capturedAt": "2026-12-20T04:04:46Z",
         "prob": {
           "home": 53,
           "draw": 26,
@@ -858,11 +849,6 @@
         "date": "2026-12-20",
         "home": [],
         "away": [
-          {
-            "player": "A. Boayar",
-            "type": "Missing Fixture",
-            "reason": "Injury"
-          },
           {
             "player": "F. Buonanotte",
             "type": "Missing Fixture",
@@ -943,9 +929,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 35,
-          "draw": 32,
-          "away": 33
+          "home": 37,
+          "draw": 29,
+          "away": 34
         },
         "score": {
           "home": 2,
@@ -954,36 +940,52 @@
         "confidence": 52,
         "pick": "home",
         "reasons": [
-          "沙尔克主场6场场均进0球失0.67，主场防守稳固但进攻乏力，近5场仅1胜。",
-          "门兴客场7场场均失3球，近5场1平4负，防守漏洞明显但进攻端场均1.38球。",
-          "沙尔克5人伤停含Wober等主力，主胜下调5pp；门兴3人伤停相对较轻，客胜上调",
-          "市场主胜44%高于本预测35%，但沙尔克主场零进球与门兴客场失3球的数据支持平局"
+          "沙尔克本赛事场均进0.69/失1.62，主场6场场均进0/失0.67，防守端主场表现明显优于整体；门兴场均进1.38/失2.62，客场7场场均失3球，防线漏洞更大。",
+          "近5场沙尔克W L L D L含客场3-1胜汉堡，门兴D L D L L且客场1-3负勒沃库森、1-3负汉堡，门兴近期客场持续失球偏多。",
+          "沙尔克伤停J. Dina Ebimbe、B. Lasme（大腿伤）与M. Wober（肌肉伤）共3人，按同队多名主力缺阵下调主胜3pp、上调平局1pp与客胜2pp；门兴D. Hashioka、E. Leopold（十字韧带）、L. Ullrich（锁骨骨折）同样3人，但客队本就客场失球严重，调整幅度有限。",
+          "市场共识主胜44%/平局25%/客胜31%，主胜低于市场7pp、客胜高于市场3pp，差异未超8pp；依据是沙尔克主场0进球与门兴客场场均失3球的攻防结构，而非市场信号。"
         ],
         "factors": [
-          "沙尔克主场场均0进球",
+          "沙尔克主场场均失0.67",
           "门兴客场场均失3球",
-          "沙尔克5人伤停",
-          "门兴3人伤停",
-          "双方近5场胜率低"
+          "门兴近5场仅2平3负",
+          "双方各3人伤停",
+          "沙尔克主场0进球"
         ],
-        "risk": "无双方历史交锋数据，有效样本有限"
+        "risk": "无双方历史交锋记录，且沙尔克主场6场0进球样本进攻端参考有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.7,
-        "precip": 6,
-        "wind": 5.0
+        "temp": 8.6,
+        "precip": 0,
+        "wind": 5.8
       },
       "market": {
         "bookmaker": "市场均值（23 家）",
-        "capturedAt": "2026-12-19T01:53:11Z",
+        "capturedAt": "2026-12-20T04:04:50Z",
         "prob": {
           "home": 44,
           "draw": 25,
           "away": 31
         }
       },
+      "news": [
+        {
+          "title": "Official | Borussia Dortmund’s Waldemar Anton extends contract until 2030",
+          "summary": "Borussia Dortmund have officially confirmed a contract extension for veteran center back Waldemar Anton.",
+          "link": "https://www.getfootballnewsgermany.com/2026/waldemar-anton-dortmund-extension/",
+          "published": "2026-12-18",
+          "source": "Get German Football News"
+        },
+        {
+          "title": "Manchester United target Nico Schlotterbeck",
+          "summary": "Manchester United have set their sights on Borussia Dortmund centre-back Nico Schlotterbeck, according to a report by The Independent. The report claims Dortmund value the 27-year-old at around £60m, a…",
+          "link": "https://www.getfootballnewsgermany.com/2026/manchester-united-nico-schlotterbeck-link/",
+          "published": "2026-12-18",
+          "source": "Get German Football News"
+        }
+      ],
       "injuries": {
         "date": "2026-12-20",
         "home": [
@@ -994,16 +996,6 @@
           },
           {
             "player": "B. Lasme",
-            "type": "Missing Fixture",
-            "reason": "Thigh Injury"
-          },
-          {
-            "player": "R. Schallenberg",
-            "type": "Missing Fixture",
-            "reason": "Leg Injury"
-          },
-          {
-            "player": "L. Vozar",
             "type": "Missing Fixture",
             "reason": "Thigh Injury"
           },
@@ -1125,45 +1117,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 42,
-          "draw": 31,
-          "away": 27
+          "home": 46,
+          "draw": 26,
+          "away": 28
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 68,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "亚特兰大近5场3胜2平，主场场均进2.25球，进攻端明显强于那不勒斯客场场均1.",
-          "那不勒斯5人伤停，含门将Meret、中卫Buongiorno与Beukema，防",
-          "近5次交手主队3胜0平2负，最近一次亚特兰大主场2-1取胜，交手略占上风。",
-          "市场主胜38%低于本预测42%，依据是主队主场火力与客队防线伤停，而非跟随市场。"
+          "亚特兰大意甲主场8场场均进2.25球、失1.88球，近5场3胜2平且主场3-0胜热那亚，进攻端表现稳定。",
+          "那不勒斯本赛事场均仅进1.33球、失1.07球，近5场仅1胜3平1负且两场被零封，客场进攻效率偏低。",
+          "那不勒斯5人伤停，含Beukema、Buongiorno、De Bruyne、Giovane、Lucca，主力框架受损，故主胜上调4pp、客胜下调4pp。",
+          "近5次交手亚特兰大3胜2负，最近一次主场2-1胜那不勒斯，主场对位略占上风；天气降水概率60%可能影响节奏，但双方均无赛程密度压力。"
         ],
         "factors": [
-          "主队近5场不败",
-          "主场场均进2.25球",
-          "客队5人伤停",
+          "主队主场场均进2.25球",
+          "客队近5场仅1胜",
+          "那不勒斯5人伤停",
           "交手主队3胜2负",
-          "客队客场进攻偏弱"
+          "降水概率60%"
         ],
-        "risk": "无市场赔率以外的缺失数据块；按人数与类型评估"
+        "risk": "无市场赔率；无法精确评估各线影响"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.3,
-        "precip": 50,
-        "wind": 2.5
+        "temp": 10.4,
+        "precip": 60,
+        "wind": 6.8
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-19T01:53:11Z",
+        "capturedAt": "2026-12-20T04:04:49Z",
         "prob": {
-          "home": 38,
+          "home": 39,
           "draw": 25,
-          "away": 37
+          "away": 36
         }
       },
       "injuries": {
@@ -1181,9 +1173,9 @@
             "reason": "Knee Injury"
           },
           {
-            "player": "David Neres",
+            "player": "K. De Bruyne",
             "type": "Missing Fixture",
-            "reason": "Muscle Injury"
+            "reason": "Ankle Injury"
           },
           {
             "player": "Giovane",
@@ -1191,24 +1183,24 @@
             "reason": "Muscle Injury"
           },
           {
+            "player": "L. Lucca",
+            "type": "Missing Fixture",
+            "reason": "Inactive"
+          },
+          {
             "player": "A. Meret",
             "type": "Missing Fixture",
             "reason": "Back Injury"
           },
           {
+            "player": "A. Rrahmani",
+            "type": "Missing Fixture",
+            "reason": "Inactive"
+          },
+          {
             "player": "A. Vergara",
             "type": "Missing Fixture",
             "reason": "Injury"
-          },
-          {
-            "player": "F. Anguissa",
-            "type": "Questionable",
-            "reason": "Injury"
-          },
-          {
-            "player": "K. De Bruyne",
-            "type": "Questionable",
-            "reason": "Ankle Injury"
           }
         ]
       },
@@ -1235,7 +1227,7 @@
         "name": "拉科鲁尼亚",
         "nameEn": "RC Deportivo La Coruña",
         "crest": "https://crests.football-data.org/560.png",
-        "rank": 11,
+        "rank": 12,
         "form": [
           "D",
           "W",
@@ -1270,63 +1262,47 @@
       },
       "prediction": {
         "prob": {
-          "home": 8,
-          "draw": 17,
-          "away": 75
+          "home": 6,
+          "draw": 18,
+          "away": 76
         },
         "score": {
           "home": 1,
-          "away": 3
+          "away": 2
         },
         "confidence": 78,
         "pick": "away",
         "reasons": [
-          "皇马本赛事场均进2.59失0.82，客场2.11/0.89，攻防效率远高于拉科的",
-          "拉科近5场仅1胜2负2平，主场1-5负巴萨、1-1平毕尔巴鄂，防线不稳。",
-          "皇马Rodrygo、Huijsen、Asencio缺阵，客胜下调1pp、平局上调",
-          "拉科5人伤停含Carrillo、Ede等，主胜下调2pp，深度受损。"
+          "皇马本赛事17场场均进2.59球、失0.82球，客场9场场均进2.11球，攻防效率远高于拉科鲁尼亚的场均进1.25球、失1.5球。",
+          "拉科鲁尼亚近5场仅1胜2平2负，其中主场1-5负于巴塞罗那、客场1-3负于阿拉维斯，防守端稳定性不足；皇马近5场4胜1平，包括5-0胜奥萨苏纳和4-0胜皇家社会。",
+          "拉科鲁尼亚伤停4人，包括Aubameyang（Injury）等，按同队多名主力缺阵将主胜下调4pp、平局上调1pp、客胜上调3pp；皇马伤停3人（Asencio、Huijsen、Rodrygo），但赛季进失球优势仍足以支撑客胜。",
+          "双方无历史交锋数据，天气为11.6℃、降水概率25%、风速7.6 km/h，对比赛影响有限；市场共识为主胜8%/平局13%/客胜79%，本预测客胜76%与市场方向一致，主胜6%略低于市场，依据是拉科防守数据与伤停情况。"
         ],
         "factors": [
           "皇马场均进2.59失0.",
           "拉科场均失1.5",
-          "皇马近5场3胜",
-          "拉科5人伤停",
-          "皇马3人伤停"
+          "皇马近5场4胜1平",
+          "拉科伤停4人",
+          "皇马客场场均进2.11"
         ],
-        "risk": "无双方历史交锋记录，无法评估交手心理因素"
+        "risk": "无双方历史交锋记录，交手维度无法评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.0,
-        "precip": 4,
-        "wind": 14.8
+        "temp": 11.6,
+        "precip": 25,
+        "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-19T01:53:09Z",
+        "capturedAt": "2026-12-20T04:04:46Z",
         "prob": {
           "home": 8,
-          "draw": 14,
-          "away": 78
+          "draw": 13,
+          "away": 79
         }
       },
-      "news": [
-        {
-          "title": "Endrick transfer claims echo what Higuain, Ronaldo and Kaka said before Serie A moves",
-          "summary": "Endrick’s transfer request to Real Madrid has drawn comparisons to other unhappy Real Madrid players...",
-          "link": "https://football-italia.net/endrick-transfer-ronaldo-higuain-serie-a/",
-          "published": "2026-12-18",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
-          "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
-          "link": "https://www.skysports.com/football/news/11095/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
-          "published": "2026-08-01",
-          "source": "Sky Sports"
-        }
-      ],
       "injuries": {
         "date": "2026-12-20",
         "home": [
@@ -1346,14 +1322,9 @@
             "reason": "Yellow Cards"
           },
           {
-            "player": "Z. Eddahchouri",
+            "player": "P. Aubameyang",
             "type": "Questionable",
-            "reason": "Hamstring Injury"
-          },
-          {
-            "player": "Y. Hernandez",
-            "type": "Questionable",
-            "reason": "Knock"
+            "reason": "Injury"
           }
         ],
         "away": [
