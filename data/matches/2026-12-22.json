@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "generatedAt": "2026-12-19T09:54:33+08:00",
+  "generatedAt": "2026-12-20T12:06:10+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -22,7 +22,7 @@
         "name": "切尔西",
         "nameEn": "Chelsea FC",
         "crest": "https://crests.football-data.org/61.png",
-        "rank": 8,
+        "rank": 9,
         "form": [
           "D",
           "W",
@@ -37,7 +37,7 @@
         "name": "阿斯顿维拉",
         "nameEn": "Aston Villa FC",
         "crest": "https://crests.football-data.org/58.png",
-        "rank": 9,
+        "rank": 11,
         "form": [
           "W",
           "D",
@@ -93,46 +93,98 @@
       },
       "prediction": {
         "prob": {
-          "home": 46,
-          "draw": 26,
-          "away": 28
+          "home": 40,
+          "draw": 27,
+          "away": 33
         },
         "score": {
-          "home": 2,
-          "away": 1
+          "home": 3,
+          "away": 2
         },
         "confidence": 52,
         "pick": "home",
         "reasons": [
-          "切尔西主场8场场均进2.38球，维拉客场7场场均进2.29球，双方进攻火力均强，",
-          "切尔西近5场2胜1平2负，维拉近5场2胜3平保持不败，客队近期状态更稳，但维拉客",
-          "近5次交手各2胜1平，最近一次切尔西客场4-1大胜，交手记录均衡，无明显一方压制",
-          "伤病名单未提供，injuryAdjust三项均为0，未对概率做伤停修正；市场主胜"
+          "切尔西本赛事主场8场场均进2.38球、失1.62球，进攻端主场产出明显高于客场（1.57球），近5场3-0胜利物浦、2-1胜水晶宫显示主场火力仍在，但1-4负利兹联暴露防线波动。",
+          "维拉本赛事客场7场场均进2.29球、失1.71球，客场进攻效率高于主场（1.38球），近5场6-0胜考文垂、2-2平伊普斯维奇保持不败，客场威胁不容低估。",
+          "切尔西伤停5人（R. James膝伤、J. Hato背伤、A. Anselmino大腿伤、E. Emegha腿筋伤、M. Nicoll-Jazuli伤），涉及后防与锋线多名球员，主胜下调4pp、平局上调1pp、客胜上调3pp；维拉伤停4人（A. Onana ACL、L. Goretzka与V. Lindelof肌肉伤、A. Garnacho租借条款），客队同样受损但客场火力可部分抵消。",
+          "近5次交手2胜1平2负势均力敌，最近一次切尔西客场4-1大胜维拉，但2025年两次交手切尔西均告负；开赛气温8.2℃、降水概率74%、风速16.6km/h，湿冷多雨或增加失误与定位球变数。市场主胜47%/平局25%/客胜28%，本预测主胜40%低于市场7pp，主要依据维拉客场场均2.29球的进攻产出与切尔西近5场2负的状态波动。"
         ],
         "factors": [
           "切尔西主场场均进2.38",
           "维拉客场场均进2.29球",
-          "近5次交手各2胜1平",
-          "维拉近5场2胜3平不败",
-          "双方赛程密度相同"
+          "切尔西伤停5人防线受损",
+          "维拉近5场不败客场火力强",
+          "近5次交手2胜1平2负"
         ],
-        "risk": "无伤停名单，无法评估关键球员缺阵影响；无市场赔率以外的其他缺失数据"
+        "risk": "无市场赔率以外的缺失数据块；有效样本15场充足"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.9,
-        "precip": 70,
-        "wind": 11.2
+        "temp": 8.2,
+        "precip": 74,
+        "wind": 16.6
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-19T01:53:07Z",
+        "capturedAt": "2026-12-20T04:04:44Z",
         "prob": {
           "home": 47,
           "draw": 25,
           "away": 28
         }
+      },
+      "injuries": {
+        "date": "2026-12-21",
+        "home": [
+          {
+            "player": "A. Anselmino",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "E. Emegha",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "J. Hato",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "R. James",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "M. Nicoll-Jazuli",
+            "type": "Questionable",
+            "reason": "Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "A. Garnacho",
+            "type": "Missing Fixture",
+            "reason": "Loan Agreement"
+          },
+          {
+            "player": "L. Goretzka",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "V. Lindelof",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "A. Onana",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 15 场）：场均进 2 / 失 1.8，合计进 30 / 失 27\n  主场 8 场：场均进 2.38 / 失 1.62\n  客场 7 场：场均进 1.57 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-12 客 3-3 vs 曼城 D；2026-12-05 主 3-0 vs 利物浦 W；2026-12-02 主 2-1 vs 水晶宫 W；2026-11-27 客 2-3 vs 诺丁汉森林 L；2026-11-21 主 1-4 vs 利兹联 L",
@@ -157,7 +209,7 @@
         "name": "毕尔巴鄂竞技",
         "nameEn": "Athletic Club",
         "crest": "https://crests.football-data.org/77.png",
-        "rank": 7,
+        "rank": 8,
         "form": [
           "D",
           "W",
@@ -228,45 +280,93 @@
       },
       "prediction": {
         "prob": {
-          "home": 47,
-          "draw": 27,
-          "away": 26
+          "home": 43,
+          "draw": 30,
+          "away": 27
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 52,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "毕尔巴鄂本赛事场均失1.06球，主场8场场均仅失0.88球，防守端明显优于贝蒂斯",
-          "近5场毕尔巴鄂2胜2平1负，贝蒂斯同为2胜2平1负，但贝蒂斯客场曾6-5险胜马竞",
-          "交手近5次毕尔巴鄂2胜2平1负，最近两次均取胜（2-1、2-1），心理层面占优。",
-          "伤病名单未提供，injuryAdjust三项均为0，未对概率做伤停修正。"
+          "毕尔巴鄂本赛事场均失1.06、主场场均失0.88，防守明显优于贝蒂斯场均失1.44、客场场均失1.62，主场防守是核心依据。",
+          "近5场毕尔巴鄂2胜2平1负，含5-0巴列卡诺、4-3马拉加，进攻端有爆发力；贝蒂斯近5场2胜2平1负，但客场6-5马竞、1-1塞维利亚显示客场防守不稳。",
+          "贝蒂斯伤停5人（Antony、Ceballos、Fornals、V. Gomez、Lo Celso），中前场损失较重，故客胜下调1pp、平局上调2pp；毕尔巴鄂Guruzeta（ACL）等3人缺阵，主胜下调3pp。",
+          "近5次交手毕尔巴鄂2胜2平1负，最近三次2-1、2-1、2-2保持不败，心理层面略占优；开赛降水概率90%或使比赛节奏偏慢，利好平局，故平局上调2pp。"
         ],
         "factors": [
-          "主场防守更稳",
-          "交手毕尔巴鄂占优",
-          "贝蒂斯客场失球多",
-          "双方状态接近"
+          "主队主场场均失0.88",
+          "客队客场场均失1.62",
+          "贝蒂斯5人伤停",
+          "近5次交手主队不败",
+          "降水90%节奏偏慢"
         ],
-        "risk": "无伤停名单，无法评估关键球员缺阵影响"
+        "risk": "无市场赔率以外的缺失数据块；伤停影响按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 13.1,
-        "precip": 93,
-        "wind": 22.7
+        "temp": 11.9,
+        "precip": 90,
+        "wind": 14.3
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2026-12-19T01:53:09Z",
+        "capturedAt": "2026-12-20T04:04:46Z",
         "prob": {
-          "home": 49,
+          "home": 50,
           "draw": 25,
-          "away": 26
+          "away": 25
         }
+      },
+      "injuries": {
+        "date": "2026-12-21",
+        "home": [
+          {
+            "player": "Y. Alvarez",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "U. Egiluz",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "G. Guruzeta",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          }
+        ],
+        "away": [
+          {
+            "player": "Antony",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "D. Ceballos",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "P. Fornals",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "V. Gomez",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "G. Lo Celso",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 16 场）：场均进 1.62 / 失 1.06，合计进 26 / 失 17\n  主场 8 场：场均进 1.5 / 失 0.88\n  客场 8 场：场均进 1.75 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-13 客 1-1 vs 拉科鲁尼亚 D；2026-12-09 客 5-0 vs 巴列卡诺 W；2026-12-06 主 1-1 vs 皇家马德里 D；2026-11-28 客 4-3 vs 马拉加 W；2026-11-20 主 0-1 vs 西班牙人 L",
