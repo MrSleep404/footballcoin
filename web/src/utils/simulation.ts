@@ -1,4 +1,17 @@
-import type { FixtureMatch, StandingsLeague } from "../types";
+import type { StandingsLeague } from "../types";
+
+/** 模拟输入的赛程：兼容本站 fixtures（队名）与整季赛程（TLA） */
+export interface SimFixtureSide {
+  name?: string;
+  tla?: string;
+}
+
+export interface SimFixtureInput {
+  league: string;
+  kickoff: string;
+  home: SimFixtureSide | string;
+  away: SimFixtureSide | string;
+}
 
 export interface SimZoneConfig {
   /** 欧冠 / 直接晋级名额（累积阈值） */
@@ -49,7 +62,7 @@ const clamp = (value: number, lo: number, hi: number) => Math.min(hi, Math.max(l
  */
 export function runSimulation(
   league: StandingsLeague,
-  fixtures: FixtureMatch[],
+  fixtures: SimFixtureInput[],
   config: SimZoneConfig,
   iterations = 2000,
 ): SimOutcome {
@@ -58,13 +71,26 @@ export function runSimulation(
   if (total === 0) return { iterations, matchCount: 0, teams: [] };
 
   const byName = new Map(table.map((row) => [row.name, row]));
+  const byTla = new Map(table.map((row) => [String(row.tla ?? "").toUpperCase(), row]));
 
-  // 解析该联赛未来赛程，映射到积分榜下标
+  const resolveTeam = (side: SimFixtureSide | string | undefined) => {
+    if (!side) return undefined;
+    if (typeof side === "string") {
+      return byTla.get(side.toUpperCase()) ?? byName.get(side);
+    }
+    if (side.name && byName.has(side.name)) return byName.get(side.name);
+    const tla = String(side.tla ?? "").toUpperCase();
+    return tla ? byTla.get(tla) : undefined;
+  };
+
+  // 解析剩余赛程，映射到积分榜下标；已开赛的比赛不再参与，避免重复计入
+  const now = Date.now();
   const games: { home: number; away: number; homeRank: number; awayRank: number }[] = [];
   for (const fixture of fixtures) {
     if (fixture.league !== league.code) continue;
-    const home = byName.get(fixture.home.name);
-    const away = byName.get(fixture.away.name);
+    if (Date.parse(fixture.kickoff) <= now) continue;
+    const home = resolveTeam(fixture.home);
+    const away = resolveTeam(fixture.away);
     if (!home || !away) continue;
     games.push({
       home: table.indexOf(home),

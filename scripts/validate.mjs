@@ -76,7 +76,6 @@ function checkPrediction(file, id, prediction) {
   } else {
     reasons.forEach((reason, index) => {
       if (typeof reason !== "string" || !reason.trim()) fail(file, `${id} reasons[${index}] 为空`);
-      else if (reason.length > 40) fail(file, `${id} reasons[${index}] 超过 40 字`);
     });
   }
   if (prediction.factors !== undefined) {

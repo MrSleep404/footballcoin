@@ -1,18 +1,25 @@
 <script setup lang="ts">
 import { computed } from "vue";
-import type { FixtureMatch, StandingsLeague } from "../types";
-import { runSimulation, type SimZoneConfig } from "../utils/simulation";
+import type { FixtureMatch, SeasonFixture, StandingsLeague } from "../types";
+import { runSimulation, type SimFixtureInput, type SimZoneConfig } from "../utils/simulation";
 import TeamCrest from "./TeamCrest.vue";
 
 const props = defineProps<{
   league: StandingsLeague;
   fixtures: FixtureMatch[];
+  /** 本赛季剩余全部赛程，缺失时回退到本站 fixtures */
+  seasonFixtures?: SeasonFixture[] | null;
   config: SimZoneConfig;
 }>();
 
 const isCL = computed(() => props.league.code === "CL");
 
-const result = computed(() => runSimulation(props.league, props.fixtures, props.config, 2000));
+/** 优先用整季剩余赛程，缺失时回退到本站未来赛程 */
+const simFixtures = computed<SimFixtureInput[]>(() =>
+  props.seasonFixtures?.length ? props.seasonFixtures : props.fixtures,
+);
+
+const result = computed(() => runSimulation(props.league, simFixtures.value, props.config, 2000));
 
 function pctBar(value: number): { width: string } {
   return { width: `${Math.max(0, Math.min(100, value))}%` };
@@ -27,9 +34,10 @@ function pctText(value: number): string {
 <template>
   <div class="sim">
     <p class="hint">
-      基于「当前积分 + 未来约 30 天赛程」的蒙特卡洛推演（{{ result.iterations }} 次），并非完整赛季剩余赛程；每场胜负按排名先验与主场系数抽样，仅供娱乐，不构成投注建议。
-      <template v-if="result.matchCount === 0">当前没有该联赛的未来赛程数据。</template>
-      <template v-else>已覆盖 {{ result.matchCount }} 场未来比赛。</template>
+      基于「当前积分 + 本赛季剩余赛程」的蒙特卡洛推演（{{ result.iterations }} 次）：每场胜负按排名先验与主场系数抽样，同分按当前净胜球排序，预计积分为推演后的平均最终积分。
+      <template v-if="result.matchCount === 0">当前没有该联赛的剩余赛程数据。</template>
+      <template v-else>已覆盖 {{ result.matchCount }} 场剩余比赛。</template>
+      仅供娱乐，不构成投注建议。
     </p>
 
     <section class="card table-card">

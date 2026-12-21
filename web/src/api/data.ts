@@ -7,6 +7,7 @@ import type {
   MatchDayFile,
   ResultFile,
   ScorersFile,
+  SeasonFixturesFile,
   SeasonSplitsFile,
   StandingsFile,
   StandingsSnapshot,
@@ -65,6 +66,18 @@ export function loadSeasonSplits(): Promise<SeasonSplitsFile | null> {
       .catch(() => null);
   }
   return seasonSplitsPromise;
+}
+
+/** 加载本赛季剩余赛程，文件缺失时返回 null，由调用方回退到本站 fixtures */
+let seasonFixturesPromise: Promise<SeasonFixturesFile | null> | null = null;
+
+export function loadSeasonFixtures(): Promise<SeasonFixturesFile | null> {
+  if (!seasonFixturesPromise) {
+    seasonFixturesPromise = fetchJson<SeasonFixturesFile>("/season-fixtures.json")
+      .then((file) => (file.matches?.length ? file : null))
+      .catch(() => null);
+  }
+  return seasonFixturesPromise;
 }
 
 export async function loadMatchDay(date: string): Promise<MatchDayFile> {

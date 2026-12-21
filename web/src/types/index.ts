@@ -387,3 +387,23 @@ export interface SeasonSplitsFile {
   leagues: Partial<Record<LeagueCode, Record<string, SeasonTeamSplit>>>;
 }
 
+/** 本赛季尚未开赛的比赛，用于积分榜的整季剩余赛程推演 */
+export interface SeasonFixture {
+  id: string;
+  /** 开球时间（UTC ISO） */
+  kickoff: string;
+  /** 北京日期 */
+  date: string;
+  league: LeagueCode;
+  home: string;
+  away: string;
+}
+
+export interface SeasonFixturesFile {
+  schemaVersion: number;
+  season: string;
+  startDate: string;
+  updatedAt: string;
+  matches: SeasonFixture[];
+}
+

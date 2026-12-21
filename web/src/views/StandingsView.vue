@@ -1,12 +1,13 @@
 ﻿<script setup lang="ts">
 import { computed, defineAsyncComponent, onMounted, ref } from "vue";
 import { RouterLink, useRoute } from "vue-router";
-import { loadAllFixtures, loadScorers, loadStandings, loadStandingsHistory, loadStandingsTrend, loadUefaCoefficients } from "../api/data";
+import { loadAllFixtures, loadScorers, loadSeasonFixtures, loadStandings, loadStandingsHistory, loadStandingsTrend, loadUefaCoefficients } from "../api/data";
 import type {
   FixtureMatch,
   LeagueCode,
   ScorerItem,
   ScorersFile,
+  SeasonFixture,
   StandingsFile,
   StandingsLeague,
   StandingsSnapshot,
@@ -50,6 +51,7 @@ const view = ref<"table" | "bracket" | "sim" | "scorers" | "trend">(
   requestedView === "knockout" ? "bracket" : requestedView === "trend" ? "trend" : "table",
 );
 const fixtures = ref<FixtureMatch[]>([]);
+const seasonFixtures = ref<SeasonFixture[] | null>(null);
 const fixturesLoading = ref(false);
 const scorers = ref<ScorersFile | null>(null);
 const scorersLoading = ref(false);
@@ -138,7 +140,9 @@ async function ensureFixtures() {
   if (fixtures.value.length > 0 || fixturesLoading.value) return;
   fixturesLoading.value = true;
   try {
-    fixtures.value = await loadAllFixtures();
+    const [all, season] = await Promise.all([loadAllFixtures(), loadSeasonFixtures()]);
+    fixtures.value = all;
+    seasonFixtures.value = season?.matches ?? null;
   } catch {
     fixtures.value = [];
   } finally {
@@ -325,6 +329,7 @@ onMounted(async () => {
           v-else
           :league="current"
           :fixtures="fixtures"
+          :season-fixtures="seasonFixtures"
           :config="ZONE_RULES[current.code]"
         />
       </template>
