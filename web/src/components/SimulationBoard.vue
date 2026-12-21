@@ -29,6 +29,11 @@ function pctBar(value: number): { width: string } {
 function pctText(value: number): string {
   return `${Math.round(value * 10) / 10}%`;
 }
+
+/** 预计积分是多次模拟的平均值，展示时按整数取整，避免和真实积分混淆 */
+function pointsText(value: number): string {
+  return String(Math.round(value));
+}
 </script>
 
 <template>
@@ -67,7 +72,7 @@ function pctText(value: number): string {
                 </div>
               </td>
               <td class="num numeric hide-xs">{{ row.points }}</td>
-              <td class="num numeric hide-sm">{{ row.expectedPoints }}</td>
+              <td class="num numeric hide-sm">{{ pointsText(row.expectedPoints) }}</td>
               <td class="num">
                 <div class="prob">
                   <span class="val numeric strong">{{ pctText(row.champion) }}</span>
