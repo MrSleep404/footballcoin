@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "current": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-21",
+      "summary": "当前基线：h2h 应对 + 赛季赛果/剩余赛程写回 + 季初锚定实验分离",
+      "commit": "ddb489f",
+      "workflowSha256": "d08537f8c49406f9c05ef445a9dc395d1b3b281bebc76692eb56a4faa2b554f7",
+      "ifpkg": "FootballCoin-v1.0.0.ifpkg"
+    }
+  ]
+}

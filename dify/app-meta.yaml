@@ -1,0 +1,31 @@
+app:
+  description: 五大联赛赛前预测：采集赛程与积分榜，逐场调用 LLM 生成胜平负概率，并通过 GitHub Contents API 直接写入 data/matches 目录。
+  icon: ''
+  icon_background: '#E8F6EE'
+  icon_type: emoji
+  mode: workflow
+  name: FootballCoin 五大联赛预测
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/deepseek:0.0.27@6914d35be6c0c8d923399d40dd1217f159ee8358100e404a720f8a688e4020b9
+    version: null
+kind: app
+site:
+  chat_color_theme: null
+  chat_color_theme_inverted: false
+  copyright: null
+  custom_disclaimer: ''
+  default_language: zh-Hans
+  description: null
+  icon: ''
+  icon_background: '#E8F6EE'
+  icon_type: emoji
+  input_placeholder: null
+  privacy_policy: null
+  show_workflow_steps: true
+  title: FootballCoin 五大联赛预测
+  use_icon_as_answer_icon: false
+version: 0.7.0
