@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T16:02:25+08:00",
+  "source": "football-data.org",
+  "count": 2,
+  "results": [
+    {
+      "id": "PD-2026-12-22-ATH-BET",
+      "league": "PD",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-22T16:02:25+08:00"
+    },
+    {
+      "id": "PL-2026-12-22-CHE-AVL",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-22T16:02:25+08:00"
+    }
+  ]
+}
