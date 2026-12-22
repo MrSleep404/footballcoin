@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:56:52+08:00",
+  "updatedAt": "2026-12-22T16:00:08+08:00",
   "leagues": [
     {
       "code": "PL",
       "name": "英超",
-      "matchday": 16,
+      "matchday": 17,
       "table": [
         {
           "rank": 1,
@@ -135,6 +135,27 @@
         },
         {
           "rank": 7,
+          "name": "阿斯顿维拉",
+          "tla": "AVL",
+          "crest": "https://crests.football-data.org/58.png",
+          "played": 16,
+          "won": 6,
+          "draw": 7,
+          "lost": 3,
+          "goalsFor": 29,
+          "goalsAgainst": 23,
+          "goalDiff": 6,
+          "points": 25,
+          "form": [
+            "W",
+            "W",
+            "D",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "rank": 8,
           "name": "纽卡斯尔联",
           "tla": "NEW",
           "crest": "https://crests.football-data.org/67.png",
@@ -155,7 +176,7 @@
           ]
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "赫尔城",
           "tla": "HUL",
           "crest": "https://crests.football-data.org/322.png",
@@ -176,28 +197,28 @@
           ]
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "切尔西",
           "tla": "CHE",
           "crest": "https://crests.football-data.org/61.png",
-          "played": 15,
+          "played": 16,
           "won": 7,
           "draw": 2,
-          "lost": 6,
+          "lost": 7,
           "goalsFor": 30,
-          "goalsAgainst": 27,
-          "goalDiff": 3,
+          "goalsAgainst": 29,
+          "goalDiff": 1,
           "points": 23,
           "form": [
+            "L",
             "D",
             "W",
             "W",
-            "L",
             "L"
           ]
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "伯恩茅斯",
           "tla": "BOU",
           "crest": "https://crests.football-data.org/bournemouth.png",
@@ -215,27 +236,6 @@
             "L",
             "D",
             "W"
-          ]
-        },
-        {
-          "rank": 11,
-          "name": "阿斯顿维拉",
-          "tla": "AVL",
-          "crest": "https://crests.football-data.org/58.png",
-          "played": 15,
-          "won": 5,
-          "draw": 7,
-          "lost": 3,
-          "goalsFor": 27,
-          "goalsAgainst": 23,
-          "goalDiff": 4,
-          "points": 22,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "D",
-            "D"
           ]
         },
         {
@@ -432,7 +432,7 @@
     {
       "code": "PD",
       "name": "西甲",
-      "matchday": 17,
+      "matchday": 18,
       "table": [
         {
           "rank": 1,
@@ -502,20 +502,20 @@
           "name": "皇家贝蒂斯",
           "tla": "BET",
           "crest": "https://crests.football-data.org/90.png",
-          "played": 16,
+          "played": 17,
           "won": 9,
           "draw": 4,
-          "lost": 3,
-          "goalsFor": 28,
-          "goalsAgainst": 23,
-          "goalDiff": 5,
+          "lost": 4,
+          "goalsFor": 29,
+          "goalsAgainst": 25,
+          "goalDiff": 4,
           "points": 31,
           "form": [
+            "L",
             "D",
             "W",
             "L",
-            "D",
-            "W"
+            "D"
           ]
         },
         {
@@ -541,6 +541,27 @@
         },
         {
           "rank": 6,
+          "name": "毕尔巴鄂竞技",
+          "tla": "ATH",
+          "crest": "https://crests.football-data.org/77.png",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "goalsFor": 28,
+          "goalsAgainst": 18,
+          "goalDiff": 10,
+          "points": 27,
+          "form": [
+            "W",
+            "D",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "rank": 7,
           "name": "比利亚雷亚尔",
           "tla": "VIL",
           "crest": "https://crests.football-data.org/94.png",
@@ -561,7 +582,7 @@
           ]
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "皇家社会",
           "tla": "RSO",
           "crest": "https://crests.football-data.org/92.png",
@@ -578,27 +599,6 @@
             "W",
             "L",
             "L",
-            "L"
-          ]
-        },
-        {
-          "rank": 8,
-          "name": "毕尔巴鄂竞技",
-          "tla": "ATH",
-          "crest": "https://crests.football-data.org/77.png",
-          "played": 16,
-          "won": 6,
-          "draw": 6,
-          "lost": 4,
-          "goalsFor": 26,
-          "goalsAgainst": 17,
-          "goalDiff": 9,
-          "points": 24,
-          "form": [
-            "D",
-            "W",
-            "D",
-            "W",
             "L"
           ]
         },
