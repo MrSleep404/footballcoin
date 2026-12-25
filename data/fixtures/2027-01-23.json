@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-23",
+  "generatedAt": "2026-12-25T23:56:52+08:00",
+  "matchCount": 11,
+  "matches": [
+    {
+      "id": "BL1-2027-01-23-SVW-SCF",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-22T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "云达不莱梅",
+        "crest": "https://crests.football-data.org/12.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "弗赖堡",
+        "crest": "https://crests.football-data.org/17.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-23-BOL-ATA",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-22T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "博洛尼亚",
+        "crest": "https://crests.football-data.org/103.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "亚特兰大",
+        "crest": "https://crests.football-data.org/102.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-23-ETR-ASM",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-22T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "特鲁瓦",
+        "crest": "https://crests.football-data.org/531.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "摩纳哥",
+        "crest": "https://crests.football-data.org/548.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-23-USL-TOR",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-23T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "莱切",
+        "crest": "https://crests.football-data.org/5890.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "都灵",
+        "crest": "https://crests.football-data.org/586.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-23-FIO-SAS",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-23T14:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "佛罗伦萨",
+        "crest": "https://crests.football-data.org/99.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "萨索洛",
+        "crest": "https://crests.football-data.org/471.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-23-SCP-M05",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-23T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "帕德博恩",
+        "crest": "https://crests.football-data.org/29.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "美因茨",
+        "crest": "https://crests.football-data.org/15.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-23-S04-FCA",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-23T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "沙尔克04",
+        "crest": "https://crests.football-data.org/6.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "奥格斯堡",
+        "crest": "https://crests.football-data.org/16.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-23-VFB-FCB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-23T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "斯图加特",
+        "crest": "https://crests.football-data.org/10.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "拜仁慕尼黑",
+        "crest": "https://crests.football-data.org/5.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-23-BMG-RBL",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-23T14:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "门兴格拉德巴赫",
+        "crest": "https://crests.football-data.org/18.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "莱比锡红牛",
+        "crest": "https://crests.football-data.org/721.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-23-IPS-HUL",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-23T15:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "伊普斯维奇",
+        "crest": "https://crests.football-data.org/349.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "赫尔城",
+        "crest": "https://crests.football-data.org/322.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-23-FUL-AVL",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-23T15:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "富勒姆",
+        "crest": "https://crests.football-data.org/63.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "阿斯顿维拉",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 0
+      }
+    }
+  ]
+}
