@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-25T23:55:49+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 2,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PL-2026-12-28-MUN-NOT",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "曼联",
+        "nameEn": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png",
+        "rank": 20,
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "goalsFor": 21,
+        "goalsAgainst": 35
+      },
+      "away": {
+        "name": "诺丁汉森林",
+        "nameEn": "Nottingham Forest FC",
+        "crest": "https://crests.football-data.org/351.png",
+        "rank": 13,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 21
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 1,
+        "draws": 1,
+        "awayWins": 3,
+        "last": [
+          {
+            "date": "2026-05-17",
+            "home": "Man United",
+            "away": "Nottingham",
+            "score": "3-2",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-11-01",
+            "home": "Nottingham",
+            "away": "Man United",
+            "score": "2-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-04-01",
+            "home": "Nottingham",
+            "away": "Man United",
+            "score": "1-0",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-12-07",
+            "home": "Man United",
+            "away": "Nottingham",
+            "score": "2-3",
+            "lowIsHome": true
+          },
+          {
+            "date": "2023-12-30",
+            "home": "Nottingham",
+            "away": "Man United",
+            "score": "2-1",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 40,
+          "draw": 27,
+          "away": 33
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 52,
+        "pick": "home",
+        "reasons": [
+          "曼联本赛事场均失2.19球、近5场2-3负阿森纳、1-2负水晶宫、0-4负布伦特福德，防守端持续失血；但主场场均进1.86球，进攻端仍具威胁。",
+          "诺丁汉森林本赛事场均失1.31球、近5场2胜3平保持不败（2-1埃弗顿、2-2桑德兰、0-0布莱顿、1-1赫尔城、3-2切尔西），状态明显优于主队，但客场场均失1.75球，防守稳定性下降。",
+          "交手近5次曼联1胜1平3负处于下风，最近一次2026-05-17曼联3-2取胜，主场对森林有一定进球能力。",
+          "伤病名单未提供，injuryAdjust三项均为0，未对概率做伤停修正；市场共识主胜47%/平局25%/客胜28%，本预测主胜40%低于市场7pp，主要基于曼联排名第20与近5场4负的低迷状态。"
+        ],
+        "factors": [
+          "曼联场均失2.19球",
+          "森林近5场不败",
+          "曼联主场场均进1.86",
+          "森林客场场均失1.75",
+          "交手森林3胜1平1负"
+        ],
+        "risk": "无伤停名单，无法评估主力缺阵影响；无市场赔率以外的其他数据块缺失"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 8.6,
+        "precip": 64,
+        "wind": 16.9
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 47,
+          "draw": 25,
+          "away": 28
+        }
+      },
+      "news": [
+        {
+          "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
+          "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+          "link": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "Pochettino demands 'warriors' in Man United January transfer push",
+          "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+          "link": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "The tactical tweak that could save Man Utd from relegation",
+          "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+          "link": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+          "published": "2026-12-22",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.31 / 失 2.19，合计进 21 / 失 35\n  主场 7 场：场均进 1.86 / 失 2.29\n  客场 9 场：场均进 0.89 / 失 2.11\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 2-3 vs 阿森纳 L；2026-12-13 客 1-2 vs 水晶宫 L；2026-12-05 主 3-1 vs 考文垂 W；2026-12-02 客 1-2 vs 纽卡斯尔联 L；2026-11-28 主 0-4 vs 布伦特福德 L",
+        "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 1.83 / 失 1.83，合计进 11 / 失 11\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-08 主 1-1 vs RB Leipzig D；2026-11-25 客 2-2 vs Sporting CP D；2026-11-03 主 3-2 vs Roma W；2026-10-21 客 1-4 vs Como 1907 L；2026-10-13 客 0-2 vs Atleti L",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.06 / 失 1.31，合计进 17 / 失 21\n  主场 8 场：场均进 1 / 失 0.88\n  客场 8 场：场均进 1.12 / 失 1.75\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 主 2-1 vs 埃弗顿 W；2026-12-13 客 2-2 vs 桑德兰 D；2026-12-05 主 0-0 vs 布莱顿 D；2026-12-02 客 1-1 vs 赫尔城 D；2026-11-27 主 3-2 vs 切尔西 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-28-CRY-ARS",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-27T19:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "水晶宫",
+        "nameEn": "Crystal Palace FC",
+        "crest": "https://crests.football-data.org/354.png",
+        "rank": 18,
+        "form": [
+          "D",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 38
+      },
+      "away": {
+        "name": "阿森纳",
+        "nameEn": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 1,
+        "form": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "goalsFor": 28,
+        "goalsAgainst": 14
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 0,
+        "draws": 1,
+        "awayWins": 4,
+        "last": [
+          {
+            "date": "2026-05-24",
+            "home": "Crystal Palace",
+            "away": "Arsenal",
+            "score": "1-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-10-26",
+            "home": "Arsenal",
+            "away": "Crystal Palace",
+            "score": "1-0",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-04-23",
+            "home": "Arsenal",
+            "away": "Crystal Palace",
+            "score": "2-2",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-12-21",
+            "home": "Crystal Palace",
+            "away": "Arsenal",
+            "score": "1-5",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-01-20",
+            "home": "Arsenal",
+            "away": "Crystal Palace",
+            "score": "5-0",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 15,
+          "draw": 23,
+          "away": 62
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 72,
+        "pick": "away",
+        "reasons": [
+          "水晶宫本赛事场均失2.38球，近5场2-2桑德兰、3-3维拉、2-3赫尔城，防守持续漏球，主场场均失2.43也未见改善。",
+          "阿森纳本赛事场均失0.88球，客场8场同样场均失0.88，近5场3-2曼联、4-1伯恩茅斯，攻防两端均优于主队。",
+          "近5次交手水晶宫0胜1平4负，最近三次1-2、0-1、2-2，阿森纳在直接对话中占明显上风。",
+          "该日无伤停名单，三项伤病调整均为0pp，最终概率维持基线15/23/62；与市场13/20/67相比，主胜高2pp、平局高3pp、客胜低5pp，差异在8pp以内，主要因阿森纳客场场均仅进1.12球，平局空间略高于市场。"
+        ],
+        "factors": [
+          "水晶宫场均失2.38球",
+          "阿森纳场均失0.88球",
+          "阿森纳近5场不败",
+          "交手近5次客队4胜",
+          "阿森纳客场场均进1.12"
+        ],
+        "risk": "无伤停名单，无法评估主力缺阵影响"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.0,
+        "precip": 0,
+        "wind": 15.5
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 13,
+          "draw": 20,
+          "away": 67
+        }
+      },
+      "news": [
+        {
+          "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+          "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+          "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+          "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "Women's Champions League Power Rankings: Lyonnes take top spot, Arsenal fall",
+          "summary": "This season's Women's Champions League is headed to the knockout stages. So which teams stand a chance of lifting the trophy?",
+          "link": "https://www.espn.com/soccer/story/_/id/50865778/women-champions-league-arsenal-lyonnes-chelsea-barcelona",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.38 / 失 2.38，合计进 22 / 失 38\n  主场 7 场：场均进 1.57 / 失 2.43\n  客场 9 场：场均进 1.22 / 失 2.33\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 2-2 vs 桑德兰 D；2026-12-13 主 2-1 vs 曼联 W；2026-12-05 客 3-3 vs 阿斯顿维拉 D；2026-12-02 客 1-2 vs 切尔西 L；2026-11-29 主 2-3 vs 赫尔城 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.75 / 失 0.88，合计进 28 / 失 14\n  主场 8 场：场均进 2.38 / 失 0.88\n  客场 8 场：场均进 1.12 / 失 0.88\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 主 3-2 vs 曼联 W；2026-12-13 主 4-1 vs 伯恩茅斯 W；2026-12-06 客 1-1 vs 热刺 D；2026-12-02 客 1-1 vs 布伦特福德 D；2026-11-29 主 2-2 vs 曼城 D",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 1.83 / 失 1.33，合计进 11 / 失 8\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 主 2-4 vs Real Madrid L；2026-11-24 主 1-1 vs Dortmund D；2026-11-04 客 2-1 vs Slavia Praha W；2026-10-21 客 2-2 vs Bayern D；2026-10-13 主 3-0 vs Lille W",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
