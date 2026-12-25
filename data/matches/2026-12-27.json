@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-25T23:55:47+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 3,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PL-2026-12-27-HUL-LIV",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "赫尔城",
+        "nameEn": "Hull City AFC",
+        "crest": "https://crests.football-data.org/322.png",
+        "rank": 9,
+        "form": [
+          "L",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 16
+      },
+      "away": {
+        "name": "利物浦",
+        "nameEn": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png",
+        "rank": 4,
+        "form": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "goalsFor": 23,
+        "goalsAgainst": 16
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 27,
+          "draw": 32,
+          "away": 41
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 52,
+        "pick": "away",
+        "reasons": [
+          "赫尔城本赛事主场8场场均进1.5球、失0.75球，近5场2-0胜热刺、1-1平诺丁汉森林，主场防守与拿分能力明显强于其赛季均值，支撑主队不败概率高于市场定价。",
+          "利物浦本赛事客场7场场均进1.57球、失1.14球，近5场客场0-3负切尔西、1-1平埃弗顿，客场稳定性一般；但其赛季场均进1.44球与赫尔城1.38球接近，整体实力仍略占优。",
+          "赫尔城伤停5人（Coyle头部、Giles小腿、Iroegbunam腿筋、Matazo膝、McBurnie腿部），利物浦伤停5人（Araujo停赛、Bradley膝、Ekitike跟腱、Endo小腿、Gravenberch脚跟），双方均有多名主力级别缺阵，故对赫尔城主胜下调4pp、对利物浦客胜下调3pp、平局上调2pp。",
+          "天气为7.4℃、降水概率100%、风速15.8 km/h，湿冷雨天不利于技术型球队展开，可能压缩利物浦的进攻效率并增加平局概率；交手记录未提供，无法纳入判断。"
+        ],
+        "factors": [
+          "赫尔城主场场均失0.75",
+          "利物浦客场场均失1.14",
+          "双方各5人伤停",
+          "雨天湿冷压低进攻效率",
+          "利物浦排名第4略占优"
+        ],
+        "risk": "无双方交手记录，伤停影响评估存在不确定性"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.4,
+        "precip": 100,
+        "wind": 15.8
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 16,
+          "draw": 21,
+          "away": 63
+        }
+      },
+      "news": [
+        {
+          "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+          "summary": "",
+          "link": "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+          "published": "2026-12-24",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Liverpool latest: Reds identify new technical director target",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-23",
+          "source": "Sky Sports"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [
+          {
+            "player": "L. Coyle",
+            "type": "Missing Fixture",
+            "reason": "Head Injury"
+          },
+          {
+            "player": "R. Giles",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "T. Iroegbunam",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "E. Matazo",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "O. McBurnie",
+            "type": "Missing Fixture",
+            "reason": "Leg Injury"
+          },
+          {
+            "player": "H. Morita",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "E. Stroud",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "M. Targett",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "R. Araujo",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "C. Bradley",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "H. Ekitike",
+            "type": "Missing Fixture",
+            "reason": "Achilles Tendon Injury"
+          },
+          {
+            "player": "W. Endo",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "R. Gravenberch",
+            "type": "Missing Fixture",
+            "reason": "Heel Injury"
+          },
+          {
+            "player": "A. Nallo",
+            "type": "Missing Fixture",
+            "reason": "Leg Injury"
+          },
+          {
+            "player": "V. van Dijk",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          }
+        ]
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.38 / 失 1，合计进 22 / 失 16\n  主场 8 场：场均进 1.5 / 失 0.75\n  客场 8 场：场均进 1.25 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 1-2 vs 曼城 L；2026-12-14 主 2-0 vs 热刺 W；2026-12-05 客 2-0 vs 伯恩茅斯 W；2026-12-02 主 1-1 vs 诺丁汉森林 D；2026-11-29 客 3-2 vs 水晶宫 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.44 / 失 1，合计进 23 / 失 16\n  主场 9 场：场均进 1.33 / 失 0.89\n  客场 7 场：场均进 1.57 / 失 1.14\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 主 2-1 vs 热刺 W；2026-12-12 主 0-0 vs 利兹联 D；2026-12-05 客 0-3 vs 切尔西 L；2026-12-02 主 2-1 vs 桑德兰 W；2026-11-29 客 1-1 vs 埃弗顿 D",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 3 / 失 2，合计进 18 / 失 12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 主 1-2 vs Porto L；2026-11-25 客 3-0 vs Club Brugge W；2026-11-04 客 2-3 vs Fenerbahçe L；2026-10-20 主 4-3 vs Villarreal W；2026-10-14 客 6-3 vs LASK W",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-27-NEW-MCI",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "纽卡斯尔联",
+        "nameEn": "Newcastle United FC",
+        "crest": "https://crests.football-data.org/67.png",
+        "rank": 8,
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "goalsFor": 25,
+        "goalsAgainst": 21
+      },
+      "away": {
+        "name": "曼城",
+        "nameEn": "Manchester City FC",
+        "crest": "https://crests.football-data.org/65.png",
+        "rank": 2,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "D"
+        ],
+        "goalsFor": 32,
+        "goalsAgainst": 21
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 1,
+        "draws": 1,
+        "awayWins": 3,
+        "last": [
+          {
+            "date": "2026-02-21",
+            "home": "Man City",
+            "away": "Newcastle",
+            "score": "2-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-11-22",
+            "home": "Newcastle",
+            "away": "Man City",
+            "score": "2-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-02-15",
+            "home": "Man City",
+            "away": "Newcastle",
+            "score": "4-0",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-09-28",
+            "home": "Newcastle",
+            "away": "Man City",
+            "score": "1-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-01-13",
+            "home": "Newcastle",
+            "away": "Man City",
+            "score": "2-3",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 25,
+          "draw": 25,
+          "away": 50
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 62,
+        "pick": "away",
+        "reasons": [
+          "曼城英超16场场均进2.00球、失1.31球，客场7场场均进1.86球、失1.29球，进攻产出明显高于纽卡本赛事场均1.56球，客胜基础概率因此设为50%。",
+          "纽卡近5场4胜1负，但其中3场为客场（4-1布伦特福德、3-0伊普斯维奇、1-0布莱顿），主场8场场均仅进1.25球、失1.38球，主场火力弱于客场1.88球，故主胜仅给25%。",
+          "曼城近5场2胜3平，含3-3切尔西、1-1布伦特福德、2-2阿森纳，平局倾向明显；纽卡近5场无平局，故平局给25%。",
+          "伤停方面纽卡暂无官方伤停记录，曼城仅M. Kovacic（Inactive）1人，属轮换级别，对曼城影响按0–2pp下限处理，三项injuryAdjust均取0，最终概率与baseline一致。"
+        ],
+        "factors": [
+          "曼城场均进2.00球",
+          "纽卡主场场均仅1.25球",
+          "曼城近5场3平",
+          "交手曼城3胜1平1负",
+          "曼城仅1人伤停"
+        ],
+        "risk": "曼城伤停名单仅列1人且无类型说明，纽卡无官方伤停记录，伤停影响难以精确量化"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 4.6,
+        "precip": 2,
+        "wind": 20.2
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 25,
+          "draw": 24,
+          "away": 51
+        }
+      },
+      "news": [
+        {
+          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+          "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
+          "link": "https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+          "published": "2026-12-24",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+          "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+          "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+          "summary": "La Gazzetta dello Sport reports that Gianluigi Donnarumma remains Inter’s main target in goal for...",
+          "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027/",
+          "published": "2026-12-24",
+          "source": "Football Italia"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [],
+        "away": [
+          {
+            "player": "M. Kovacic",
+            "type": "Missing Fixture",
+            "reason": "Inactive"
+          }
+        ]
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.56 / 失 1.31，合计进 25 / 失 21\n  主场 8 场：场均进 1.25 / 失 1.38\n  客场 8 场：场均进 1.88 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 4-1 vs 布伦特福德 W；2026-12-12 客 3-0 vs 伊普斯维奇 W；2026-12-06 主 0-1 vs 桑德兰 L；2026-12-02 主 2-1 vs 曼联 W；2026-11-29 客 1-0 vs 布莱顿 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 2 / 失 1.31，合计进 32 / 失 21\n  主场 9 场：场均进 2.11 / 失 1.33\n  客场 7 场：场均进 1.86 / 失 1.29\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 主 2-1 vs 赫尔城 W；2026-12-12 主 3-3 vs 切尔西 D；2026-12-05 客 1-1 vs 布伦特福德 D；2026-12-02 主 2-0 vs 利兹联 W；2026-11-29 客 2-2 vs 阿森纳 D",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 2.5 / 失 1.83，合计进 15 / 失 11\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-08 客 1-2 vs Barça L；2026-11-24 主 2-2 vs Napoli D；2026-11-04 客 3-2 vs RB Leipzig W；2026-10-20 主 5-1 vs PAE AEK W；2026-10-14 主 2-4 vs PSG L",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-27-COV-CHE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "考文垂",
+        "nameEn": "Coventry City FC",
+        "crest": "https://crests.football-data.org/1076.png",
+        "rank": 15,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 34
+      },
+      "away": {
+        "name": "切尔西",
+        "nameEn": "Chelsea FC",
+        "crest": "https://crests.football-data.org/61.png",
+        "rank": 10,
+        "form": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "L"
+        ],
+        "goalsFor": 30,
+        "goalsAgainst": 29
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 18,
+          "draw": 23,
+          "away": 59
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 62,
+        "pick": "away",
+        "reasons": [
+          "考文垂本赛事16场场均失2.12球，近5场仅1胜且主场0-6负于阿斯顿维拉，防守端漏洞明显。",
+          "切尔西本赛事场均进1.88球、客场场均进1.57球，进攻产出高于考文垂的1.06球，整体实力占优。",
+          "切尔西近5场2胜1平2负，客场曾3-3平曼城、2-3负诺丁汉森林，状态有波动，故客胜概率未进一步上调。",
+          "伤病名单未提供，按无名单处理，injuryAdjust三项均为0，未对概率做伤停修正；市场共识客胜58%与模型59%基本一致。"
+        ],
+        "factors": [
+          "考文垂场均失2.12球",
+          "切尔西场均进1.88球",
+          "考文垂近5场仅1胜",
+          "切尔西客场场均进1.57",
+          "无伤停名单不做修正"
+        ],
+        "risk": "无伤停名单，无交手记录，考文垂近5场含0-6惨败致状态波动较大"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.4,
+        "precip": 0,
+        "wind": 14.2
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 20,
+          "draw": 22,
+          "away": 58
+        }
+      },
+      "news": [
+        {
+          "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
+          "summary": "La Gazzetta dello Sport reports that Jamie Gittens’ agents are expected to meet Roma over...",
+          "link": "https://football-italia.net/roma-meet-chelsea-winger-gittens-agents/",
+          "published": "2026-12-24",
+          "source": "Football Italia"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.06 / 失 2.12，合计进 17 / 失 34\n  主场 8 场：场均进 1.5 / 失 2.12\n  客场 8 场：场均进 0.62 / 失 2.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 1-1 vs 伯恩茅斯 D；2026-12-13 主 0-6 vs 阿斯顿维拉 L；2026-12-05 客 1-3 vs 曼联 L；2026-12-01 主 2-0 vs 伊普斯维奇 W；2026-11-28 客 0-3 vs 利兹联 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.88 / 失 1.81，合计进 30 / 失 29\n  主场 9 场：场均进 2.11 / 失 1.67\n  客场 7 场：场均进 1.57 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-21 主 0-2 vs 阿斯顿维拉 L；2026-12-12 客 3-3 vs 曼城 D；2026-12-05 主 3-0 vs 利物浦 W；2026-12-02 主 2-1 vs 水晶宫 W；2026-11-27 客 2-3 vs 诺丁汉森林 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
