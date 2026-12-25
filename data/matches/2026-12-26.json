@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:55:44+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 5,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PL-2026-12-26-AVL-LEE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "阿斯顿维拉",
+        "nameEn": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png",
+        "rank": 7,
+        "form": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "goalsFor": 29,
+        "goalsAgainst": 23
+      },
+      "away": {
+        "name": "利兹联",
+        "nameEn": "Leeds United FC",
+        "crest": "https://crests.football-data.org/341.png",
+        "rank": 5,
+        "form": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 12
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 1,
+        "draws": 1,
+        "awayWins": 0,
+        "last": [
+          {
+            "date": "2026-02-21",
+            "home": "Aston Villa",
+            "away": "Leeds United",
+            "score": "1-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-11-23",
+            "home": "Leeds United",
+            "away": "Aston Villa",
+            "score": "1-2",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 34,
+          "draw": 30,
+          "away": 36
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 52,
+        "pick": "away",
+        "reasons": [
+          "利兹联本赛事场均失0.75球为联赛顶级防守，客场8场场均仅失1球，近5场有3场零封（3-0富勒姆、0-0利物浦、3-0考文垂），防守稳定性明显优于维拉场均失1.44球。",
+          "维拉主场8场场均仅进1.38球、失1.38球，主场攻防效率低于其客场（场均进2.25球），主场优势并不突出。",
+          "维拉伤停4人：Goretzka（肌肉伤）、Joao Gomes（红牌停赛）、Lindelof（腿筋伤）、Onana（膝伤ACL），中场与后防核心缺阵，据此对主胜下调6pp、平局上调2pp、客胜上调4pp。",
+          "近2次交手维拉1胜1平不败（1-1、2-1），但利兹联本赛季排名第5高于维拉第7，且客场防守数据占优，综合判断客队略占上风。"
+        ],
+        "factors": [
+          "利兹场均失0.75球防守",
+          "维拉主场场均仅进1.38",
+          "维拉4人伤停中场受损",
+          "利兹客场场均仅失1球",
+          "近2次交手维拉不败"
+        ],
+        "risk": "无市场赔率；调整幅度存在不确定性"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 11.8,
+        "precip": 16,
+        "wind": 27.0
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 44,
+          "draw": 27,
+          "away": 29
+        }
+      },
+      "news": [
+        {
+          "title": "Aston Villa latest: Buendia pens new Villa deal",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-25",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Why Manzambi is such a fun addition to the Premier League",
+          "summary": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at C",
+          "link": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+          "published": "2026-12-22",
+          "source": "Sky Sports"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [
+          {
+            "player": "L. Goretzka",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "Joao Gomes",
+            "type": "Missing Fixture",
+            "reason": "Red Card"
+          },
+          {
+            "player": "V. Lindelof",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "A. Onana",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          }
+        ],
+        "away": []
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.81 / 失 1.44，合计进 29 / 失 23\n  主场 8 场：场均进 1.38 / 失 1.38\n  客场 8 场：场均进 2.25 / 失 1.5\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-21 客 2-0 vs 切尔西 W；2026-12-13 客 6-0 vs 考文垂 W；2026-12-05 主 3-3 vs 水晶宫 D；2026-12-02 主 2-1 vs 埃弗顿 W；2026-11-28 客 2-2 vs 伊普斯维奇 D",
+        "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 2.17 / 失 1.33，合计进 13 / 失 8\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-08 主 1-1 vs PSG D；2026-11-24 客 0-1 vs Galatasaray L；2026-11-03 客 0-3 vs Barça L；2026-10-21 主 3-1 vs Viking W；2026-10-14 主 6-0 vs Fenerbahçe W",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.38 / 失 0.75，合计进 22 / 失 12\n  主场 8 场：场均进 1.88 / 失 0.5\n  客场 8 场：场均进 0.88 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 主 3-0 vs 富勒姆 W；2026-12-12 客 0-0 vs 利物浦 D；2026-12-05 主 2-1 vs 伊普斯维奇 W；2026-12-02 客 0-2 vs 曼城 L；2026-11-28 主 3-0 vs 考文垂 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-26-EVE-SUN",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "埃弗顿",
+        "nameEn": "Everton FC",
+        "crest": "https://crests.football-data.org/62.png",
+        "rank": 14,
+        "form": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "goalsFor": 18,
+        "goalsAgainst": 23
+      },
+      "away": {
+        "name": "桑德兰",
+        "nameEn": "Sunderland AFC",
+        "crest": "https://crests.football-data.org/71.png",
+        "rank": 16,
+        "form": [
+          "D",
+          "D",
+          "W",
+          "L",
+          "L"
+        ],
+        "goalsFor": 14,
+        "goalsAgainst": 25
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 1,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-05-17",
+            "home": "Everton",
+            "away": "Sunderland",
+            "score": "1-3",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-11-03",
+            "home": "Sunderland",
+            "away": "Everton",
+            "score": "1-1",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 50,
+          "draw": 29,
+          "away": 21
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 62,
+        "pick": "home",
+        "reasons": [
+          "埃弗顿本赛事主场7场场均进1.57失1.14，明显优于其客场0.78/1.67；桑德兰客场8场场均失1.88，防守漏洞突出，主队主场进攻与客队客场防守形成正向对位。",
+          "埃弗顿近5场2平3负未尝胜绩，但主场2-2平富勒姆、1-1平利物浦保持不败；桑德兰近5场2平1胜2负，客场1-0胜纽卡、1-2负利物浦，客战表现起伏。",
+          "埃弗顿缺J. Garner（黄牌停赛）与C. Norgaard（跟腱伤）2人，属轮换/中场层面缺阵，对主队影响有限，主胜上调2pp、客胜下调2pp；桑德兰缺O. Alderete、D. Ballard、B. Brobbey、A. Browne、R. Mundle共5人，含肌肉、大腿、脚踝、膝伤及个人原因，阵容深度受损明显。",
+          "近2次交手埃弗顿0胜1平1负，最近2026-05-17主场1-3负于桑德兰，交手略处下风；开赛时降水概率100%、风速20.9 km/h，湿滑大风环境或增加失误与定位球变数，但双方同受天气影响。"
+        ],
+        "factors": [
+          "主队主场攻防优于客场",
+          "客队客场场均失1.88",
+          "桑德兰5人伤停阵容受损",
+          "近2次交手主队不胜",
+          "市场主胜50%参照一致"
+        ],
+        "risk": "无法精确评估缺阵影响权重"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 7.8,
+        "precip": 100,
+        "wind": 20.9
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 50,
+          "draw": 28,
+          "away": 22
+        }
+      },
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [
+          {
+            "player": "J. Garner",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "C. Norgaard",
+            "type": "Missing Fixture",
+            "reason": "Achilles Tendon Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "O. Alderete",
+            "type": "Missing Fixture",
+            "reason": "Personal Reasons"
+          },
+          {
+            "player": "D. Ballard",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "B. Brobbey",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "A. Browne",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "R. Mundle",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "C. Talbi",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "G. Xhaka",
+            "type": "Missing Fixture",
+            "reason": "Calf Injury"
+          },
+          {
+            "player": "W. Isidor",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "E. Le Fee",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "C. Rigg",
+            "type": "Questionable",
+            "reason": "Injury"
+          }
+        ]
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.12 / 失 1.44，合计进 18 / 失 23\n  主场 7 场：场均进 1.57 / 失 1.14\n  客场 9 场：场均进 0.78 / 失 1.67\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 1-2 vs 诺丁汉森林 L；2026-12-13 客 1-2 vs 布莱顿 L；2026-12-06 主 2-2 vs 富勒姆 D；2026-12-02 客 1-2 vs 阿斯顿维拉 L；2026-11-29 主 1-1 vs 利物浦 D",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 0.88 / 失 1.56，合计进 14 / 失 25\n  主场 8 场：场均进 0.75 / 失 1.25\n  客场 8 场：场均进 1 / 失 1.88\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 主 2-2 vs 水晶宫 D；2026-12-13 主 2-2 vs 诺丁汉森林 D；2026-12-06 客 1-0 vs 纽卡斯尔联 W；2026-12-02 客 1-2 vs 利物浦 L；2026-11-29 主 0-2 vs 热刺 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-26-FUL-BHA",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "富勒姆",
+        "nameEn": "Fulham FC",
+        "crest": "https://crests.football-data.org/63.png",
+        "rank": 17,
+        "form": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "L"
+        ],
+        "goalsFor": 15,
+        "goalsAgainst": 23
+      },
+      "away": {
+        "name": "布莱顿",
+        "nameEn": "Brighton & Hove Albion FC",
+        "crest": "https://crests.football-data.org/397.png",
+        "rank": 3,
+        "form": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "goalsFor": 32,
+        "goalsAgainst": 11
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 3,
+        "draws": 1,
+        "awayWins": 1,
+        "last": [
+          {
+            "date": "2026-01-24",
+            "home": "Fulham",
+            "away": "Brighton Hove",
+            "score": "2-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-08-16",
+            "home": "Brighton Hove",
+            "away": "Fulham",
+            "score": "1-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-03-08",
+            "home": "Brighton Hove",
+            "away": "Fulham",
+            "score": "2-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-12-05",
+            "home": "Fulham",
+            "away": "Brighton Hove",
+            "score": "3-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-03-02",
+            "home": "Fulham",
+            "away": "Brighton Hove",
+            "score": "3-0",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 20,
+          "draw": 28,
+          "away": 52
+        },
+        "score": {
+          "home": 0,
+          "away": 2
+        },
+        "confidence": 78,
+        "pick": "away",
+        "reasons": [
+          "布莱顿本赛事场均进2球、失0.69球，近5场3胜1平1负且刚以4-0大胜伊普斯维奇，攻防两端均明显优于富勒姆的场均进0.94、失1.44。",
+          "富勒姆近5场2平3负未尝胜绩，近两场先后0-3负利兹联、0-2负布伦特福德，主场7场场均失1.71球，防守端持续承压。",
+          "富勒姆伤停5人，包括A. Robinson红牌停赛、O. Bobb腹股沟伤、J. King脚踝伤、B. Lecomte跟腱伤及S. Charles黄牌停赛，按多人缺阵下调主胜5pp、上调客胜4pp、平局1pp。",
+          "交手近5次富勒姆3胜1平1负占优，但最近一次2026-01-24富勒姆2-1取胜；天气12.3℃、降水概率20%、风速27.4km/h，对比赛影响有限。"
+        ],
+        "factors": [
+          "布莱顿场均进2失0.69",
+          "富勒姆近5场2平3负",
+          "富勒姆5人伤停",
+          "富勒姆主场场均失1.71",
+          "布莱顿排名第3"
+        ],
+        "risk": "无布莱顿伤停名单以外的关键数据缺失，样本16场充分"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 12.3,
+        "precip": 20,
+        "wind": 27.4
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 23,
+          "draw": 26,
+          "away": 51
+        }
+      },
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [
+          {
+            "player": "O. Bobb",
+            "type": "Missing Fixture",
+            "reason": "Groin Injury"
+          },
+          {
+            "player": "S. Charles",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "J. King",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "B. Lecomte",
+            "type": "Missing Fixture",
+            "reason": "Achilles Tendon Injury"
+          },
+          {
+            "player": "A. Robinson",
+            "type": "Missing Fixture",
+            "reason": "Red Card"
+          },
+          {
+            "player": "R. Sessegnon",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          }
+        ],
+        "away": []
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 0.94 / 失 1.44，合计进 15 / 失 23\n  主场 7 场：场均进 1.14 / 失 1.71\n  客场 9 场：场均进 0.78 / 失 1.22\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 0-3 vs 利兹联 L；2026-12-12 主 0-2 vs 布伦特福德 L；2026-12-06 客 2-2 vs 埃弗顿 D；2026-12-03 客 1-1 vs 热刺 D；2026-11-29 主 1-2 vs 伯恩茅斯 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 2 / 失 0.69，合计进 32 / 失 11\n  主场 8 场：场均进 2.62 / 失 0.38\n  客场 8 场：场均进 1.38 / 失 1\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 主 4-0 vs 伊普斯维奇 W；2026-12-13 主 2-1 vs 埃弗顿 W；2026-12-05 客 0-0 vs 诺丁汉森林 D；2026-12-02 客 0-0 vs 伯恩茅斯 D；2026-11-29 主 0-1 vs 纽卡斯尔联 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-26-TOT-BOU",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "热刺",
+        "nameEn": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png",
+        "rank": 12,
+        "form": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "goalsFor": 17,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "name": "伯恩茅斯",
+        "nameEn": "AFC Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png",
+        "rank": 11,
+        "form": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "W"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 22
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 1,
+        "draws": 1,
+        "awayWins": 3,
+        "last": [
+          {
+            "date": "2026-01-07",
+            "home": "Bournemouth",
+            "away": "Tottenham",
+            "score": "3-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-08-30",
+            "home": "Tottenham",
+            "away": "Bournemouth",
+            "score": "0-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-03-09",
+            "home": "Tottenham",
+            "away": "Bournemouth",
+            "score": "2-2",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-12-05",
+            "home": "Bournemouth",
+            "away": "Tottenham",
+            "score": "1-0",
+            "lowIsHome": false
+          },
+          {
+            "date": "2023-12-31",
+            "home": "Tottenham",
+            "away": "Bournemouth",
+            "score": "3-1",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 46,
+          "draw": 27,
+          "away": 27
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 62,
+        "pick": "home",
+        "reasons": [
+          "热刺本赛事主场8场场均进1.38失1，明显优于其客场0.75/1.12；伯恩茅斯客场7场场均进1.71但失2.14，客场防守漏洞突出，主队主场进攻与客队客场失球形成对冲，倾向主队小胜。",
+          "近5场热刺L L D D W、伯恩茅斯D L L D W，双方状态均一般；但伯恩茅斯近5场有客场1-4负阿森纳、主场0-2负赫尔城，防守端波动大于热刺（热刺近5场失球最多2球）。",
+          "伯恩茅斯J. Sanchez（踝伤）与A. Toth（腿筋伤）两名球员缺阵，按同队2人缺阵对客队下调2pp、主队上调2pp处理，平局不变；热刺暂无官方伤停记录。",
+          "交手近5次热刺1胜1平3负、最近三次0-1、2-2、2-3均未取胜，这是不支持主队大胜的主要反向依据；天气12.4℃、降水10%、风速26.6km/h对比赛影响有限。"
+        ],
+        "factors": [
+          "热刺主场场均进1.38失",
+          "伯恩茅斯客场场均失2.1",
+          "伯恩茅斯2人伤停",
+          "交手近5次热刺1胜1平3",
+          "双方近5场状态均一般"
+        ],
+        "risk": "无有效跨赛事样本，交手与伤停信息有限，赛果不确定性较高"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 12.4,
+        "precip": 10,
+        "wind": 26.6
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 43,
+          "draw": 27,
+          "away": 30
+        }
+      },
+      "news": [
+        {
+          "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
+          "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+          "link": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+          "published": "2026-12-25",
+          "source": "ESPN"
+        },
+        {
+          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "published": "2026-12-24",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+          "summary": "According to Gazzetta, Napoli and Inter are the frontrunners for Monza star Gustavo Varela, but...",
+          "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race/",
+          "published": "2026-12-24",
+          "source": "Football Italia"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [],
+        "away": [
+          {
+            "player": "J. Sanchez",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "A. Toth",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          }
+        ]
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.06 / 失 1.06，合计进 17 / 失 17\n  主场 8 场：场均进 1.38 / 失 1\n  客场 8 场：场均进 0.75 / 失 1.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 1-2 vs 利物浦 L；2026-12-14 客 0-2 vs 赫尔城 L；2026-12-06 主 1-1 vs 阿森纳 D；2026-12-03 主 1-1 vs 富勒姆 D；2026-11-29 客 2-0 vs 桑德兰 W",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.38 / 失 1.38，合计进 22 / 失 22\n  主场 9 场：场均进 1.11 / 失 0.78\n  客场 7 场：场均进 1.71 / 失 2.14\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 主 1-1 vs 考文垂 D；2026-12-13 客 1-4 vs 阿森纳 L；2026-12-05 主 0-2 vs 赫尔城 L；2026-12-02 主 0-0 vs 布莱顿 D；2026-11-29 客 2-1 vs 富勒姆 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-26-IPS-BRE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "scheduled",
+      "matchday": 17,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "伊普斯维奇",
+        "nameEn": "Ipswich Town FC",
+        "crest": "https://crests.football-data.org/349.png",
+        "rank": 19,
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "goalsFor": 18,
+        "goalsAgainst": 35
+      },
+      "away": {
+        "name": "布伦特福德",
+        "nameEn": "Brentford FC",
+        "crest": "https://crests.football-data.org/402.png",
+        "rank": 6,
+        "form": [
+          "L",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "goalsFor": 29,
+        "goalsAgainst": 17
+      },
+      "h2h": {
+        "played": 2,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2025-05-10",
+            "home": "Ipswich Town",
+            "away": "Brentford",
+            "score": "0-1",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-10-26",
+            "home": "Brentford",
+            "away": "Ipswich Town",
+            "score": "4-3",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 21,
+          "draw": 26,
+          "away": 53
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 72,
+        "pick": "away",
+        "reasons": [
+          "伊普斯维奇近5场1平4负，其中0-4负布莱顿、0-3负纽卡，本赛事场均失2.19球，防守端持续崩盘；布伦特福德场均进1.81、失1.06，攻防效率明显更高。",
+          "伊普斯维奇主场7场场均失1.71，布伦特福德客场7场场均进1.71、失1.14，客队客场输出与主队主场防守形成直接对位优势。",
+          "布伦特福德伤停5人（N. Collins膝伤、R. Henry髋伤、A. Hickey腿筋伤、C. Kelleher红牌停赛、J. Schuster脚伤），按多人缺阵对客胜下调5pp、主胜上调3pp、平局上调2pp；伊普斯维奇无官方伤停记录。",
+          "近2次交手布伦特福德全胜（0-1、4-3），天气12.1℃、无降水、风速29.2 km/h对比赛影响有限；市场客胜56%，最终客胜53%略低于市场，主要因客队5人伤停修正。"
+        ],
+        "factors": [
+          "主队近5场1平4负",
+          "主队场均失2.19球",
+          "客队场均进1.81球",
+          "客队5人伤停",
+          "交手客队2战全胜"
+        ],
+        "risk": "无有效样本不足问题；无法精确评估缺阵影响权重"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 12.1,
+        "precip": 0,
+        "wind": 29.2
+      },
+      "market": {
+        "bookmaker": "市场均值（25 家）",
+        "capturedAt": "2026-12-25T15:54:59Z",
+        "prob": {
+          "home": 21,
+          "draw": 23,
+          "away": 56
+        }
+      },
+      "news": [
+        {
+          "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+          "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+          "link": "https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+          "published": "2026-12-24",
+          "source": "Sky Sports"
+        }
+      ],
+      "injuries": {
+        "date": "2026-12-26",
+        "home": [],
+        "away": [
+          {
+            "player": "N. Collins",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "R. Henry",
+            "type": "Missing Fixture",
+            "reason": "Hip Injury"
+          },
+          {
+            "player": "A. Hickey",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "C. Kelleher",
+            "type": "Missing Fixture",
+            "reason": "Red Card"
+          },
+          {
+            "player": "J. Schuster",
+            "type": "Missing Fixture",
+            "reason": "Foot Injury"
+          },
+          {
+            "player": "C. Wilson",
+            "type": "Missing Fixture",
+            "reason": "Foot Injury"
+          }
+        ]
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.12 / 失 2.19，合计进 18 / 失 35\n  主场 7 场：场均进 1.14 / 失 1.71\n  客场 9 场：场均进 1.11 / 失 2.56\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 0-4 vs 布莱顿 L；2026-12-12 主 0-3 vs 纽卡斯尔联 L；2026-12-05 客 1-2 vs 利兹联 L；2026-12-01 客 0-2 vs 考文垂 L；2026-11-28 主 2-2 vs 阿斯顿维拉 D",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.81 / 失 1.06，合计进 29 / 失 17\n  主场 9 场：场均进 1.89 / 失 1\n  客场 7 场：场均进 1.71 / 失 1.14\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 主 1-4 vs 纽卡斯尔联 L；2026-12-12 客 2-0 vs 富勒姆 W；2026-12-05 主 1-1 vs 曼城 D；2026-12-02 主 1-1 vs 阿森纳 D；2026-11-28 客 4-0 vs 曼联 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
