@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-27T10:58:24+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 3,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PL-2026-12-30-HUL-LEE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "status": "scheduled",
+      "matchday": 18,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "赫尔城",
+        "nameEn": "Hull City AFC",
+        "crest": "https://crests.football-data.org/322.png",
+        "rank": 8,
+        "form": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "goalsFor": 23,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "name": "利兹联",
+        "nameEn": "Leeds United FC",
+        "crest": "https://crests.football-data.org/341.png",
+        "rank": 6,
+        "form": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "goalsFor": 22,
+        "goalsAgainst": 14
+      },
+      "h2h": {
+        "played": 0,
+        "homeWins": 0,
+        "draws": 0,
+        "awayWins": 0,
+        "last": []
+      },
+      "prediction": {
+        "prob": {
+          "home": 30,
+          "draw": 30,
+          "away": 40
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 50,
+        "pick": "away",
+        "reasons": [
+          "赫尔城本赛事主场9场场均进1.44/失0.78，近5场含主场2-0胜热刺、1-1平利物浦，主场防守与拿分能力稳定。",
+          "利兹联本赛事客场9场场均进0.78/失1.11，近5场客场0-2负维拉、0-0平利物浦、0-2负曼城，客场进攻效率明显低于其主场1.88球。",
+          "双方该日无伤病名单，伤停调整三项均为0pp，baseline与最终prob一致；赛程密度方面两队前后4天均无其他赛事，消耗对等。",
+          "市场共识主胜21%/平局27%/客胜52%，本预测主胜30%较市场高9pp，依据是赫尔城主场失球仅0.78且利兹联客场进球仅0.78，而非跟随市场。"
+        ],
+        "factors": [
+          "赫尔城主场场均失0.78",
+          "利兹联客场场均进0.78",
+          "利兹联客场近3场0进球",
+          "双方赛程消耗对等",
+          "无伤停名单调整"
+        ],
+        "risk": "无双方历史交锋记录，且该日无伤停名单，交手与阵容信息缺失"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 8.2,
+        "precip": 33,
+        "wind": 19.4
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-27T02:57:40Z",
+        "prob": {
+          "home": 21,
+          "draw": 27,
+          "away": 52
+        }
+      },
+      "news": [
+        {
+          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+          "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+          "link": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+          "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+          "link": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+          "published": "2026-12-26",
+          "source": "ESPN"
+        },
+        {
+          "title": "Contentious Hull equaliser sees Liverpool draw",
+          "summary": "Highlights of the Premier League match between Hull and Liverpool.",
+          "link": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 1.35 / 失 1，合计进 23 / 失 17\n  主场 9 场：场均进 1.44 / 失 0.78\n  客场 8 场：场均进 1.25 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 主 1-1 vs 利物浦 D；2026-12-19 客 1-2 vs 曼城 L；2026-12-14 主 2-0 vs 热刺 W；2026-12-05 客 2-0 vs 伯恩茅斯 W；2026-12-02 主 1-1 vs 诺丁汉森林 D",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 1.29 / 失 0.82，合计进 22 / 失 14\n  主场 8 场：场均进 1.88 / 失 0.5\n  客场 9 场：场均进 0.78 / 失 1.11\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 客 0-2 vs 阿斯顿维拉 L；2026-12-19 主 3-0 vs 富勒姆 W；2026-12-12 客 0-0 vs 利物浦 D；2026-12-05 主 2-1 vs 伊普斯维奇 W；2026-12-02 客 0-2 vs 曼城 L",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-30-TOT-BHA",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "status": "scheduled",
+      "matchday": 18,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "热刺",
+        "nameEn": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png",
+        "rank": 11,
+        "form": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "goalsFor": 18,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "name": "布莱顿",
+        "nameEn": "Brighton & Hove Albion FC",
+        "crest": "https://crests.football-data.org/397.png",
+        "rank": 3,
+        "form": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "goalsFor": 36,
+        "goalsAgainst": 11
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 1,
+        "draws": 2,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2026-04-18",
+            "home": "Tottenham",
+            "away": "Brighton Hove",
+            "score": "2-2",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-09-20",
+            "home": "Brighton Hove",
+            "away": "Tottenham",
+            "score": "2-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-05-25",
+            "home": "Tottenham",
+            "away": "Brighton Hove",
+            "score": "1-4",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-10-06",
+            "home": "Brighton Hove",
+            "away": "Tottenham",
+            "score": "3-2",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-02-10",
+            "home": "Tottenham",
+            "away": "Brighton Hove",
+            "score": "2-1",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 28,
+          "draw": 27,
+          "away": 45
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 72,
+        "pick": "away",
+        "reasons": [
+          "布莱顿本赛事17场场均进2.12失0.65，近5场3胜2平且两场4-0大胜，攻防效率明显优于热刺的场均进1.06失1。",
+          "热刺主场9场场均进1.33失0.89，主场进攻略好于其客场，但近5场仅1胜2平2负，且近3个主场1-0、1-1、1-1，缺乏持续输出。",
+          "布莱顿客场9场场均进1.67失0.89，近5场客场4-0胜富勒姆、0-0平诺丁汉森林和伯恩茅斯，客场稳定性支撑客胜倾向。",
+          "伤病名单该日无名单，三项调整均为0pp；交手近5次热刺1胜2平2负、最近两次均2-2，平局有一定概率但布莱顿整体实力占优。"
+        ],
+        "factors": [
+          "布莱顿场均进2.12失0",
+          "热刺近5场仅1胜",
+          "布莱顿近5场3胜2平",
+          "热刺主场场均进1.33",
+          "交手近5次热刺1胜2平2"
+        ],
+        "risk": "无伤停名单，无法评估主力缺阵影响"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 10.3,
+        "precip": 3,
+        "wind": 19.8
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-27T02:57:40Z",
+        "prob": {
+          "home": 34,
+          "draw": 28,
+          "away": 38
+        }
+      },
+      "news": [
+        {
+          "title": "Maddison lifts Spurs above Bournemouth",
+          "summary": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.",
+          "link": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+          "summary": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
+          "link": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Maddison strike earns Spurs win over Bournemouth",
+          "summary": "FREE TO WATCH: Highlights from Spurs’ match against Bournemouth in the Premier League.",
+          "link": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 1.06 / 失 1，合计进 18 / 失 17\n  主场 9 场：场均进 1.33 / 失 0.89\n  客场 8 场：场均进 0.75 / 失 1.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 主 1-0 vs 伯恩茅斯 W；2026-12-19 客 1-2 vs 利物浦 L；2026-12-14 客 0-2 vs 赫尔城 L；2026-12-06 主 1-1 vs 阿森纳 D；2026-12-03 主 1-1 vs 富勒姆 D",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 2.12 / 失 0.65，合计进 36 / 失 11\n  主场 8 场：场均进 2.62 / 失 0.38\n  客场 9 场：场均进 1.67 / 失 0.89\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 客 4-0 vs 富勒姆 W；2026-12-20 主 4-0 vs 伊普斯维奇 W；2026-12-13 主 2-1 vs 埃弗顿 W；2026-12-05 客 0-0 vs 诺丁汉森林 D；2026-12-02 客 0-0 vs 伯恩茅斯 D",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    },
+    {
+      "id": "PL-2026-12-30-EVE-MCI",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "status": "scheduled",
+      "matchday": 18,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "埃弗顿",
+        "nameEn": "Everton FC",
+        "crest": "https://crests.football-data.org/62.png",
+        "rank": 14,
+        "form": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "goalsFor": 18,
+        "goalsAgainst": 25
+      },
+      "away": {
+        "name": "曼城",
+        "nameEn": "Manchester City FC",
+        "crest": "https://crests.football-data.org/65.png",
+        "rank": 2,
+        "form": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
+        ],
+        "goalsFor": 34,
+        "goalsAgainst": 22
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 0,
+        "draws": 2,
+        "awayWins": 3,
+        "last": [
+          {
+            "date": "2026-05-04",
+            "home": "Everton",
+            "away": "Man City",
+            "score": "3-3",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-10-18",
+            "home": "Man City",
+            "away": "Everton",
+            "score": "2-0",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-04-19",
+            "home": "Everton",
+            "away": "Man City",
+            "score": "0-2",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-12-26",
+            "home": "Man City",
+            "away": "Everton",
+            "score": "1-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-02-10",
+            "home": "Man City",
+            "away": "Everton",
+            "score": "2-0",
+            "lowIsHome": false
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 18,
+          "draw": 24,
+          "away": 58
+        },
+        "score": {
+          "home": 1,
+          "away": 2
+        },
+        "confidence": 78,
+        "pick": "away",
+        "reasons": [
+          "埃弗顿近5场1平4负，本赛事场均进1.06/失1.47，近5场比分依次为0-2、1-2、1-2、2-2、1-2，进攻乏力且防线持续丢球。",
+          "曼城近5场3胜2平，本赛事场均进2.0/失1.29，客场8场场均进1.88/失1.25，客战输出稳定。",
+          "交手近5次埃弗顿0胜2平3负，最近一次3-3、此前0-2与2-0均负，曼城在交锋中占优。",
+          "该日无伤停名单，三项伤病调整为0pp；开赛时降水概率85%、风速21.6km/h，湿滑大风环境利于身体对抗但不足以扭转实力差距。"
+        ],
+        "factors": [
+          "埃弗顿近5场1平4负",
+          "曼城场均进2.0球",
+          "曼城客场场均进1.88",
+          "交手曼城3胜2平",
+          "无伤停名单调整0pp"
+        ],
+        "risk": "无伤停名单、无市场赔率以外的补充数据，且埃弗顿跨赛事样本缺失"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 9.4,
+        "precip": 85,
+        "wind": 21.6
+      },
+      "market": {
+        "bookmaker": "市场均值（24 家）",
+        "capturedAt": "2026-12-27T02:57:40Z",
+        "prob": {
+          "home": 20,
+          "draw": 23,
+          "away": 57
+        }
+      },
+      "news": [
+        {
+          "title": "Man City overcome Newcastle despite latest Donnarumma error",
+          "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+          "link": "https://www.espn.com/soccer/report/_/gameId/401878732",
+          "published": "2026-12-26",
+          "source": "ESPN"
+        },
+        {
+          "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+          "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
+          "link": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+          "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+          "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+          "published": "2026-07-26",
+          "source": "Sky Sports"
+        }
+      ],
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 1.06 / 失 1.47，合计进 18 / 失 25\n  主场 8 场：场均进 1.38 / 失 1.25\n  客场 9 场：场均进 0.78 / 失 1.67\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 主 0-2 vs 桑德兰 L；2026-12-20 客 1-2 vs 诺丁汉森林 L；2026-12-13 客 1-2 vs 布莱顿 L；2026-12-06 主 2-2 vs 富勒姆 D；2026-12-02 客 1-2 vs 阿斯顿维拉 L",
+        "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 2 / 失 1.29，合计进 34 / 失 22\n  主场 9 场：场均进 2.11 / 失 1.33\n  客场 8 场：场均进 1.88 / 失 1.25\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 客 2-1 vs 纽卡斯尔联 W；2026-12-19 主 2-1 vs 赫尔城 W；2026-12-12 主 3-3 vs 切尔西 D；2026-12-05 客 1-1 vs 布伦特福德 D；2026-12-02 主 2-0 vs 利兹联 W",
+        "statsAwayCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 2.5 / 失 1.83，合计进 15 / 失 11\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-08 客 1-2 vs Barça L；2026-11-24 主 2-2 vs Napoli D；2026-11-04 客 3-2 vs RB Leipzig W；2026-10-20 主 5-1 vs PAE AEK W；2026-10-14 主 2-4 vs PSG L",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
