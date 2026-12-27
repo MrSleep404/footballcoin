@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-26",
+  "generatedAt": "2026-12-27T10:59:25+08:00",
+  "matchCount": 2,
+  "matches": [
+    {
+      "id": "SA-2027-01-26-MON-LAZ",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-25T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "蒙扎",
+        "crest": "https://crests.football-data.org/5911.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "拉齐奥",
+        "crest": "https://crests.football-data.org/110.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-26-LEE-CHE",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-25T20:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "利兹联",
+        "crest": "https://crests.football-data.org/341.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "切尔西",
+        "crest": "https://crests.football-data.org/61.png",
+        "rank": 0
+      }
+    }
+  ]
+}
