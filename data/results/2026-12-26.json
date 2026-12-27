@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T11:00:20+08:00",
+  "source": "football-data.org",
+  "count": 5,
+  "results": [
+    {
+      "id": "PL-2026-12-26-AVL-LEE",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-27T11:00:20+08:00"
+    },
+    {
+      "id": "PL-2026-12-26-EVE-SUN",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-27T11:00:20+08:00"
+    },
+    {
+      "id": "PL-2026-12-26-FUL-BHA",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "outcome": "away",
+      "status": "FT",
+      "updatedAt": "2026-12-27T11:00:20+08:00"
+    },
+    {
+      "id": "PL-2026-12-26-IPS-BRE",
+      "league": "PL",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-27T11:00:20+08:00"
+    },
+    {
+      "id": "PL-2026-12-26-TOT-BOU",
+      "league": "PL",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-27T11:00:20+08:00"
+    }
+  ]
+}
