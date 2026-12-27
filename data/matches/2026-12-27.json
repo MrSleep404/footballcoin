@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-27",
-  "generatedAt": "2026-12-25T23:55:47+08:00",
+  "generatedAt": "2026-12-27T10:58:17+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -388,7 +388,7 @@
         "name": "考文垂",
         "nameEn": "Coventry City FC",
         "crest": "https://crests.football-data.org/1076.png",
-        "rank": 15,
+        "rank": 16,
         "form": [
           "D",
           "L",
@@ -423,56 +423,83 @@
       },
       "prediction": {
         "prob": {
-          "home": 18,
-          "draw": 23,
-          "away": 59
+          "home": 21,
+          "draw": 25,
+          "away": 54
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 62,
+        "confidence": 58,
         "pick": "away",
         "reasons": [
-          "考文垂本赛事16场场均失2.12球，近5场仅1胜且主场0-6负于阿斯顿维拉，防守端漏洞明显。",
-          "切尔西本赛事场均进1.88球、客场场均进1.57球，进攻产出高于考文垂的1.06球，整体实力占优。",
-          "切尔西近5场2胜1平2负，客场曾3-3平曼城、2-3负诺丁汉森林，状态有波动，故客胜概率未进一步上调。",
-          "伤病名单未提供，按无名单处理，injuryAdjust三项均为0，未对概率做伤停修正；市场共识客胜58%与模型59%基本一致。"
+          "考文垂本赛事16场场均失2.12球，近5场仅1胜且主场曾0-6负于阿斯顿维拉，防守稳定性明显不足。",
+          "切尔西本赛事场均进1.88球，近5场有3-0胜利物浦、2-1胜水晶宫，进攻端仍具威胁，客场场均进1.57球。",
+          "切尔西5人伤停（含Colwill停赛及Anselmino、Emegha、Gittens、Hato伤缺），按多人缺阵对客胜下调2pp、平局上调2pp，最终客胜54%。",
+          "考文垂无官方伤停记录，主场场均进1.5球略高于赛季均值，但整体实力与排名（第16对第10）仍处下风。"
         ],
         "factors": [
           "考文垂场均失2.12球",
           "切尔西场均进1.88球",
-          "考文垂近5场仅1胜",
-          "切尔西客场场均进1.57",
-          "无伤停名单不做修正"
+          "切尔西5人伤停",
+          "考文垂近5场1胜4负",
+          "切尔西近5场2胜1平2负"
         ],
-        "risk": "无伤停名单，无交手记录，考文垂近5场含0-6惨败致状态波动较大"
+        "risk": "无双方历史交锋数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.4,
+        "temp": 9.1,
         "precip": 0,
-        "wind": 14.2
+        "wind": 15.1
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-25T15:54:59Z",
+        "capturedAt": "2026-12-27T02:57:40Z",
         "prob": {
           "home": 20,
           "draw": 22,
           "away": 58
         }
       },
-      "news": [
-        {
-          "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
-          "summary": "La Gazzetta dello Sport reports that Jamie Gittens’ agents are expected to meet Roma over...",
-          "link": "https://football-italia.net/roma-meet-chelsea-winger-gittens-agents/",
-          "published": "2026-12-24",
-          "source": "Football Italia"
-        }
-      ],
+      "injuries": {
+        "date": "2026-12-27",
+        "home": [],
+        "away": [
+          {
+            "player": "A. Anselmino",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "L. Colwill",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "E. Emegha",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "J. Gittens",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "J. Hato",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "R. James",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 16 场）：场均进 1.06 / 失 2.12，合计进 17 / 失 34\n  主场 8 场：场均进 1.5 / 失 2.12\n  客场 8 场：场均进 0.62 / 失 2.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 1-1 vs 伯恩茅斯 D；2026-12-13 主 0-6 vs 阿斯顿维拉 L；2026-12-05 客 1-3 vs 曼联 L；2026-12-01 主 2-0 vs 伊普斯维奇 W；2026-11-28 客 0-3 vs 利兹联 L",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
