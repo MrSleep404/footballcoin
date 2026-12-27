@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-25",
+  "generatedAt": "2026-12-27T10:59:23+08:00",
+  "matchCount": 7,
+  "matches": [
+    {
+      "id": "FL1-2027-01-25-FCL-MAR",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-24T16:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "洛里昂",
+        "crest": "https://crests.football-data.org/525.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "马赛",
+        "crest": "https://crests.football-data.org/516.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-01-25-MUN-LIV",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-24T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "曼联",
+        "crest": "https://crests.football-data.org/66.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "利物浦",
+        "crest": "https://crests.football-data.org/64.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-25-B04-ELV",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-24T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "勒沃库森",
+        "crest": "https://crests.football-data.org/3.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "埃尔弗斯贝格",
+        "crest": "https://crests.football-data.org/719.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-25-FRO-MIL",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-24T17:00:00Z",
+      "stage": null,
+      "home": {
+        "name": "弗罗西诺内",
+        "crest": "https://crests.football-data.org/470.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "AC米兰",
+        "crest": "https://crests.football-data.org/98.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-01-25-TSG-KOE",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-24T18:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "霍芬海姆",
+        "crest": "https://crests.football-data.org/2.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "科隆",
+        "crest": "https://crests.football-data.org/1.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "SA-2027-01-25-JUV-CAG",
+      "league": "SA",
+      "leagueName": "意甲",
+      "kickoff": "2027-01-24T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "尤文图斯",
+        "crest": "https://crests.football-data.org/109.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "卡利亚里",
+        "crest": "https://crests.football-data.org/104.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-25-RC-LYO",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-24T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "斯特拉斯堡",
+        "crest": "https://crests.football-data.org/576.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "里昂",
+        "crest": "https://crests.football-data.org/523.png",
+        "rank": 0
+      }
+    }
+  ]
+}
