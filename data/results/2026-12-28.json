@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T08:50:00+08:00",
+  "source": "football-data.org",
+  "count": 2,
+  "results": [
+    {
+      "id": "PL-2026-12-28-CRY-ARS",
+      "league": "PL",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "outcome": "draw",
+      "status": "FT",
+      "updatedAt": "2026-12-28T08:50:00+08:00"
+    },
+    {
+      "id": "PL-2026-12-28-MUN-NOT",
+      "league": "PL",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2026-12-28T08:50:00+08:00"
+    }
+  ]
+}
