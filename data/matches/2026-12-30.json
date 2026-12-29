@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-28T08:48:14+08:00",
+  "generatedAt": "2026-12-29T17:14:53+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -68,52 +68,36 @@
         "confidence": 52,
         "pick": "away",
         "reasons": [
-          "赫尔城本赛事17场场均进1.35/失1，主场9场场均失0.78，近5场2胜2平1负且主场2-0胜热刺、1-1平利物浦，主场防守韧性突出。",
-          "利兹联本赛事17场场均进1.29/失0.82，但客场9场场均仅进0.78/失1.11，近5场3个客场0-2负维拉、0-0平利物浦、0-2负曼城，客场进攻效率明显低于主场。",
-          "赫尔城伤停5人（Coyle脑震荡、Giles小腿、Gourna-Douath停赛、Iroegbunam腿筋、Matazo膝伤），按多人缺阵对主队下调6pp、平局与客胜各上调2pp和4pp；利兹联无官方伤停记录。",
-          "市场共识主胜21%/平局27%/客胜52%，与模型主胜24%相差3pp、客胜43%相差9pp；客胜偏低主要基于利兹联客场场均0.78球的进攻数据与赫尔城主场0.78失球，而非跟随市场。"
+          "赫尔城本赛事主场9场场均进1.44/失0.78，防守稳固；利兹联客场9场场均进0.78/失1.11，客场进攻效率明显偏低，主队主场具备抗衡基础。",
+          "利兹联赛季场均失0.82优于赫尔城的1.0，且近5场取得2胜1平2负，整体防守质量与排名（第6对第9）略占上风，但客场近3场仅入0球（0-2维拉、0-0利物浦、0-2曼城），客胜不宜高估。",
+          "赫尔城伤停5人（Coyle脑震荡、Giles小腿伤、Gourna-Douath停赛、Iroegbunam腿筋伤、Matazo膝伤），按多人缺阵分级对主胜下调8pp、平局上调3pp、客胜上调5pp；利兹联无官方伤停记录，阵容完整度占优。",
+          "市场共识主胜20%/平局27%/客胜53%，本预测主胜24%与市场差4pp、平局33%差6pp、客胜43%差10pp；客胜低于市场主要因利兹联客场场均仅0.78球且近3个客场0进球，而非忽视其防守优势。"
         ],
         "factors": [
           "赫尔城主场场均失0.78",
           "利兹联客场场均进0.78",
-          "利兹联近3客0进球",
-          "赫尔城伤停5人",
-          "利兹联无伤停"
+          "利兹联赛季失球更少",
+          "赫尔城5人伤停",
+          "利兹联客场近3场0球"
         ],
-        "risk": "无双方历史交锋数据；无法精确评估缺阵影响"
+        "risk": "无双方历史交锋记录，交手维度无法评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.2,
-        "precip": 58,
-        "wind": 11.2
+        "temp": 7.7,
+        "precip": 59,
+        "wind": 14.8
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-28T00:47:32Z",
+        "capturedAt": "2026-12-29T09:14:07Z",
         "prob": {
-          "home": 21,
+          "home": 20,
           "draw": 27,
-          "away": 52
+          "away": 53
         }
       },
-      "news": [
-        {
-          "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-          "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-          "link": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-          "published": "2026-12-27",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-          "summary": "",
-          "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-26",
-          "source": "Sky Sports"
-        }
-      ],
       "injuries": {
         "date": "2026-12-29",
         "home": [
@@ -170,7 +154,7 @@
           {
             "player": "N. Mendy",
             "type": "Questionable",
-            "reason": "Injury"
+            "reason": "Hamstring Injury"
           }
         ],
         "away": []
@@ -269,9 +253,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 27,
+          "home": 24,
           "draw": 27,
-          "away": 46
+          "away": 49
         },
         "score": {
           "home": 1,
@@ -280,36 +264,59 @@
         "confidence": 72,
         "pick": "away",
         "reasons": [
-          "布莱顿本赛事17场场均进2.12、失0.65，近5场W W W D D且含客场4-0富勒姆，攻防两端均明显优于热刺的场均进1.06、失1。",
-          "热刺近5场仅1胜2平2负（主1-0伯恩茅斯、客1-2利物浦、客0-2赫尔城、主1-1阿森纳、主1-1富勒姆），主场9场场均进1.33失0.89，进攻端产出有限。",
-          "布莱顿客场9场场均进1.67失0.89，虽低于其主场2.62/0.38，但仍高于热刺主场1.33/0.89的进攻效率，客场取分能力成立。",
-          "伤病名单该日无名单，三项 injuryAdjust 均为 0，未对 baseline 做任何调整；市场共识主胜34%/平局28%/客胜38%，本预测客胜46%高于市场8pp，依据是布莱顿本赛事场均净胜1.47球与热刺近5场仅1胜的非市场事实。"
+          "布莱顿本赛事场均进2.12球、失0.65球，近5场3胜2平且两场4-0大胜，攻防两端均显著优于热刺的场均1.06球/1球与近5场1胜2平2负。",
+          "布莱顿客场9场场均进1.67球、失0.89球，热刺主场9场场均进1.33球、失0.89球，客队客场进攻仍高于主队主场产出，支持客胜倾向。",
+          "伤病名单该日无名单，未对任何一侧做概率修正，injuryAdjust三项均为0。",
+          "近5次交手热刺1胜2平2负，最近一次2-2、此前1-4负于布莱顿，交手略偏客队但平局概率不低；天气10.6℃、降水3%、风速20.5km/h，对比赛影响有限。"
         ],
         "factors": [
-          "布莱顿场均净胜1.47球",
+          "布莱顿场均进2.12失0",
+          "布莱顿近5场3胜2平",
           "热刺近5场仅1胜",
-          "布莱顿客场1.67/0.",
-          "热刺主场进攻1.33",
-          "近5次交手客队2胜2平"
+          "布莱顿客场1.67球/场",
+          "交手近5次客队2胜2平1"
         ],
-        "risk": "无伤停名单，无法评估主力缺阵影响；近5次交手客队2胜2平1负，参考有限"
+        "risk": "无伤停名单，无法评估主力缺阵对双方的影响"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 10.1,
-        "precip": 7,
-        "wind": 19.4
+        "temp": 10.6,
+        "precip": 3,
+        "wind": 20.5
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-28T00:47:31Z",
+        "capturedAt": "2026-12-29T09:14:07Z",
         "prob": {
-          "home": 34,
+          "home": 30,
           "draw": 28,
-          "away": 38
+          "away": 42
         }
       },
+      "news": [
+        {
+          "title": "Transfer rumors, news: Tottenham to sign Liverpool's Gakpo?",
+          "summary": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+          "published": "2026-12-28",
+          "source": "ESPN"
+        },
+        {
+          "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+          "summary": "",
+          "link": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "published": "2026-12-28",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-26",
+          "source": "Sky Sports"
+        }
+      ],
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 17 场）：场均进 1.06 / 失 1，合计进 18 / 失 17\n  主场 9 场：场均进 1.33 / 失 0.89\n  客场 8 场：场均进 0.75 / 失 1.12\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-26 主 1-0 vs 伯恩茅斯 W；2026-12-19 客 1-2 vs 利物浦 L；2026-12-14 客 0-2 vs 赫尔城 L；2026-12-06 主 1-1 vs 阿森纳 D；2026-12-03 主 1-1 vs 富勒姆 D",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -404,9 +411,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 18,
-          "draw": 22,
-          "away": 60
+          "home": 14,
+          "draw": 24,
+          "away": 62
         },
         "score": {
           "home": 1,
@@ -415,62 +422,67 @@
         "confidence": 78,
         "pick": "away",
         "reasons": [
-          "埃弗顿近5场1平4负，赛季场均进1.06、失1.47，主场场均失1.25，进攻乏力且防守不稳。",
-          "曼城近5场3胜2平，赛季场均进2.0、失1.29，客场场均进1.88、失1.25，攻防两端均优于主队。",
-          "交手近5次埃弗顿0胜2平3负，最近一次3-3战平，但此前两次均告负，曼城心理占优。",
-          "伤停方面，埃弗顿缺C. Norgaard（跟腱伤），曼城缺M. Kovacic（Inactive），均为非核心缺阵，伤停调整0pp。"
+          "曼城近5场3胜2平，赛季场均进2球、失1.29球，客场场均进1.88球，进攻端稳定；埃弗顿近5场1平4负，赛季场均进1.06球、失1.47球，状态与攻防效率均处下风。",
+          "埃弗顿主场8场场均进1.38球、失1.25球，主场表现略好于客场，但近两个主场0-2负桑德兰、2-2平富勒姆，主场优势有限；曼城客场8场场均进1.88球、失1.25球，客战能力不弱。",
+          "埃弗顿缺阵J. Grealish（租借协议）与C. Norgaard（跟腱伤），按两名主力缺阵对主队下调2pp、平局与客胜各上调1pp；曼城仅M. Kovacic（Inactive）缺阵，影响有限。",
+          "近5次交手埃弗顿0胜2平3负，最近一次3-3平局，但此前两次分别0-2、2-0落败；开赛时降水概率100%、风速17.3 km/h，湿滑场地或增加失误，但对双方影响大致对称。"
         ],
         "factors": [
+          "曼城场均进2球",
           "埃弗顿近5场1平4负",
-          "曼城赛季场均进2.0",
-          "曼城客场场均进1.88",
-          "交手曼城3胜2平",
-          "伤停影响有限"
+          "交手埃弗顿0胜2平3负",
+          "埃弗顿两名主力缺阵",
+          "曼城客场场均进1.88球"
         ],
-        "risk": "无市场赔率；无有效跨赛事样本；伤停名单不足以改变判断"
+        "risk": "无其他缺失数据块；伤停修正按人数与原因估算"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.5,
-        "precip": 91,
-        "wind": 9.4
+        "temp": 9.1,
+        "precip": 100,
+        "wind": 17.3
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2026-12-28T00:47:31Z",
+        "capturedAt": "2026-12-29T09:14:07Z",
         "prob": {
-          "home": 19,
+          "home": 18,
           "draw": 22,
-          "away": 59
+          "away": 60
         }
       },
       "news": [
         {
-          "title": "Croatia coach backs Kovačić to leave Man City amid Milan rumours",
-          "summary": "Croatia coach Slaven Bilić believes Mateo Kovačić will leave Manchester City, with Milan considering a...",
-          "link": "https://football-italia.net/croatia-coach-backs-kovacic-to-leave-man-city/",
-          "published": "2026-12-27",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Inter open door to Stones exit as Everton talks continue",
-          "summary": "Inter are prepared to let John Stones leave in January, with Everton continuing talks to...",
-          "link": "https://football-italia.net/inter-open-door-to-stones-exit-everton/",
-          "published": "2026-12-27",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-          "summary": "The top stories and transfer rumours from Monday's newspapers...",
-          "link": "https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-          "published": "2026-12-27",
+          "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+          "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's de",
+          "link": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+          "published": "2026-12-28",
           "source": "Sky Sports"
+        },
+        {
+          "title": "One potential obstacle in Inter’s pursuit of under-fire Man City star Donnarumma",
+          "summary": "Inter are considering a summer move for Manchester City goalkeeper Gianluigi Donnarumma, with Italian sources...",
+          "link": "https://football-italia.net/1-obstacle-inter-pursuit-donnarumma-man-city/",
+          "published": "2026-12-28",
+          "source": "Football Italia"
+        },
+        {
+          "title": "Marino ready for Italy or Germany call amid Everton interest",
+          "summary": "After Nicolò Tresoldi, Italy and Germany are set to do battle over another dual national...",
+          "link": "https://football-italia.net/marino-ready-for-italy-germany-call-everton/",
+          "published": "2026-12-28",
+          "source": "Football Italia"
         }
       ],
       "injuries": {
         "date": "2026-12-29",
         "home": [
+          {
+            "player": "J. Grealish",
+            "type": "Missing Fixture",
+            "reason": "Loan Agreement"
+          },
           {
             "player": "C. Norgaard",
             "type": "Missing Fixture",
