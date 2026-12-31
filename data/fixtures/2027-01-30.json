@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-30",
+  "generatedAt": "2026-12-31T11:10:05+08:00",
+  "matchCount": 2,
+  "matches": [
+    {
+      "id": "BL1-2027-01-30-FCA-SGE",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-29T19:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "奥格斯堡",
+        "crest": "https://crests.football-data.org/16.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "法兰克福",
+        "crest": "https://crests.football-data.org/19.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-01-30-BRE-RC",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-29T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "布雷斯特",
+        "crest": "https://crests.football-data.org/512.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "斯特拉斯堡",
+        "crest": "https://crests.football-data.org/576.png",
+        "rank": 0
+      }
+    }
+  ]
+}
