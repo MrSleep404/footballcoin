@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:35:32+08:00",
+  "updatedAt": "2027-01-02T10:32:27+08:00",
   "leagues": [
     {
       "code": "PL",
@@ -72,6 +72,27 @@
         },
         {
           "rank": 4,
+          "name": "利兹联",
+          "tla": "LEE",
+          "crest": "https://crests.football-data.org/341.png",
+          "played": 19,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "goalsFor": 30,
+          "goalsAgainst": 15,
+          "goalDiff": 15,
+          "points": 33,
+          "form": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "rank": 5,
           "name": "利物浦",
           "tla": "LIV",
           "crest": "https://crests.football-data.org/64.png",
@@ -89,27 +110,6 @@
             "W",
             "D",
             "L"
-          ]
-        },
-        {
-          "rank": 5,
-          "name": "利兹联",
-          "tla": "LEE",
-          "crest": "https://crests.football-data.org/341.png",
-          "played": 18,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "goalsFor": 27,
-          "goalsAgainst": 14,
-          "goalDiff": 13,
-          "points": 30,
-          "form": [
-            "W",
-            "L",
-            "W",
-            "D",
-            "W"
           ]
         },
         {
@@ -285,20 +285,20 @@
           "name": "埃弗顿",
           "tla": "EVE",
           "crest": "https://crests.football-data.org/62.png",
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 7,
-          "lost": 7,
-          "goalsFor": 18,
-          "goalsAgainst": 25,
-          "goalDiff": -7,
+          "lost": 8,
+          "goalsFor": 19,
+          "goalsAgainst": 28,
+          "goalDiff": -9,
           "points": 19,
           "form": [
+            "L",
             "D",
             "L",
             "L",
-            "L",
-            "D"
+            "L"
           ]
         },
         {
@@ -1929,7 +1929,7 @@
           "rank": 13,
           "name": "勒芒",
           "tla": "LMF",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "played": 14,
           "won": 3,
           "draw": 6,
