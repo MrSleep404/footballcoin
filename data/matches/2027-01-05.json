@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-05",
+  "generatedAt": "2027-01-02T10:34:08+08:00",
+  "source": "football-data.org",
+  "model": "deepseek-flash",
+  "promptVersion": "2026-11-29-a",
+  "matchCount": 1,
+  "degradedCount": 0,
+  "matches": [
+    {
+      "id": "PD-2027-01-05-BET-ALA",
+      "league": "PD",
+      "leagueName": "西甲",
+      "kickoff": "2027-01-04T20:00:00Z",
+      "status": "scheduled",
+      "matchday": 18,
+      "venue": "",
+      "stage": null,
+      "neutral": false,
+      "home": {
+        "name": "皇家贝蒂斯",
+        "nameEn": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png",
+        "rank": 4,
+        "form": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "goalsFor": 29,
+        "goalsAgainst": 25
+      },
+      "away": {
+        "name": "阿拉维斯",
+        "nameEn": "Deportivo Alavés",
+        "crest": "https://crests.football-data.org/263.png",
+        "rank": 9,
+        "form": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "W"
+        ],
+        "goalsFor": 27,
+        "goalsAgainst": 24
+      },
+      "h2h": {
+        "played": 5,
+        "homeWins": 1,
+        "draws": 2,
+        "awayWins": 2,
+        "last": [
+          {
+            "date": "2026-01-25",
+            "home": "Alavés",
+            "away": "Real Betis",
+            "score": "2-1",
+            "lowIsHome": false
+          },
+          {
+            "date": "2025-08-22",
+            "home": "Real Betis",
+            "away": "Alavés",
+            "score": "1-0",
+            "lowIsHome": true
+          },
+          {
+            "date": "2025-01-18",
+            "home": "Real Betis",
+            "away": "Alavés",
+            "score": "1-3",
+            "lowIsHome": true
+          },
+          {
+            "date": "2024-08-25",
+            "home": "Alavés",
+            "away": "Real Betis",
+            "score": "0-0",
+            "lowIsHome": false
+          },
+          {
+            "date": "2024-02-18",
+            "home": "Real Betis",
+            "away": "Alavés",
+            "score": "0-0",
+            "lowIsHome": true
+          }
+        ]
+      },
+      "prediction": {
+        "prob": {
+          "home": 52,
+          "draw": 26,
+          "away": 22
+        },
+        "score": {
+          "home": 2,
+          "away": 1
+        },
+        "confidence": 62,
+        "pick": "home",
+        "reasons": [
+          "贝蒂斯本赛事主场8场场均进1.62失1.25，阿拉维斯客场8场场均进1.12失1.88，主队攻防两端在主场均占优，客队客场进攻明显下滑。",
+          "阿拉维斯近5场W D D W W状态优于贝蒂斯L D W L D，但其中客场为3-3平莱万特、2-1胜皇马，客场失球偏多，防守稳定性不足。",
+          "近5次交手贝蒂斯1胜2平2负，最近一次客场1-2负于阿拉维斯，交手记录对主队不利，因此平局与客胜概率未进一步压低。",
+          "该日无伤停名单，三项伤病调整为0pp，未对基线概率做修正。"
+        ],
+        "factors": [
+          "主队主场场均失1.25",
+          "客队客场场均失1.88",
+          "客队客场场均进1.12",
+          "近5次交手主队仅1胜",
+          "双方均无赛程密集"
+        ],
+        "risk": "无伤停名单，无法评估主力缺阵影响；交手记录偏向客队，主胜存在不确定性"
+      },
+      "degraded": false,
+      "result": null,
+      "weather": {
+        "temp": 16.6,
+        "precip": 0,
+        "wind": 6.1
+      },
+      "market": {
+        "bookmaker": "市场均值（21 家）",
+        "capturedAt": "2027-01-02T02:32:32Z",
+        "prob": {
+          "home": 57,
+          "draw": 23,
+          "away": 20
+        }
+      },
+      "stats": {
+        "statsHomeOwn": "本赛事（来源赛事 PD，样本 17 场）：场均进 1.71 / 失 1.47，合计进 29 / 失 25\n  主场 8 场：场均进 1.62 / 失 1.25\n  客场 9 场：场均进 1.78 / 失 1.67\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-21 客 1-2 vs 毕尔巴鄂竞技 L；2026-12-12 主 1-1 vs 桑坦德竞技 D；2026-12-06 客 6-5 vs 马德里竞技 W；2026-11-28 主 0-1 vs 巴列卡诺 L；2026-11-21 客 1-1 vs 塞维利亚 D",
+        "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 1.67 / 失 1，合计进 10 / 失 6\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 主 0-0 vs Como 1907 D；2026-11-24 客 2-0 vs Sl. Bratislava W；2026-11-04 客 1-2 vs Dortmund L；2026-10-21 主 1-0 vs Feyenoord W；2026-10-14 主 3-2 vs Porto W",
+        "statsHomeLoad": "前后 4 天内无其他赛事",
+        "statsAwayOwn": "本赛事（来源赛事 PD，样本 17 场）：场均进 1.59 / 失 1.41，合计进 27 / 失 24\n  主场 9 场：场均进 2 / 失 1\n  客场 8 场：场均进 1.12 / 失 1.88\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 主 2-0 vs 埃尔切 W；2026-12-12 客 3-3 vs 莱万特 D；2026-12-04 主 2-2 vs 西班牙人 D；2026-11-28 客 2-1 vs 皇家马德里 W；2026-11-21 主 3-1 vs 拉科鲁尼亚 W",
+        "statsAwayCross": "跨赛事：暂无该队已结束的场次数据",
+        "statsAwayLoad": "前后 4 天内无其他赛事"
+      }
+    }
+  ]
+}
