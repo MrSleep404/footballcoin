@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-02-01",
+  "generatedAt": "2027-01-02T10:35:16+08:00",
+  "matchCount": 5,
+  "matches": [
+    {
+      "id": "FL1-2027-02-01-MAR-ETR",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-31T16:15:00Z",
+      "stage": null,
+      "home": {
+        "name": "马赛",
+        "crest": "https://crests.football-data.org/516.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "特鲁瓦",
+        "crest": "https://crests.football-data.org/531.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "PL-2027-02-01-MCI-ARS",
+      "league": "PL",
+      "leagueName": "英超",
+      "kickoff": "2027-01-31T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "曼城",
+        "crest": "https://crests.football-data.org/65.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "阿森纳",
+        "crest": "https://crests.football-data.org/57.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-02-01-BVB-TSG",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-31T16:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "多特蒙德",
+        "crest": "https://crests.football-data.org/4.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "霍芬海姆",
+        "crest": "https://crests.football-data.org/2.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "BL1-2027-02-01-KOE-VFB",
+      "league": "BL1",
+      "leagueName": "德甲",
+      "kickoff": "2027-01-31T18:30:00Z",
+      "stage": null,
+      "home": {
+        "name": "科隆",
+        "crest": "https://crests.football-data.org/1.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "斯图加特",
+        "crest": "https://crests.football-data.org/10.png",
+        "rank": 0
+      }
+    },
+    {
+      "id": "FL1-2027-02-01-LYO-LIL",
+      "league": "FL1",
+      "leagueName": "法甲",
+      "kickoff": "2027-01-31T19:45:00Z",
+      "stage": null,
+      "home": {
+        "name": "里昂",
+        "crest": "https://crests.football-data.org/523.png",
+        "rank": 0
+      },
+      "away": {
+        "name": "里尔",
+        "crest": "https://crests.football-data.org/521.png",
+        "rank": 0
+      }
+    }
+  ]
+}
