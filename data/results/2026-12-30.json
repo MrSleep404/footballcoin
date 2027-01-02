@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-31T11:10:46+08:00",
+  "generatedAt": "2027-01-02T10:35:57+08:00",
   "source": "football-data.org",
   "count": 3,
   "results": [
@@ -12,7 +12,7 @@
       "awayGoals": 0,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-31T11:10:46+08:00"
+      "updatedAt": "2027-01-02T10:35:57+08:00"
     },
     {
       "id": "PL-2026-12-30-HUL-LEE",
@@ -21,7 +21,7 @@
       "awayGoals": 5,
       "outcome": "away",
       "status": "FT",
-      "updatedAt": "2026-12-31T11:10:46+08:00"
+      "updatedAt": "2027-01-02T10:35:57+08:00"
     },
     {
       "id": "PL-2026-12-30-TOT-BHA",
@@ -30,7 +30,7 @@
       "awayGoals": 1,
       "outcome": "draw",
       "status": "FT",
-      "updatedAt": "2026-12-31T11:10:46+08:00"
+      "updatedAt": "2027-01-02T10:35:57+08:00"
     }
   ]
 }
