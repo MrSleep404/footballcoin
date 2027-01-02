@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:35:57+08:00",
+  "source": "football-data.org",
+  "count": 1,
+  "results": [
+    {
+      "id": "PL-2027-01-02-LEE-EVE",
+      "league": "PL",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "outcome": "home",
+      "status": "FT",
+      "updatedAt": "2027-01-02T10:35:57+08:00"
+    }
+  ]
+}
