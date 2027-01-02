@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-03",
-  "generatedAt": "2027-01-01T15:37:36+08:00",
+  "generatedAt": "2027-01-02T10:33:59+08:00",
   "source": "football-data.org",
   "model": "deepseek-flash",
   "promptVersion": "2026-11-29-a",
@@ -93,9 +93,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 29,
+          "home": 27,
           "draw": 28,
-          "away": 43
+          "away": 45
         },
         "score": {
           "home": 1,
@@ -104,30 +104,30 @@
         "confidence": 68,
         "pick": "away",
         "reasons": [
-          "马赛本赛事场均进2.07球、失1.29球，客场7场场均进1.86球、仅失1球，攻防两端均优于布雷斯特（场均进1.64球、失1.21球，主场场均失1球），客胜基础概率设为40%。",
-          "布雷斯特近5场3胜2负，但两场失利分别为主场0-1负特鲁瓦、客场3-4负雷恩，防守端波动明显；马赛近5场4胜1负，含客场2-1胜里昂、2-0胜欧塞尔，状态更稳定。",
-          "布雷斯特伤停M. Diambou（肌肉伤）与P. Mboup（红牌停赛），两人缺阵削弱中前场轮换深度，主胜下调4pp、平局上调1pp、客胜上调3pp。",
-          "近5次交手马赛3胜2负，最近一次2026-02-20布雷斯特主场2-0取胜，但此前马赛曾3-0、4-1大胜，交手记录略偏客队；天气4.1℃、降水概率4%、风速19.1km/h，对比赛影响有限。"
+          "马赛本赛事场均进2.07球、失1.29球，客场7场场均进1.86球、失1球，进攻与客场防守均优于布雷斯特（场均进1.64球、失1.21球，主场场均进1.57球、失1球），是客胜倾向的核心依据。",
+          "马赛近5场4胜1负，含客场2-1胜里昂、2-0胜欧塞尔、2-1胜朗斯；布雷斯特近5场3胜2负，含主场0-1负特鲁瓦、客场3-4负雷恩，客队近期稳定性更强。",
+          "布雷斯特伤停M. Diambou（肌肉伤）与P. Mboup（红牌），按轮换/替补级别处理，主胜下调3pp、平局上调1pp、客胜上调2pp；马赛无官方伤停记录，不做调整。",
+          "交手近5次布雷斯特2胜3负，最近一次主场2-0胜马赛，但此前两次分别0-3、1-4告负，交手略偏马赛；天气4.5℃、无降水、风速15.8km/h，对比赛影响有限。"
         ],
         "factors": [
           "马赛场均进2.07球",
-          "马赛客场7场仅失1球",
-          "布雷斯特两将缺阵",
-          "近5次交手马赛3胜",
-          "马赛近5场4胜1负"
+          "马赛客场场均失1球",
+          "马赛近5场4胜",
+          "布雷斯特2人伤停",
+          "交手马赛3胜2负"
         ],
-        "risk": "无市场赔率以外的缺失数据块；按人数与类型评估"
+        "risk": "无法精确评估缺阵影响级别"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 4.1,
-        "precip": 4,
-        "wind": 19.1
+        "temp": 4.5,
+        "precip": 0,
+        "wind": 15.8
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2027-01-01T07:35:44Z",
+        "capturedAt": "2027-01-02T02:32:38Z",
         "prob": {
           "home": 35,
           "draw": 27,
@@ -223,9 +223,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 60,
-          "draw": 21,
-          "away": 19
+          "home": 63,
+          "draw": 20,
+          "away": 17
         },
         "score": {
           "home": 2,
@@ -234,49 +234,56 @@
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "罗马本赛事场均进2.56、失1.06，主场8场场均进2.62、失1，进攻效率高于弗罗西诺内客场场均进1.71、失2.29。",
-          "弗罗西诺内近5场失17球，含主场2-6负拉齐奥、客场1-5负AC米兰，客场防守波动明显；罗马虽近5场3负，但主场4-0胜蒙扎显示主场火力仍在。",
-          "罗马伤停4人：Gollini（个人原因）、Mancini（脚踝）、Hermoso（腿部）、Molina（肌肉），涉及门将与后防，故主胜下调6pp、平局上调2pp、客胜上调4pp；弗罗西诺内仅Fayed（肌肉）1人缺阵。",
-          "近2次交手罗马全胜（2-0、3-0），且双方前后4天均无其他赛事，赛程密度不构成额外消耗；市场主胜65%与最终主胜60%相差5pp，方向一致但依据伤停略作下调。"
+          "罗马本赛事16场场均进2.56失1.06，主场8场场均进2.62失1，攻防效率明显高于弗罗西诺内（场均进2.31失2）。",
+          "弗罗西诺内客场7场场均进1.71失2.29，近5场含客场1-5负AC米兰、3-2胜乌迪内斯，客场防守波动大，罗马主场进攻端有优势。",
+          "罗马伤停3人（Hermoso、Mancini、Molina），后防与中场轮换受影响，故主胜下调5pp、平局与客胜各上调2-3pp；弗罗西诺内3人伤停（Fayed、Oyono、Monterisi）同样削弱阵容深度，但客队本就处于劣势。",
+          "近2次交手罗马全胜（2-0、3-0），心理与对位占优；市场主胜66%与模型63%接近，差异在合理范围，未做大幅偏离。"
         ],
         "factors": [
-          "罗马场均进2.56球",
+          "罗马场均进2.56失1.",
           "弗罗西诺内客场失2.29",
-          "罗马4人伤停含后防",
-          "近2次交手罗马全胜",
-          "双方赛程无额外消耗"
+          "罗马近5场3负后2胜",
+          "交手罗马2战全胜",
+          "双方各3人伤停"
         ],
-        "risk": "无市场赔率以外的缺失数据块；仅按人数与类型评估"
+        "risk": "无市场赔率以外的缺失块；仅按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 12.9,
-        "precip": 98,
-        "wind": 17.3
+        "precip": 100,
+        "wind": 17.8
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:33Z",
         "prob": {
-          "home": 65,
-          "draw": 18,
+          "home": 66,
+          "draw": 17,
           "away": 17
         }
       },
       "news": [
         {
+          "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2027-01-01",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Roma: 2026 in review – Gasperini brings the Champions League back to the capital",
+          "summary": "Gian Piero Gasperini’s first year in Rome delivered exactly what the Friedkins wanted: a return...",
+          "link": "https://football-italia.net/roma-2026-in-review-gasperini-ucl/",
+          "published": "2027-01-01",
+          "source": "Football Italia"
+        },
+        {
           "title": "Done deal: Roma have agreement to send Dovbyk to Valencia",
           "summary": "Thursday’s reports claim that an agreement has now been reached between Roma and Valencia for...",
           "link": "https://football-italia.net/done-deal-roma-valencia-dovbyk-agreement/",
           "published": "2026-12-31",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Official: Hermoso signs new Roma deal until 2028",
-          "summary": "Roma have announced that Mario Hermoso has signed a new contract that keeps him at...",
-          "link": "https://football-italia.net/official-hermoso-signs-new-roma-deal/",
-          "published": "2026-12-30",
           "source": "Football Italia"
         }
       ],
@@ -284,19 +291,14 @@
         "date": "2027-01-02",
         "home": [
           {
-            "player": "P. Gollini",
+            "player": "M. Hermoso",
             "type": "Missing Fixture",
-            "reason": "Personal Reasons"
+            "reason": "Leg Injury"
           },
           {
             "player": "G. Mancini",
             "type": "Missing Fixture",
             "reason": "Ankle Injury"
-          },
-          {
-            "player": "M. Hermoso",
-            "type": "Questionable",
-            "reason": "Leg Injury"
           },
           {
             "player": "N. Molina",
@@ -309,6 +311,16 @@
             "player": "O. Fayed",
             "type": "Missing Fixture",
             "reason": "Muscle Injury"
+          },
+          {
+            "player": "A. Oyono",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "I. Monterisi",
+            "type": "Questionable",
+            "reason": "Back Injury"
           }
         ]
       },
@@ -406,9 +418,9 @@
       },
       "prediction": {
         "prob": {
-          "home": 33,
+          "home": 29,
           "draw": 29,
-          "away": 38
+          "away": 42
         },
         "score": {
           "home": 1,
@@ -417,56 +429,49 @@
         "confidence": 62,
         "pick": "away",
         "reasons": [
-          "维拉赛季场均进1.83球、客场场均进2.25球，近5场3胜1平1负且含客场6-0考文垂、2-0切尔西，进攻端明显强于伯恩茅斯（场均1.33球，近5场1胜1平3负）。",
-          "伯恩茅斯主场9场场均仅失0.78球，防守韧性强于其客场（场均失1.78球），这使主队不至于被完全压制，故未给维拉更高胜率。",
-          "交手记录维拉近5次3胜2平保持不败（含4-0、1-0），心理与对位优势明显，支撑客胜高于主胜。",
-          "伯恩茅斯5人伤停（Christie黄牌停赛、Gannon-Doak脑震荡、Hill头部伤、Sanchez踝伤、Toth腿筋伤），维拉3人伤停（Goretzka肌肉伤、Mings红牌停赛、Onana膝伤ACL），双方均有主力缺阵，故伤停调整仅小幅：主胜-3pp、平局+1pp、客胜+2pp。"
+          "维拉近5场3胜1平1负，客场场均进2.25球、失1.5球，进攻端明显强于伯恩茅斯主场场均1.11球的产出。",
+          "伯恩茅斯近5场仅1胜（客2-0水晶宫），主场近2场1-1考文垂、0-2赫尔城，主场场均仅进1.11球、失0.78球，进攻乏力。",
+          "伯恩茅斯伤停5人，含Christie（黄牌停赛）、Gannon-Doak（脑震荡）、Hill（头部伤）、Sanchez（脚踝）、Toth（腿筋），按同队多名主力缺阵下调主胜5pp、上调平局2pp与客胜3pp。",
+          "维拉伤停4人（Goretzka肌肉伤、Mings红牌、Onana膝伤ACL、Lynch非激活），但近5次交手3胜2平不败，最近一次1-1，历史交锋仍占优。"
         ],
         "factors": [
-          "维拉客场场均进2.25球",
-          "伯恩茅斯主场场均失0.7",
-          "近5次交手维拉3胜2平",
-          "维拉近5场3胜1平1负",
-          "双方均有主力伤停"
+          "维拉客场场均2.25球",
+          "伯恩茅斯近5场仅1胜",
+          "伯恩茅斯伤停5人",
+          "维拉近5次交手3胜2平",
+          "维拉客场进失球占优"
         ],
-        "risk": "无市场赔率以外的缺失数据块；仅按人数与类型评估"
+        "risk": "无市场赔率，无天气以外的外部数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.7,
+        "temp": 4.5,
         "precip": 0,
-        "wind": 6.8
+        "wind": 12.2
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2027-01-01T07:35:49Z",
+        "capturedAt": "2027-01-02T02:32:36Z",
         "prob": {
-          "home": 41,
+          "home": 43,
           "draw": 26,
-          "away": 33
+          "away": 31
         }
       },
       "news": [
         {
-          "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-          "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
-          "link": "https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-          "published": "2026-12-31",
-          "source": "Sky Sports"
+          "title": "Chiesa could still leave Liverpool despite key goal - Iraola",
+          "summary": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa.",
+          "link": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+          "published": "2027-01-01",
+          "source": "ESPN"
         },
         {
-          "title": "Video: Chiesa nets first Premier League goal in 15 months in Aston Villa 2-5 Liverpool",
-          "summary": "Federico Chiesa scored with his first touch of the game to claim his first Premier...",
-          "link": "https://football-italia.net/video-chiesa-first-prem-goal-in-15-months/",
-          "published": "2026-12-31",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
+          "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
           "summary": "",
           "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-31",
+          "published": "2027-01-01",
           "source": "Sky Sports"
         }
       ],
@@ -519,6 +524,11 @@
             "player": "A. Onana",
             "type": "Missing Fixture",
             "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "L. Lynch",
+            "type": "Questionable",
+            "reason": "Inactive"
           }
         ]
       },
@@ -616,70 +626,47 @@
       },
       "prediction": {
         "prob": {
-          "home": 50,
-          "draw": 27,
-          "away": 23
+          "home": 40,
+          "draw": 28,
+          "away": 32
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 62,
+        "confidence": 52,
         "pick": "home",
         "reasons": [
-          "皇家社会本赛事场均进1.56失2.06，主场9场场均进1.33失1.67，进攻端仍具一定输出；奥萨苏纳本赛事场均进1失1.88，客场8场场均失3.12，客场防守漏洞明显，主队进攻对客队防线形成压制。",
-          "皇家社会近5场1胜4负（客0-3巴萨、主2-0赫塔菲、客1-3比利亚雷亚尔、主0-4皇马、主2-4塞维利亚），状态低迷但唯一胜利来自主场；奥萨苏纳近5场2胜1平2负（主1-3比利亚雷亚尔、客0-5皇马、主2-0埃尔切、客1-1瓦伦西亚、主1-0马拉加），客场对强队失球严重，客场表现不稳。",
-          "皇家社会伤停4人：Barrenetxea（腿筋伤）、Odriozola（膝伤-十字韧带）、Gorrotxategi（鼻骨骨折）、Ochieng（踝伤），其中含边路攻击手与后卫，按同队多名主力缺阵下调主胜6pp、上调平局与客胜各3pp；奥萨苏纳暂无官方伤停记录，阵容完整度占优。",
-          "交手近5次皇家社会2胜0平3负，但最近两次交手均取胜（2026-03-15主3-1、2025-11-22客3-1），心理层面略占上风；天气气温11.7℃、降水概率93%、风速21.8km/h，湿滑场地不利于客队客场防守组织。"
+          "皇家社会本赛事场均失2.06球，近5场1胜4负且失球达14个（0-3、2-0、1-3、0-4、2-4），防守端持续不稳，主胜基础概率不宜过高。",
+          "奥萨苏纳客场8场场均失3.12球，但近5场2胜1平2负、其中客场1-1平瓦伦西亚，状态优于主队，客队具备抢分能力。",
+          "皇家社会伤停4人（Barrenetxea腿筋、Ochieng脚踝、Odriozola十字韧带、Soler肌肉），按多人缺阵下调主胜6pp、上调平局2pp与客胜4pp；奥萨苏纳无伤停记录。",
+          "交手近5次主队2胜3负、最近两次主队均3-1取胜，略偏主队；天气降水概率100%、风速22.7km/h，湿滑大风或增加失误，利于平局。"
         ],
         "factors": [
-          "奥萨苏纳客场场均失3.1",
-          "皇社主场场均进1.33球",
-          "皇社4人伤停削弱阵容",
-          "近两次交手皇社均取胜",
-          "降雨大风不利客队防守"
+          "主队场均失2.06",
+          "主队近5场4负",
+          "客队近5场3不败",
+          "主队4人伤停",
+          "交手近2次主队3-1"
         ],
-        "risk": "无有效市场赔率以外的缺失数据块；调整幅度存在不确定性"
+        "risk": "无市场赔率以外的缺失；样本为联赛单口径，跨赛事无数据"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 11.7,
-        "precip": 93,
-        "wind": 21.8
+        "temp": 11.0,
+        "precip": 100,
+        "wind": 22.7
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:31Z",
         "prob": {
-          "home": 59,
-          "draw": 22,
+          "home": 58,
+          "draw": 23,
           "away": 19
         }
       },
-      "news": [
-        {
-          "title": "Cinco estrellas sudamericanas sub-21 que podrían ser transferidas en enero",
-          "summary": "Los jóvenes promesas que militan en el futbol sudamericano están llamando la atención de los grandes clubes europeos.",
-          "link": "https://www.espn.com/futbol/nota/_/id/17690330/fichajes-cinco-estrellas-sudamericanas-sub21-enero",
-          "published": "2027-01-01",
-          "source": "ESPN"
-        },
-        {
-          "title": "Los 10 trofeos que marcaron el futbol internacional en 2026",
-          "summary": "Fue un año en el que convivieron las grandes potencias, las nuevas historias, los récords y las controversias fuera de la cancha.",
-          "link": "https://www.espn.com/futbol/nota/_/id/17685229/futbol-internacional-diez-trofeos-marcaron-2026-psg",
-          "published": "2026-12-31",
-          "source": "ESPN"
-        },
-        {
-          "title": "Pumas da de baja a jugador argentino",
-          "summary": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-          "link": "https://www.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-          "published": "2026-12-31",
-          "source": "ESPN"
-        }
-      ],
       "injuries": {
         "date": "2027-01-02",
         "home": [
@@ -689,19 +676,19 @@
             "reason": "Hamstring Injury"
           },
           {
+            "player": "J. Ochieng",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
             "player": "A. Odriozola",
             "type": "Missing Fixture",
             "reason": "Knee Injury - ACL"
           },
           {
-            "player": "J. Gorrotxategi",
-            "type": "Questionable",
-            "reason": "Broken Nose"
-          },
-          {
-            "player": "J. Ochieng",
-            "type": "Questionable",
-            "reason": "Ankle Injury"
+            "player": "C. Soler",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
           }
         ],
         "away": []
@@ -794,40 +781,40 @@
       "prediction": {
         "prob": {
           "home": 19,
-          "draw": 28,
-          "away": 53
+          "draw": 27,
+          "away": 54
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 68,
+        "confidence": 72,
         "pick": "away",
         "reasons": [
-          "AC米兰本赛事16场场均进2.0失1.0，客场8场场均进1.5失0.88，防守端明显优于蒙扎赛季场均失1.94，客胜基础概率设为50%。",
-          "蒙扎近5场4胜1负且主场7场场均进2.0失1.29，但赛季总失31球，近5场含客场0-4负罗马，稳定性不足，主胜基础概率设为23%、平局27%。",
-          "蒙扎5人伤停（Birindelli、Ciurria、Folorunsho、Ngonge、Akinsanmiro），米兰5人伤停（Chukwueze、Estupinan、Gabbia、Gila、Rabiot），双方均属多人缺阵，但米兰阵容深度与排名第3更占优，主胜下调4pp、平局上调1pp、客胜上调3pp。",
-          "近4次交手蒙扎1胜3负，最近两次0-1、0-2告负；天气3.6℃、无降水、风速2.6km/h，条件正常，市场客胜53%与最终概率一致。"
+          "米兰本赛事场均进2.0失1.0，客场8场场均失0.88，近5场3胜2平保持不败，攻防稳定性明显优于蒙扎的场均进1.62失1.94。",
+          "蒙扎近5场4胜1负但客场曾0-4负罗马，主场7场场均进2.0失1.29，主场进攻有威胁但防守端仍存漏洞。",
+          "蒙扎5人伤停（Birindelli、Ciurria、Folorunsho、Ngonge、Akinsanmiro），阵容深度受损，主胜下调5pp、平局上调1pp、客胜上调4pp；米兰4人伤停（Chukwueze、Gabbia、Gila、Rabiot、Saelemaekers）但客场防守数据仍稳。",
+          "近4次交手蒙扎1胜3负，最近两次均告负（0-1、0-2），米兰在交锋中占据心理优势；天气4.2℃无降水，对双方影响有限。"
         ],
         "factors": [
-          "米兰客场场均失0.88",
-          "蒙扎赛季失31球",
-          "米兰排名第3对第12",
-          "交手米兰近4战3胜",
-          "双方各5人伤停"
+          "米兰场均失1.0防守稳固",
+          "蒙扎主场场均失1.29",
+          "蒙扎5人伤停阵容受损",
+          "近4次交手米兰3胜1负",
+          "米兰近5场3胜2平不败"
         ],
-        "risk": "无法精确区分主力与轮换缺阵影响"
+        "risk": "调整幅度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.6,
+        "temp": 4.2,
         "precip": 0,
-        "wind": 2.6
+        "wind": 6.8
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:33Z",
         "prob": {
           "home": 22,
           "draw": 25,
@@ -836,24 +823,24 @@
       },
       "news": [
         {
-          "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
-          "summary": "Milan have identified Manchester United winger Amad Diallo as their main alternative to Endrick should...",
-          "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo/",
-          "published": "2026-12-31",
-          "source": "Football Italia"
+          "title": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "published": "2027-01-01",
+          "source": "Sky Sports"
         },
         {
-          "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
-          "summary": "Christian Pulisic insists Gonçalo Ramos will come good at Milan and described Endrick as “strong”...",
-          "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick/",
-          "published": "2026-12-31",
-          "source": "Football Italia"
+          "title": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2027-01-01",
+          "source": "Sky Sports"
         },
         {
-          "title": "Modric undecided on Milan future but backs Amorim",
-          "summary": "Luka Modric has yet to decide whether he will play on beyond this season, but...",
-          "link": "https://football-italia.net/modric-undecided-on-milan-future/",
-          "published": "2026-12-31",
+          "title": "Milan: 2026 in review – Collapse, clear-out and the Amorim revolution",
+          "summary": "Milan’s 2026 was a year of two very different halves. Massimiliano Allegri’s side spent the...",
+          "link": "https://football-italia.net/milan-2026-in-review-collapse-clear-out-amorim/",
+          "published": "2027-01-01",
           "source": "Football Italia"
         }
       ],
@@ -891,11 +878,6 @@
             "player": "S. Chukwueze",
             "type": "Missing Fixture",
             "reason": "Hip Injury"
-          },
-          {
-            "player": "P. Estupinan",
-            "type": "Missing Fixture",
-            "reason": "Knee Injury"
           },
           {
             "player": "M. Gabbia",
@@ -1012,40 +994,40 @@
       "prediction": {
         "prob": {
           "home": 8,
-          "draw": 12,
-          "away": 80
+          "draw": 16,
+          "away": 76
         },
         "score": {
-          "home": 0,
+          "home": 1,
           "away": 3
         },
         "confidence": 82,
         "pick": "away",
         "reasons": [
-          "巴塞罗那本赛事场均进3.94球、失1球，近5场全胜且场均进4球，客场8场场均进4.38球，进攻火力远超西班牙人。",
-          "西班牙人本赛事场均进1.12球、失1球，主场8场场均仅进0.88球，近5场2胜3平但仅进6球，进攻端难以对巴萨形成威胁。",
-          "交手记录巴萨近4次全胜，包括2026年4月客场4-1、2026年1月客场2-0，心理与实力双重压制。",
-          "巴萨伤停4人（Bardghji ACL、Christensen与de Jong小腿伤、Martin红牌），但多为轮换或非核心缺阵，对客胜概率下调3pp；西班牙人无官方伤停记录，不做调整。"
+          "巴塞罗那本赛事场均进3.94球、失1球，客场8场场均进4.38球、失0.88球，近5场全胜且单场至少进2球（6-0、5-1、4-1），进攻端优势显著。",
+          "西班牙人本赛事场均进1.12球、失1球，主场8场场均仅进0.88球，近5场2胜3平且两场0进球，面对巴萨高强度进攻难以形成对攻。",
+          "交手近4次西班牙人0胜0平4负，最近一次2026-04-11巴萨4-1胜、2026-01-03西班牙人0-2负，历史对位完全被压制。",
+          "巴塞罗那伤停含F. de Jong（小腿伤）、A. Christensen（小腿伤）、R. Bardghji（膝伤ACL）及G. Martin（红牌），中前场与防线轮换受影响，故将客胜下调2pp、平局上调2pp；西班牙人无官方伤停记录，未作调整。"
         ],
         "factors": [
           "巴萨场均进3.94球",
-          "西班牙人主场场均0.88",
-          "巴萨近5场全胜",
-          "交手巴萨4连胜",
-          "巴萨伤停4人下调3pp"
+          "巴萨客场场均进4.38球",
+          "西班牙人主场场均进0.8",
+          "交手近4次巴萨全胜",
+          "巴萨伤停4人削弱轮换"
         ],
-        "risk": "无市场赔率以外的缺失数据块，无法精确评估缺阵影响"
+        "risk": "无市场赔率；轮换影响程度存在不确定性"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 12.3,
+        "temp": 12.4,
         "precip": 0,
-        "wind": 6.5
+        "wind": 12.7
       },
       "market": {
-        "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "bookmaker": "市场均值（20 家）",
+        "capturedAt": "2027-01-02T02:32:31Z",
         "prob": {
           "home": 7,
           "draw": 11,
@@ -1054,24 +1036,17 @@
       },
       "news": [
         {
-          "title": "Jorge Mendes deja claro el futuro de Lamine y Balde",
-          "summary": "El representante de Lamine Yamal afirma que es inconcebible que el jugador sea arrebatado de las filas del Barcelona.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17684727/barcelona-lamine-yamal-balde-jorge-mendes-futuro",
-          "published": "2026-12-31",
+          "title": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+          "summary": "Barcelona manager Hansi Flick has confirmed that Lamine Yamal is available to start in Saturday's LaLiga derby match against Espanyol.",
+          "link": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby",
+          "published": "2027-01-01",
           "source": "ESPN"
         },
         {
-          "title": "Balde, un central y otras posibles operaciones",
-          "summary": "La situación financiera del Barcelona obligaría a dejar salir a alguien para realizar una nueva incorporación.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17682714/barcelona-laliga-balde-central-posibles-operaciones",
-          "published": "2026-12-31",
-          "source": "ESPN"
-        },
-        {
-          "title": "Barcelona arrasó en los premios de LaLiga en los Globe Soccer Awards 2026",
-          "summary": "El conjunto Culé se quedó con los dos galardones más importantes, incluído el mejor jugador para Lamine Yamal.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17682940/barcelona-premios-la-liga-globe-soccer-lamine-yamal",
-          "published": "2026-12-31",
+          "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+          "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+          "published": "2027-01-01",
           "source": "ESPN"
         }
       ],
@@ -1159,37 +1134,37 @@
       },
       "prediction": {
         "prob": {
-          "home": 25,
-          "draw": 25,
-          "away": 50
+          "home": 28,
+          "draw": 24,
+          "away": 48
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 55,
+        "confidence": 52,
         "pick": "away",
         "reasons": [
-          "雷恩赛季场均进2.29球、失2.14球，进攻火力明显强于特鲁瓦的场均0.93球，尽管客场场均失3球防守不稳，但进攻端优势足以支撑客胜倾向。",
-          "特鲁瓦主场7场场均进1.29球、失2球，近5场2胜3负且两场失利均失2球以上（1-2里昂、1-4尼斯），主场防守漏洞明显。",
-          "雷恩近5场2胜1平2负，两场胜利均打入4球（4-2摩纳哥、4-3布雷斯特），进攻状态火热，但客场两场1平1负（2-3图卢兹、1-1洛里昂），客场表现有起伏。",
-          "伤病名单未提供，三项调整均为0pp；双方前后4天内均无其他赛事，赛程密度无差异；无历史交锋数据，天气3.1℃、降水25%、风速7.6km/h对比赛影响有限。"
+          "雷恩赛季场均进2.29球、失2.14球，进攻火力明显强于特鲁瓦的场均0.93球，近5场有两场4球大胜（4-2摩纳哥、4-3布雷斯特），支撑客胜倾向。",
+          "特鲁瓦赛季场均失1.71球，主场7场场均失2球，近5场有1-4负尼斯、1-2负里昂，防守端持续承压。",
+          "雷恩客场6场场均失3球，客场防守漏洞明显，因此未给客胜更高概率；特鲁瓦主场场均进1.29球，具备一定破门能力。",
+          "伤病名单未提供，三项调整均为0pp；双方前后4天内均无其他赛事，赛程密度不构成差异。"
         ],
         "factors": [
-          "雷恩场均进2.29球火力",
-          "特鲁瓦主场场均失2球",
+          "雷恩场均进2.29球",
+          "特鲁瓦场均失1.71球",
           "雷恩客场场均失3球",
-          "特鲁瓦近5场2胜3负",
-          "双方赛程密度无差异"
+          "特鲁瓦主场场均进1.29",
+          "双方赛程密度相同"
         ],
-        "risk": "无伤停名单、无历史交锋记录、无市场赔率，有效样本仅14场"
+        "risk": "无伤停名单、无交手记录、无市场赔率，雷恩客场防守样本波动大"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 3.1,
-        "precip": 25,
-        "wind": 7.6
+        "temp": 4.0,
+        "precip": 13,
+        "wind": 10.8
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 FL1，样本 14 场）：场均进 0.93 / 失 1.71，合计进 13 / 失 24\n  主场 7 场：场均进 1.29 / 失 2\n  客场 7 场：场均进 0.57 / 失 1.43\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-12 客 1-0 vs 布雷斯特 W；2026-12-06 主 1-2 vs 里昂 L；2026-11-28 客 1-4 vs 尼斯 L；2026-11-20 主 3-1 vs 勒阿弗尔 W；2026-11-07 客 0-1 vs 巴黎圣日耳曼 L",
@@ -1279,8 +1254,8 @@
       "prediction": {
         "prob": {
           "home": 57,
-          "draw": 24,
-          "away": 19
+          "draw": 25,
+          "away": 18
         },
         "score": {
           "home": 2,
@@ -1289,30 +1264,30 @@
         "confidence": 72,
         "pick": "home",
         "reasons": [
-          "图卢兹本赛事14场场均进1.43失1.43，近5场2胜2平1负（含3-2胜雷恩、3-1胜斯特拉斯堡），主场7场场均进1.29失1.43，进攻端稳定。",
-          "昂热本赛事14场场均进0.93失2.14，客场6场场均进0.83失2.33，近5场1胜4负且含0-4负巴黎FC、2-5负朗斯，防守漏洞明显。",
-          "图卢兹伤停3人（G. Bakhouche Piernas、R. Nicolaisen膝伤、D. Odogu），按同队多名主力缺阵下调主胜3pp、上调平局1pp与客胜2pp；昂热无官方伤停记录。",
-          "交手近4次图卢兹1胜1平2负，最近两次均0-1负于昂热，历史对阵略处下风，故未进一步拉大主胜概率。"
+          "图卢兹本赛事14场场均进1.43失1.43，近5场2胜2平1负（含3-2胜雷恩、3-1胜斯特拉斯堡），进攻端稳定；昂热场均进0.93失2.14，近5场1胜4负且客场0-4负巴黎FC、1-2负摩纳哥，防守漏洞明显。",
+          "主客场拆分：图卢兹主场7场场均进1.29失1.43，昂热客场6场场均进0.83失2.33，客队客场失球率更高，主队主场具备拿分基础。",
+          "图卢兹伤停4人（G. Bakhouche Piernas、S. Hidalgo、R. Nicolaisen、D. Odogu），其中含膝伤等主力级缺阵，按同队多名主力缺阵对主胜下调3pp、平局与客胜各上调1pp和2pp；昂热暂无官方伤停记录，阵容完整度占优。",
+          "交手近4次图卢兹1胜1平2负，最近两次均0-1负于昂热，历史交锋略处下风；天气7.1℃、降水概率43%、风速14.2km/h，湿冷有风环境可能降低比赛节奏，对平局略有支撑。"
         ],
         "factors": [
-          "昂热场均失2.14",
-          "昂热客场失2.33",
+          "昂热场均失2.14球",
           "图卢兹近5场仅1负",
-          "图卢兹伤停3人",
-          "交手近两次图卢兹全负"
+          "昂热客场场均失2.33",
+          "图卢兹4人伤停",
+          "交手近2次图卢兹全负"
         ],
-        "risk": "无市场赔率以外的缺失数据块；图卢兹伤停名单未区分主力与轮换，调整幅度存在不确定性"
+        "risk": "无法精确评估缺阵影响；无市场赔率以外的其他数据块缺失"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 7.0,
-        "precip": 23,
-        "wind": 10.3
+        "temp": 7.1,
+        "precip": 43,
+        "wind": 14.2
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2027-01-01T07:35:44Z",
+        "capturedAt": "2027-01-02T02:32:38Z",
         "prob": {
           "home": 64,
           "draw": 21,
@@ -1326,6 +1301,11 @@
             "player": "G. Bakhouche Piernas",
             "type": "Missing Fixture",
             "reason": "Inactive"
+          },
+          {
+            "player": "S. Hidalgo",
+            "type": "Missing Fixture",
+            "reason": "Injury"
           },
           {
             "player": "R. Nicolaisen",
@@ -1434,45 +1414,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 48,
+          "home": 45,
           "draw": 28,
-          "away": 24
+          "away": 27
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 68,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "摩纳哥本赛事主场6场场均进1.67失1，尼斯客场6场场均进0.83失1.33，主队主场攻防效率明显优于客队客场。",
-          "摩纳哥近5场2胜2平1负，其中主场2-1胜昂热、1-1平欧塞尔；尼斯近5场2胜3负，客场0-1负马赛、2-0胜昂热，客战稳定性不足。",
-          "摩纳哥有P. Brunner（肌肉伤）缺阵，属轮换级别，主胜下调2pp、平局与客胜各上调1pp；尼斯无官方伤停记录。",
-          "近5次交手摩纳哥2胜2平1负，最近两次0-0与2-2均战平，平局概率略高于市场26%；天气12.2℃、降水5%、风速15km/h对比赛影响有限。"
+          "摩纳哥本赛事主场6场场均进1.67球、失1球，攻守优于其客场（场均进1.38、失1.5），主场输出稳定。",
+          "尼斯本赛事客场6场场均仅进0.83球、失1.33球，客场进攻明显弱于其主场（场均进2.12球），近5场3负且客场0-1负马赛。",
+          "摩纳哥伤停名单仅P. Brunner（肌肉伤）1人，按轮换或替补级别处理，主胜下调1pp、客胜上调1pp，对整体判断影响有限。",
+          "近5次交手摩纳哥2胜2平1负，最近两次为0-0与2-2，平局倾向存在，故平局概率维持28%。"
         ],
         "factors": [
           "摩纳哥主场场均进1.67",
           "尼斯客场场均进0.83失",
-          "摩纳哥排名第5高于尼斯第",
-          "近5次交手摩纳哥2胜2平",
-          "摩纳哥1人肌肉伤缺阵"
+          "尼斯近5场3负状态起伏",
+          "交手近5次摩纳哥2胜2平",
+          "摩纳哥仅1人伤停影响小"
         ],
-        "risk": "无市场赔率以外的缺失数据；影响评估有限"
+        "risk": "无市场赔率；调整幅度有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 12.2,
-        "precip": 5,
-        "wind": 15.0
+        "precip": 3,
+        "wind": 18.3
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2027-01-01T07:35:44Z",
+        "capturedAt": "2027-01-02T02:32:38Z",
         "prob": {
-          "home": 48,
+          "home": 49,
           "draw": 26,
-          "away": 26
+          "away": 25
         }
       },
       "injuries": {
@@ -1559,45 +1539,45 @@
       },
       "prediction": {
         "prob": {
-          "home": 55,
-          "draw": 27,
-          "away": 18
+          "home": 60,
+          "draw": 25,
+          "away": 15
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 72,
+        "confidence": 74,
         "pick": "home",
         "reasons": [
-          "洛里昂近5场3胜1平1负，含主场2-0胜里尔、客场2-0胜斯特拉斯堡，本赛事场均失0.79；欧塞尔近5场0胜3平2负，本赛事场均失2.07，防守差距明显。",
-          "欧塞尔客场7场场均失2.86、场均进1.43，客场防守漏洞突出；洛里昂主场7场场均进1.14、失1，主场表现稳健，主队优势明确。",
-          "洛里昂伤停仅I. Balde（Heel Injury）一人，属轮换级别，主胜概率下调2pp、平局与客胜各上调1pp；欧塞尔无官方伤停记录，双方均无赛程密度压力。",
-          "近2次交手洛里昂0胜1平1负（2-2、0-1），交手略处下风，但欧塞尔本赛事客场失球率过高，交手样本仅2场不足以扭转基本面判断；市场主胜56%与最终55%接近，结论以进失球与状态为主。"
+          "洛里昂本赛事14场场均进1、失0.79，近5场3胜1平1负且3场零封（2-0里尔、2-0斯特拉斯堡、2-0勒阿弗尔），防守稳定性明显优于欧塞尔。",
+          "欧塞尔本赛事场均失2.07，客场7场场均失2.86，近5场仅3平2负且两场0进球，客场防守漏洞突出。",
+          "洛里昂伤停仅I. Balde（Heel Injury）一人，按轮换/替补级别对主胜下调2pp、平局与客胜各上调1pp；欧塞尔暂无官方伤停记录，不作调整。",
+          "近2次交手洛里昂0胜1平1负（2-2、0-1），欧塞尔在交手上略占心理优势，但样本仅2场，不足以抵消本赛事进失球与客场防守的巨大差距。"
         ],
         "factors": [
-          "洛里昂近5场3胜1平1负",
-          "欧塞尔客场场均失2.86",
-          "欧塞尔近5场不胜",
           "洛里昂场均失0.79",
-          "交手2场洛里昂不胜"
+          "欧塞尔客场场均失2.86",
+          "欧塞尔近5场仅3平2负",
+          "洛里昂近5场3胜1平1负",
+          "交手2场欧塞尔1胜1平"
         ],
-        "risk": "交手记录仅2场，样本有限；欧塞尔无官方伤停记录，伤停影响评估受限"
+        "risk": "交手记录仅2场，样本有限；欧塞尔无官方伤停名单，伤停影响无法量化"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 4.5,
+        "temp": 5.1,
         "precip": 0,
-        "wind": 11.3
+        "wind": 7.6
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2027-01-01T07:35:44Z",
+        "capturedAt": "2027-01-02T02:32:38Z",
         "prob": {
-          "home": 56,
-          "draw": 25,
-          "away": 19
+          "home": 60,
+          "draw": 24,
+          "away": 16
         }
       },
       "injuries": {
@@ -1698,8 +1678,8 @@
       },
       "prediction": {
         "prob": {
-          "home": 80,
-          "draw": 14,
+          "home": 78,
+          "draw": 16,
           "away": 6
         },
         "score": {
@@ -1709,59 +1689,83 @@
         "confidence": 82,
         "pick": "home",
         "reasons": [
-          "国际米兰本赛事16场场均进3球、失1.56球，主场8场场均进3.25球，进攻火力与主场产出均明显高于萨索洛。",
-          "萨索洛本赛事场均进1.38球、失2.12球，客场8场场均仅进1球，客场进攻端产出有限且防守失球偏多。",
-          "近5场国际米兰取得2胜3平，其中4-0胜热那亚、5-1胜莱切，进攻端持续高产；萨索洛近5场2胜1平2负，含0-2负热那亚，状态起伏。",
-          "交手近4次各胜2场，但最近一次2026-02-08萨索洛0-5国际米兰，国米在最近交手中占据明显上风。"
+          "国际米兰本赛事场均进3球、失1.56球，主场8场场均进3.25球，进攻火力远高于萨索洛客场场均1球，构成主胜基础。",
+          "萨索洛本赛事场均失2.12球，客场8场同样场均失2.12球，近5场有客场1-2负威尼斯、主场0-2负热那亚，防守端难以限制国米。",
+          "萨索洛5人伤停（Adzic膝伤、Berardi黄牌停赛、Boloca肌肉伤、Kone骨折、Leysen膝伤ACL），多人缺阵使客胜下调2pp、平局上调2pp；国米无官方伤停记录，不做调整。",
+          "近4次交手国米2胜2负，最近一次2026-02-08客场5-0大胜萨索洛，2025-09-21主场2-1取胜，交手近期占优；天气8.9℃、无降水、风速13.2km/h，对比赛影响有限。"
         ],
         "factors": [
           "国米场均进3球",
-          "萨索洛客场场均进1球",
-          "国米主场场均进3.25球",
-          "近5场国米2胜3平",
-          "最近交手国米5-0胜"
+          "萨索洛客场场均失2.12",
+          "萨索洛5人伤停",
+          "近交手国米5-0大胜",
+          "国米主场场均3.25球"
         ],
-        "risk": "无伤停名单，无法评估主力缺阵影响"
+        "risk": "无市场赔率以外的缺失数据块；按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 9.4,
+        "temp": 8.9,
         "precip": 0,
-        "wind": 21.3
+        "wind": 13.2
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:33Z",
         "prob": {
-          "home": 78,
-          "draw": 13,
+          "home": 77,
+          "draw": 14,
           "away": 9
         }
       },
       "news": [
+        {
+          "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
+          "summary": "For Inter, 2026 will be remembered as the year Cristian Chivu answered his doubters. He...",
+          "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game/",
+          "published": "2027-01-01",
+          "source": "Football Italia"
+        },
         {
           "title": "Report: Inter have not ruled out bringing Donnarumma transfer forward to January",
           "summary": "Gianluigi Donnarumma has been heavily linked with a summer transfer to Inter over the last...",
           "link": "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan/",
           "published": "2026-12-31",
           "source": "Football Italia"
-        },
-        {
-          "title": "Today’s Papers – Esposito talks, Pjanic calls for ‘Juve DNA’",
-          "summary": "Inter striker Pio Esposito dominates two of the three front pages on the final day...",
-          "link": "https://football-italia.net/todays-papers-esposito-talks-pjanic-calls/",
-          "published": "2026-12-31",
-          "source": "Football Italia"
-        },
-        {
-          "title": "Un exjugador de San Lorenzo será compañero de Lionel Messi en Inter Miami",
-          "summary": "El rosarino tendrá a un nuevo compatriota dentro del plantel de las Garzas.",
-          "link": "https://www.espn.com/futbol/argentina/nota/_/id/17688194/inter-miami-refuerzo-mercado-de-pases-san-lorenzo-mls",
-          "published": "2026-12-30",
-          "source": "ESPN"
         }
       ],
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [],
+        "away": [
+          {
+            "player": "V. Adzic",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "D. Berardi",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "D. Boloca",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "I. Kone",
+            "type": "Missing Fixture",
+            "reason": "Broken Leg"
+          },
+          {
+            "player": "F. Leysen",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 16 场）：场均进 3 / 失 1.56，合计进 48 / 失 25\n  主场 8 场：场均进 3.25 / 失 1.25\n  客场 8 场：场均进 2.75 / 失 1.88\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-18 客 5-1 vs 莱切 W；2026-12-13 主 3-3 vs 都灵 D；2026-12-05 客 4-4 vs 弗罗西诺内 D；2026-11-28 主 4-0 vs 热那亚 W；2026-11-22 客 4-4 vs 亚特兰大 D",
         "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 1.83 / 失 1.33，合计进 11 / 失 8\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 客 1-2 vs Dortmund L；2026-11-25 主 2-0 vs Stuttgart W；2026-11-03 客 3-0 vs Feyenoord W；2026-10-21 主 1-0 vs Shaktar W；2026-10-13 主 3-4 vs Club Brugge L",
@@ -1856,46 +1860,118 @@
       },
       "prediction": {
         "prob": {
-          "home": 50,
-          "draw": 25,
-          "away": 25
+          "home": 41,
+          "draw": 27,
+          "away": 32
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 58,
         "pick": "home",
         "reasons": [
-          "比利亚雷亚尔近5场西甲4胜1负，进12失6，且近5次交手4胜1负，最近一次主场2-3负于塞维利亚，主场复仇动机与交手心理优势并存。",
-          "塞维利亚本赛事客场8场场均失1.75球，防守端明显弱于主场（场均失1.0），而比利亚雷亚尔主场8场场均进1.62失1.0，主队攻防两端在主场均占优。",
-          "本场伤病名单未提供，无法评估伤停影响，injuryAdjust三项均为0，未对基准概率做调整。",
-          "市场共识主胜49%与模型50%基本一致，平局25%与客胜25%也未出现超过8pp的偏离，故维持基准判断。"
+          "比利亚雷亚尔本赛事主场8场场均进1.62失1，防守优于塞维利亚客场场均失1.75，且近5场4胜1负、近3场连胜，主场基本盘更稳。",
+          "塞维利亚赛季场均进1.88略高于主队1.71，近5场3胜2平不败，进攻端有威胁，因此客胜概率未大幅压低。",
+          "比利亚雷亚尔5人伤停（含Buchanan、Diatta腿筋伤及Veiga膝伤），塞维利亚5人伤停（含Carmona骨折、Fernandez与Gonzalez双ACL），双方均受影响，主队主场优势被小幅削弱，故主胜下调4pp、平局与客胜各上调2pp。",
+          "近5次交手主队4胜1负占优，但最近一次2026-05-13主场2-3负于塞维利亚，交手优势并非绝对；天气14.7℃、无降水、风速10.8km/h，对比赛影响有限。"
         ],
         "factors": [
-          "主队近5场4胜1负",
-          "客队客场场均失1.75",
-          "交手主队4胜1负",
           "主队主场场均失1球",
-          "市场主胜49%参照"
+          "客队客场场均失1.75球",
+          "主队近5场4胜1负",
+          "双方各5人伤停",
+          "近5次交手主队4胜"
         ],
-        "risk": "无伤停名单，无法评估伤停影响；无其他缺失数据块"
+        "risk": "无市场赔率以外的关键数据缺失；按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 15.5,
-        "precip": 4,
-        "wind": 8.7
+        "temp": 14.7,
+        "precip": 0,
+        "wind": 10.8
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:31Z",
         "prob": {
-          "home": 49,
+          "home": 50,
           "draw": 25,
-          "away": 26
+          "away": 25
         }
+      },
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [
+          {
+            "player": "T. Buchanan",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "S. Comesana",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "A. Diatta",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "N. Saliba",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "R. Veiga",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          }
+        ],
+        "away": [
+          {
+            "player": "L. Agoume",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "F. Cardoso",
+            "type": "Missing Fixture",
+            "reason": "Coach's Decision"
+          },
+          {
+            "player": "J. Carmona",
+            "type": "Missing Fixture",
+            "reason": "Broken Leg"
+          },
+          {
+            "player": "P. Fernandez",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "A. Gonzalez",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury - ACL"
+          },
+          {
+            "player": "N. Guillen",
+            "type": "Missing Fixture",
+            "reason": "Coach's Decision"
+          },
+          {
+            "player": "Marcao",
+            "type": "Questionable",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "M. Sierra",
+            "type": "Questionable",
+            "reason": "Shoulder Injury"
+          }
+        ]
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 17 场）：场均进 1.71 / 失 1.24，合计进 29 / 失 21\n  主场 8 场：场均进 1.62 / 失 1\n  客场 9 场：场均进 1.78 / 失 1.44\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 3-1 vs 奥萨苏纳 W；2026-12-12 主 2-0 vs 巴列卡诺 W；2026-12-05 主 3-1 vs 皇家社会 W；2026-11-29 客 2-1 vs 塞尔塔 W；2026-11-22 客 2-3 vs 巴塞罗那 L",
@@ -1991,41 +2067,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 52,
-          "draw": 25,
-          "away": 23
+          "home": 50,
+          "draw": 26,
+          "away": 24
         },
         "score": {
           "home": 2,
           "away": 1
         },
-        "confidence": 55,
+        "confidence": 62,
         "pick": "home",
         "reasons": [
-          "切尔西本赛事18场场均进2.06失1.67，主场9场场均进2.11失1.67，进攻产出明显高于纽卡的1.56，且近5场3胜1平1负、含4-0伊普斯维奇与3-0利物浦，状态更稳。",
-          "纽卡本赛事客场8场场均进1.88失1.25，客场表现优于其主场，近5场两个客场分别4-1布伦特福德、3-0伊普斯维奇，客战火力不可低估，因此主胜概率未进一步拉高。",
-          "交手近5次主队2胜1平2负，最近一次2026-03-14切尔西0-1纽卡、2025-12-20纽卡2-2切尔西，历史对位接近，故平局保留25%的权重。",
-          "该日无伤停名单，伤病调整三项均为0pp；双方前后4天内均无其他赛事，赛程密度不构成差异。"
+          "切尔西本赛事场均进2.06球、失1.67球，主场场均进2.11球；近5场3胜1平1负，包括4-0胜伊普斯维奇、3-0胜利物浦，进攻端产出稳定。",
+          "纽卡斯尔联本赛事场均进1.56球、失1.39球，客场场均进1.88球、失1.25球，客场进攻不弱；但近5场2胜1平2负，且近3次交手2胜1平占优，最近一次客场1-0胜切尔西，交手层面不处下风。",
+          "切尔西伤停5人（Anselmino大腿、Emegha腿筋、Hato背部、R.James膝部、Palestra伤情），涉及主力后卫与锋线，按同队多名主力缺阵对主胜下调6pp、平局上调2pp、客胜上调4pp；纽卡无官方伤停记录。",
+          "天气4.1℃、降水概率47%、风速13.7km/h，湿冷有雨可能降低技术型进攻效率，略微利于防守反击一方；市场主胜53%与最终50%接近，未做大幅偏离。"
         ],
         "factors": [
-          "切尔西场均进2.06",
-          "切尔西主场场均2.11球",
-          "纽卡客场场均1.88球",
-          "近5次交手2胜1平2负",
-          "双方赛程密度相同"
+          "切尔西场均进2.06球",
+          "纽卡客场场均进1.88球",
+          "切尔西5人伤停",
+          "近3次交手纽卡2胜1平",
+          "湿冷有雨利于防守"
         ],
-        "risk": "无伤停名单、无市场赔率以外的补充信息，且双方近5次交手接近，主胜优势有限"
+        "risk": "无市场赔率以外的缺失数据块；按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 4.1,
-        "precip": 52,
-        "wind": 11.5
+        "precip": 47,
+        "wind": 13.7
       },
       "market": {
         "bookmaker": "市场均值（24 家）",
-        "capturedAt": "2027-01-01T07:35:49Z",
+        "capturedAt": "2027-01-02T02:32:36Z",
         "prob": {
           "home": 53,
           "draw": 24,
@@ -2034,17 +2110,10 @@
       },
       "news": [
         {
-          "title": "Chelsea prohíbe el Fantasy a sus jugadores",
-          "summary": "El Chelsea prohibió a jugadores y personal participar en la Fantasy Premier League ante la preocupación por posibles filtraciones de información,",
-          "link": "https://www.espn.com/futbol/inglaterra/nota/_/id/17689475/chelsea-fantasy-premier-league-filtracion",
-          "published": "2026-12-31",
-          "source": "ESPN"
-        },
-        {
-          "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
+          "title": "Chelsea latest: Alonso explains FPL ban for staff and players",
           "summary": "",
           "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "published": "2026-12-31",
+          "published": "2027-01-01",
           "source": "Sky Sports"
         },
         {
@@ -2053,8 +2122,51 @@
           "link": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
           "published": "2026-12-31",
           "source": "Football Italia"
+        },
+        {
+          "title": "VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?",
+          "summary": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
+          "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
+          "published": "2027-01-01",
+          "source": "ESPN"
         }
       ],
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [
+          {
+            "player": "A. Anselmino",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "E. Emegha",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          },
+          {
+            "player": "J. Hato",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "R. James",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "M. Palestra",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          },
+          {
+            "player": "D. Welbeck",
+            "type": "Missing Fixture",
+            "reason": "Injury"
+          }
+        ],
+        "away": []
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PL，样本 18 场）：场均进 2.06 / 失 1.67，合计进 37 / 失 30\n  主场 9 场：场均进 2.11 / 失 1.67\n  客场 9 场：场均进 2 / 失 1.67\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-30 客 4-0 vs 伊普斯维奇 W；2026-12-27 客 3-1 vs 考文垂 W；2026-12-21 主 0-2 vs 阿斯顿维拉 L；2026-12-12 客 3-3 vs 曼城 D；2026-12-05 主 3-0 vs 利物浦 W",
         "statsHomeCross": "跨赛事：暂无该队已结束的场次数据",
@@ -2149,46 +2261,57 @@
       },
       "prediction": {
         "prob": {
-          "home": 26,
+          "home": 24,
           "draw": 27,
-          "away": 47
+          "away": 49
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 62,
+        "confidence": 72,
         "pick": "away",
         "reasons": [
-          "乌迪内斯本赛事场均失2.06球、主场场均失2.12球，防守端漏洞明显，近5场含0-4负尤文、2-3负弗罗西诺内，失球集中。",
-          "亚特兰大本赛事场均进1.88球，近5场2胜3平保持不败（3-0热那亚、2-1莱切），进攻输出稳定，客场场均进1.43球仍高于主队主场场均0.88球。",
-          "交手近5次亚特兰大2胜2平1负占优，最近一次2-2战平，乌迪内斯主场对亚特兰大近两次1胜1平，平局与客胜均有可能。",
-          "伤病名单该日无名单，三项调整均为0pp；市场共识主胜28%/平局26%/客胜46%，与基于进失球和排名的判断方向一致，未做偏离。"
+          "乌迪内斯本赛事16场场均进1.12、失2.06，主场8场场均失2.12，防守端持续承压；亚特兰大场均进1.88，进攻效率明显更高。",
+          "乌迪内斯近5场2胜1平2负且含0-4负尤文、2-3负弗罗西诺内，主场8场仅场均进0.88；亚特兰大近5场2胜3平，含3-0胜热那亚、2-1客胜莱切，客场7场场均进1.43、失1.71，客队状态与客场输出更稳。",
+          "乌迪内斯K. Davis（Hamstring Injury）缺阵，按轮换级伤停对主队下调2pp、平局与客胜各上调1pp，最终概率为主胜24%、平局27%、客胜49%。",
+          "近5次交手乌迪内斯1胜2平2负，最近一次2-2、此前主场1-0与0-0，平局与主队韧性存在，但客队整体实力与赛季进失球仍占优；天气7.1℃、无降水、风速2.3 km/h，对比赛节奏影响有限。"
         ],
         "factors": [
-          "主队场均失2.06球",
-          "客队场均进1.88球",
-          "客队近5场不败",
-          "主队排名第18",
-          "交手客队2胜2平1负"
+          "乌迪内斯场均失2.06",
+          "主场场均失2.12",
+          "亚特兰大场均进1.88",
+          "客队近5场2胜3平",
+          "乌迪内斯Davis伤缺"
         ],
-        "risk": "无伤停名单，无法评估主力缺阵影响；无市场赔率以外的其他数据块缺失"
+        "risk": "亚特兰大无官方伤停记录，伤停影响评估有限"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 6.3,
+        "temp": 7.1,
         "precip": 0,
-        "wind": 1.1
+        "wind": 2.3
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:33Z",
         "prob": {
           "home": 28,
           "draw": 26,
           "away": 46
         }
+      },
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [
+          {
+            "player": "K. Davis",
+            "type": "Missing Fixture",
+            "reason": "Hamstring Injury"
+          }
+        ],
+        "away": []
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 16 场）：场均进 1.12 / 失 2.06，合计进 18 / 失 33\n  主场 8 场：场均进 0.88 / 失 2.12\n  客场 8 场：场均进 1.38 / 失 2\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 2-0 vs 热那亚 W；2026-12-11 主 2-3 vs 弗罗西诺内 L；2026-12-06 客 0-4 vs 尤文图斯 L；2026-11-29 主 1-0 vs 佛罗伦萨 W；2026-11-22 客 1-1 vs 博洛尼亚 D",
@@ -2277,41 +2400,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 74,
-          "draw": 17,
-          "away": 9
+          "home": 72,
+          "draw": 21,
+          "away": 7
         },
         "score": {
           "home": 2,
           "away": 0
         },
-        "confidence": 78,
+        "confidence": 82,
         "pick": "home",
         "reasons": [
-          "科莫本赛事场均进1.62球、失0.88球，主场7场场均仅失0.29球，防守端优势明显；莱切赛季场均失2.06球，客场8场场均失1.62球，防线承压较大。",
-          "莱切近5场1胜4负，包括主场1-5负国际米兰、0-1负萨索洛、1-2负亚特兰大，客场0-3负拉齐奥，状态与科莫近5场3胜1平1负形成对比。",
-          "交手记录科莫近4次全胜，最近两次分别为3-1和3-0，心理与对位优势明确。",
-          "伤病名单该日无名单，三项伤停调整为0pp；市场主胜76%与模型74%接近，模型依据主场进失球、近5场比分与交手记录独立得出。"
+          "科莫本赛事主场7场场均进1.71、失0.29，防守极稳；莱切客场8场场均失1.62，且近5场1胜4负、含主场1-5负国际米兰。",
+          "莱切4人伤停（Berisha大腿、Gandelman背部、Ilic大腿、Pierotti脚踝），按多人缺阵对客队下调5pp，客胜由12%降至7%。",
+          "近4次交手科莫4胜0平0负，最近两次分别3-1和3-0取胜，心理与对位优势明显。",
+          "天气8.5℃、无降水、风速8.7km/h，条件正常，不改变主队优势判断。"
         ],
         "factors": [
-          "科莫主场场均仅失0.29",
-          "莱切赛季场均失2.06球",
-          "科莫近5场3胜1平1负",
-          "交手科莫近4战全胜",
-          "莱切近5场1胜4负"
+          "科莫主场场均失0.29",
+          "莱切客场场均失1.62",
+          "莱切4人伤停",
+          "近4次交手科莫全胜",
+          "科莫近5场3胜1平1负"
         ],
-        "risk": "无伤停名单、无市场赔率以外的补充数据；有效样本16场"
+        "risk": "无市场赔率；仅按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
         "temp": 8.5,
         "precip": 0,
-        "wind": 14.2
+        "wind": 8.7
       },
       "market": {
         "bookmaker": "市场均值（25 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:33Z",
         "prob": {
           "home": 76,
           "draw": 15,
@@ -2320,27 +2443,46 @@
       },
       "news": [
         {
-          "title": "México y cómo desperdiciar ser tres veces sede mundialista",
-          "summary": "Hay países que han sabido prepararse para una Copa del Mundo. Comparado con ellos, México elige, diría Octavio Paz, \"entredevorarse\".",
-          "link": "https://www.espn.com/futbol/mundial/nota/_/id/17690612/mexico-mundial-tres-veces-sede-desperdicio",
+          "title": "Como: 2026 in review – The journey continues with Champions League football",
+          "summary": "No club in Italy can look back on 2026 with more pride than Como. Cesc...",
+          "link": "https://football-italia.net/como-2026-in-review-the-journey-continues/",
           "published": "2027-01-01",
-          "source": "ESPN"
+          "source": "Football Italia"
         },
         {
-          "title": "Cómo River pasó de la crisis a ganar dos títulos",
-          "summary": "De un año que parecía condenado al fracaso a una doble consagración, con una actuación brillante: River logró dos títulos en dos semanas y se lució bajo la conducción de Leonardo Ponzio, que supo barajar y dar de nuevo.",
-          "link": "https://www.espn.com/futbol/argentina/nota/_/id/17667779/river-2026-ponzio-gallardo-coudet-de-la-crisis-a-ganar-dos-titulos",
+          "title": "Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait",
+          "summary": "Como will not sell Jacobo Ramón in January despite interest from Arsenal and Chelsea, but...",
+          "link": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
           "published": "2026-12-31",
-          "source": "ESPN"
-        },
-        {
-          "title": "¿Cómo lucen los refuerzos de América, Chivas, Cruz Azul y Pumas?",
-          "summary": "Así marchan los refuerzos y bajas de los cuatro equipos principales de la Liga MX para el Clausura 2027.",
-          "link": "https://www.espn.com/futbol/mexico/nota/_/id/17679212/america-chivas-pumas-cruz-azul-refuerzos-clausura-2027",
-          "published": "2026-12-31",
-          "source": "ESPN"
+          "source": "Football Italia"
         }
       ],
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [],
+        "away": [
+          {
+            "player": "M. Berisha",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "O. Gandelman",
+            "type": "Missing Fixture",
+            "reason": "Back Injury"
+          },
+          {
+            "player": "I. Ilic",
+            "type": "Missing Fixture",
+            "reason": "Thigh Injury"
+          },
+          {
+            "player": "S. Pierotti",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 SA，样本 16 场）：场均进 1.62 / 失 0.88，合计进 26 / 失 14\n  主场 7 场：场均进 1.71 / 失 0.29\n  客场 9 场：场均进 1.56 / 失 1.33\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-19 客 1-1 vs AC米兰 D；2026-12-12 主 2-1 vs 博洛尼亚 W；2026-12-05 客 0-2 vs 蒙扎 L；2026-11-29 主 3-0 vs 尤文图斯 W；2026-11-21 主 2-0 vs 卡利亚里 W",
         "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 3.33 / 失 1，合计进 20 / 失 6\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 客 0-0 vs Real Betis D；2026-11-24 主 1-0 vs PAE AEK W；2026-11-04 客 9-1 vs RC Lens W；2026-10-21 主 4-1 vs Man United W；2026-10-14 客 2-3 vs Feyenoord L",
@@ -2399,46 +2541,82 @@
       },
       "prediction": {
         "prob": {
-          "home": 28,
-          "draw": 30,
-          "away": 42
+          "home": 21,
+          "draw": 31,
+          "away": 48
         },
         "score": {
           "home": 1,
           "away": 2
         },
-        "confidence": 52,
+        "confidence": 62,
         "pick": "away",
         "reasons": [
-          "勒芒本赛事场均失1.71球，防守端漏洞明显，近5场0-2负勒阿弗尔、3-2胜马赛等比分显示其比赛开放但失球偏多。",
-          "里昂排名第4、场均失1.07球，防守质量优于主队；但客场场均仅进0.86球，近5场客战2-1胜特鲁瓦、1-0胜里尔、0-2负布雷斯特，客场进攻效率有限。",
-          "勒芒主场场均进1.5球、失1.67球，近5场主场2-1胜里尔、1-1平摩纳哥，主场具备一定抢分能力，故平局与主胜概率不宜过低。",
-          "该日无伤停名单，injuryAdjust三项均为0；市场共识主胜25%/平局27%/客胜48%，本预测客胜42%略低于市场，依据是里昂客场进球效率偏低。"
+          "里昂赛季场均进1.43/失1.07，防守明显优于勒芒的场均失1.71，排名第4对第13体现整体实力差距。",
+          "勒芒近5场2胜2平1负，主场曾2-1胜里尔、1-1平摩纳哥，主场6场场均进1.5球，具备一定抗衡力。",
+          "里昂近5场2胜3负起伏较大，客场7场场均仅进0.86球，客战火力有限，因此客胜概率未大幅上调。",
+          "勒芒5人伤停（Bourabaa踝伤、Sidibe脚伤、Torrente膝伤及Brahimi、Quarshie教练决定缺阵），按多人缺阵下调主胜5pp、平局与客胜各上调2/3pp。"
         ],
         "factors": [
-          "里昂场均失球仅1.07",
-          "勒芒场均失球1.71",
+          "里昂场均失1.07优于勒",
+          "里昂排名第4高于勒芒第1",
+          "勒芒主场场均进1.5球",
           "里昂客场场均仅进0.86",
-          "勒芒主场场均进1.5",
-          "双方近5场状态均不稳定"
+          "勒芒5人伤停削弱阵容"
         ],
-        "risk": "无双方历史交锋记录，且该日无伤停名单"
+        "risk": "无双方历史交锋记录"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 5.8,
+        "temp": 5.5,
         "precip": 0,
-        "wind": 8.1
+        "wind": 8.5
       },
       "market": {
         "bookmaker": "市场均值（22 家）",
-        "capturedAt": "2027-01-01T07:35:44Z",
+        "capturedAt": "2027-01-02T02:32:38Z",
         "prob": {
           "home": 25,
           "draw": 27,
           "away": 48
         }
+      },
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [
+          {
+            "player": "A. Bourabaa",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "B. Brahimi",
+            "type": "Missing Fixture",
+            "reason": "Coach's Decision"
+          },
+          {
+            "player": "E. Quarshie",
+            "type": "Missing Fixture",
+            "reason": "Coach's Decision"
+          },
+          {
+            "player": "D. Sidibe",
+            "type": "Missing Fixture",
+            "reason": "Foot Injury"
+          },
+          {
+            "player": "R. Torrente",
+            "type": "Questionable",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "H. Voyer",
+            "type": "Questionable",
+            "reason": "Foot Injury"
+          }
+        ],
+        "away": []
       },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 FL1，样本 14 场）：场均进 1.21 / 失 1.71，合计进 17 / 失 24\n  主场 6 场：场均进 1.5 / 失 1.67\n  客场 8 场：场均进 1 / 失 1.75\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-12 客 0-2 vs 勒阿弗尔 L；2026-12-05 客 0-0 vs 巴黎FC D；2026-11-28 主 2-1 vs 里尔 W；2026-11-22 客 3-2 vs 马赛 W；2026-11-08 主 1-1 vs 摩纳哥 D",
@@ -2534,41 +2712,41 @@
       },
       "prediction": {
         "prob": {
-          "home": 84,
-          "draw": 11,
-          "away": 5
+          "home": 79,
+          "draw": 13,
+          "away": 8
         },
         "score": {
           "home": 3,
           "away": 0
         },
-        "confidence": 82,
+        "confidence": 78,
         "pick": "home",
         "reasons": [
-          "皇马本赛事场均进2.61球失0.78球，主场8场场均进3.12球，近5场取得3胜1平1负且含5-0、4-0大胜，进攻火力充足。",
-          "赫塔菲本赛事场均仅进0.53球失1.53球，客场8场场均进0球失2球，近5场1胜1平3负且两场0-3惨败，客场进攻几乎无威胁。",
-          "伤停名单未提供，无法按人数与类型评估影响，injuryAdjust三项均为0，未对概率作伤病修正。",
-          "近5次交手皇马4胜1负，最近一次2026-03-02主场0-1负于赫塔菲，但此前两次均1-0取胜，交手整体仍占优；天气8.7℃、降水30%、风速8.0km/h，对比赛影响有限。"
+          "皇马本赛事场均进2.61失0.78，主场8场场均进3.12失0.75；赫塔菲场均进0.53失1.53，客场8场0进球场均失2球，攻防差距悬殊。",
+          "皇马近5场3胜1平1负，含5-0奥萨苏纳、4-0皇家社会；赫塔菲近5场1胜1平3负，含0-3瓦伦西亚、0-3马竞，客场0-2皇家社会，状态与火力明显不足。",
+          "皇马伤停5人（Courtois脚踝、Alexander-Arnold肌肉、Huijsen膝、Asencio骨折、Endrick脚），含主力门将与后卫线，主胜下调5pp、平局与客胜各上调2和3pp；赫塔菲伤停5人（Femenia腹股沟、Juanmi膝、Mangala肌肉、Uche膝、Terrats停赛），阵容受损更重。",
+          "交手近5次皇马4胜1负，最近一次2026-03-02皇马0-1赫塔菲，但此前两次均1-0取胜；天气6.4℃、降水概率65%、风速9.7km/h，湿冷或影响节奏但难改实力差距。市场主胜88%，本预测79%略低，因皇马5人伤停下调所致。"
         ],
         "factors": [
           "皇马主场场均进3.12球",
-          "赫塔菲客场场均0进球",
-          "赫塔菲客场场均失2球",
-          "皇马近5场3胜1平1负",
-          "交手皇马近5次4胜"
+          "赫塔菲客场0进球失2球",
+          "赫塔菲近5场3负火力匮乏",
+          "皇马5人伤停下调主胜5p",
+          "赫塔菲5人伤停阵容更残"
         ],
-        "risk": "无伤停名单，无法评估主力缺阵影响；赫塔菲本赛事样本17场，客场样本8场有效"
+        "risk": "无有效样本不足问题；仅按人数与类型评估"
       },
       "degraded": false,
       "result": null,
       "weather": {
-        "temp": 8.7,
-        "precip": 30,
-        "wind": 8.0
+        "temp": 6.4,
+        "precip": 65,
+        "wind": 9.7
       },
       "market": {
         "bookmaker": "市场均值（21 家）",
-        "capturedAt": "2027-01-01T07:35:50Z",
+        "capturedAt": "2027-01-02T02:32:31Z",
         "prob": {
           "home": 88,
           "draw": 8,
@@ -2577,27 +2755,94 @@
       },
       "news": [
         {
-          "title": "Endrick sufre fractura en el pie izquierdo y será operado",
-          "summary": "Esta situación es un contratiempo para Endrick, quien buscaba una salida del Real Madrid en el mercado de invierno tras no disfrutar de minutos.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17690591/real-madrid-endrick-fractura-pie-izquierdo-sera-operado",
-          "published": "2026-12-31",
+          "title": "As JJ Gabriel joins Real Madrid, how have other rising teen stars fared at Bernabéu?",
+          "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
+          "link": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers",
+          "published": "2027-01-01",
           "source": "ESPN"
         },
         {
-          "title": "Real Madrid y Man. United alcanzan acuerdo por JJ Gabriel",
-          "summary": "Fuentes a ESPN han confirmado que la buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
-          "published": "2026-12-31",
+          "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+          "summary": "JJ Gabriel's push to leave Man United earned him a move to Real Madrid. What makes him so highly rated?",
+          "link": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
+          "published": "2027-01-01",
           "source": "ESPN"
         },
         {
-          "title": "Cómo encajaría Nico Paz en el Real Madrid de Mourinho y los posibles damnificados",
-          "summary": "El futuro inmediato de Nico Paz parece ligado a un probable regreso al Real Madrid, que deberá hacer ajustes si se concreta.",
-          "link": "https://www.espn.com/futbol/espana/nota/_/id/17685417/real-madrid-nico-paz-mourinho-como-encaja",
+          "title": "Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait",
+          "summary": "Como will not sell Jacobo Ramón in January despite interest from Arsenal and Chelsea, but...",
+          "link": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
           "published": "2026-12-31",
-          "source": "ESPN"
+          "source": "Football Italia"
         }
       ],
+      "injuries": {
+        "date": "2027-01-03",
+        "home": [
+          {
+            "player": "R. Asencio",
+            "type": "Missing Fixture",
+            "reason": "Broken Leg"
+          },
+          {
+            "player": "T. Courtois",
+            "type": "Missing Fixture",
+            "reason": "Ankle Injury"
+          },
+          {
+            "player": "Endrick",
+            "type": "Missing Fixture",
+            "reason": "Foot Injury"
+          },
+          {
+            "player": "D. Huijsen",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "T. Alexander-Arnold",
+            "type": "Questionable",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "Rodrygo",
+            "type": "Questionable",
+            "reason": "Knee Injury - ACL"
+          }
+        ],
+        "away": [
+          {
+            "player": "K. Femenia",
+            "type": "Missing Fixture",
+            "reason": "Groin Injury"
+          },
+          {
+            "player": "Juanmi",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "O. Mangala",
+            "type": "Missing Fixture",
+            "reason": "Muscle Injury"
+          },
+          {
+            "player": "R. Terrats",
+            "type": "Missing Fixture",
+            "reason": "Yellow Cards"
+          },
+          {
+            "player": "C. Uche",
+            "type": "Missing Fixture",
+            "reason": "Knee Injury"
+          },
+          {
+            "player": "M. Martin",
+            "type": "Questionable",
+            "reason": "Injury"
+          }
+        ]
+      },
       "stats": {
         "statsHomeOwn": "本赛事（来源赛事 PD，样本 18 场）：场均进 2.61 / 失 0.78，合计进 47 / 失 14\n  主场 8 场：场均进 3.12 / 失 0.75\n  客场 10 场：场均进 2.2 / 失 0.8\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-20 客 3-0 vs 拉科鲁尼亚 W；2026-12-13 主 5-0 vs 奥萨苏纳 W；2026-12-06 客 1-1 vs 毕尔巴鄂竞技 D；2026-12-02 客 4-0 vs 皇家社会 W；2026-11-28 主 1-2 vs 阿拉维斯 L",
         "statsHomeCross": "跨赛事（来源赛事 CL，样本 6 场）：场均进 3.67 / 失 1.67，合计进 22 / 失 10\n  近 5 场（该队视角：主/客 进球-失球 对手 结果）：2026-12-09 客 4-2 vs Arsenal W；2026-11-24 主 5-1 vs PSV W；2026-11-04 客 3-2 vs PAE AEK W；2026-10-21 主 4-1 vs RB Leipzig W；2026-10-14 客 4-3 vs Roma W",
